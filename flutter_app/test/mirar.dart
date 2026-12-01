@@ -445,7 +445,11 @@ void main() {
       case 'racconti':
       case 'racconti-abierto':
         // Con CUENTO se abre el de otra ciudad; por defecto, el de Olbia.
+        // FOTO es el nombre de los dibujos, que no siempre es el de la
+        // ciudad: el de Napoli salió del catálogo y los suyos son
+        // "pizza".
         final deQuien = Platform.environment['CUENTO'] ?? 'olbia';
+        final losDibujos = Platform.environment['FOTO'] ?? deQuien;
         final progreso = Progreso(carpeta: () async => null);
         if (cual == 'racconti-abierto') progreso.termino('$deQuien-prueba');
         // Los cerrados se calculan como en la app y no a mano: así la
@@ -485,7 +489,7 @@ void main() {
                   w is Image &&
                   w.image is AssetImage &&
                   (w.image as AssetImage).assetName ==
-                      'assets/racconti/$deQuien-portada.jpg',
+                      'assets/racconti/$losDibujos-portada.jpg',
             );
             // Si el cuento está abajo en la lista hay que bajar primero:
             // tocar lo que no se ve no abre nada y la foto sale igual,
