@@ -4465,12 +4465,1534 @@
     {
       "id": "napoli",
       "nombre": "Napoli",
-      "subtitulo": "la vida de todos los días",
+      "subtitulo": "los verbos y la ciudad",
       "nivel": 3,
       "icono": "napoli",
       "x": 0.71,
       "y": 0.56,
-      "lecciones": []
+      "lecciones": [
+        {
+          "id": "napoli-1",
+          "titulo": "I verbi in -are",
+          "deQueVa": "El presente entero, de una vez",
+          "explicaciones": [
+            {
+              "titulo": "Seis terminaciones y listo",
+              "texto": "Los verbos que terminan en -are se arman sacando esa terminación y poniendo otra: parl-o, parl-i, parl-a, parl-iamo, parl-ate, parl-ano. Hasta acá viste las dos primeras; éstas son las que faltaban.",
+              "ejemplos": [
+                {
+                  "it": "Noi parliamo italiano.",
+                  "es": "Nosotros hablamos italiano.",
+                  "suena": "nói parliámo italiáno"
+                },
+                {
+                  "it": "Loro lavorano a Napoli.",
+                  "es": "Ellos trabajan en Nápoles.",
+                  "suena": "lóro lavórano a nápoli"
+                }
+              ]
+            },
+            {
+              "titulo": "Son casi todos",
+              "texto": "La mayoría de los verbos italianos termina en -are, así que con esta tabla sola ya podés armar cientos: guardare (mirar), portare (traer, llevar), tornare (volver), aspettare (esperar).",
+              "ejemplos": [
+                {
+                  "it": "Guardo il mare.",
+                  "es": "Miro el mar.",
+                  "suena": "guárdo il máre"
+                },
+                {
+                  "it": "Torniamo domani.",
+                  "es": "Volvemos mañana.",
+                  "suena": "torniámo dománi"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "parliamo",
+              "es": "hablamos",
+              "suena": "parliámo"
+            },
+            {
+              "it": "parlate",
+              "es": "hablan (ustedes)",
+              "suena": "parláte"
+            },
+            {
+              "it": "parlano",
+              "es": "hablan (ellos)",
+              "suena": "párlano"
+            },
+            {
+              "it": "lavoriamo",
+              "es": "trabajamos",
+              "suena": "lavoriámo"
+            },
+            {
+              "it": "lavorate",
+              "es": "trabajan (ustedes)",
+              "suena": "lavoráte"
+            },
+            {
+              "it": "lavorano",
+              "es": "trabajan (ellos)",
+              "suena": "lavórano"
+            },
+            {
+              "it": "torniamo",
+              "es": "volvemos",
+              "suena": "torniámo"
+            },
+            {
+              "it": "aspetto",
+              "es": "espero",
+              "suena": "aspétto"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Noi parliamo spagnolo e un po' italiano.",
+              "es": "Nosotros hablamos español y un poco de italiano.",
+              "suena": "nói parliámo spañólo e un pó italiáno"
+            },
+            {
+              "it": "Loro lavorano in un bar?",
+              "es": "¿Ellos trabajan en un bar?",
+              "suena": "lóro lavórano in un bar"
+            },
+            {
+              "it": "Aspetto qui, torniamo domani.",
+              "es": "Espero aquí, volvemos mañana.",
+              "suena": "aspétto cuí torniámo dománi"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Con dos vecinos en el palier",
+              "renglones": [
+                {
+                  "quien": "Vicina",
+                  "it": "Voi parlate italiano?",
+                  "es": "¿Ustedes hablan italiano?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Un po'. Parliamo spagnolo.",
+                  "es": "Un poco. Hablamos español."
+                },
+                {
+                  "quien": "Vicina",
+                  "it": "E dove lavorate?",
+                  "es": "¿Y dónde trabajan?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Lavoriamo in un bar, qui vicino.",
+                  "es": "Trabajamos en un bar, acá cerca."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿A quiénes les habla la vecina?",
+                  "enunciado": "Voi parlate italiano?",
+                  "opciones": [
+                    "A los dos",
+                    "A uno solo",
+                    "A ella misma"
+                  ],
+                  "correcta": "A los dos",
+                  "porque": "voi es ustedes, y parlate es la forma de voi. Para uno solo sería parli."
+                },
+                {
+                  "consigna": "\"Lavoriamo\" quiere decir...",
+                  "enunciado": "Lavoriamo in un bar.",
+                  "opciones": [
+                    "trabajamos",
+                    "trabajan",
+                    "trabajo"
+                  ],
+                  "correcta": "trabajamos",
+                  "porque": "La terminación -iamo es siempre nosotros."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-2",
+          "titulo": "-ere e -ire",
+          "deQueVa": "Las otras dos familias de verbos",
+          "explicaciones": [
+            {
+              "titulo": "Casi iguales a los de -are",
+              "texto": "prendere hace prend-o, prend-i, prend-e, prend-iamo, prend-ete, prend-ono. Y dormire hace dorm-o, dorm-i, dorm-e, dorm-iamo, dorm-ite, dorm-ono. Sólo cambian dos terminaciones respecto de las de -are.",
+              "ejemplos": [
+                {
+                  "it": "Prendiamo il treno.",
+                  "es": "Tomamos el tren.",
+                  "suena": "prendiámo il tréno"
+                },
+                {
+                  "it": "Dormo bene.",
+                  "es": "Duermo bien.",
+                  "suena": "dórmo béne"
+                }
+              ]
+            },
+            {
+              "titulo": "Los -isc, que parecen raros",
+              "texto": "Algunos de -ire meten -isc en el medio: capire hace cap-isc-o, cap-isc-i, cap-isc-e, pero capiamo y capite sin nada. Por eso decís capisco y capiamo, que parecen de dos verbos distintos y son del mismo.",
+              "ejemplos": [
+                {
+                  "it": "Non capisco.",
+                  "es": "No entiendo.",
+                  "suena": "non capísco"
+                },
+                {
+                  "it": "Non capiamo.",
+                  "es": "No entendemos.",
+                  "suena": "non capiámo"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "prendiamo",
+              "es": "tomamos",
+              "suena": "prendiámo"
+            },
+            {
+              "it": "prendono",
+              "es": "toman",
+              "suena": "préndono"
+            },
+            {
+              "it": "scrivo",
+              "es": "escribo",
+              "suena": "scrívo"
+            },
+            {
+              "it": "scrivere",
+              "es": "escribir",
+              "suena": "scrívere"
+            },
+            {
+              "it": "dormo",
+              "es": "duermo",
+              "suena": "dórmo"
+            },
+            {
+              "it": "dormire",
+              "es": "dormir",
+              "suena": "dormíre"
+            },
+            {
+              "it": "capiamo",
+              "es": "entendemos",
+              "suena": "capiámo"
+            },
+            {
+              "it": "dormi",
+              "es": "duermes",
+              "suena": "dórmi"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Noi prendiamo il treno adesso.",
+              "es": "Nosotros tomamos el tren ahora.",
+              "suena": "nói prendiámo il tréno adésso"
+            },
+            {
+              "it": "Scrivo l'indirizzo qui.",
+              "es": "Escribo la dirección aquí.",
+              "suena": "scrívo lindirítso cuí"
+            },
+            {
+              "it": "Non capiamo, può ripetere?",
+              "es": "No entendemos, ¿puede repetir?",
+              "suena": "non capiámo puó ripétere"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Arreglando a qué hora salir",
+              "renglones": [
+                {
+                  "quien": "Amico",
+                  "it": "Prendiamo il treno adesso?",
+                  "es": "¿Tomamos el tren ahora?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Bene. Scrivo l'indirizzo.",
+                  "es": "Bien. Escribo la dirección."
+                },
+                {
+                  "quien": "Amico",
+                  "it": "Dormi a casa di Marco?",
+                  "es": "¿Duermes en casa de Marco?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, dormo a casa di Marco. Domani torniamo.",
+                  "es": "Sí, duermo en casa de Marco. Mañana volvemos."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Cuándo toman el tren?",
+                  "enunciado": "Prendiamo il treno adesso?",
+                  "opciones": [
+                    "Ahora",
+                    "Mañana",
+                    "La semana que viene"
+                  ],
+                  "correcta": "Ahora",
+                  "porque": "adesso es ahora, de la lección de la hora."
+                },
+                {
+                  "consigna": "¿Dónde duerme?",
+                  "enunciado": "Sì, dormo a casa di Marco.",
+                  "opciones": [
+                    "En casa de Marco",
+                    "En el tren",
+                    "En un hotel"
+                  ],
+                  "correcta": "En casa de Marco",
+                  "porque": "dormo es la forma de io, igual que parlo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-3",
+          "titulo": "Fare, dare, stare, venire",
+          "deQueVa": "Los cuatro irregulares que más vas a usar",
+          "explicaciones": [
+            {
+              "titulo": "Son irregulares, pero son cuatro",
+              "texto": "fare: faccio, fai, fa, facciamo, fate, fanno. venire: vengo, vieni, viene, veniamo, venite, vengono. Se usan todo el día, así que se aprenden de oído y no de tabla.",
+              "ejemplos": [
+                {
+                  "it": "Faccio il cuoco.",
+                  "es": "Trabajo de cocinero.",
+                  "suena": "fáccio il cuóco"
+                },
+                {
+                  "it": "Vengo domani.",
+                  "es": "Vengo mañana.",
+                  "suena": "véngo dománi"
+                }
+              ]
+            },
+            {
+              "titulo": "Stare no es estar",
+              "texto": "stare es cómo te sentís, no dónde estás: sto bene. Para el lugar va essere: sono a casa. Es la confusión más común del que viene del castellano, donde estar sirve para las dos cosas.",
+              "ejemplos": [
+                {
+                  "it": "Stiamo bene, grazie.",
+                  "es": "Estamos bien, gracias.",
+                  "suena": "stiámo béne gráchie"
+                },
+                {
+                  "it": "Siamo a Napoli.",
+                  "es": "Estamos en Nápoles.",
+                  "suena": "siámo a nápoli"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "faccio",
+              "es": "hago",
+              "suena": "fáccio"
+            },
+            {
+              "it": "facciamo",
+              "es": "hacemos",
+              "suena": "facciámo"
+            },
+            {
+              "it": "fanno",
+              "es": "hacen",
+              "suena": "fánno"
+            },
+            {
+              "it": "vengo",
+              "es": "vengo",
+              "suena": "véngo"
+            },
+            {
+              "it": "veniamo",
+              "es": "venimos",
+              "suena": "veniámo"
+            },
+            {
+              "it": "stiamo",
+              "es": "estamos",
+              "suena": "stiámo"
+            },
+            {
+              "it": "state",
+              "es": "están (ustedes)",
+              "suena": "státe"
+            },
+            {
+              "it": "fate",
+              "es": "hacen (ustedes)",
+              "suena": "fáte"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Faccio il cameriere in un bar.",
+              "es": "Trabajo de mesero en un bar.",
+              "suena": "fáccio il cameriére in un bar"
+            },
+            {
+              "it": "Veniamo domani con Marco.",
+              "es": "Venimos mañana con Marco.",
+              "suena": "veniámo dománi con márco"
+            },
+            {
+              "it": "Stiamo bene, grazie.",
+              "es": "Estamos bien, gracias.",
+              "suena": "stiámo béne gráchie"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Encontrándose en la calle",
+              "renglones": [
+                {
+                  "quien": "Signora",
+                  "it": "Buongiorno! Come state?",
+                  "es": "¡Buenos días! ¿Cómo están?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Stiamo bene, grazie. E Lei?",
+                  "es": "Estamos bien, gracias. ¿Y usted?"
+                },
+                {
+                  "quien": "Signora",
+                  "it": "Bene. Che cosa fate oggi?",
+                  "es": "Bien. ¿Qué hacen hoy?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Lavoriamo e poi veniamo qui.",
+                  "es": "Trabajamos y después venimos aquí."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Cómo están?",
+                  "enunciado": "Stiamo bene, grazie.",
+                  "opciones": [
+                    "Bien",
+                    "Mal",
+                    "No contestan"
+                  ],
+                  "correcta": "Bien",
+                  "porque": "stare es cómo te sentís: sto bene, stiamo bene."
+                },
+                {
+                  "consigna": "¿Qué van a hacer?",
+                  "enunciado": "Lavoriamo e poi veniamo qui.",
+                  "opciones": [
+                    "Trabajar",
+                    "Las compras",
+                    "Nada"
+                  ],
+                  "correcta": "Trabajar",
+                  "porque": "lavoriamo es la forma de noi, de la lección de los verbos en -are."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-4",
+          "titulo": "Com'è?",
+          "deQueVa": "Describir las cosas: grande, viejo, caro",
+          "explicaciones": [
+            {
+              "titulo": "El adjetivo copia a la palabra",
+              "texto": "Si la palabra es de varón el adjetivo termina en -o, y si es de mujer en -a: un bar piccolo, una casa piccola. En plural, -i y -e: due bar piccoli.",
+              "ejemplos": [
+                {
+                  "it": "Un ristorante piccolo.",
+                  "es": "Un restaurante chico.",
+                  "suena": "un ristoránte piccólo"
+                },
+                {
+                  "it": "Una casa piccola.",
+                  "es": "Una casa chica.",
+                  "suena": "úna cása piccóla"
+                }
+              ]
+            },
+            {
+              "titulo": "Caro y economico",
+              "texto": "caro es lo que sale mucho y economico lo que sale poco. Ojo: economico no es \"económico\" en el sentido de la economía, es barato y nada más.",
+              "ejemplos": [
+                {
+                  "it": "Questo ristorante è economico.",
+                  "es": "Este restaurante es barato.",
+                  "suena": "cuésto ristoránte e economíco"
+                },
+                {
+                  "it": "Il prezzo non è alto.",
+                  "es": "El precio no es alto.",
+                  "suena": "il prétso non e álto"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "grande",
+              "es": "grande",
+              "suena": "gránde"
+            },
+            {
+              "it": "piccolo",
+              "es": "chico, pequeño",
+              "suena": "piccólo"
+            },
+            {
+              "it": "nuovo",
+              "es": "nuevo",
+              "suena": "nuóvo"
+            },
+            {
+              "it": "ma",
+              "es": "pero",
+              "suena": "ma"
+            },
+            {
+              "it": "economico",
+              "es": "barato",
+              "suena": "economíco"
+            },
+            {
+              "it": "alto",
+              "es": "alto",
+              "suena": "álto"
+            },
+            {
+              "it": "prezzo",
+              "es": "precio",
+              "suena": "prétso"
+            },
+            {
+              "it": "com'è",
+              "es": "cómo es",
+              "suena": "comé"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Il mercato è molto grande.",
+              "es": "El mercado es muy grande.",
+              "suena": "il mercáto e mólto gránde"
+            },
+            {
+              "it": "Questo bar è nuovo e molto economico.",
+              "es": "Este bar es nuevo y muy barato.",
+              "suena": "cuésto bar e nuóvo e mólto economíco"
+            },
+            {
+              "it": "Il prezzo non è alto.",
+              "es": "El precio no es alto.",
+              "suena": "il prétso non e álto"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Contando cómo es el bar que abrió en la esquina",
+              "renglones": [
+                {
+                  "quien": "Amica",
+                  "it": "Com'è il bar nuovo?",
+                  "es": "¿Cómo es el bar nuevo?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "È piccolo, ma è molto bello.",
+                  "es": "Es chico, pero es muy lindo."
+                },
+                {
+                  "quien": "Amica",
+                  "it": "E il prezzo del caffè?",
+                  "es": "¿Y el precio del café?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Non è alto. È economico!",
+                  "es": "No es alto. ¡Es barato!"
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Cómo es el bar?",
+                  "enunciado": "È piccolo, ma è molto bello.",
+                  "opciones": [
+                    "Chico y lindo",
+                    "Grande y feo",
+                    "Chico y viejo"
+                  ],
+                  "correcta": "Chico y lindo",
+                  "porque": "piccolo con -o porque bar es de varón; con la stanza sería piccola."
+                },
+                {
+                  "consigna": "¿El precio es caro?",
+                  "enunciado": "Non è alto.",
+                  "opciones": [
+                    "No",
+                    "Sí",
+                    "No lo dice"
+                  ],
+                  "correcta": "No",
+                  "porque": "non è alto: no es alto. alto es lo que sube, también para los precios."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-5",
+          "titulo": "Lo, la, li, le",
+          "deQueVa": "Decir \"lo\" y \"la\" sin repetir la palabra",
+          "explicaciones": [
+            {
+              "titulo": "Van adelante del verbo",
+              "texto": "En castellano decís \"lo tomo\"; en italiano es igual pero el pronombre va pegado adelante: lo prendo. Para una cosa de varón lo, de mujer la, y en plural li y le.",
+              "ejemplos": [
+                {
+                  "it": "Il caffè? Lo prendo io.",
+                  "es": "¿El café? Lo tomo yo.",
+                  "suena": "il café lo préndo ío"
+                },
+                {
+                  "it": "La pizza? La mangio adesso.",
+                  "es": "¿La pizza? La como ahora.",
+                  "suena": "la pítsa la mányo adésso"
+                }
+              ]
+            },
+            {
+              "titulo": "Sirven para no sonar robot",
+              "texto": "Sin ellos hay que repetir la palabra todo el tiempo: \"compro el pan, como el pan\". Con ellos, el italiano suena normal: compro il pane e lo mangio.",
+              "ejemplos": [
+                {
+                  "it": "Li conosco.",
+                  "es": "Los conozco.",
+                  "suena": "li conósco"
+                },
+                {
+                  "it": "Ti aspetto al bar.",
+                  "es": "Te espero en el bar.",
+                  "suena": "ti aspétto al bar"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "li",
+              "es": "los",
+              "suena": "li"
+            },
+            {
+              "it": "conosco",
+              "es": "conozco",
+              "suena": "conósco"
+            },
+            {
+              "it": "conosci",
+              "es": "conoces",
+              "suena": "conóshi"
+            },
+            {
+              "it": "compro",
+              "es": "compro",
+              "suena": "cómpro"
+            },
+            {
+              "it": "aspetta",
+              "es": "espera",
+              "suena": "aspétta"
+            },
+            {
+              "it": "subito",
+              "es": "enseguida",
+              "suena": "súbito"
+            },
+            {
+              "it": "vecchio",
+              "es": "viejo",
+              "suena": "véquio"
+            },
+            {
+              "it": "contento",
+              "es": "contento",
+              "suena": "conténto"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Il caffè? Lo prendo subito.",
+              "es": "¿El café? Lo tomo enseguida.",
+              "suena": "il café lo préndo súbito"
+            },
+            {
+              "it": "Compro il pane e lo mangio.",
+              "es": "Compro el pan y lo como.",
+              "suena": "cómpro il páne e lo mányo"
+            },
+            {
+              "it": "Li conosco, ma non parlo con loro.",
+              "es": "Los conozco, pero no hablo con ellos.",
+              "suena": "li conósco ma non párlo con lóro"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "En la puerta del bar, con el mozo adentro",
+              "renglones": [
+                {
+                  "quien": "Amico",
+                  "it": "Conosci il cameriere?",
+                  "es": "¿Conoces al mesero?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, lo conosco bene.",
+                  "es": "Sí, lo conozco bien."
+                },
+                {
+                  "quien": "Amico",
+                  "it": "Prendiamo un caffè?",
+                  "es": "¿Tomamos un café?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, lo prendo anche io. Aspetta qui.",
+                  "es": "Sí, yo también lo tomo. Espera aquí."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Lo conosco\" quiere decir...",
+                  "enunciado": "Sì, lo conosco bene.",
+                  "opciones": [
+                    "Lo conozco",
+                    "Me conoce",
+                    "Lo conocemos"
+                  ],
+                  "correcta": "Lo conozco",
+                  "porque": "lo es la cosa o la persona de la que se habla, y conosco es yo."
+                },
+                {
+                  "consigna": "¿Qué le pide al amigo?",
+                  "enunciado": "Aspetta qui.",
+                  "opciones": [
+                    "Que espere acá",
+                    "Que entre",
+                    "Que pague"
+                  ],
+                  "correcta": "Que espere acá",
+                  "porque": "aspetta es esperá, dicho a alguien de confianza."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-6",
+          "titulo": "Pronto? Al telefono",
+          "deQueVa": "Atender, pedir un turno y dejar un mensaje",
+          "explicaciones": [
+            {
+              "titulo": "Pronto no es \"pronto\"",
+              "texto": "Al atender el teléfono los italianos dicen pronto, que acá sería \"hola\". No tiene nada que ver con apurarse; es la palabra de atender, y sólo se usa para eso.",
+              "ejemplos": [
+                {
+                  "it": "Pronto? Sono Marco.",
+                  "es": "¿Hola? Soy Marco.",
+                  "suena": "prónto sóno márco"
+                },
+                {
+                  "it": "Pronto, buongiorno.",
+                  "es": "Hola, buenos días.",
+                  "suena": "prónto buonyórno"
+                }
+              ]
+            },
+            {
+              "titulo": "Lo que siempre vas a necesitar",
+              "texto": "Tres cosas resuelven casi cualquier llamada: decir quién sos, pedir un turno y avisar que llamás más tarde. Con eso ya se puede pedir hora en el médico o en la oficina.",
+              "ejemplos": [
+                {
+                  "it": "Vorrei un appuntamento.",
+                  "es": "Quisiera un turno.",
+                  "suena": "vorréi un appuntaménto"
+                },
+                {
+                  "it": "Richiamo più tardi.",
+                  "es": "Vuelvo a llamar más tarde.",
+                  "suena": "riquiámo piú tárdi"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "pronto",
+              "es": "hola (al teléfono)",
+              "suena": "prónto"
+            },
+            {
+              "it": "telefono",
+              "es": "teléfono",
+              "suena": "teléfono"
+            },
+            {
+              "it": "chiamare",
+              "es": "llamar",
+              "suena": "quiamáre"
+            },
+            {
+              "it": "richiamo",
+              "es": "vuelvo a llamar",
+              "suena": "riquiámo"
+            },
+            {
+              "it": "alle",
+              "es": "a las",
+              "suena": "álle"
+            },
+            {
+              "it": "numero",
+              "es": "número",
+              "suena": "número"
+            },
+            {
+              "it": "più tardi",
+              "es": "más tarde",
+              "suena": "piú tárdi"
+            },
+            {
+              "it": "libero",
+              "es": "libre",
+              "suena": "líbero"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Pronto? Sono Marco, vorrei un appuntamento.",
+              "es": "¿Hola? Soy Marco, quisiera un turno.",
+              "suena": "prónto sóno márco vorréi un appuntaménto"
+            },
+            {
+              "it": "Richiamo più tardi, grazie.",
+              "es": "Vuelvo a llamar más tarde, gracias.",
+              "suena": "riquiámo piú tárdi gráchie"
+            },
+            {
+              "it": "Questo è il mio numero di telefono.",
+              "es": "Este es mi número de teléfono.",
+              "suena": "cuésto e il mío número di teléfono"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Llamando al médico para pedir hora",
+              "renglones": [
+                {
+                  "quien": "Segretaria",
+                  "it": "Pronto, buongiorno.",
+                  "es": "Hola, buenos días."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Buongiorno, vorrei un appuntamento.",
+                  "es": "Buenos días, quisiera un turno."
+                },
+                {
+                  "quien": "Segretaria",
+                  "it": "Domani alle dieci è libero.",
+                  "es": "Mañana a las diez está libre."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, grazie. Questo è il mio numero.",
+                  "es": "Sí, gracias. Este es mi número."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Para cuándo le dan el turno?",
+                  "enunciado": "Domani alle dieci è libero.",
+                  "opciones": [
+                    "Mañana a las diez",
+                    "Hoy a las diez",
+                    "La semana que viene"
+                  ],
+                  "correcta": "Mañana a las diez",
+                  "porque": "domani es mañana y dieci es diez."
+                },
+                {
+                  "consigna": "\"Libero\" acá quiere decir...",
+                  "enunciado": "Domani alle dieci è libero.",
+                  "opciones": [
+                    "Que hay lugar",
+                    "Que es gratis",
+                    "Que está cerrado"
+                  ],
+                  "correcta": "Que hay lugar",
+                  "porque": "libero es libre: el horario está disponible. Gratis sería gratuito."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-7",
+          "titulo": "Una pizza a Napoli",
+          "deQueVa": "El restaurante, y la pizza donde se inventó",
+          "explicaciones": [
+            {
+              "titulo": "La margherita es de acá",
+              "texto": "La pizza napoletana tiene pomodoro, formaggio y basilico, y nada más. Se come con cuchillo y tenedor, entera y de a uno: no se comparte ni se pide por porción.",
+              "ejemplos": [
+                {
+                  "it": "Una pizza con pomodoro e formaggio.",
+                  "es": "Una pizza con tomate y queso.",
+                  "suena": "úna pítsa con pomodóro e formádyo"
+                },
+                {
+                  "it": "Il ristorante è vicino al mare.",
+                  "es": "El restaurante está cerca del mar.",
+                  "suena": "il ristoránte e vichíno al máre"
+                }
+              ]
+            },
+            {
+              "titulo": "Il conto, per favore",
+              "texto": "La cuenta no llega sola: hay que pedirla. Y casi siempre trae el coperto, que es lo que se paga por sentarse y por el pan, y no es propina.",
+              "ejemplos": [
+                {
+                  "it": "Il conto, per favore.",
+                  "es": "La cuenta, por favor.",
+                  "suena": "il cónto per favóre"
+                },
+                {
+                  "it": "Una bottiglia di vino.",
+                  "es": "Una botella de vino.",
+                  "suena": "úna bottíllia di víno"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "ristorante",
+              "es": "restaurante",
+              "suena": "ristoránte"
+            },
+            {
+              "it": "pomodoro",
+              "es": "tomate",
+              "suena": "pomodóro"
+            },
+            {
+              "it": "formaggio",
+              "es": "queso",
+              "suena": "formádyo"
+            },
+            {
+              "it": "bottiglia",
+              "es": "botella",
+              "suena": "bottíllia"
+            },
+            {
+              "it": "pizze",
+              "es": "pizzas",
+              "suena": "pítse"
+            },
+            {
+              "it": "città",
+              "es": "ciudad",
+              "suena": "chittá"
+            },
+            {
+              "it": "mare",
+              "es": "mar",
+              "suena": "máre"
+            },
+            {
+              "it": "finestra",
+              "es": "ventana",
+              "suena": "finéstra"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Napoli è una città sul mare.",
+              "es": "Nápoles es una ciudad sobre el mar.",
+              "suena": "nápoli e úna chittá sul máre"
+            },
+            {
+              "it": "La pizza ha il pomodoro e il formaggio.",
+              "es": "La pizza tiene tomate y queso.",
+              "suena": "la pítsa a il pomodóro e il formádyo"
+            },
+            {
+              "it": "Una bottiglia di vino e il conto, per favore.",
+              "es": "Una botella de vino y la cuenta, por favor.",
+              "suena": "úna bottíllia di víno e il cónto per favóre"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "En una mesa con vista al mar",
+              "renglones": [
+                {
+                  "quien": "Cameriere",
+                  "it": "Buonasera! Prego?",
+                  "es": "¡Buenas tardes! ¿Qué van a pedir?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Due pizze con pomodoro e formaggio.",
+                  "es": "Dos pizzas con tomate y queso."
+                },
+                {
+                  "quien": "Cameriere",
+                  "it": "Una bottiglia di vino?",
+                  "es": "¿Una botella de vino?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, grazie. E poi il conto, per favore.",
+                  "es": "Sí, gracias. Y después la cuenta, por favor."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Qué pidieron de comer?",
+                  "enunciado": "Due pizze con pomodoro e formaggio.",
+                  "opciones": [
+                    "Dos pizzas",
+                    "Una pizza",
+                    "Pescado"
+                  ],
+                  "correcta": "Dos pizzas",
+                  "porque": "due es dos, y pizze es el plural de pizza."
+                },
+                {
+                  "consigna": "¿Qué pide al final?",
+                  "enunciado": "E poi il conto, per favore.",
+                  "opciones": [
+                    "La cuenta",
+                    "Más vino",
+                    "El menú"
+                  ],
+                  "correcta": "La cuenta",
+                  "porque": "il conto es la cuenta, de la lección del restaurante en Cagliari."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-8",
+          "titulo": "In banca e alla posta",
+          "deQueVa": "Abrir una cuenta, pagar las cuentas y mandar algo",
+          "explicaciones": [
+            {
+              "titulo": "Las bollette se pagan en todos lados",
+              "texto": "La luz, el gas y el agua llegan como bolletta, y se pagan en el banco, en la posta o en el tabaccaio de la esquina. No hace falta ir a la empresa.",
+              "ejemplos": [
+                {
+                  "it": "Devo pagare la bolletta.",
+                  "es": "Tengo que pagar la cuenta de la luz.",
+                  "suena": "dévo pagáre la bollétta"
+                },
+                {
+                  "it": "Vorrei aprire un conto.",
+                  "es": "Quisiera abrir una cuenta.",
+                  "suena": "vorréi apríre un cónto"
+                }
+              ]
+            },
+            {
+              "titulo": "La posta hace de todo",
+              "texto": "En Italia el correo no sólo manda cartas: ahí se pagan cuentas, se cobra la jubilación y se hacen trámites. Por eso siempre hay cola y conviene ir temprano.",
+              "ejemplos": [
+                {
+                  "it": "Posso spedire la lettera qui?",
+                  "es": "¿Puedo mandar la carta acá?",
+                  "suena": "pósso spedíre la léttera cuí"
+                },
+                {
+                  "it": "Pago con la carta.",
+                  "es": "Pago con la tarjeta.",
+                  "suena": "págo con la cárta"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "banca",
+              "es": "banco",
+              "suena": "bánca"
+            },
+            {
+              "it": "posta",
+              "es": "correo",
+              "suena": "pósta"
+            },
+            {
+              "it": "bolletta",
+              "es": "cuenta (de luz, gas)",
+              "suena": "bollétta"
+            },
+            {
+              "it": "lettera",
+              "es": "carta",
+              "suena": "léttera"
+            },
+            {
+              "it": "spedire",
+              "es": "mandar, enviar",
+              "suena": "spedíre"
+            },
+            {
+              "it": "carta",
+              "es": "tarjeta",
+              "suena": "cárta"
+            },
+            {
+              "it": "aprire",
+              "es": "abrir",
+              "suena": "apríre"
+            },
+            {
+              "it": "luce",
+              "es": "luz",
+              "suena": "lúche"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Devo pagare la bolletta della luce.",
+              "es": "Tengo que pagar la cuenta de la luz.",
+              "suena": "dévo pagáre la bollétta délla lúche"
+            },
+            {
+              "it": "Vorrei aprire un conto in banca.",
+              "es": "Quisiera abrir una cuenta en el banco.",
+              "suena": "vorréi apríre un cónto in bánca"
+            },
+            {
+              "it": "Posso spedire la lettera?",
+              "es": "¿Puedo mandar la carta?",
+              "suena": "pósso spedíre la léttera"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "En la ventanilla del correo",
+              "renglones": [
+                {
+                  "quien": "Tú",
+                  "it": "Buongiorno. Posso pagare la bolletta qui?",
+                  "es": "Buenos días. ¿Puedo pagar la cuenta acá?"
+                },
+                {
+                  "quien": "Impiegato",
+                  "it": "Sì. Con la carta?",
+                  "es": "Sí. ¿Con tarjeta?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì. E vorrei spedire la lettera.",
+                  "es": "Sí. Y quisiera mandar la carta."
+                },
+                {
+                  "quien": "Impiegato",
+                  "it": "Bene. Sono dieci euro.",
+                  "es": "Bien. Son diez euros."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Qué dos cosas hace?",
+                  "enunciado": "E vorrei spedire la lettera.",
+                  "opciones": [
+                    "Paga una cuenta y manda una carta",
+                    "Abre una cuenta en el banco",
+                    "Compra una tarjeta"
+                  ],
+                  "correcta": "Paga una cuenta y manda una carta",
+                  "porque": "Primero pregunta por la bolletta y después pide spedire la lettera."
+                },
+                {
+                  "consigna": "\"Carta\" acá no es papel: es...",
+                  "enunciado": "Con la carta?",
+                  "opciones": [
+                    "La tarjeta",
+                    "Una carta de amor",
+                    "El menú"
+                  ],
+                  "correcta": "La tarjeta",
+                  "porque": "carta es la tarjeta de pagar. La carta que se manda es lettera."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-9",
+          "titulo": "Il treno è in ritardo",
+          "deQueVa": "Andenes, retrasos y huelgas",
+          "explicaciones": [
+            {
+              "titulo": "Ritardo y binario",
+              "texto": "El tablero dice el binario, que es el andén, y los minuti di ritardo. Son las dos palabras que hay que mirar, y las dos se escuchan por los altavoces todo el tiempo.",
+              "ejemplos": [
+                {
+                  "it": "Il treno è in ritardo.",
+                  "es": "El tren está retrasado.",
+                  "suena": "il tréno e in ritárdo"
+                },
+                {
+                  "it": "Parte dal binario tre.",
+                  "es": "Sale del andén tres.",
+                  "suena": "párte dal binário tré"
+                }
+              ]
+            },
+            {
+              "titulo": "Lo scioperò no es raro",
+              "texto": "En Italia las huelgas de transporte se anuncian con días de anticipación y tienen horarios garantizados. Si ves sciopero en el tablero, conviene preguntar hasta qué hora andan los trenes.",
+              "ejemplos": [
+                {
+                  "it": "Oggi c'è sciopero.",
+                  "es": "Hoy hay huelga.",
+                  "suena": "ódyi ché shopéro"
+                },
+                {
+                  "it": "Il prossimo treno parte alle otto.",
+                  "es": "El próximo tren sale a las ocho.",
+                  "suena": "il próssimo tréno párte álle ótto"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "ritardo",
+              "es": "retraso",
+              "suena": "ritárdo"
+            },
+            {
+              "it": "binario",
+              "es": "andén",
+              "suena": "binário"
+            },
+            {
+              "it": "sciopero",
+              "es": "huelga",
+              "suena": "shopéro"
+            },
+            {
+              "it": "prossimo",
+              "es": "próximo",
+              "suena": "próssimo"
+            },
+            {
+              "it": "parte",
+              "es": "sale, parte",
+              "suena": "párte"
+            },
+            {
+              "it": "arriva",
+              "es": "llega",
+              "suena": "arríva"
+            },
+            {
+              "it": "dal",
+              "es": "del, desde el",
+              "suena": "dal"
+            },
+            {
+              "it": "minuti",
+              "es": "minutos",
+              "suena": "minúti"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Il treno è in ritardo di venti minuti.",
+              "es": "El tren tiene veinte minutos de retraso.",
+              "suena": "il tréno e in ritárdo di vénti minúti"
+            },
+            {
+              "it": "Il prossimo treno parte dal binario tre.",
+              "es": "El próximo tren sale del andén tres.",
+              "suena": "il próssimo tréno párte dal binário tré"
+            },
+            {
+              "it": "Oggi c'è sciopero, non arriva niente.",
+              "es": "Hoy hay huelga, no llega nada.",
+              "suena": "ódyi ché shopéro non arríva niénte"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "En la estación, mirando el tablero",
+              "renglones": [
+                {
+                  "quien": "Tú",
+                  "it": "Scusi, il treno per Roma è in ritardo?",
+                  "es": "Disculpe, ¿el tren a Roma está retrasado?"
+                },
+                {
+                  "quien": "Signore",
+                  "it": "Sì, di venti minuti. Oggi c'è sciopero.",
+                  "es": "Sí, veinte minutos. Hoy hay huelga."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "E il binario?",
+                  "es": "¿Y el andén?"
+                },
+                {
+                  "quien": "Signore",
+                  "it": "Dal binario tre. Arriva alle otto.",
+                  "es": "Del andén tres. Llega a las ocho."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Cuánto retraso tiene?",
+                  "enunciado": "Sì, di venti minuti.",
+                  "opciones": [
+                    "Veinte minutos",
+                    "Dos minutos",
+                    "Una hora"
+                  ],
+                  "correcta": "Veinte minutos",
+                  "porque": "venti es veinte, de los números de Olbia."
+                },
+                {
+                  "consigna": "¿Por qué está retrasado?",
+                  "enunciado": "Oggi c'è sciopero.",
+                  "opciones": [
+                    "Hay huelga",
+                    "Llueve",
+                    "No lo dice"
+                  ],
+                  "correcta": "Hay huelga",
+                  "porque": "sciopero es la huelga, y en los tableros italianos aparece seguido."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-10",
+          "titulo": "Non funziona",
+          "deQueVa": "Cuando algo se rompe y hay que avisar",
+          "explicaciones": [
+            {
+              "titulo": "Non funziona lo resuelve casi todo",
+              "texto": "No hace falta saber el nombre de la pieza rota: con non funziona y señalar alcanza. Y si está roto del todo, è rotto.",
+              "ejemplos": [
+                {
+                  "it": "La luce non funziona.",
+                  "es": "La luz no funciona.",
+                  "suena": "la lúche non funtsióna"
+                },
+                {
+                  "it": "Il bagno è rotto.",
+                  "es": "El baño está roto.",
+                  "suena": "il bánio e rótto"
+                }
+              ]
+            },
+            {
+              "titulo": "Al portiere antes que al dueño",
+              "texto": "En muchos edificios italianos hay portiere, y es el que sabe a quién llamar. Avisarle a él suele ser más rápido que buscar al dueño de la casa.",
+              "ejemplos": [
+                {
+                  "it": "C'è un problema con l'acqua.",
+                  "es": "Hay un problema con el agua.",
+                  "suena": "ché un probléma con lácua"
+                },
+                {
+                  "it": "Può riparare la luce?",
+                  "es": "¿Puede arreglar la luz?",
+                  "suena": "puó riparáre la lúche"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "funziona",
+              "es": "funciona",
+              "suena": "funtsióna"
+            },
+            {
+              "it": "rotto",
+              "es": "roto",
+              "suena": "rótto"
+            },
+            {
+              "it": "aiutare",
+              "es": "ayudar",
+              "suena": "aiutáre"
+            },
+            {
+              "it": "riparare",
+              "es": "arreglar",
+              "suena": "riparáre"
+            },
+            {
+              "it": "problema",
+              "es": "problema",
+              "suena": "probléma"
+            },
+            {
+              "it": "portiere",
+              "es": "portero",
+              "suena": "portiére"
+            },
+            {
+              "it": "da",
+              "es": "desde, de",
+              "suena": "da"
+            },
+            {
+              "it": "presto",
+              "es": "pronto, temprano",
+              "suena": "présto"
+            }
+          ],
+          "frases": [
+            {
+              "it": "La luce non funziona.",
+              "es": "La luz no funciona.",
+              "suena": "la lúche non funtsióna"
+            },
+            {
+              "it": "C'è un problema con l'acqua del bagno.",
+              "es": "Hay un problema con el agua del baño.",
+              "suena": "ché un probléma con lácua del bánio"
+            },
+            {
+              "it": "Può riparare la luce presto, per favore?",
+              "es": "¿Puede arreglar la luz pronto, por favor?",
+              "suena": "puó riparáre la lúche présto per favóre"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Bajando a avisarle al portero",
+              "renglones": [
+                {
+                  "quien": "Tú",
+                  "it": "Buongiorno. C'è un problema: la luce non funziona.",
+                  "es": "Buenos días. Hay un problema: la luz no funciona."
+                },
+                {
+                  "quien": "Portiere",
+                  "it": "Da ieri?",
+                  "es": "¿Desde ayer?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, da ieri. Può riparare presto?",
+                  "es": "Sí, desde ayer. ¿Puede arreglarla pronto?"
+                },
+                {
+                  "quien": "Portiere",
+                  "it": "Sì, chiamo adesso.",
+                  "es": "Sí, llamo ahora."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Qué no funciona?",
+                  "enunciado": "La luce non funziona.",
+                  "opciones": [
+                    "La luz",
+                    "El agua",
+                    "El teléfono"
+                  ],
+                  "correcta": "La luz",
+                  "porque": "luce es luz. El agua sería acqua."
+                },
+                {
+                  "consigna": "¿Desde cuándo?",
+                  "enunciado": "Da ieri.",
+                  "opciones": [
+                    "Desde ayer",
+                    "Desde hoy",
+                    "Desde la semana pasada"
+                  ],
+                  "correcta": "Desde ayer",
+                  "porque": "ieri es ayer, de la lección del pasado en Palermo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "napoli-prueba",
+          "titulo": "La prueba de Napoli",
+          "deQueVa": "Si la pasás, se abre el cuento de la pizza",
+          "prueba": true,
+          "paraAprobar": 8,
+          "cuantas": 12
+        }
+      ],
+      "racconto": "la-pizza-a-napoli",
+      "album": [
+        {
+          "archivo": "napoli-1.jpg",
+          "texto": "Selfie en Castel dell'Ovo"
+        },
+        {
+          "archivo": "napoli-2.jpg",
+          "texto": "Pizza Margherita con la camiseta del Napoli"
+        },
+        {
+          "archivo": "napoli-3.jpg",
+          "texto": "Selfie en Spaccanapoli con Pulcinella"
+        },
+        {
+          "archivo": "napoli-4.jpg",
+          "texto": "Sfogliatella frente al mural de Maradona"
+        },
+        {
+          "archivo": "napoli-5.jpg",
+          "texto": "Selfie en el Duomo con el pizzaiolo"
+        }
+      ]
     },
     {
       "id": "roma",

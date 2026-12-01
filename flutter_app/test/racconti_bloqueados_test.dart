@@ -39,7 +39,20 @@ void main() {
       'olbia',
       'cagliari',
       'palermo',
-    ], reason: 'las tres que tienen lecciones; las otras cuatro no');
+      'napoli',
+    ], reason: 'las que tienen lecciones; las otras tres no');
+
+    // Y ninguna puede reclamar un cuento sin tener prueba que lo abra:
+    // sería dejarlo cerrado para siempre, porque la única llave es
+    // aprobarla. Pasó de verdad al querer atar el de Napoli antes de
+    // escribir la ciudad.
+    for (final ciudad in conCuento) {
+      expect(
+        ciudad.lecciones.any((l) => l.esPrueba),
+        isTrue,
+        reason: '${ciudad.id} reclama un cuento y no tiene prueba',
+      );
+    }
     for (final ciudad in conCuento) {
       expect(
         cuentos,
@@ -56,7 +69,12 @@ void main() {
       final obra = _racconti.obras.firstWhere((o) => o.id == ciudad.racconto);
       final cuento = obra.capitulos.single;
 
-      expect(cuento.lineas.length, 13, reason: ciudad.id);
+      // Trece son las dos de Cerdeña y la de Palermo, que se escribieron
+      // para el camino porque Matías las pidió de ese largo. La de
+      // Napoli salió del catálogo y tiene doce. Lo que importa no es el
+      // número exacto sino que sea corto: un premio que se lee de una
+      // sentada.
+      expect(cuento.lineas.length, inInclusiveRange(10, 13), reason: ciudad.id);
       expect(cuento.foto, isNotEmpty, reason: '${ciudad.id}: sin fotos');
 
       // Cada cuadro nombrado tiene que existir como archivo: una foto que
