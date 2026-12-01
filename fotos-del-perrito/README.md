@@ -23,12 +23,8 @@ Los tests de `flutter_app/test/album_test.dart` chequean lo demás: que el
 archivo exista, que tenga pie de foto y que la última se pueda abrir
 terminando la ciudad.
 
-## Napoli
+## Ahora mismo no hay ninguna esperando
 
-Las mandó Matías el 28/11/2026, numeradas por él. En orden de álbum:
-
-1. `napoli-1.jpg` — Selfie en Castel dell'Ovo, con el Vesubio atrás.
-2. `napoli-2.jpg` — Pizza Margherita con la camiseta del Napoli.
-3. `napoli-3.jpg` — Selfie en Spaccanapoli con Pulcinella.
-4. `napoli-4.jpg` — Sfogliatella frente al mural de Maradona.
-5. `napoli-5.jpg` — Selfie en el Duomo con el pizzaiolo y los cornicelli.
+Las de Napoli se mudaron al álbum el 1/12/2026, cuando la ciudad tuvo
+sus diez lecciones. Si llegan fotos de Roma, Firenze o Milano antes que
+su contenido, van acá.
