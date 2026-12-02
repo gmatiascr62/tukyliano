@@ -91,13 +91,52 @@ void main() {
     );
   });
 
-  testWidgets('las hechas muestran el tilde y no se pueden apretar', (
+  testWidgets('las hechas muestran el tilde y ofrecen repasarlas', (
     tester,
   ) async {
-    await _abrir(tester, _progresoCon(['p1', 'p2']));
+    // Con alEmpezar, que es como la abre la app: sin eso no hay a quién
+    // avisarle que se quiere repasar, y el cartel no se dibuja.
+    await _abrir(tester, _progresoCon(['p1', 'p2']), alEmpezar: (_) {});
 
     expect(find.byIcon(Icons.check_circle_rounded), findsNWidgets(2));
+    expect(find.text('Repasar'), findsNWidgets(2));
+
+    // El botón grande sigue siendo uno solo: el camino propone una sola
+    // cosa. Repasar está ahí para el que lo busca, no compitiendo con
+    // la lección que toca.
     expect(find.text('Empezar'), findsOneWidget);
+  });
+
+  testWidgets('tocar una lección hecha la vuelve a empezar', (tester) async {
+    // Lo pidió Matías: "por si quiero repetirla". Sin esto, una lección
+    // hecha era un cartel y nada más.
+    Leccion? pedida;
+    await _abrir(
+      tester,
+      _progresoCon(['p1', 'p2']),
+      alEmpezar: (leccion) => pedida = leccion,
+    );
+
+    await tester.tap(find.text('Il gatto è in cucina'));
+    await tester.pumpAndSettle();
+
+    expect(pedida?.id, 'p1');
+  });
+
+  testWidgets('las que todavía no tocan siguen cerradas', (tester) async {
+    // Repasar es para atrás, no para adelante: saltearse el camino sería
+    // deshacerlo.
+    Leccion? pedida;
+    await _abrir(
+      tester,
+      _progresoCon(['p1']),
+      alEmpezar: (leccion) => pedida = leccion,
+    );
+
+    await tester.tap(find.text('Sul tavolo'));
+    await tester.pumpAndSettle();
+
+    expect(pedida, isNull);
   });
 
   testWidgets('el contador no cuenta la prueba', (tester) async {
@@ -122,13 +161,21 @@ void main() {
     expect(pedida?.id, 'p1');
   });
 
-  testWidgets('terminada la última, no queda nada para apretar', (
+  testWidgets('terminada la última, ya no hay Empezar pero sí repasar', (
     tester,
   ) async {
-    await _abrir(tester, _progresoCon(['p1', 'p2', 'p3', 'pz']));
+    await _abrir(
+      tester,
+      _progresoCon(['p1', 'p2', 'p3', 'pz']),
+      alEmpezar: (_) {},
+    );
 
     expect(find.text('Empezar'), findsNothing);
     expect(find.text('3 de 3'), findsOneWidget);
+
+    // Las cuatro, la prueba incluida: volver a darla es la forma de
+    // recuperar una ciudad perdida, así que tiene que poder apretarse.
+    expect(find.text('Repasar'), findsNWidgets(4));
   });
 
   testWidgets('gramática y hablar están acá, abajo de todo y chiquitas', (
