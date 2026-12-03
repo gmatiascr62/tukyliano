@@ -352,6 +352,22 @@ class _Caja extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final apagada = !hecha && !esLaQueToca;
+    // Una lección hecha se puede volver a hacer: lo pidió Matías para
+    // repasar. La que toca tiene su botón Empezar; las de más adelante
+    // siguen cerradas, que es lo que ordena el camino.
+    final sePuedeRepasar = hecha && alEmpezar != null;
+    return GestureDetector(
+      onTap: sePuedeRepasar ? () => alEmpezar!(leccion) : null,
+      behavior: HitTestBehavior.opaque,
+      child: _tarjeta(context, apagada: apagada, repasable: sePuedeRepasar),
+    );
+  }
+
+  Widget _tarjeta(
+    BuildContext context, {
+    required bool apagada,
+    required bool repasable,
+  }) {
     return Container(
       padding: const EdgeInsets.all(15),
       decoration: BoxDecoration(
@@ -405,6 +421,23 @@ class _Caja extends StatelessWidget {
                 ),
             ],
           ),
+          if (repasable) ...[
+            const SizedBox(height: 9),
+            const Row(
+              children: [
+                Icon(Icons.replay_rounded, size: 17, color: Tema.verde),
+                SizedBox(width: 6),
+                Text(
+                  'Repasar',
+                  style: TextStyle(
+                    fontSize: 13.5,
+                    fontWeight: FontWeight.w700,
+                    color: Tema.verde,
+                  ),
+                ),
+              ],
+            ),
+          ],
           if (esLaQueToca) ...[
             const SizedBox(height: 12),
             SizedBox(
