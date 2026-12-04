@@ -33,6 +33,14 @@
 //     propia burbuja. Traducida palabra por palabra, en cambio, el error se
 //     ve solo: escribió "io volere un caffè" y lee "yo querer un café".
 //
+//     Y el renglón de abajo pide "este renglón entero en italiano" porque
+//     si no, no lo está: estas instrucciones están en castellano y se le
+//     contagian. Matías mandó la foto de una corrección donde los dos
+//     renglones decían lo mismo —"Me gusta por mi abuelo" arriba y abajo—,
+//     o sea una comparación de una frase contra sí misma. Al barista ya le
+//     pasaba y se había arreglado así; el arreglo nunca llegó acá porque el
+//     test miraba un solo prompt.
+//
 //     El "aunque suene mal" es el renglón entero. Sin eso el modelo traduce
 //     lo que el alumno QUISO decir —"quiero un café"—, que se lee perfecto
 //     en castellano y entonces no se ve ningún error. Lo que tiene que
@@ -50,7 +58,7 @@ y terminá con una pregunta.
 Si escribió algo que un italiano no diría, arrancá tu respuesta con estos
 dos renglones, uno pegado al otro y sin renglón en blanco en el medio:
 Hai scritto: lo que escribió, traducido al castellano palabra por palabra, aunque suene mal
-Volevi dire: la frase entera, bien dicha`;
+Volevi dire: la frase entera, bien dicha, este renglón entero en italiano`;
 
 // El bar. Reemplaza a la charla guionada que tenía la app: esa era un árbol
 // de respuestas escritas, así que andaba sin internet y nunca corregía mal,
