@@ -100,9 +100,10 @@ void main() {
       app: TukylianoApp(progreso: progreso, camino: caminoDePrueba()),
     );
 
-    // Dos lecciones: una luz, y con una luz se está en rojo.
-    expect(find.text('Cuidado'), findsOneWidget);
-    expect(find.text('Vas bien'), findsNothing);
+    // Dos lecciones: una luz, y con una luz se está en rojo. El renglón
+    // no dice en qué color estás —eso se ve—, dice qué hacer para prender
+    // la que sigue.
+    expect(find.text('Dos lecciones y prendés otra luz'), findsOneWidget);
 
     // Las letras de los días se fueron, y el número también.
     expect(find.textContaining('faltan'), findsNothing);
@@ -117,9 +118,8 @@ void main() {
     expect(iniciales, isEmpty, reason: 'sin letras de días');
   });
 
-  testWidgets('con las seis luces prendidas el mapa dice que vas bien', (
-    WidgetTester tester,
-  ) async {
+  testWidgets('con las seis luces prendidas el mapa nombra la lección '
+      'que toca', (WidgetTester tester) async {
     final progreso = _progresoDePrueba();
     for (var i = 1; i <= 10; i++) {
       progreso.termino('olbia-$i');
@@ -132,10 +132,13 @@ void main() {
       app: TukylianoApp(progreso: progreso, camino: caminoDePrueba()),
     );
 
-    // Con seis luces no hace falta nombrar ninguna ciudad: no hay nada
-    // en juego esta semana ni las cinco siguientes.
-    expect(find.text('Vas firme'), findsOneWidget);
-    expect(find.text('Cuidado'), findsNothing);
+    // Con la fila llena no hay nada que contar, así que el renglón usa el
+    // lugar para lo único que el mapa no puede mostrar solo: el nombre de
+    // la lección que toca. Acá son las diez de Olbia hechas y la prueba
+    // todavía no, así que es la prueba, aunque también haya dos de
+    // Cagliari hechas: el camino se sigue en orden.
+    expect(find.text('Seguís en Olbia · La prueba de Olbia'), findsOneWidget);
+    expect(find.textContaining('perder'), findsNothing);
   });
 
   testWidgets('tocar al perrito abre el álbum del viaje, y la flecha vuelve', (

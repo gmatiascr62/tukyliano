@@ -136,7 +136,11 @@ class PantallaMapa extends StatelessWidget {
               bottom: 14,
               child: _LasLuces(
                 progreso: progreso,
-                enRiesgo: ciudadEnRiesgo(ciudades, progreso),
+                queHacer: queHacerAhora(
+                  luces: progreso.luces,
+                  faltanParaLaLuz: progreso.faltanParaLaLuz,
+                  sigue: loQueSigue(ciudades, progreso),
+                ),
               ),
             ),
             if (alIrA != null)
@@ -367,21 +371,25 @@ class _Banner extends StatelessWidget {
 ///
 /// Reemplazó a la semana dibujada, y no es lo mismo de otra forma: la
 /// semana contaba días y esto cuenta **lecciones**, que es lo que de
-/// verdad hace avanzar. Cada dos se prende una luz; cada semana entera
-/// sin hacer ninguna se apaga una, y cuando no quedan se retrocede una
-/// ciudad.
+/// verdad hace avanzar. Cada dos se prende una luz y cada semana entera
+/// sin hacer ninguna se apaga una, y ahí termina: una fila apagada no
+/// saca nada. Lo ganado queda ganado.
 ///
 /// Los colores son fijos por posición —dos rojas, dos amarillas, dos
 /// verdes— así que la fila se lee como un termómetro aunque esté apagada:
 /// se ve de entrada que las dos primeras son la zona de peligro.
+///
+/// El renglón de abajo no repite el color: dice qué hacer. Con la fila
+/// llena, el nombre de la lección que toca; más abajo, cuánto falta para
+/// la próxima luz.
 class _LasLuces extends StatelessWidget {
-  const _LasLuces({required this.progreso, required this.enRiesgo});
+  const _LasLuces({required this.progreso, required this.queHacer});
 
   final Progreso progreso;
 
-  /// La ciudad que se pierde si se acaban las luces, para poder
-  /// nombrarla. Vacío mientras no haya ninguna prueba aprobada.
-  final String enRiesgo;
+  /// El renglón de abajo: qué conviene hacer ahora. Lo calcula la pantalla
+  /// y llega armado, así que esto no sabe nada de la regla.
+  final String queHacer;
 
   @override
   Widget build(BuildContext context) {
@@ -414,7 +422,7 @@ class _LasLuces extends StatelessWidget {
           ),
           const SizedBox(height: 9),
           Text(
-            loQueEstaEnJuego(progreso.luces, enRiesgo),
+            queHacer,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: TextStyle(

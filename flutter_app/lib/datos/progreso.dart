@@ -216,12 +216,11 @@ class Progreso {
     _guardar();
   }
 
-  /// Se deshace una lección, que es lo que pasa al retroceder una ciudad:
-  /// su prueba deja de estar aprobada y el cuento que abría se vuelve a
-  /// cerrar solo, porque eso se calcula de acá.
-  void olvidar(String leccion) {
-    if (_hechas.remove(leccion)) _guardar();
-  }
+  /// Cuántas lecciones faltan para prender la próxima luz.
+  ///
+  /// Nunca es cero: cuando llega a cero la luz ya se prendió y vuelve a
+  /// hacer falta la cuenta entera.
+  int get faltanParaLaLuz => leccionesPorLuz - _haciaLaLuz;
 
   static DateTime? _comoFecha(String texto) {
     final partes = texto.split('-');
