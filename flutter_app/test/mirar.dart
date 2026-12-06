@@ -224,15 +224,26 @@ Future<Progreso> progresoDeMentira({
 
 /// Un progreso con [cuantas] luces prendidas, para mirar la fila de abajo
 /// del mapa en cada color.
-Future<Progreso> progresoConLuces(int cuantas) async {
+///
+/// Las lecciones se hacen sobre [camino], en orden, porque el renglón de
+/// abajo nombra la que sigue: con lecciones inventadas la fila se prendía
+/// igual pero el renglón decía siempre la primera de Olbia, y la captura
+/// mentía sobre lo único que había que mirar.
+/// Con LECCIONES=13 se hacen esas trece en vez de las que salen de
+/// [cuantas], que es la forma de pararse justo antes de una lección en
+/// particular: sirve para mirar el renglón con el título más largo del
+/// camino, que es el que puede no entrar.
+Future<Progreso> progresoConLuces(int cuantas, List<Ciudad> camino) async {
   final progreso = await progresoDeMentira();
-  // Con PRUEBA=olbia se mira el mapa de alguien que ya ganó una ciudad,
-  // que es cuando el renglón de abajo puede nombrar lo que está en
-  // juego. Sin eso no hay nada que perder y el renglón no nombra nada.
-  final ganada = Platform.environment['PRUEBA'] ?? '';
-  if (ganada.isNotEmpty) progreso.termino('$ganada-prueba');
-  for (var i = 1; i <= cuantas * leccionesPorLuz; i++) {
-    progreso.termino('luz-$i');
+  final todas = [
+    for (final ciudad in camino)
+      for (final leccion in ciudad.lecciones) leccion.id,
+  ];
+  final hasta =
+      int.tryParse(Platform.environment['LECCIONES'] ?? '') ??
+      cuantas * leccionesPorLuz;
+  for (var i = 0; i < hasta && i < todas.length; i++) {
+    progreso.termino(todas[i]);
   }
   return progreso;
 }
@@ -338,7 +349,9 @@ void main() {
     switch (cual) {
       case 'inicio':
         // El inicio ES el mapa desde que el camino pasó al frente.
-        // Con LUCES se mira la fila de abajo en otro color.
+        // Con LUCES se mira la fila de abajo en otro color, y con eso
+        // cambia también el renglón: en verde nombra la lección que toca,
+        // más abajo cuenta lo que falta para la próxima luz.
         final cuantasPrendidas =
             int.tryParse(Platform.environment['LUCES'] ?? '') ?? 3;
         final deEntrada = RepositorioPercorso(
@@ -352,7 +365,10 @@ void main() {
           Scaffold(
             body: PantallaMapa(
               ciudades: deEntrada.camino.ciudades,
-              progreso: await progresoConLuces(cuantasPrendidas),
+              progreso: await progresoConLuces(
+                cuantasPrendidas,
+                deEntrada.camino.ciudades,
+              ),
               alElegir: (_) {},
               alIrA: (_) {},
             ),
