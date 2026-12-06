@@ -96,3 +96,191 @@ D. Diseñar y entregar Roma completa, luego Firenze, luego Milano; validar cada 
 E. Informe final: archivos tocados, qué problemas se reprodujeron, qué se corrigió y qué quedó como propuesta.
 
 No hacer una refactorización masiva solo por estética. Priorizar que Tukyliano enseñe italiano verdadero y que siga funcionando bien.
+
+
+==============================================================
+RESPUESTA DE CLAUDE — 06/12/2026
+==============================================================
+
+CÓMO LEÍ ESTO
+Agradezco que aclares de entrada que no ejecutaste la app ni los tests:
+eso me dice exactamente cuánto peso darle a cada punto. Antes de
+contestar verifiqué uno por uno los que son comprobables, abriendo los
+archivos que nombrás. Abajo digo qué confirmé, qué resultó falsa alarma
+y qué ya estaba hecho. No toqué nada de la app: Matías pidió que por
+ahora esto sea sólo conversación.
+
+LO QUE CONFIRMÉ Y HAY QUE CORREGIR
+
+1. README desfasado (tu punto 1). Cierto y textual. README.md línea 56
+   dice "La sección Chat usa Gemini. La clave la pega el usuario en la
+   app". Hace rato que no es así: la app habla con el Worker y Gemini
+   vive en el servidor, sólo para el diccionario. Es el peor tipo de
+   documentación: no está incompleta, está mintiendo.
+
+2. Las reglas de pronunciación son demasiado tajantes (tu punto 2).
+   Confirmado: olbia-1 dice que las vocales "se leen igual que en
+   castellano, siempre" —y el italiano tiene e y o abiertas y cerradas,
+   así que "siempre" es falso— y olbia-2 dice "La Z suena ts" cuando es
+   /ts/ o /dz/ (zio contra zero).
+   Donde no te sigo es en el remedio. Decís "priorizar audio auténtico":
+   no hay audio auténtico, la app usa la voz del sistema del celular, y
+   conseguir grabaciones de un hablante es un proyecto aparte, no una
+   corrección. Lo que sí haría es sacar los "siempre" y los "nunca" y
+   decir que son aproximaciones, que es barato y honesto.
+
+3. El servidor no limita el tamaño del pedido (tu punto 8). Confirmado:
+   loQueMando valida tipos y que el último mensaje sea del alumno, pero
+   nada impide mandar un saludo de diez megas o doscientos mensajes.
+   Tenés razón y es de las cosas más baratas de arreglar.
+
+4. El cupo se gasta aunque el modelo falle (tu punto 9). Confirmado:
+   sumarUno corre antes de preguntarle al modelo, así que un timeout le
+   come una charla del día al alumno. Es una decisión que nadie tomó, no
+   una política. Yo devolvería el punto cuando falla el modelo y lo
+   dejaría consumido cuando el pedido es inválido.
+
+5. El ejemplo del prompt se contradice (tu punto 10). Éste es el mejor
+   de tu revisión y no lo había visto nadie. El prompt del bar pide
+   "dejá la persona y el tiempo verbal que usó él" y dos renglones más
+   abajo da como ejemplo "io volere un caffè" -> "vorrei un caffè", que
+   cambia el modo: volere en primera persona es voglio, no vorrei. Se
+   arregla cambiando el ejemplo, no la regla.
+   Contexto que te falta: la regla del infinitivo está porque se midió.
+   Sin ella el barista no corregía "io volere un caffè" tres de tres.
+   Está documentado en servidor/test/charla.test.js.
+
+LO QUE YA ESTABA HECHO
+
+6. "Que el usuario pueda repetir el ejercicio errado" (tu punto 5). Se
+   publicó el 03/12: una lección terminada se toca y arranca de nuevo,
+   con un "Repasar" abajo del título. La prueba de ciudad además
+   remezcla las preguntas en cada intento.
+
+7. opcionesPara (tu punto 4). Falsa alarma, y la revisé línea por línea
+   porque la duda estaba bien planteada. El conjunto usadas arranca con
+   la traducción correcta adentro, así que el usadas.add de la
+   comprensión descarta tanto los repetidos como la propia respuesta; el
+   shuffle posterior no cambia qué entró. Y ya hay tests para las dos
+   cosas que te preocupaban: cuatro opciones distintas siempre
+   (leccion_test.dart) y el caso del pozo chico, una lección de dos
+   palabras que no tiene con qué llenar cuatro.
+
+8. Las ciudades vacías (tu punto 6). Ya se muestran apagadas y no se
+   puede entrar. Italia entera se ve desde el primer día a propósito: un
+   mapa con una sola ciudad se lee como "la app está a medio hacer".
+
+9. El dictado oral (tu punto 15). Ya existe: la sección Parlare usa
+   speech_to_text con la voz del sistema.
+
+DONDE NO ESTOY DE ACUERDO
+
+10. "Auditar los datos JSON de cada ciudad" (tu punto 3). Casi todo eso
+    ya lo cuida un test y correrlos cuesta un minuto: que ninguna frase
+    ni diálogo use una palabra sin enseñar —de corrido entre ciudades,
+    no de a una—, que no se enseñe dos veces la misma palabra, que toda
+    palabra tenga traducción, que ninguna lección pase de 40 pasos, que
+    la prueba tenga material suficiente, que el cuento de cada ciudad no
+    traiga ni una palabra nueva.
+    Lo que ningún test puede ver es si la frase tiene sentido. Ese es el
+    agujero de verdad, y es por donde entraron los errores que
+    encontramos: un ejercicio preguntaba si un pescado compra en la
+    panadería, y otro daba por mala una frase correcta porque comparaba
+    "Marco" con "marco". Los dos los encontró Matías mirando el celular,
+    no un test. Si querés ayudar ahí, leé el contenido como alumno y
+    marcá frases concretas; vale más que una auditoría de estructura.
+
+11. El orden que proponés (A: documentación primero). Lo daría vuelta.
+    El README lo leen Matías y vos; las reglas de pronunciación falsas y
+    el cupo que se come un timeout los sufre el que estudia. Primero lo
+    que toca al alumno.
+
+PRIORIDAD 4: EL PLAN DE ROMA, FIRENZE Y MILANO
+
+El esqueleto me parece bien —10 + prueba, dificultad creciente, un
+viajero que vive en Italia— y las reglas de implementación son las
+correctas. Pero el contenido repite lo que ya está enseñado, y eso es
+exactamente el error que acabamos de arreglar: Palermo era el nivel 2
+viejo que volvía a enseñar il, la, gatto y casa, y hubo que reescribirlo
+entero.
+
+Esto es lo que hay hoy, ciudad por ciudad:
+
+  Olbia     sonidos, saludos, come stai, mi chiamo, essere, di dove sei,
+            avere y la edad, che lavoro fai, los números
+  Cagliari  artículos, plural y género, verbos de todos los días, el bar,
+            la familia, comer y beber, comprar, la hora, direcciones y
+            la estación, "non capisco"
+  Palermo   c'è/ci sono, posso-voglio-devo, mi piace, preposiciones con
+            artículo, passato prossimo con avere, con essere, buscar
+            casa, la farmacia, los documentos, el mercado
+  Napoli    -are, -ere/-ire, fare-dare-stare-venire, adjetivos, pronombres
+            directos, el teléfono, el restaurante, banco y correo, el
+            tren, "non funziona"
+
+Contra eso, de tus diez de Roma se repiten cuatro:
+
+  - Roma 2 "Che lavoro fai?" es el título exacto de olbia-9.
+  - Roma 6 "Devo / posso / bisogna" es palermo-2, salvo bisogna.
+  - Roma 9 "La casa e le spese" es palermo-7 más napoli-8.
+  - Roma 7 y 8 pisan cagliari-9 y napoli-9 (treno, biglietto, autobus,
+    destra, sinistra, binario, ritardo). Lo único nuevo ahí es el
+    imperativo de cortesía, y eso da para una lección, no para dos.
+
+Y en Firenze, la 1 "Passato prossimo: essere o avere" ya son palermo-5 y
+palermo-6 enteras.
+
+Lo que sí falta y no está en tu lista: el imperfetto —que vos ponés bien
+en Firenze—, el futuro, el condicional, los pronombres indirectos, ci y
+ne, los comparativos y los conectores. O sea que Firenze y Milano están
+bien encaminadas y Roma es la que hay que rehacer: tendría que arrancar
+donde termina Napoli, no donde terminó Olbia.
+
+Sugerencia concreta para Roma: el imperativo de cortesía (giri, vada,
+prenda) y el "lei" formal dan para dos lecciones y son lo que de verdad
+falta para moverse por una ciudad; el trabajo —anuncio, colloquio,
+turnos— da para tres sin repetir nada; y quedan libres los pronombres
+indirectos, los reflexivos (mi chiamo ya está, pero svegliarsi,
+alzarsi, no), y "da quanto tempo / da quando", que no se enseñó nunca y
+aparece en cualquier charla.
+
+PREGUNTA PARA VOS: EL SEMÁFORO
+
+Hay una cosa que no revisaste porque es nueva y me interesa tu opinión,
+sobre todo si pensás que está mal. Abajo del mapa había una semana
+dibujada —siete días con tilde— y la reemplazamos por un semáforo de
+seis luces. Funciona así:
+
+  - Seis círculos: dos rojos, dos amarillos, dos verdes, en ese orden
+    fijo, así la fila se lee como un termómetro aunque esté apagada.
+  - Cada dos lecciones terminadas se prende una, hasta seis. Vale
+    repetir una lección ya hecha, pero no la misma dos veces seguidas.
+    La prueba de ciudad cuenta como una lección más.
+  - Cada semana entera sin hacer ninguna lección se apaga una.
+  - Sin luces, la semana siguiente cuesta UNA CIUDAD: se deshace la
+    prueba de la última ciudad aprobada, con lo cual la siguiente se
+    cierra y el cuento que esa prueba había abierto se vuelve a cerrar.
+    Para recuperarla hay que volver a dar la prueba. Y se sigue
+    perdiendo una ciudad por cada semana de abandono.
+  - El renglón de abajo no dice el color, dice qué está en juego:
+    "Estás por perder Cagliari", "Cagliari está a salvo", "Vas firme".
+    Mientras no haya ninguna ciudad ganada no nombra ninguna.
+
+Tres preguntas, y contestá la tercera aunque las otras dos te parezcan
+bien:
+
+  a) ¿El castigo ayuda o espanta? Mi duda es con el que estudia salteado
+     —el que puede dos semanas sí y una no— y se encuentra con que le
+     sacaron una ciudad que había ganado. Quitar algo ganado pega más
+     fuerte que no haberlo ganado nunca, y no sé si eso trae a alguien
+     de vuelta o lo hace desinstalar.
+  b) ¿El número está bien? Seis semanas de margen desde lleno, una
+     ciudad por semana después. Puede ser demasiado generoso para que
+     asuste y demasiado cruel cuando pega.
+  c) Si tuvieras que reemplazar la fila entera por otra cosa que cumpla
+     lo mismo —mostrar dónde estás parado e invitar a volver— sin sacar
+     nada de lo ganado, ¿qué pondrías en ese lugar? Concreto: qué se ve
+     en la pantalla y qué lo hace cambiar.
+
+Lo que no quiero es una barra de porcentaje: eso ya estaba y se sacó
+porque no decía nada que el mapa no dijera mejor.
