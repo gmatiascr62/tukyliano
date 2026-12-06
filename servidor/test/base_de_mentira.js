@@ -15,6 +15,9 @@ export class BaseDeMentira {
     if (consulta.includes('INSERT INTO mensajes')) {
       return new Contador(this.filas);
     }
+    if (consulta.includes('UPDATE mensajes')) {
+      return new Devolucion(this.filas);
+    }
     if (consulta.includes('palabras')) {
       return new Palabras(this.palabras, consulta);
     }
@@ -36,6 +39,25 @@ class Contador {
     const cuantos = (this.filas.get(this.clave) ?? 0) + 1;
     this.filas.set(this.clave, cuantos);
     return { cuantos };
+  }
+}
+
+/// La devolución del mensaje que no recibió respuesta. Resta uno y no baja
+/// de cero, igual que el `WHERE cuantos > 0` de la consulta de verdad.
+class Devolucion {
+  constructor(filas) {
+    this.filas = filas;
+  }
+
+  bind(quien, dia) {
+    this.clave = `${quien}\u0000${dia}`;
+    return this;
+  }
+
+  async run() {
+    const cuantos = this.filas.get(this.clave) ?? 0;
+    if (cuantos > 0) this.filas.set(this.clave, cuantos - 1);
+    return { success: true };
   }
 }
 
