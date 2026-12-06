@@ -42,7 +42,8 @@ void main() {
       'napoli',
       'roma',
       'firenze',
-    ], reason: 'las que tienen lecciones; Milano todavía no');
+      'milano',
+    ], reason: 'las siete, que ya tienen todas sus lecciones');
 
     // Y ninguna puede reclamar un cuento sin tener prueba que lo abra:
     // sería dejarlo cerrado para siempre, porque la única llave es

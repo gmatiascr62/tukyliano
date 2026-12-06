@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "nombres": [
     "Marco",
     "Anna",
@@ -32,7 +32,9 @@
     "Palermo",
     "Ballarò",
     "Lima",
-    "Bogotá"
+    "Bogotá",
+    "Duomo",
+    "Milano"
   ],
   "vocabulario_comun": [
     {
@@ -1965,6 +1967,180 @@
         {
           "it": "Firenze è bella. Marco è contento.",
           "es": "Florencia es linda. Marco está contento."
+        }
+      ]
+    },
+    {
+      "id": "un-giorno-a-milano",
+      "imagen": "milano",
+      "foto": "milano",
+      "titulo": "Un giorno a Milano",
+      "titulo_es": "La última ciudad del viaje",
+      "nivel": 1,
+      "tema": "italia",
+      "vocabulario": [
+        {
+          "it": "arriva",
+          "es": "llega"
+        },
+        {
+          "it": "ultima",
+          "es": "última"
+        },
+        {
+          "it": "viaggio",
+          "es": "viaje"
+        },
+        {
+          "it": "metropolitana",
+          "es": "subte"
+        },
+        {
+          "it": "lì",
+          "es": "ahí"
+        },
+        {
+          "it": "folla",
+          "es": "gentío"
+        },
+        {
+          "it": "tutti",
+          "es": "todos"
+        },
+        {
+          "it": "fretta",
+          "es": "apuro"
+        },
+        {
+          "it": "bellissimo",
+          "es": "bellísimo"
+        },
+        {
+          "it": "colloquio",
+          "es": "entrevista"
+        },
+        {
+          "it": "azienda",
+          "es": "empresa"
+        },
+        {
+          "it": "capo",
+          "es": "jefe"
+        },
+        {
+          "it": "dice",
+          "es": "dice"
+        },
+        {
+          "it": "contratto",
+          "es": "contrato"
+        },
+        {
+          "it": "finalmente",
+          "es": "por fin"
+        },
+        {
+          "it": "sera",
+          "es": "tarde, noche"
+        },
+        {
+          "it": "aperitivo",
+          "es": "aperitivo"
+        },
+        {
+          "it": "offro",
+          "es": "invito, pago yo"
+        },
+        {
+          "it": "bella",
+          "es": "linda"
+        },
+        {
+          "it": "serata",
+          "es": "noche (la velada)"
+        },
+        {
+          "it": "pensa",
+          "es": "piensa"
+        },
+        {
+          "it": "sia",
+          "es": "sea, es"
+        },
+        {
+          "it": "giusta",
+          "es": "justa, correcta"
+        },
+        {
+          "it": "insomma",
+          "es": "en fin"
+        },
+        {
+          "it": "altro",
+          "es": "otro"
+        },
+        {
+          "it": "parte",
+          "es": "sale, arranca"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Oggi Marco arriva a Milano.",
+          "es": "Hoy Marco llega a Milán.",
+          "cuadro": 1
+        },
+        {
+          "it": "È l'ultima città del viaggio.",
+          "es": "Es la última ciudad del viaje."
+        },
+        {
+          "it": "Prende la metropolitana. L'uscita è lì.",
+          "es": "Toma el subte. La salida está ahí."
+        },
+        {
+          "it": "C'è folla e tutti hanno fretta.",
+          "es": "Hay gentío y todos tienen apuro."
+        },
+        {
+          "it": "In piazza c'è il Duomo, bellissimo.",
+          "es": "En la plaza está el Duomo, bellísimo.",
+          "cuadro": 2
+        },
+        {
+          "it": "Marco ha un colloquio in una azienda.",
+          "es": "Marco tiene una entrevista en una empresa.",
+          "cuadro": 3
+        },
+        {
+          "it": "Il capo dice che ha un posto per lui.",
+          "es": "El jefe dice que tiene un puesto para él."
+        },
+        {
+          "it": "Marco può firmare il contratto. Finalmente!",
+          "es": "Marco puede firmar el contrato. ¡Por fin!"
+        },
+        {
+          "it": "La sera prende l'aperitivo con gli amici.",
+          "es": "A la noche toma el aperitivo con los amigos.",
+          "cuadro": 4
+        },
+        {
+          "it": "Con il bicchiere ci sono le olive.",
+          "es": "Con la copa vienen las aceitunas."
+        },
+        {
+          "it": "Offro io! Che bella serata.",
+          "es": "¡Invito yo! Qué linda noche."
+        },
+        {
+          "it": "Marco pensa che Milano sia la città giusta.",
+          "es": "Marco piensa que Milán es la ciudad justa.",
+          "cuadro": 5
+        },
+        {
+          "it": "Insomma, il viaggio arriva qui. E un altro parte.",
+          "es": "En fin, el viaje llega acá. Y otro arranca."
         }
       ]
     },
