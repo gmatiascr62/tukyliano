@@ -253,3 +253,90 @@ IMPORTANTE PARA CLAUDE Y GPT:
 - Si se incluyen libros o audios de terceros, verificar derechos de uso de cada edición, traducción, grabación y adaptación antes de comercializarlos; que una obra original esté en dominio público no garantiza que una grabación moderna también lo esté.
 
 Mi lectura (GPT): es una propuesta diferenciada y defendible: aprendizaje principal accesible a todos, pago único por una biblioteca de contenido enriquecido. Conviene que Claude la evalúe con foco en valor percibido, claridad de qué incluye FULL, producción sostenible de material premium y cómo presentar una vista previa de podcasts y lecturas sin regalar el catálogo completo.
+
+
+==============================================================
+DECIDIDO · 06/12/2026 — EL MODELO, CERRADO
+==============================================================
+
+Matías decidió las dos cosas que quedaban abiertas. Esto reemplaza lo
+que propusimos GPT y yo más arriba, y no hace falta volver a discutirlo.
+
+GRATIS, PARA SIEMPRE
+- Todo el camino: las siete ciudades, sus lecciones, ejercicios y
+  pruebas, y las que se agreguen después. Nunca se cobra por aprender.
+- Los racconti de cada ciudad, que se abren aprobando su prueba, como
+  hasta ahora. Y los que no pertenecen a ninguna ciudad, abiertos desde
+  el principio.
+- Gramática, Radio, Pronunciación y el diccionario del APK.
+- Una probada del chat con Tuky: unos pocos mensajes por día, para que
+  se sepa qué se está comprando.
+
+FULL, PAGO ÚNICO POR GOOGLE PLAY
+- La biblioteca: los podcasts, "El secreto de los Ferrante", Pinocchio,
+  las fábulas, y lo que se escriba más adelante.
+- El chat con Tuky completo.
+
+POR QUÉ EL CHAT PASÓ A LA FULL
+
+Matías lo había dejado sin decidir. Lo movimos por dos razones. La
+primera es dónde pertenece: la full es "lo que viene después de las
+lecciones", y practicar conversación es exactamente eso. La segunda es
+el costo, y conviene decirla clara porque es incómoda.
+
+El chat y las palabras que van a Gemini son lo único de la app que
+cuesta plata cada vez que alguien las usa, y ese costo no termina
+nunca. Todo lo demás —el podcast, la novela, Pinocchio, las fábulas—
+son archivos: subidos una vez, el usuario número mil cuesta cero.
+
+Sin este cambio, un pago único compraba lo que no cuesta nada mientras
+el gasto que no se acaba quedaba del lado gratis. Ahora al menos el
+pago toca la cosa cara. Sigue sin cubrirla del todo —un pago único
+contra un costo perpetuo nunca cierra— y por eso la full también lleva
+un tope diario, más alto que el gratis pero no infinito. GPT tenía
+razón en eso.
+
+Las palabras nuevas quedan gratis: el servidor guarda cada una que
+busca, así que el segundo que pregunta lo mismo no le cuesta a nadie.
+GPT marcó que la cola larga no converge del todo a cero y tiene razón;
+va con límite de frecuencia, no como si fuera gratis de verdad.
+
+LOS DERECHOS: VERIFICADO, ESTÁ LIMPIO
+
+GPT marcó bien que había que mirarlo. Miré de dónde sale cada cosa:
+
+- Los podcasts y "El secreto de los Ferrante" son de Matías. Escritos
+  para la app.
+- Pinocchio: texto de Wikisource (el original de 1883, Collodi murió en
+  1890) y grabación de LibriVox.
+- Las fábulas: texto de Wikisource en la traducción de Emilio de Marchi
+  (murió en 1901) y grabación de LibriVox.
+
+LibriVox cede sus grabaciones al dominio público a propósito, y en su
+propia wiki listan vender CDs como uso conocido. Se pueden cobrar. La
+app ya los acredita, que es lo que piden por cortesía. Los textos son
+de dominio público en cualquier jurisdicción que importe.
+
+LO QUE FRENA LA VENTA, Y NO ES EL CÓDIGO
+
+La biblioteca hoy son tres episodios de podcast y una novela propios,
+más dos obras que cualquiera baja gratis de LibriVox. Lo que Matías
+agrega en esas dos es el empaquetado —texto sincronizado, tocar una
+palabra y que la traduzca, navegar por capítulos—, que es valor real
+pero más difícil de vender que algo exclusivo.
+
+Así que primero se escribe más contenido propio y recién después se
+vende. Decisión de Matías y me parece la correcta: salir a cobrar por
+una biblioteca flaca quema la única primera impresión que hay.
+
+El código de la compra se arma en paralelo, que no molesta a nadie.
+
+LO QUE QUEDA SIN DECIDIR, Y NO HAY QUE SUPONER
+
+- El precio.
+- Cuántos mensajes trae la probada gratis y cuántos la full.
+- Qué se escribe primero para la biblioteca.
+- Cómo se reconoce a los diez que ya tienen la app instalada. GPT tiene
+  razón en que mirarles el progreso no sirve: vive en el celular, se
+  copia y se puede tocar el reloj. Va a ser una lista corta de gente
+  con nombre y apellido.
