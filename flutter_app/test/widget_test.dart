@@ -12,6 +12,7 @@ import 'package:tukyliano/datos/repositorio_particelle.dart';
 import 'package:tukyliano/main.dart';
 import 'package:tukyliano/modelos/seccion.dart';
 import 'package:tukyliano/pantallas/pantalla_gramatica.dart';
+import 'package:tukyliano/widgets/boton_opcion.dart';
 import 'package:tukyliano/modelos/destino.dart';
 
 import 'escucha_falsa.dart';
@@ -21,6 +22,22 @@ import 'voz_falsa.dart';
 /// Sin carpeta el progreso no se escribe en ningún lado: vale solo para el
 /// test que lo está corriendo.
 Progreso _progresoDePrueba() => Progreso(carpeta: () async => null);
+
+/// Un repositorio de partículas que lee el asset de verdad del disco.
+///
+/// A diferencia del de Via, que trae una frase inventada, éste abre el JSON
+/// que se publica: así el test también avisa si el archivo no se puede leer
+/// o se quedó sin frases. En un widget test rootBundle no resuelve nunca
+/// —el mismo problema que el camino—, por eso se lee con File.
+RepositorioParticelle _particellaDeVerdad(String asset) =>
+    RepositorioParticelle(
+      asset: asset,
+      urlRemoto: 'https://ejemplo.invalido/no-existe.json',
+      archivoLocal: 'no-se-guarda.json',
+      leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+      cliente: MockClient((_) async => http.Response('', 404)),
+      carpeta: () async => null,
+    );
 
 RepositorioParticelle _viaConUnaFrase() => RepositorioParticelle(
   asset: assetVia,
@@ -242,16 +259,37 @@ void main() {
     expect(find.text('Palermo'), findsOneWidget);
   });
 
-  testWidgets('Ci y Ne ya tienen su lugar, pero todavía no el contenido', (
-    WidgetTester tester,
-  ) async {
-    await _abrir(tester);
+  testWidgets('Ci y Ne ya tienen sus frases, y ninguna sección dice '
+      '«Próximamente»', (WidgetTester tester) async {
+    // Hasta que Roma enseñó ci y ne, estos dos temas estaban en la lista
+    // con un cartel de «Próximamente». Era el único agujero visible de la
+    // app, y se volvió raro justo cuando la ciudad empezó a enseñarlos.
+    await _abrir(
+      tester,
+      app: TukylianoApp(
+        ci: _particellaDeVerdad(assetCi),
+        ne: _particellaDeVerdad(assetNe),
+        progreso: _progresoDePrueba(),
+        camino: caminoDePrueba(),
+      ),
+    );
     await entrarA(tester, Destino.gramatica);
+
+    expect(find.text('Próximamente'), findsNothing);
 
     for (final seccion in [Seccion.ci, Seccion.ne]) {
       await tester.tap(find.text(seccion.etiqueta));
       await tester.pumpAndSettle();
-      expect(find.text('Próximamente'), findsOneWidget, reason: seccion.name);
+
+      expect(find.text('Próximamente'), findsNothing, reason: seccion.name);
+      expect(
+        find.text('Todavía no hay frases cargadas.'),
+        findsNothing,
+        reason: '${seccion.name}: no pudo leer su JSON',
+      );
+      // Una frase de verdad: el botón de verificar y los cuatro para elegir.
+      expect(find.text('Verificar'), findsOneWidget, reason: seccion.name);
+      expect(find.byType(BotonOpcion), findsNWidgets(4), reason: seccion.name);
       await _volver(tester);
     }
   });

@@ -66,6 +66,28 @@ const String urlViaRemoto =
 /// Copia escribible del via en el celular.
 const String archivoViaLocal = 'via.json';
 
+/// Frases con hueco para practicar el «ci»: el que reemplaza un lugar y el
+/// que va pegado a un verbo sin traducirse.
+const String assetCi = 'assets/ci.json';
+
+/// Las mismas, en GitHub. Si el archivo todavía no está ahí no pasa nada: se
+/// sigue con el del APK.
+const String urlCiRemoto =
+    'https://raw.githubusercontent.com/gmatiascr62/tukylingo_repo/main/ci.json';
+
+/// Copia escribible del ci en el celular.
+const String archivoCiLocal = 'ci.json';
+
+/// Frases con hueco para practicar el «ne»: el de la cantidad y el de «de eso».
+const String assetNe = 'assets/ne.json';
+
+/// Las mismas, en GitHub.
+const String urlNeRemoto =
+    'https://raw.githubusercontent.com/gmatiascr62/tukylingo_repo/main/ne.json';
+
+/// Copia escribible del ne en el celular.
+const String archivoNeLocal = 'ne.json';
+
 /// Marca dónde va el hueco en una frase para completar. La usan Preposizioni
 /// y las partículas.
 const String hueco = '___';

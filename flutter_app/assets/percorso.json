@@ -18,7 +18,7 @@
           "explicaciones": [
             {
               "titulo": "Las vocales son las mismas",
-              "texto": "a, e, i, o, u se leen igual que en castellano, siempre. Eso ya te deja leer media palabra. Lo que cambia son algunas consonantes, y son pocas: en dos lecciones las tienes todas.",
+              "texto": "a, e, i, o, u se leen como en castellano. Eso ya te deja leer media palabra. La e y la o italianas tienen además una versión más abierta y otra más cerrada; hay un puñado de palabras que se distinguen sólo por eso, pero son tan pocas que leerlas como en tu idioma siempre se entiende. Lo que sí cambia son algunas consonantes, y son pocas: en dos lecciones las tienes todas.",
               "ejemplos": [
                 {
                   "it": "casa",
@@ -198,8 +198,8 @@
               ]
             },
             {
-              "titulo": "SC antes de E o I es SH. La Z es TS. La H nunca suena.",
-              "texto": "sce y sci suenan como el \"sh\" de \"shopping\". La Z suena \"ts\". Y la H sola no se pronuncia nunca: \"ho\" se dice \"o\".",
+              "titulo": "SC antes de E o I es SH. La Z tiene dos sonidos. La H nunca suena.",
+              "texto": "sce y sci suenan como el \"sh\" de \"shopping\". La Z tiene dos sonidos: \"ts\" en grazie y pizza, y \"ds\" en zucchero y mezzo. No hay regla para saber cuál le toca a cada palabra, así que abajo de cada una te lo decimos. Y la H sola no se pronuncia nunca: \"ho\" se dice \"o\".",
               "ejemplos": [
                 {
                   "it": "pesce",
@@ -1643,7 +1643,7 @@
             {
               "it": "zucchero",
               "es": "azúcar",
-              "suena": "tsúkkero"
+              "suena": "dsúkkero"
             }
           ],
           "frases": [
@@ -4327,7 +4327,7 @@
             {
               "it": "mezzo",
               "es": "medio",
-              "suena": "métso"
+              "suena": "médso"
             },
             {
               "it": "etto",
