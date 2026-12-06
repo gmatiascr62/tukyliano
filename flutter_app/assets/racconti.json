@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "nombres": [
     "Marco",
     "Anna",
@@ -1810,6 +1810,161 @@
           "it": "Roma è bella.",
           "es": "Roma es linda.",
           "cuadro": 13
+        }
+      ]
+    },
+    {
+      "id": "un-giorno-a-firenze",
+      "imagen": "firenze",
+      "foto": "firenze",
+      "titulo": "Un giorno a Firenze",
+      "titulo_es": "Un día en Florencia",
+      "nivel": 2,
+      "tema": "italia",
+      "vocabulario": [
+        {
+          "it": "va",
+          "es": "va"
+        },
+        {
+          "it": "arriva",
+          "es": "llega"
+        },
+        {
+          "it": "centro",
+          "es": "centro"
+        },
+        {
+          "it": "antica",
+          "es": "antigua"
+        },
+        {
+          "it": "azzurro",
+          "es": "celeste"
+        },
+        {
+          "it": "visitare",
+          "es": "visitar"
+        },
+        {
+          "it": "museo",
+          "es": "museo"
+        },
+        {
+          "it": "sala",
+          "es": "sala"
+        },
+        {
+          "it": "statua",
+          "es": "estatua"
+        },
+        {
+          "it": "quadro",
+          "es": "cuadro"
+        },
+        {
+          "it": "più",
+          "es": "más"
+        },
+        {
+          "it": "famoso",
+          "es": "famoso"
+        },
+        {
+          "it": "bellissimo",
+          "es": "bellísimo"
+        },
+        {
+          "it": "mangia",
+          "es": "come"
+        },
+        {
+          "it": "borsa",
+          "es": "bolso"
+        },
+        {
+          "it": "pelle",
+          "es": "cuero, piel"
+        },
+        {
+          "it": "beve",
+          "es": "bebe, toma"
+        },
+        {
+          "it": "piedi",
+          "es": "pies"
+        },
+        {
+          "it": "stanco",
+          "es": "cansado"
+        },
+        {
+          "it": "contento",
+          "es": "contento"
+        },
+        {
+          "it": "bella",
+          "es": "linda"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Oggi Marco va a Firenze.",
+          "es": "Hoy Marco va a Florencia.",
+          "cuadro": 1
+        },
+        {
+          "it": "Prende il treno di mattina.",
+          "es": "Toma el tren a la mañana."
+        },
+        {
+          "it": "Il cielo è azzurro e c'è il sole.",
+          "es": "El cielo está celeste y hay sol."
+        },
+        {
+          "it": "Arriva alla stazione e va in centro a piedi.",
+          "es": "Llega a la estación y va al centro a pie.",
+          "cuadro": 2
+        },
+        {
+          "it": "In piazza c'è una chiesa antica.",
+          "es": "En la plaza hay una iglesia antigua."
+        },
+        {
+          "it": "Poi vuole visitare il museo.",
+          "es": "Después quiere visitar el museo.",
+          "cuadro": 3
+        },
+        {
+          "it": "Nella sala c'è una statua antica.",
+          "es": "En la sala hay una estatua antigua."
+        },
+        {
+          "it": "Il quadro più famoso è bellissimo.",
+          "es": "El cuadro más famoso es bellísimo."
+        },
+        {
+          "it": "Marco ha fame e mangia una pizza.",
+          "es": "Marco tiene hambre y come una pizza.",
+          "cuadro": 4
+        },
+        {
+          "it": "In un negozio c'è una borsa di pelle.",
+          "es": "En un negocio hay un bolso de cuero.",
+          "cuadro": 5
+        },
+        {
+          "it": "La borsa costa troppo e Marco non la prende.",
+          "es": "El bolso cuesta demasiado y Marco no lo lleva."
+        },
+        {
+          "it": "Marco è stanco e beve un caffè.",
+          "es": "Marco está cansado y toma un café.",
+          "cuadro": 6
+        },
+        {
+          "it": "Firenze è bella. Marco è contento.",
+          "es": "Florencia es linda. Marco está contento."
         }
       ]
     },

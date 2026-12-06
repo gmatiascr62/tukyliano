@@ -17,6 +17,7 @@ enum Dibujo {
   mare,
   telefono,
   villa,
+  cupola,
   libro,
 }
 
@@ -44,6 +45,8 @@ const portadas = <String, Portada>{
   'mare': Portada(dibujo: Dibujo.mare, color: Color(0xFF2E9A9A)),
   'telefono': Portada(dibujo: Dibujo.telefono, color: Color(0xFF6C5CA8)),
   'mistero': Portada(dibujo: Dibujo.villa, color: Color(0xFF6E4463)),
+  // El terracota de las tejas de Firenze, que es el color de la cúpula.
+  'firenze': Portada(dibujo: Dibujo.cupola, color: Color(0xFFB2553C)),
 };
 
 /// La que se usa cuando el cuento no dice ninguna, o dice una que esta versión
@@ -271,10 +274,7 @@ class DibujoPortada extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final lado = math.min(size.width, size.height);
     // Todo se dibuja en un cuadrado centrado, con un margen parejo.
-    final origen = Offset(
-      (size.width - lado) / 2,
-      (size.height - lado) / 2,
-    );
+    final origen = Offset((size.width - lado) / 2, (size.height - lado) / 2);
     canvas.save();
     canvas.translate(origen.dx, origen.dy);
 
@@ -297,6 +297,8 @@ class DibujoPortada extends CustomPainter {
         _telefono(canvas, lado);
       case Dibujo.villa:
         _villa(canvas, lado);
+      case Dibujo.cupola:
+        _cupola(canvas, lado);
       case Dibujo.libro:
         _libro(canvas, lado);
     }
@@ -324,14 +326,26 @@ class DibujoPortada extends CustomPainter {
     for (final x in [0.42, 0.56]) {
       final vapor = Path()
         ..moveTo(l * x, l * 0.38)
-        ..cubicTo(l * (x + 0.07), l * 0.31, l * (x - 0.06), l * 0.26, l * x,
-            l * 0.19);
+        ..cubicTo(
+          l * (x + 0.07),
+          l * 0.31,
+          l * (x - 0.06),
+          l * 0.26,
+          l * x,
+          l * 0.19,
+        );
       canvas.drawPath(vapor, _linea(l, _tenue, 0.045));
     }
 
     // El plato.
     canvas.drawRRect(
-      RRect.fromLTRBR(l * 0.19, l * 0.72, l * 0.81, l * 0.78, Radius.circular(l * 0.03)),
+      RRect.fromLTRBR(
+        l * 0.19,
+        l * 0.72,
+        l * 0.81,
+        l * 0.78,
+        Radius.circular(l * 0.03),
+      ),
       _relleno(_lleno),
     );
 
@@ -581,9 +595,17 @@ class DibujoPortada extends CustomPainter {
         final x = desde + j * 0.28;
         ola
           ..quadraticBezierTo(
-              l * (x + 0.07), l * (y - 0.05), l * (x + 0.14), l * y)
+            l * (x + 0.07),
+            l * (y - 0.05),
+            l * (x + 0.14),
+            l * y,
+          )
           ..quadraticBezierTo(
-              l * (x + 0.21), l * (y + 0.05), l * (x + 0.28), l * y);
+            l * (x + 0.21),
+            l * (y + 0.05),
+            l * (x + 0.28),
+            l * y,
+          );
       }
       canvas.drawPath(ola, _linea(l, _lleno, 0.035));
     }
@@ -631,6 +653,61 @@ class DibujoPortada extends CustomPainter {
   }
 
   /// Una villa de noche, con dos ventanas encendidas: la novela.
+  /// La cúpula del Duomo de Firenze.
+  ///
+  /// No es una media esfera: es ojival, se va cerrando hacia arriba en punta,
+  /// y eso es justo lo que la hace reconocible de lejos. Encima lleva la
+  /// linterna, y debajo el tambor de ocho lados, que acá se insinúa con una
+  /// franja recta porque a este tamaño los ocho lados no se distinguen.
+  void _cupola(Canvas canvas, double l) {
+    // La linterna de arriba, con su puntita.
+    canvas.drawPath(
+      Path()
+        ..moveTo(l * 0.5, l * 0.08)
+        ..lineTo(l * 0.56, l * 0.18)
+        ..lineTo(l * 0.44, l * 0.18)
+        ..close(),
+      _relleno(_lleno),
+    );
+    canvas.drawRect(
+      Rect.fromLTRB(l * 0.45, l * 0.18, l * 0.55, l * 0.28),
+      _relleno(_lleno),
+    );
+
+    // La cúpula: dos curvas que arrancan anchas y se juntan en punta.
+    final cupula = Path()
+      ..moveTo(l * 0.18, l * 0.66)
+      ..cubicTo(l * 0.18, l * 0.34, l * 0.36, l * 0.28, l * 0.5, l * 0.28)
+      ..cubicTo(l * 0.64, l * 0.28, l * 0.82, l * 0.34, l * 0.82, l * 0.66)
+      ..close();
+    canvas.drawPath(cupula, _relleno(_lleno));
+
+    // Las nervaduras blancas que la cruzan, del color del fondo.
+    for (final x in [0.34, 0.5, 0.66]) {
+      canvas.drawPath(
+        Path()
+          ..moveTo(l * x, l * 0.66)
+          ..quadraticBezierTo(
+            l * (x + (0.5 - x) * 0.45),
+            l * 0.42,
+            l * 0.5,
+            l * 0.29,
+          ),
+        _linea(l, Colors.black.withValues(alpha: 0.22), 0.022),
+      );
+    }
+
+    // El tambor de abajo.
+    canvas.drawRect(
+      Rect.fromLTRB(l * 0.16, l * 0.66, l * 0.84, l * 0.84),
+      _relleno(_lleno),
+    );
+    canvas.drawRect(
+      Rect.fromLTRB(l * 0.12, l * 0.84, l * 0.88, l * 0.9),
+      _relleno(_tenue),
+    );
+  }
+
   void _villa(Canvas canvas, double l) {
     // La luna.
     canvas.drawCircle(Offset(l * 0.78, l * 0.2), l * 0.09, _relleno(_tenue));
