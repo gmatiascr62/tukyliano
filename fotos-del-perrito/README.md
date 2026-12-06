@@ -35,24 +35,15 @@ y recién ahí se les escribe el pie de foto, mirando cada una. No los
 escribo ahora a propósito: un pie puesto de memoria sobre el nombre del
 archivo es exactamente el tipo de error que ningún test encuentra.
 
-### Cuatro de Milano llegaron chicas
+Las diez están a 1100×1100, el tamaño del álbum, listas para mudarse.
 
-| Archivo | Tamaño |
-|---|---|
-| `milano-1-duomo.jpg` | 1100×1100, como las otras veinte |
-| `milano-2-galleria.jpg` | **307×514** |
-| `milano-3-san-siro.jpg` | **308×514** |
-| `milano-4-compras.jpg` | **307×514** |
-| `milano-5-bosco-verticale.jpg` | **307×514** |
-
-En el álbum, cada tarjeta ocupa media pantalla: en un celular moderno
-son unos 570 píxeles de ancho. Una foto de 307 se ve blanda ahí, y
-agrandarla no arregla nada —no hay detalle que recuperar, sólo se
-inventa—. Por eso se guardan tal cual llegaron, sin tocarlas.
-
-Si Matías las vuelve a generar al tamaño de las demás, se reemplazan y
-listo. Si no, entran igual: se van a ver más blandas que el resto del
-álbum, nada más.
+Cuatro de las de Milano habían llegado primero a 307×514 —un sexto de
+lo que mide una tarjeta del álbum, que en un celular moderno son unos
+570 píxeles de ancho—. Matías las volvió a generar el mismo día y las
+cinco quedaron al tamaño bueno. Queda anotado porque es el único
+problema que tuvo una tanda de fotos hasta ahora, y porque la respuesta
+no era agrandarlas: en una foto chica no hay detalle que recuperar,
+sólo se inventa.
 
 Las de Napoli se mudaron el 1/12/2026 y las de Roma el 6/12/2026, las
 dos veces cuando la ciudad tuvo sus diez lecciones.
