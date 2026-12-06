@@ -50,6 +50,7 @@ const _nombres = {
   'olbia',
   'cagliari',
   'sardegna',
+  'colosseo',
   'matías',
   'buenos',
   'aires',

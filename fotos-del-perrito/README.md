@@ -23,25 +23,36 @@ Los tests de `flutter_app/test/album_test.dart` chequean lo demás: que el
 archivo exista, que tenga pie de foto y que la última se pueda abrir
 terminando la ciudad.
 
-## Esperando: Roma
+## Esperando: Firenze y Milano
 
-Las cinco de Roma, que Matías mandó el 6/12/2026, antes de que la ciudad
-tenga sus lecciones. Ya están al tamaño del álbum (1100×1100) y con el
-nombre que van a llevar, así que mudarlas es copiarlas y agregar esto al
-`album` de Roma en `percorso.json`:
+Las diez que Matías mandó el 6/12/2026, antes de que esas dos ciudades
+tengan lecciones. Las de Roma llegaron el mismo día y ya se mudaron al
+álbum, porque Roma sí tiene sus diez.
 
-| Archivo | Pie de foto |
+Conservan el nombre con el que llegaron, que dice de qué es cada una:
+`firenze-3-ponte-vecchio.jpg`. Al mudarlas se renombran a `firenze-3.jpg`
+y recién ahí se les escribe el pie de foto, mirando cada una. No los
+escribo ahora a propósito: un pie puesto de memoria sobre el nombre del
+archivo es exactamente el tipo de error que ningún test encuentra.
+
+### Cuatro de Milano llegaron chicas
+
+| Archivo | Tamaño |
 |---|---|
-| `roma-1.jpg` | Selfie en el Coliseo vestido de césar |
-| `roma-2.jpg` | Carbonara en una trattoria frente al Coliseo |
-| `roma-3.jpg` | Selfie en la Fontana di Trevi |
-| `roma-4.jpg` | Selfie en la Plaza de San Pedro vestido de Papa |
-| `roma-5.jpg` | Selfie en un callejón del Trastevere |
+| `milano-1-duomo.jpg` | 1100×1100, como las otras veinte |
+| `milano-2-galleria.jpg` | **307×514** |
+| `milano-3-san-siro.jpg` | **308×514** |
+| `milano-4-compras.jpg` | **307×514** |
+| `milano-5-bosco-verticale.jpg` | **307×514** |
 
-Los pies están acá y no sueltos en un chat porque son lo único de la
-foto que no se puede recuperar mirándola: el orden y el nombre del
-archivo se deducen, el pie no.
+En el álbum, cada tarjeta ocupa media pantalla: en un celular moderno
+son unos 570 píxeles de ancho. Una foto de 307 se ve blanda ahí, y
+agrandarla no arregla nada —no hay detalle que recuperar, sólo se
+inventa—. Por eso se guardan tal cual llegaron, sin tocarlas.
 
-Las de Napoli se mudaron al álbum el 1/12/2026, cuando la ciudad tuvo
-sus diez lecciones. Si llegan fotos de Firenze o Milano antes que su
-contenido, van acá igual.
+Si Matías las vuelve a generar al tamaño de las demás, se reemplazan y
+listo. Si no, entran igual: se van a ver más blandas que el resto del
+álbum, nada más.
+
+Las de Napoli se mudaron el 1/12/2026 y las de Roma el 6/12/2026, las
+dos veces cuando la ciudad tuvo sus diez lecciones.
