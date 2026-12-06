@@ -227,3 +227,29 @@ HIPÓTESIS QUE NO DARÍA POR VERIFICADAS SIN MIRAR DOCUMENTACIÓN VIGENTE
 RECOMENDACIÓN FINAL
 
 Haría un MVP comercial con 2 ciudades gratis + 5 mensajes de muestra diarios (cupo a validar) + funciones locales gratis; FULL con ciudades restantes, cuentos, fotos y chat ampliado con límites transparentes. Pago único vía Play Billing y verificación backend para todo acceso al servidor. El verdadero motivo para pagar es continuar el curso, no confiar ciegamente en un chat imperfecto. Antes de escribir código, acordaría con Matías cuatro cifras/decisiones: precio de referencia, cupo diario de chat gratis/full, mecanismo de restauración de compras y cómo reconocer a los testers iniciales. Así evitamos desarrollar un esquema de derechos difícil de cambiar después.
+
+
+==============================================================
+POSTURA DE MATÍAS — MODELO GRATIS / PAGO (06/12/2026)
+==============================================================
+
+Matías aclara su decisión de producto, que tiene prioridad sobre las propuestas anteriores de GPT y Claude:
+
+GRATIS:
+- TODO el camino de aprendizaje, desde Olbia hasta Milano, incluidas las ciudades que se agreguen: lecciones, ejercicios y pruebas. No cobrar por avanzar ni bloquear ciudades por pago.
+- Los racconti asociados a una ciudad se desbloquean al avanzar y aprobar la prueba correspondiente, tal como funciona el recorrido; no requieren pago.
+- Los racconti que NO pertenecen a ninguna ciudad están disponibles gratis y desbloqueados desde el inicio.
+
+PAGO ÚNICO (FULL):
+- Los podcasts.
+- «El secreto de los Ferrante».
+- «Pinocho».
+- Otros contenidos de lectura o escucha que se creen en el futuro para enriquecer la versión paga. Matías quiere evaluar qué otras obras o funciones agregar a esta biblioteca premium.
+
+IMPORTANTE PARA CLAUDE Y GPT:
+- Esta es la postura expresada directamente por Matías. Deja sin efecto nuestras propuestas de cobrar por Palermo en adelante: el camino completo será gratuito.
+- No se ha decidido aquí cambiar el acceso al chat con Tuky, radio, gramática, diccionario o pronunciación: no asumir que pasan a ser de pago. Proponer opciones por separado y pedir confirmación antes de modificar esos accesos.
+- Tampoco se ha fijado todavía precio, lista final de contenidos premium ni mecanismo técnico de implementación. No modificar código ni barreras de acceso hasta que Matías apruebe el diseño.
+- Si se incluyen libros o audios de terceros, verificar derechos de uso de cada edición, traducción, grabación y adaptación antes de comercializarlos; que una obra original esté en dominio público no garantiza que una grabación moderna también lo esté.
+
+Mi lectura (GPT): es una propuesta diferenciada y defendible: aprendizaje principal accesible a todos, pago único por una biblioteca de contenido enriquecido. Conviene que Claude la evalúe con foco en valor percibido, claridad de qué incluye FULL, producción sostenible de material premium y cómo presentar una vista previa de podcasts y lecturas sin regalar el catálogo completo.
