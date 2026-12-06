@@ -128,10 +128,21 @@ test('el barista sigue contestando después de corregir', () => {
   assert.ok(promptDelBar.includes('seguí con lo que ibas a contestarle'));
 });
 
-test('la corrección del barista va entera en italiano', () => {
-  // Las instrucciones están en castellano y se le contagiaba: devolvió
-  // "Volevi decir:", con media marca en el idioma equivocado.
-  assert.ok(promptDelBar.includes('entero en italiano'));
+test('la corrección va entera en italiano, en las dos escenas', () => {
+  // Las instrucciones están en castellano y se le contagian: el barista
+  // devolvió "Volevi decir:", con media marca en el idioma equivocado.
+  //
+  // Este test miraba sólo al barista, y por eso no vio que a Tuky le
+  // faltaba la misma línea: Matías mandó la foto de una corrección suya
+  // con los dos renglones en castellano, diciendo lo mismo arriba y
+  // abajo. Una corrección que compara una frase contra sí misma no
+  // corrige nada.
+  //
+  // Por eso ahora recorre los dos: lo que vale para una escena vale para
+  // todas, y un prompt nuevo entra solo a esta lista.
+  for (const prompt of [promptDelBar, promptDeTuky]) {
+    assert.ok(prompt.includes('entero en italiano'));
+  }
 });
 
 test('la frase equivocada se traduce literal, aunque suene mal', () => {
