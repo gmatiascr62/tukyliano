@@ -4,6 +4,7 @@ import '../datos/quien_soy.dart';
 import '../datos/repositorio_diccionario.dart';
 import '../datos/voz.dart';
 import '../ia/chat.dart';
+import '../datos/invitacion.dart';
 import '../ia/servidor.dart';
 import '../widgets/pastilla.dart';
 import 'pantalla_chat.dart';
@@ -34,6 +35,7 @@ class PantallaConversacion extends StatefulWidget {
     this.quienSoy,
     this.voz,
     this.diccionario,
+    this.invitacion,
     this.empezarEnLibre = false,
   });
 
@@ -41,6 +43,10 @@ class PantallaConversacion extends StatefulWidget {
   final QuienSoy? quienSoy;
   final Voz? voz;
   final RepositorioDiccionario? diccionario;
+
+  /// El código de invitación, compartido con el resto de la app: si se
+  /// escribe acá, el diccionario de los cuentos también queda habilitado.
+  final Invitacion? invitacion;
 
   /// Para los tests que quieren la charla libre sin tener que tocar nada.
   final bool empezarEnLibre;
@@ -84,6 +90,7 @@ class _PantallaConversacionState extends State<PantallaConversacion> {
             quienSoy: widget.quienSoy,
             voz: widget.voz,
             diccionario: widget.diccionario,
+            invitacion: widget.invitacion,
           ),
         ),
       ],

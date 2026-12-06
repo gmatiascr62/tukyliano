@@ -1,6 +1,7 @@
 import '../ia/servidor.dart';
 import '../logica/diccionario_buscar.dart';
 import '../modelos/diccionario.dart';
+import 'invitacion.dart';
 import 'quien_soy.dart';
 
 /// Busca qué quiere decir una palabra, donde sea que esté.
@@ -23,13 +24,22 @@ class BuscadorDePalabras {
   BuscadorDePalabras({
     Servidor? servidor,
     QuienSoy? quienSoy,
+    Invitacion? invitacion,
     Future<void> Function(Duration)? esperar,
-  })  : _servidor = servidor ?? Servidor(),
-        _quienSoy = quienSoy ?? QuienSoy(),
-        _esperar = esperar ?? Future<void>.delayed;
+  }) : _servidor = servidor ?? Servidor(),
+       _quienSoy = quienSoy ?? QuienSoy(),
+       _invitacion = invitacion ?? Invitacion(),
+       _esperar = esperar ?? Future<void>.delayed;
 
   final Servidor _servidor;
   final QuienSoy _quienSoy;
+
+  /// El código de invitación. Uno recién hecho está vacío hasta que se
+  /// carga, y vacío es lo mismo que no tener: el servidor contesta que
+  /// falta y la palabra no se encuentra, igual que sin internet. El
+  /// diccionario que viene en el APK sigue andando, que es de donde salen
+  /// casi todas.
+  final Invitacion _invitacion;
 
   /// Cómo se espera entre un intento y el otro. Los tests pasan uno que no
   /// espera nada, así no tardan cuatro segundos de verdad.
@@ -61,11 +71,15 @@ class BuscadorDePalabras {
     final clave = palabra.toLowerCase();
     if (_loQueYaSe.containsKey(clave)) return _loQueYaSe[clave];
 
+    // Se lee el código recién acá: el diccionario de la app contesta casi
+    // todo sin tocar el archivo ni el servidor.
+    await _invitacion.listo();
     final quien = await _quienSoy.cual();
     var delServidor = await _servidor.queQuiereDecir(
       quien: quien,
       palabra: palabra,
       donde: donde,
+      codigo: _invitacion.codigo,
     );
 
     // "Todavía no" no es "no existe".
@@ -85,6 +99,7 @@ class BuscadorDePalabras {
         quien: quien,
         palabra: palabra,
         donde: donde,
+        codigo: _invitacion.codigo,
       );
     }
 

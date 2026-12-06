@@ -22,6 +22,15 @@ class FallaDelServidor implements Exception {
   String toString() => mensaje;
 }
 
+/// Si la falla es por el código de invitación y no por otra cosa.
+///
+/// Son los dos motivos que el alumno puede arreglar solo: o no mandó
+/// ninguno, o el que mandó no está en la lista. Cualquier otra falla
+/// —sin internet, la IA caída, el tope del día— no se arregla escribiendo
+/// nada, así que no tiene sentido pedirle el código.
+bool esPorElCodigo(String motivo) =>
+    motivo == 'sinCodigo' || motivo == 'codigoQueNoEs';
+
 /// Lo que el servidor sabe de una palabra. Vacío cuando no la sabe nadie.
 class PalabraDelServidor {
   const PalabraDelServidor({
@@ -58,8 +67,8 @@ class PalabraDelServidor {
 ///   contesta que se acabó; la app solo lo muestra.
 class Servidor {
   Servidor({http.Client? cliente, String? url})
-      : _cliente = cliente ?? http.Client(),
-        _url = url ?? urlDelServidor;
+    : _cliente = cliente ?? http.Client(),
+      _url = url ?? urlDelServidor;
 
   final http.Client _cliente;
   final String _url;
@@ -160,9 +169,7 @@ class Servidor {
       if (respuesta.statusCode != 200) return const PalabraDelServidor();
       final datos = _leer(respuesta.bodyBytes);
       return PalabraDelServidor(
-        es: [
-          for (final t in datos['es'] as List? ?? const []) '$t',
-        ],
+        es: [for (final t in datos['es'] as List? ?? const []) '$t'],
         vieneDe: datos['base'] as String? ?? '',
         laEstanBuscando: datos['porQue'] == 'tardo',
       );

@@ -64,8 +64,44 @@ el servidor antes de tener a quién repartirle códigos.
 
 Con el APK publicado en GitHub, dejarlo vacío significa que cualquiera que baje
 la app gasta la cuota de Matías, sin que él sepa quién es ni pueda cortarlo.
-Antes de repartir el APK hay que **o** cargar la lista de códigos **o** dejar
-de publicarlo.
+Esconder el repositorio no alcanza: la dirección del servidor viaja adentro
+del APK, así que el que tiene la app la tiene. **El código es el único control
+de verdad.**
+
+### Cómo se cargan
+
+Uno por persona, separados por coma, sin espacios alrededor (igual se los
+recorta):
+
+```bash
+cd servidor
+wrangler secret put CODIGOS
+# y se pega, por ejemplo:
+# tuky-matias,tuky-elena,tuky-paolo
+```
+
+Uno por persona y no uno para todos: así, si alguno se filtra, se saca ése de
+la lista y los demás siguen entrando. Que sean fáciles de dictar por teléfono
+—dos palabras con un guión— porque se copian a mano desde un mensaje.
+
+Para sacarle el código a alguien se vuelve a correr el mismo comando con la
+lista sin él. Tarda unos segundos en hacer efecto y no hace falta publicar
+nada.
+
+### Qué ve el que no tiene código
+
+La app **no se tapa**: las lecciones, los cuentos, la pronunciación y el
+diccionario que viene adentro del APK andan sin código y sin internet. Lo
+decidió Matías así, y es lo que corresponde: nada de eso cuesta plata.
+
+Lo que pide código son las dos cosas que pasan por acá: el chat con Tuky y la
+búsqueda de una palabra que el diccionario del APK no tiene. La primera vez
+que el servidor rechaza, la app muestra abajo del chat un campo para
+escribirlo, lo guarda en el celular y no vuelve a preguntar. La frase que
+había quedado sin mandar sale sola apenas el código entra.
+
+Si el código que escribe no está en la lista, el servidor contesta
+`codigoQueNoEs` y la app se lo vuelve a pedir diciendo que no sirve.
 
 ## Cómo se prueba
 

@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../datos/buscador_de_palabras.dart';
+import '../datos/invitacion.dart';
 import '../datos/quien_soy.dart';
 import '../datos/repositorio_diccionario.dart';
 import '../datos/voz.dart';
@@ -47,6 +48,7 @@ class PantallaChat extends StatefulWidget {
     this.buscador,
     this.voz,
     this.diccionario,
+    this.invitacion,
     this.azar,
   });
 
@@ -63,6 +65,10 @@ class PantallaChat extends StatefulWidget {
   final Voz? voz;
   final RepositorioDiccionario? diccionario;
 
+  /// El código de invitación. Si no viene, se arma uno propio: la pantalla
+  /// tiene que poder pedirlo igual cuando el servidor lo reclama.
+  final Invitacion? invitacion;
+
   /// Para que los tests sepan con qué saludo va a arrancar la charla.
   final Random? azar;
 
@@ -73,16 +79,33 @@ class PantallaChat extends StatefulWidget {
 class _PantallaChatState extends State<PantallaChat> {
   late final Servidor _servidor = widget.servidor ?? Servidor();
   late final QuienSoy _quienSoy = widget.quienSoy ?? QuienSoy();
+  late final Invitacion _invitacion = widget.invitacion ?? Invitacion();
+
+  /// Qué dijo el servidor al rechazar el código, o vacío si no rechazó nada.
+  /// Mientras tenga algo, abajo se pide el código en vez de escribir.
+  String _faltaElCodigo = '';
+
+  /// Lo último que se quiso mandar, para reintentarlo solo apenas el código
+  /// entre. Si no, el alumno escribe la frase, le piden el código y tiene
+  /// que volver a escribirla.
+  String _loQueQuedoPendiente = '';
 
   /// El que busca las palabras: primero el diccionario de la app, después el
   /// servidor. Comparte el mismo cliente que la charla, así una sola falla de
   /// red se ve igual en los dos lados.
-  late final BuscadorDePalabras _buscador = widget.buscador ??
-      BuscadorDePalabras(servidor: _servidor, quienSoy: _quienSoy);
+  late final BuscadorDePalabras _buscador =
+      widget.buscador ??
+      BuscadorDePalabras(
+        servidor: _servidor,
+        quienSoy: _quienSoy,
+        invitacion: _invitacion,
+      );
   late final Voz _voz = widget.voz ?? VozDelSistema();
 
-  late Conversacion _conversacion =
-      Conversacion(escena: widget.escena, azar: widget.azar);
+  late Conversacion _conversacion = Conversacion(
+    escena: widget.escena,
+    azar: widget.azar,
+  );
   final _scroll = ScrollController();
 
   /// El chat escribe con el teclado de Android y no con el propio de la app:
@@ -161,9 +184,11 @@ class _PantallaChatState extends State<PantallaChat> {
     final renglones = <String>[];
     for (final pedido in pedidosDeTraduccion(mensaje)) {
       final traduccion = await _buscador.buscar(_elDiccionario, pedido);
-      renglones.add(traduccion == null
-          ? noEstaEnElDiccionario(pedido)
-          : renglonesDeTraduccion([traduccion]));
+      renglones.add(
+        traduccion == null
+            ? noEstaEnElDiccionario(pedido)
+            : renglonesDeTraduccion([traduccion]),
+      );
     }
     return renglones.join('\n');
   }
@@ -210,6 +235,7 @@ class _PantallaChatState extends State<PantallaChat> {
         escena: widget.escena.paraElServidor,
         saludo: _conversacion.saludo,
         mensajes: _conversacion.paraElServidor(),
+        codigo: _invitacion.codigo,
       );
       if (!mounted) return;
       // El barista cierra con una marca. Se la saca antes de mostrar nada:
@@ -220,10 +246,11 @@ class _PantallaChatState extends State<PantallaChat> {
       // Y las dos marcas se leen en castellano: la de la corrección porque
       // lo que viene después sigue en italiano y hay que distinguirlo de la
       // charla, y la de arriba porque lo que viene después ya es castellano.
-      final deLaIa = conLaMarcaEnCastellano(sinCorreccionRepetida(dicho, texto));
+      final deLaIa = conLaMarcaEnCastellano(
+        sinCorreccionRepetida(dicho, texto),
+      );
       // Las traducciones van arriba, como antes, pero salen del diccionario.
-      final respuesta =
-          traducido.isEmpty ? deLaIa : '$traducido\n$deLaIa';
+      final respuesta = traducido.isEmpty ? deLaIa : '$traducido\n$deLaIa';
       setState(() {
         if (_soloEscuchar) _tapados.add(_conversacion.mensajes.length);
         _conversacion.agregar(Mensaje.deLaIa(respuesta));
@@ -238,12 +265,37 @@ class _PantallaChatState extends State<PantallaChat> {
       }
     } catch (error) {
       if (!mounted) return;
+      // Un rechazo por el código no es una falla: es algo que el alumno
+      // puede arreglar ahí mismo. En vez de un cartel muerto, abajo
+      // aparece el campo para escribirlo, y el cartel no se agrega: el
+      // panel ya dice lo mismo y verlo dos veces seguidas parece un error
+      // de la app.
+      final porElCodigo =
+          error is FallaDelServidor && esPorElCodigo(error.motivo);
       setState(() {
-        _conversacion.agregar(Mensaje.aviso(_explicar(error)));
+        if (porElCodigo) {
+          _faltaElCodigo = error.mensaje;
+          _loQueQuedoPendiente = texto;
+        } else {
+          _conversacion.agregar(Mensaje.aviso(_explicar(error)));
+        }
         _esperando = false;
       });
       _irAlFinal();
     }
+  }
+
+  /// Guarda el código y vuelve a mandar lo que había quedado colgado.
+  Future<void> _guardarElCodigo(String codigo) async {
+    await _invitacion.guardar(codigo);
+    if (!mounted) return;
+    final pendiente = _loQueQuedoPendiente;
+    setState(() {
+      _faltaElCodigo = '';
+      _loQueQuedoPendiente = '';
+      _campo.text = pendiente;
+    });
+    if (pendiente.isNotEmpty) await _enviar();
   }
 
   /// Qué mostrar cuando algo sale mal.
@@ -353,7 +405,9 @@ class _PantallaChatState extends State<PantallaChat> {
           ),
         ),
         const SizedBox(height: 6),
-        if (_terminada)
+        if (_faltaElCodigo.isNotEmpty)
+          _PedirElCodigo(mensaje: _faltaElCodigo, alGuardar: _guardarElCodigo)
+        else if (_terminada)
           _EscenaTerminada(alEmpezarOtra: _otroTema)
         else
           Row(
@@ -410,11 +464,7 @@ class _PantallaChatState extends State<PantallaChat> {
         // Peso normal, igual que el resto de la app. Estaba en w600 y lo que
         // se escribía salía más gordo que el texto gris de ayuda, así que la
         // letra cambiaba de grosor al escribir la primera letra.
-        style: const TextStyle(
-          fontSize: 17,
-          height: 1.3,
-          color: Tema.texto,
-        ),
+        style: const TextStyle(fontSize: 17, height: 1.3, color: Tema.texto),
         cursorColor: Tema.verde,
         decoration: InputDecoration(
           border: InputBorder.none,
@@ -718,6 +768,110 @@ class _Burbuja extends StatelessWidget {
                     )
                   : null,
             ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Lo que se ve abajo del chat cuando el servidor pide el código.
+///
+/// Va donde iba el campo de escribir y no en un cartel aparte: el alumno
+/// acaba de intentar mandar algo, y lo que tiene que hacer para que eso
+/// salga es escribir el código ahí mismo. Un diálogo que tapa la pantalla
+/// obligaría a leer el error, cerrarlo y volver a escribir la frase.
+class _PedirElCodigo extends StatefulWidget {
+  const _PedirElCodigo({required this.mensaje, required this.alGuardar});
+
+  /// El texto que mandó el servidor: ya viene escrito para el alumno.
+  final String mensaje;
+  final Future<void> Function(String) alGuardar;
+
+  @override
+  State<_PedirElCodigo> createState() => _PedirElCodigoState();
+}
+
+class _PedirElCodigoState extends State<_PedirElCodigo> {
+  final _campo = TextEditingController();
+  bool _guardando = false;
+
+  @override
+  void dispose() {
+    _campo.dispose();
+    super.dispose();
+  }
+
+  Future<void> _guardar() async {
+    final codigo = _campo.text.trim();
+    if (codigo.isEmpty || _guardando) return;
+    setState(() => _guardando = true);
+    await widget.alGuardar(codigo);
+    if (mounted) setState(() => _guardando = false);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: Tema.superficie,
+        borderRadius: BorderRadius.circular(Tema.radio),
+        boxShadow: Tema.sombra,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(
+            widget.mensaje,
+            style: const TextStyle(
+              fontSize: 14,
+              height: 1.3,
+              color: Tema.titulo,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+          const SizedBox(height: 4),
+          const Text(
+            'Se guarda en el celular y no te lo vuelve a pedir.',
+            style: TextStyle(fontSize: 12.5, color: Tema.textoTenue),
+          ),
+          const SizedBox(height: 10),
+          Row(
+            children: [
+              Expanded(
+                child: TextField(
+                  controller: _campo,
+                  autofocus: true,
+                  textInputAction: TextInputAction.done,
+                  onSubmitted: (_) => _guardar(),
+                  // Sin corrector ni mayúscula automática: un código no es
+                  // una palabra, y el teclado se lo comería.
+                  autocorrect: false,
+                  enableSuggestions: false,
+                  textCapitalization: TextCapitalization.none,
+                  decoration: const InputDecoration(
+                    hintText: 'Tu código',
+                    border: OutlineInputBorder(),
+                    isDense: true,
+                    contentPadding: EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 14,
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              SizedBox(
+                height: 48,
+                child: ElevatedButton(
+                  onPressed: _guardando ? null : _guardar,
+                  style: Tema.botonPrincipal,
+                  child: const Text('Entrar'),
+                ),
+              ),
+            ],
+          ),
         ],
       ),
     );

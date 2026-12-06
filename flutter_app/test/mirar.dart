@@ -19,6 +19,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tukyliano/datos/repositorio_particelle.dart';
 import 'package:tukyliano/constantes.dart';
+import 'package:tukyliano/datos/invitacion.dart';
 import 'package:tukyliano/pantallas/pantalla_particella.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -762,6 +763,45 @@ void main() {
           ),
           despuesDeAbrir: (tester) async {
             await jugarHasta(tester, guion, hasta);
+          },
+        );
+
+      case 'pedir-codigo':
+        // El chat cuando el servidor pide el código de invitación: en vez
+        // de un cartel muerto, abajo aparece dónde escribirlo.
+        //
+        //   MIRAR=pedir-codigo flutter test test/mirar.dart
+        await dibujar(
+          tester,
+          cual,
+          comoEnLaApp(
+            PantallaChat(
+              voz: VozFalsa(),
+              invitacion: Invitacion(carpeta: () async => null),
+              servidor: Servidor(
+                url: 'https://servidor-de-mentira',
+                cliente: MockClient(
+                  (_) async => http.Response(
+                    jsonEncode({
+                      'error': 'sinCodigo',
+                      'mensaje':
+                          'Esta app es por invitación. '
+                          'Pedile un código a Matías.',
+                    }),
+                    401,
+                    headers: {
+                      'content-type': 'application/json; charset=utf-8',
+                    },
+                  ),
+                ),
+              ),
+            ),
+          ),
+          despuesDeAbrir: (t) async {
+            await t.enterText(find.byType(TextField), 'ciao, come stai?');
+            await t.pumpAndSettle();
+            await t.tap(find.byIcon(Icons.send_rounded));
+            await t.pumpAndSettle();
           },
         );
 

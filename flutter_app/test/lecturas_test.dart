@@ -8,6 +8,7 @@ import 'package:http/testing.dart';
 import 'package:tukyliano/datos/buscador_de_palabras.dart';
 import 'package:tukyliano/datos/descargas.dart';
 import 'package:tukyliano/datos/repositorio_diccionario.dart';
+import 'package:tukyliano/datos/invitacion.dart';
 import 'package:tukyliano/datos/quien_soy.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
 import 'package:tukyliano/ia/servidor.dart';
@@ -58,22 +59,24 @@ Future<void> _abrir(
   BuscadorDePalabras? buscador,
 }) async {
   usarPantallaDeCelular(tester);
-  await tester.pumpWidget(MaterialApp(
-    theme: Tema.datos,
-    home: Scaffold(
-      body: PantallaLecturas(
-        repositorio: RepositorioLecturas(
-          leerAsset: (_) async => catalogo ?? _json,
+  await tester.pumpWidget(
+    MaterialApp(
+      theme: Tema.datos,
+      home: Scaffold(
+        body: PantallaLecturas(
+          repositorio: RepositorioLecturas(
+            leerAsset: (_) async => catalogo ?? _json,
+          ),
+          descargas: descargas,
+          reproductor: reproductor,
+          diccionario: RepositorioDiccionario(
+            leerAsset: (_) async => _diccionarioDePrueba,
+          ),
+          buscador: buscador,
         ),
-        descargas: descargas,
-        reproductor: reproductor,
-        diccionario: RepositorioDiccionario(
-          leerAsset: (_) async => _diccionarioDePrueba,
-        ),
-        buscador: buscador,
       ),
     ),
-  ));
+  );
   await tester.pumpAndSettle();
 }
 
@@ -174,7 +177,10 @@ void main() {
 
     test('si se corta la bajada no deja un archivo roto', () async {
       final dir = _carpeta();
-      final descargas = _descargas(dir: dir, explota: const SocketException('sin señal'));
+      final descargas = _descargas(
+        dir: dir,
+        explota: const SocketException('sin señal'),
+      );
 
       expect(
         await descargas.bajar('https://x.test/una.mp3', 'una.mp3'),
@@ -210,8 +216,9 @@ void main() {
   });
 
   group('la pantalla', () {
-    testWidgets('muestra las fábulas con su duración y su peso',
-        (tester) async {
+    testWidgets('muestra las fábulas con su duración y su peso', (
+      tester,
+    ) async {
       await _abrir(
         tester,
         descargas: DescargasFalsas(),
@@ -238,11 +245,7 @@ void main() {
     testWidgets('tocar una la baja y la pone a sonar', (tester) async {
       final descargas = DescargasFalsas();
       final reproductor = ReproductorFalso();
-      await _abrir(
-        tester,
-        descargas: descargas,
-        reproductor: reproductor,
-      );
+      await _abrir(tester, descargas: descargas, reproductor: reproductor);
 
       await tester.tap(find.text('La Cicala e la Formica'));
       await tester.pumpAndSettle();
@@ -258,11 +261,7 @@ void main() {
     testWidgets('la segunda vez no la vuelve a bajar', (tester) async {
       final descargas = DescargasFalsas();
       final reproductor = ReproductorFalso();
-      await _abrir(
-        tester,
-        descargas: descargas,
-        reproductor: reproductor,
-      );
+      await _abrir(tester, descargas: descargas, reproductor: reproductor);
 
       await tester.tap(find.text('La Cicala e la Formica'));
       await tester.pumpAndSettle();
@@ -313,8 +312,7 @@ void main() {
       expect(find.text('Il Corvo e la Volpe'), findsOne);
     });
 
-    testWidgets('el botón de la fábula pausa y vuelve a poner',
-        (tester) async {
+    testWidgets('el botón de la fábula pausa y vuelve a poner', (tester) async {
       final reproductor = ReproductorFalso();
       await _abrir(
         tester,
@@ -352,8 +350,9 @@ void main() {
       expect(find.textContaining('cigarra'), findsOne);
     });
 
-    testWidgets('una palabra que no está se le pregunta al servidor',
-        (tester) async {
+    testWidgets('una palabra que no está se le pregunta al servidor', (
+      tester,
+    ) async {
       // Es el caso de Matías: apretó "lumicino" en Il Lupo e il Cane y no
       // estaba. Ahora el servidor la busca, la guarda, y el próximo que la
       // toque la recibe de la base sin gastar nada.
@@ -364,12 +363,16 @@ void main() {
         reproductor: ReproductorFalso(),
         buscador: BuscadorDePalabras(
           quienSoy: QuienSoy(carpeta: () async => null),
+          invitacion: Invitacion(carpeta: () async => null),
           servidor: Servidor(
             url: 'https://servidor-de-mentira',
             cliente: MockClient((pedido) async {
               pedidos.add(pedido.body);
               return http.Response(
-                jsonEncode({'es': ['en las últimas'], 'base': ''}),
+                jsonEncode({
+                  'es': ['en las últimas'],
+                  'base': '',
+                }),
                 200,
                 headers: {'content-type': 'application/json; charset=utf-8'},
               );
@@ -390,14 +393,16 @@ void main() {
       expect(pedidos.single, contains('La Cicala che imprudente'));
     });
 
-    testWidgets('si el servidor tampoco la sabe, lo dice y no se rompe',
-        (tester) async {
+    testWidgets('si el servidor tampoco la sabe, lo dice y no se rompe', (
+      tester,
+    ) async {
       await _abrir(
         tester,
         descargas: DescargasFalsas(),
         reproductor: ReproductorFalso(),
         buscador: BuscadorDePalabras(
           quienSoy: QuienSoy(carpeta: () async => null),
+          invitacion: Invitacion(carpeta: () async => null),
           servidor: Servidor(
             url: 'https://servidor-de-mentira',
             cliente: MockClient((_) async => throw const SocketException('')),
@@ -413,8 +418,9 @@ void main() {
       expect(find.textContaining('no está en el diccionario'), findsOne);
     });
 
-    testWidgets('si no se pudo bajar lo dice y deja reintentar',
-        (tester) async {
+    testWidgets('si no se pudo bajar lo dice y deja reintentar', (
+      tester,
+    ) async {
       await _abrir(
         tester,
         descargas: DescargasFalsas(sePuedeBajar: false),
@@ -428,8 +434,9 @@ void main() {
       expect(find.byIcon(Icons.refresh), findsOne);
     });
 
-    testWidgets('al salir pausa, pero no suelta el reproductor',
-        (tester) async {
+    testWidgets('al salir pausa, pero no suelta el reproductor', (
+      tester,
+    ) async {
       final reproductor = ReproductorFalso();
       await _abrir(
         tester,
@@ -477,10 +484,10 @@ void main() {
     final lecturas = (datos['favole'] as List).cast<Map<String, dynamic>>();
 
     Lectura deLaLista(String parteDelTitulo) => Lectura.desdeJson(
-          lecturas.firstWhere(
-            (f) => (f['titulo'] as String).contains(parteDelTitulo),
-          ),
-        );
+      lecturas.firstWhere(
+        (f) => (f['titulo'] as String).contains(parteDelTitulo),
+      ),
+    );
 
     test('la que está marcada sabe seguir el audio', () {
       expect(deLaLista('Lupo e il Cane').sigueElAudio, isTrue);
@@ -490,8 +497,11 @@ void main() {
       // Antes había una sola marcada a mano. Las otras veintiuna las alineó
       // scripts/alinear_favole.py y ya no queda ninguna con el texto quieto.
       for (final mapa in lecturas) {
-        expect(Lectura.desdeJson(mapa).sigueElAudio, isTrue,
-            reason: mapa['titulo'] as String);
+        expect(
+          Lectura.desdeJson(mapa).sigueElAudio,
+          isTrue,
+          reason: mapa['titulo'] as String,
+        );
       }
     });
 
@@ -522,17 +532,17 @@ void main() {
       // LibriVox, y de paso se salteaba el título: quedaba escrito arriba
       // en negrita sin que se oyera nunca.
       Lectura conTitulo({double? desde, double? hasta}) => Lectura.desdeJson({
-            'id': 'x',
-            'titulo': '1. Come andò che maestro Ciliegia',
-            'archivo': 'x.mp3',
-            'segundos': 335,
-            'bytes': 1000,
-            'tituloDesde': ?desde,
-            'tituloHasta': ?hasta,
-            'renglones': [
-              {'t': 'C’era una volta', 'desde': 41.26, 'hasta': 43.66},
-            ],
-          });
+        'id': 'x',
+        'titulo': '1. Come andò che maestro Ciliegia',
+        'archivo': 'x.mp3',
+        'segundos': 335,
+        'bytes': 1000,
+        'tituloDesde': ?desde,
+        'tituloHasta': ?hasta,
+        'renglones': [
+          {'t': 'C’era una volta', 'desde': 41.26, 'hasta': 43.66},
+        ],
+      });
 
       test('se empieza por el título y no por el cuento', () {
         final lectura = conTitulo(desde: 33, hasta: 41.26);
@@ -561,24 +571,34 @@ void main() {
           (33, 32.78, 30.24),
         ];
         for (final (capitulo, segunElAlineado, deVerdad) in medidos) {
-          final lectura =
-              conTitulo(desde: segunElAlineado, hasta: segunElAlineado + 8);
+          final lectura = conTitulo(
+            desde: segunElAlineado,
+            hasta: segunElAlineado + 8,
+          );
           final arranca = lectura.dondeEmpiezaDeVerdad!.inMilliseconds / 1000;
-          expect(arranca, lessThanOrEqualTo(deVerdad),
-              reason: 'capítulo $capitulo: se arranca en $arranca y el '
-                  'título empieza en $deVerdad');
+          expect(
+            arranca,
+            lessThanOrEqualTo(deVerdad),
+            reason:
+                'capítulo $capitulo: se arranca en $arranca y el '
+                'título empieza en $deVerdad',
+          );
         }
       });
 
       test('nunca antes del principio del archivo', () {
-        expect(conTitulo(desde: 0.2, hasta: 3).dondeEmpiezaDeVerdad,
-            Duration.zero);
+        expect(
+          conTitulo(desde: 0.2, hasta: 3).dondeEmpiezaDeVerdad,
+          Duration.zero,
+        );
       });
 
       test('sin título leído, se empieza por el primer renglón', () {
         // Las fábulas son así: el lector no lee el título.
-        expect(conTitulo().dondeEmpiezaDeVerdad,
-            const Duration(milliseconds: 41260));
+        expect(
+          conTitulo().dondeEmpiezaDeVerdad,
+          const Duration(milliseconds: 41260),
+        );
       });
 
       test('sabe cuándo se está leyendo', () {
@@ -587,8 +607,10 @@ void main() {
         expect(lectura.tituloSuenaEn(const Duration(seconds: 35)), isTrue);
         // Justo cuando arranca el primer renglón ya no: si no, se verían
         // dos cosas pintadas a la vez.
-        expect(lectura.tituloSuenaEn(const Duration(milliseconds: 41260)),
-            isFalse);
+        expect(
+          lectura.tituloSuenaEn(const Duration(milliseconds: 41260)),
+          isFalse,
+        );
         expect(lectura.tituloSuenaEn(const Duration(seconds: 50)), isFalse);
       });
     });
@@ -612,31 +634,39 @@ void main() {
         for (final renglon in lectura.renglones) {
           final desde = renglon.desde;
           if (desde == null) continue;
-          expect(desde, greaterThanOrEqualTo(antes),
-              reason: '${lectura.titulo}: "${renglon.texto}" va para atrás');
-          expect(desde.inSeconds, lessThanOrEqualTo(lectura.segundos),
-              reason: '${lectura.titulo}: "${renglon.texto}" se pasa del fin');
+          expect(
+            desde,
+            greaterThanOrEqualTo(antes),
+            reason: '${lectura.titulo}: "${renglon.texto}" va para atrás',
+          );
+          expect(
+            desde.inSeconds,
+            lessThanOrEqualTo(lectura.segundos),
+            reason: '${lectura.titulo}: "${renglon.texto}" se pasa del fin',
+          );
           antes = desde;
         }
       }
     });
 
-    testWidgets('arranca donde arranca la fábula, no donde arranca el archivo',
-        (tester) async {
-      // Antes del primer verso va la presentación de LibriVox: en una fábula
-      // de minuto y medio son dieciséis segundos de espera.
-      final reproductor = ReproductorFalso();
-      await _abrir(
-        tester,
-        descargas: DescargasFalsas(),
-        reproductor: reproductor,
-      );
+    testWidgets(
+      'arranca donde arranca la fábula, no donde arranca el archivo',
+      (tester) async {
+        // Antes del primer verso va la presentación de LibriVox: en una fábula
+        // de minuto y medio son dieciséis segundos de espera.
+        final reproductor = ReproductorFalso();
+        await _abrir(
+          tester,
+          descargas: DescargasFalsas(),
+          reproductor: reproductor,
+        );
 
-      await tester.tap(find.text('Il Lupo e il Cane'));
-      await tester.pumpAndSettle();
+        await tester.tap(find.text('Il Lupo e il Cane'));
+        await tester.pumpAndSettle();
 
-      expect(reproductor.donde, const Duration(seconds: 16));
-    });
+        expect(reproductor.donde, const Duration(seconds: 16));
+      },
+    );
 
     testWidgets('cada una se saltea su propia presentación', (tester) async {
       // No es un número fijo: la de Il Lupo e il Cane dura 16 segundos y la
