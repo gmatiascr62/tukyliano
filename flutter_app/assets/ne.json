@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "frases": [
+    {
+      "frase": "Quanti anni hai? ___ ho trenta.",
+      "correcta": "ne",
+      "es": "¿Cuántos años tenés? Tengo treinta.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "con una cantidad, el italiano obliga a poner ne: no se puede decir «ho trenta» solo.",
+      "persona": "io"
+    },
+    {
+      "frase": "Vuoi dei cannoli? Sì, ___ voglio due.",
+      "correcta": "ne",
+      "es": "¿Querés cannoli? Sí, quiero dos.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ne = de esos. Con un número siempre aparece.",
+      "persona": "io"
+    },
+    {
+      "frase": "Quante pizze prendiamo? ___ prendiamo tre.",
+      "correcta": "Ne",
+      "es": "¿Cuántas pizzas llevamos? Llevamos tres.",
+      "opciones": [
+        "Ne",
+        "Ci",
+        "Le",
+        "Li"
+      ],
+      "explicacion": "ne con el número, aunque la pizza ya se haya nombrado.",
+      "persona": "noi"
+    },
+    {
+      "frase": "Hai soldi? ___ ho pochi.",
+      "correcta": "Ne",
+      "es": "¿Tenés plata? Tengo poca.",
+      "opciones": [
+        "Ne",
+        "Ci",
+        "Lo",
+        "La"
+      ],
+      "explicacion": "también con poco, molto, tanto: ne ho pochi.",
+      "persona": "io"
+    },
+    {
+      "frase": "Quanto zucchero vuoi? ___ voglio un po'.",
+      "correcta": "Ne",
+      "es": "¿Cuánta azúcar querés? Quiero un poco.",
+      "opciones": [
+        "Ne",
+        "Ci",
+        "Lo",
+        "La"
+      ],
+      "explicacion": "un po' es una cantidad: pide ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Compri il pane? Sì, ___ compro mezzo chilo.",
+      "correcta": "ne",
+      "es": "¿Comprás pan? Sí, compro medio kilo.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "mezzo chilo es cantidad: ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Quante stanze ha la casa? ___ ha quattro.",
+      "correcta": "Ne",
+      "es": "¿Cuántas habitaciones tiene la casa? Tiene cuatro.",
+      "opciones": [
+        "Ne",
+        "Ci",
+        "Le",
+        "La"
+      ],
+      "explicacion": "ne = de esas.",
+      "persona": "lui"
+    },
+    {
+      "frase": "Vuoi del vino? No, grazie, non ___ voglio.",
+      "correcta": "ne",
+      "es": "¿Querés vino? No, gracias, no quiero.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "también en negativo: non ne voglio.",
+      "persona": "io"
+    },
+    {
+      "frase": "Avete biglietti? ___ abbiamo ancora due.",
+      "correcta": "Ne",
+      "es": "¿Tienen entradas? Tenemos todavía dos.",
+      "opciones": [
+        "Ne",
+        "Ci",
+        "Li",
+        "Le"
+      ],
+      "explicacion": "ne con la cantidad que queda.",
+      "persona": "voi"
+    },
+    {
+      "frase": "Quanti ragazzi vengono? ___ vengono cinque.",
+      "correcta": "Ne",
+      "es": "¿Cuántos chicos vienen? Vienen cinco.",
+      "opciones": [
+        "Ne",
+        "Ci",
+        "Li",
+        "Lo"
+      ],
+      "explicacion": "ne también con venire.",
+      "persona": "loro"
+    },
+    {
+      "frase": "Parliamo del prezzo? Sì, ___ parliamo domani.",
+      "correcta": "ne",
+      "es": "¿Hablamos del precio? Sí, hablamos mañana.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "parlare di algo: ne reemplaza del prezzo.",
+      "persona": "noi"
+    },
+    {
+      "frase": "Cosa pensi del quartiere? Non ___ so niente.",
+      "correcta": "ne",
+      "es": "¿Qué pensás del barrio? No sé nada.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "sapere di algo: ne = de eso.",
+      "persona": "io"
+    },
+    {
+      "frase": "Del lavoro nuovo ___ parlo con Marco.",
+      "correcta": "ne",
+      "es": "Del trabajo nuevo hablo con Marco.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "el tema se dice primero y se repite con ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Hai bisogno di aiuto? Sì, ___ ho bisogno.",
+      "correcta": "ne",
+      "es": "¿Necesitás ayuda? Sí, necesito.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "avere bisogno di algo lleva ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Sei sicuro? Sì, ___ sono sicuro.",
+      "correcta": "ne",
+      "es": "¿Estás seguro? Sí, estoy seguro.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "essere sicuro di algo: ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Della farmacia non ___ sappiamo l'indirizzo.",
+      "correcta": "ne",
+      "es": "De la farmacia no sabemos la dirección.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ne = de ella, de la farmacia.",
+      "persona": "noi"
+    },
+    {
+      "frase": "Vai in farmacia? Sì, ___ vado subito.",
+      "correcta": "ci",
+      "es": "¿Vas a la farmacia? Sí, voy enseguida.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "es un lugar: va ci. Con lugar nunca es ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Prendi il caffè? Sì, ___ prendo adesso.",
+      "correcta": "lo",
+      "es": "¿Tomás el café? Sí, lo tomo ahora.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "il caffè, uno concreto y entero: va lo. Sería ne sólo con una cantidad.",
+      "persona": "io"
+    },
+    {
+      "frase": "Mangi la pizza? Sì, ___ mangio tutta.",
+      "correcta": "la",
+      "es": "¿Comés la pizza? Sí, la como toda.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "toda la pizza: la. Con «ne mangio due fette» sería ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Pensi al viaggio? Sì, ___ penso sempre.",
+      "correcta": "ci",
+      "es": "¿Pensás en el viaje? Sí, pienso siempre.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "pensare a lleva ci; parlare di lleva ne. La preposición manda.",
+      "persona": "io"
+    },
+    {
+      "frase": "Conosci i ragazzi? Sì, ___ conosco bene.",
+      "correcta": "li",
+      "es": "¿Conocés a los chicos? Sí, los conozco bien.",
+      "opciones": [
+        "li",
+        "ne",
+        "ci",
+        "le"
+      ],
+      "explicacion": "a todos ellos: li. Con «ne conosco due» sería una cantidad.",
+      "persona": "io"
+    }
+  ]
+}

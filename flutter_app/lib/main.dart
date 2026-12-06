@@ -32,10 +32,10 @@ import 'pantallas/pantalla_preposizioni.dart';
 import 'pantallas/pantalla_escuchar.dart';
 import 'pantallas/pantalla_radio.dart';
 import 'pantallas/pantalla_pronunciacion.dart';
-import 'pantallas/pantalla_proximamente.dart';
 import 'pantallas/pantalla_quiz.dart';
 import 'pantallas/pantalla_racconti.dart';
 import 'pantallas/pantalla_seleccion.dart';
+import 'pantallas/pantalla_particella.dart';
 import 'pantallas/pantalla_via.dart';
 import 'tema.dart';
 import 'widgets/aviso_actualizacion.dart';
@@ -63,6 +63,8 @@ class TukylianoApp extends StatelessWidget {
     this.racconti,
     this.camino,
     this.via,
+    this.ci,
+    this.ne,
     this.voz,
     this.escucha,
     this.progreso,
@@ -79,6 +81,8 @@ class TukylianoApp extends StatelessWidget {
   final RepositorioRacconti? racconti;
   final RepositorioPercorso? camino;
   final RepositorioParticelle? via;
+  final RepositorioParticelle? ci;
+  final RepositorioParticelle? ne;
   final Voz? voz;
   final Escucha? escucha;
   final Progreso? progreso;
@@ -100,6 +104,8 @@ class TukylianoApp extends StatelessWidget {
         racconti: racconti,
         camino: camino,
         via: via,
+        ci: ci,
+        ne: ne,
         voz: voz,
         escucha: escucha,
         progreso: progreso,
@@ -124,6 +130,8 @@ class PantallaPrincipal extends StatefulWidget {
     this.racconti,
     this.camino,
     this.via,
+    this.ci,
+    this.ne,
     this.voz,
     this.escucha,
     this.progreso,
@@ -138,6 +146,8 @@ class PantallaPrincipal extends StatefulWidget {
   final RepositorioRacconti? racconti;
   final RepositorioPercorso? camino;
   final RepositorioParticelle? via;
+  final RepositorioParticelle? ci;
+  final RepositorioParticelle? ne;
   final Voz? voz;
   final Escucha? escucha;
   final Progreso? progreso;
@@ -183,6 +193,10 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
       widget.racconti ?? RepositorioRacconti();
   late final RepositorioParticelle _via =
       widget.via ?? RepositorioParticelle.via();
+  late final RepositorioParticelle _ci =
+      widget.ci ?? RepositorioParticelle.ci();
+  late final RepositorioParticelle _ne =
+      widget.ne ?? RepositorioParticelle.ne();
 
   /// La voz vive acá y no en la pantalla de cuentos: así la que se elige
   /// sigue elegida al pasar por otra sección y volver.
@@ -244,6 +258,7 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
     _cargarPreposizioni();
     _cargarRacconti();
     _cargarVia();
+    _cargarParticelle();
     _cargarProgreso();
     _cargarCamino();
   }
@@ -303,6 +318,14 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
   Future<void> _cargarVia() async {
     await _via.cargar();
     await _via.verificarActualizacion();
+  }
+
+  /// Las dos partículas, que se leen igual que el via.
+  Future<void> _cargarParticelle() async {
+    for (final repositorio in [_ci, _ne]) {
+      await repositorio.cargar();
+      await repositorio.verificarActualizacion();
+    }
   }
 
   Future<void> _cargarDatos() async {
@@ -633,16 +656,20 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
       case Seccion.via:
         return PantallaVia(repositorio: _via, progreso: _progreso);
       case Seccion.ci:
-        return const PantallaProximamente(
-          adelanto:
-              'El ci que reemplaza un lugar (vado a Roma: ci vado) y el '
-              "de c'è, ci sono.",
+        return PantallaParticella(
+          repositorio: _ci,
+          tituloAyuda: 'Cómo se usa el «ci»',
+          ayuda: ayudaDelCi,
+          etiquetaEscribir: 'Escribí en italiano, con el ci',
+          progreso: _progreso,
         );
       case Seccion.ne:
-        return const PantallaProximamente(
-          adelanto:
-              'El ne de la cantidad y del "de eso": ne ho due, ne '
-              'parliamo domani.',
+        return PantallaParticella(
+          repositorio: _ne,
+          tituloAyuda: 'Cómo se usa el «ne»',
+          ayuda: ayudaDelNe,
+          etiquetaEscribir: 'Escribí en italiano, con el ne',
+          progreso: _progreso,
         );
       case Seccion.racconti:
         return PantallaRacconti(

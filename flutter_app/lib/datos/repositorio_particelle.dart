@@ -24,24 +24,51 @@ class RepositorioParticelle {
     Future<String> Function(String)? leerAsset,
     http.Client? cliente,
     Future<Directory?> Function()? carpeta,
-  })  : _leerAsset = leerAsset ?? rootBundle.loadString,
-        _cliente = cliente ?? http.Client(),
-        _carpeta = carpeta ?? _carpetaDeLaApp;
+  }) : _leerAsset = leerAsset ?? rootBundle.loadString,
+       _cliente = cliente ?? http.Client(),
+       _carpeta = carpeta ?? _carpetaDeLaApp;
 
   /// El de la sección Via.
   factory RepositorioParticelle.via({
     Future<String> Function(String)? leerAsset,
     http.Client? cliente,
     Future<Directory?> Function()? carpeta,
-  }) =>
-      RepositorioParticelle(
-        asset: assetVia,
-        urlRemoto: urlViaRemoto,
-        archivoLocal: archivoViaLocal,
-        leerAsset: leerAsset,
-        cliente: cliente,
-        carpeta: carpeta,
-      );
+  }) => RepositorioParticelle(
+    asset: assetVia,
+    urlRemoto: urlViaRemoto,
+    archivoLocal: archivoViaLocal,
+    leerAsset: leerAsset,
+    cliente: cliente,
+    carpeta: carpeta,
+  );
+
+  /// El de la sección Ci.
+  factory RepositorioParticelle.ci({
+    Future<String> Function(String)? leerAsset,
+    http.Client? cliente,
+    Future<Directory?> Function()? carpeta,
+  }) => RepositorioParticelle(
+    asset: assetCi,
+    urlRemoto: urlCiRemoto,
+    archivoLocal: archivoCiLocal,
+    leerAsset: leerAsset,
+    cliente: cliente,
+    carpeta: carpeta,
+  );
+
+  /// El de la sección Ne.
+  factory RepositorioParticelle.ne({
+    Future<String> Function(String)? leerAsset,
+    http.Client? cliente,
+    Future<Directory?> Function()? carpeta,
+  }) => RepositorioParticelle(
+    asset: assetNe,
+    urlRemoto: urlNeRemoto,
+    archivoLocal: archivoNeLocal,
+    leerAsset: leerAsset,
+    cliente: cliente,
+    carpeta: carpeta,
+  );
 
   final String asset;
   final String urlRemoto;
@@ -89,8 +116,9 @@ class RepositorioParticelle {
       final texto = archivo != null && await archivo.exists()
           ? await archivo.readAsString()
           : await _leerAsset(asset);
-      _datos =
-          DatosParticelle.desdeJson(jsonDecode(texto) as Map<String, dynamic>);
+      _datos = DatosParticelle.desdeJson(
+        jsonDecode(texto) as Map<String, dynamic>,
+      );
     } catch (_) {
       // Con el asset roto no hay frases, pero la pantalla no crashea.
     }
@@ -107,8 +135,9 @@ class RepositorioParticelle {
 
       // El body viene en UTF-8: sin esto los acentos se rompen.
       final texto = utf8.decode(respuesta.bodyBytes);
-      final nuevas =
-          DatosParticelle.desdeJson(jsonDecode(texto) as Map<String, dynamic>);
+      final nuevas = DatosParticelle.desdeJson(
+        jsonDecode(texto) as Map<String, dynamic>,
+      );
       if (nuevas.version <= _datos.version) return false;
 
       _datos = nuevas;

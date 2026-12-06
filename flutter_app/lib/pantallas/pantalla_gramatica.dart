@@ -23,12 +23,17 @@ class PantallaGramatica extends StatelessWidget {
       'a, in, di, da, su: la que no se traduce igual',
     ),
     (Seccion.via, Icons.logout, 'andare via, buttare via: el «away» italiano'),
-    (Seccion.ci, Icons.place_outlined, 'Próximamente'),
-    (Seccion.ne, Icons.pie_chart_outline, 'Próximamente'),
+    (
+      Seccion.ci,
+      Icons.place_outlined,
+      'ci vado, ci penso, ci ha scritto: el lugar y los verbos que lo piden',
+    ),
+    (
+      Seccion.ne,
+      Icons.pie_chart_outline,
+      "ne ho due, ne parlo: la cantidad y el «de eso»",
+    ),
   ];
-
-  static bool _estaLista(Seccion seccion) =>
-      seccion != Seccion.ci && seccion != Seccion.ne;
 
   @override
   Widget build(BuildContext context) {
@@ -64,9 +69,9 @@ class _Tarjeta extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final lista = PantallaGramatica._estaLista(seccion);
-    final color = lista ? Tema.verde : Tema.textoTenue;
-
+    // Antes había tarjetas en gris: las de los temas que todavía decían
+    // "Próximamente". Desde que Ci y Ne tienen sus frases no queda ninguno,
+    // así que todas se dibujan igual.
     return Material(
       color: Tema.superficie,
       borderRadius: BorderRadius.circular(Tema.radio),
@@ -81,10 +86,10 @@ class _Tarjeta extends StatelessWidget {
                 width: 42,
                 height: 42,
                 decoration: BoxDecoration(
-                  color: lista ? Tema.verdeSuave : const Color(0xFFF0F0F0),
+                  color: Tema.verdeSuave,
                   borderRadius: BorderRadius.circular(12),
                 ),
-                child: Icon(icono, size: 23, color: color),
+                child: Icon(icono, size: 23, color: Tema.verde),
               ),
               const SizedBox(width: 12),
               Expanded(
@@ -93,10 +98,10 @@ class _Tarjeta extends StatelessWidget {
                   children: [
                     Text(
                       seccion.etiqueta,
-                      style: TextStyle(
+                      style: const TextStyle(
                         fontSize: 17,
                         fontWeight: FontWeight.w700,
-                        color: lista ? Tema.titulo : Tema.textoTenue,
+                        color: Tema.titulo,
                       ),
                     ),
                     const SizedBox(height: 2),

@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "frases": [
+    {
+      "frase": "Vai al mercato? Sì, ___ vado.",
+      "correcta": "ci",
+      "es": "¿Vas al mercado? Sí, voy.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci reemplaza el lugar entero: al mercato. Sin él habría que repetirlo.",
+      "persona": "io"
+    },
+    {
+      "frase": "Sei mai stato a Roma? Sì, ___ sono stato.",
+      "correcta": "ci",
+      "es": "¿Estuviste alguna vez en Roma? Sí, estuve.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci = a Roma. Con essere también va adelante: ci sono stato.",
+      "persona": "io"
+    },
+    {
+      "frase": "Quando vai in centro? ___ vado domani.",
+      "correcta": "ci",
+      "es": "¿Cuándo vas al centro? Voy mañana.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "in centro ya se dijo: ci lo reemplaza.",
+      "persona": "io"
+    },
+    {
+      "frase": "Abiti ancora a Napoli? Sì, ___ abito da tre anni.",
+      "correcta": "ci",
+      "es": "¿Vivís todavía en Nápoles? Sí, vivo hace tres años.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci = a Napoli.",
+      "persona": "io"
+    },
+    {
+      "frase": "Andiamo al bar? Sì, ___ andiamo adesso.",
+      "correcta": "ci",
+      "es": "¿Vamos al bar? Sí, vamos ahora.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci = al bar.",
+      "persona": "noi"
+    },
+    {
+      "frase": "Marco è in ufficio? Sì, ___ è da stamattina.",
+      "correcta": "ci",
+      "es": "¿Marco está en la oficina? Sí, está desde esta mañana.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci = in ufficio.",
+      "persona": "lui"
+    },
+    {
+      "frase": "Tornate a Palermo? ___ torniamo a giugno.",
+      "correcta": "ci",
+      "es": "¿Vuelven a Palermo? Volvemos en junio.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci = a Palermo.",
+      "persona": "noi"
+    },
+    {
+      "frase": "Alla stazione ___ arrivo alle otto.",
+      "correcta": "ci",
+      "es": "A la estación llego a las ocho.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "el lugar se dice primero y después se repite con ci: es muy italiano.",
+      "persona": "io"
+    },
+    {
+      "frase": "Non ___ vado mai, quel ristorante è caro.",
+      "correcta": "ci",
+      "es": "No voy nunca, ese restaurante es caro.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "con non, el orden es non + ci + verbo.",
+      "persona": "io"
+    },
+    {
+      "frase": "Vuoi venire al mare? ___ vengo volentieri.",
+      "correcta": "ci",
+      "es": "¿Querés venir al mar? Voy con gusto.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci = al mare.",
+      "persona": "io"
+    },
+    {
+      "frase": "Pensi al lavoro? Sì, ___ penso sempre.",
+      "correcta": "ci",
+      "es": "¿Pensás en el trabajo? Sí, pienso siempre.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "pensare a algo = pensarci. El ci reemplaza al lavoro.",
+      "persona": "io"
+    },
+    {
+      "frase": "È difficile, ma ___ provo.",
+      "correcta": "ci",
+      "es": "Es difícil, pero lo intento.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "provarci es intentarlo. El ci no se traduce: va pegado al verbo.",
+      "persona": "io"
+    },
+    {
+      "frase": "Dice che viene? Non ___ credo.",
+      "correcta": "ci",
+      "es": "¿Dice que viene? No lo creo.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "crederci es creerlo. En italiano el verbo pide ci, no lo.",
+      "persona": "io"
+    },
+    {
+      "frase": "Hai capito? Sì, ma ___ ho messo un'ora.",
+      "correcta": "ci",
+      "es": "¿Entendiste? Sí, pero tardé una hora.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "metterci es tardar: ci ho messo un'ora.",
+      "persona": "io"
+    },
+    {
+      "frase": "Quanto ___ vuole da qui al centro?",
+      "correcta": "ci",
+      "es": "¿Cuánto se tarda de acá al centro?",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci vuole es «hace falta» o «se tarda». Es una expresión fija.",
+      "persona": "-"
+    },
+    {
+      "frase": "Non ___ riesco, è troppo difficile.",
+      "correcta": "ci",
+      "es": "No lo logro, es demasiado difícil.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "riuscirci es lograrlo.",
+      "persona": "io"
+    },
+    {
+      "frase": "Ti aspetto, non ___ metto molto.",
+      "correcta": "ci",
+      "es": "Te espero, no tardo mucho.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "otra vez metterci, con non adelante.",
+      "persona": "io"
+    },
+    {
+      "frase": "Al caffè del mattino non ___ rinuncio.",
+      "correcta": "ci",
+      "es": "Al café de la mañana no renuncio.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "rinunciare a algo = rinunciarci.",
+      "persona": "io"
+    },
+    {
+      "frase": "Il cameriere ___ ha portato il conto.",
+      "correcta": "ci",
+      "es": "El mesero nos trajo la cuenta.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "acá ci es «a nosotros», no un lugar. Se distingue por el sentido.",
+      "persona": "noi"
+    },
+    {
+      "frase": "Marco ___ ha scritto ieri.",
+      "correcta": "ci",
+      "es": "Marco nos escribió ayer.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "ci = a nosotros.",
+      "persona": "noi"
+    },
+    {
+      "frase": "___ hanno detto di aspettare.",
+      "correcta": "Ci",
+      "es": "Nos dijeron que esperáramos.",
+      "opciones": [
+        "Ci",
+        "Ne",
+        "Lo",
+        "La"
+      ],
+      "explicacion": "ci = a nosotros, al principio de la frase va con mayúscula.",
+      "persona": "noi"
+    },
+    {
+      "frase": "Quanti caffè prendi? ___ prendo due.",
+      "correcta": "ne",
+      "es": "¿Cuántos cafés tomás? Tomo dos.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "acá no es ci: es una cantidad, y la cantidad lleva ne.",
+      "persona": "io"
+    },
+    {
+      "frase": "Hai visto il film? Sì, ___ ho visto.",
+      "correcta": "lo",
+      "es": "¿Viste la película? Sí, la vi.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "el film es una cosa, no un lugar: va lo. Confundirlo con ci es el error típico.",
+      "persona": "io"
+    },
+    {
+      "frase": "Conosci la strada? Sì, ___ conosco.",
+      "correcta": "la",
+      "es": "¿Conocés el camino? Sí, lo conozco.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "la strada es la cosa que se conoce: va la, no ci.",
+      "persona": "io"
+    },
+    {
+      "frase": "Parli del lavoro? Sì, ___ parlo spesso.",
+      "correcta": "ne",
+      "es": "¿Hablás del trabajo? Sí, hablo seguido.",
+      "opciones": [
+        "ci",
+        "ne",
+        "lo",
+        "la"
+      ],
+      "explicacion": "parlare di algo lleva ne, no ci. El di es la pista.",
+      "persona": "io"
+    }
+  ]
+}

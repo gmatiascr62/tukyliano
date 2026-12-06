@@ -17,6 +17,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:tukyliano/datos/repositorio_particelle.dart';
+import 'package:tukyliano/constantes.dart';
+import 'package:tukyliano/pantallas/pantalla_particella.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:tukyliano/datos/progreso.dart';
@@ -618,6 +621,37 @@ void main() {
               tiempos: const ['passato'],
               frasesLocales: _laFraseLarga(),
               azar: Random(1),
+            ),
+          ),
+        );
+
+      case 'particella':
+        // Las secciones Ci y Ne de Gramática, que usan la misma pantalla.
+        // Con PARTICELLA=ne se mira la otra.
+        //
+        //   MIRAR=particella PARTICELLA=ne flutter test test/mirar.dart
+        final cualParticula = Platform.environment['PARTICELLA'] ?? 'ci';
+        final esNe = cualParticula == 'ne';
+        final deParticelle = RepositorioParticelle(
+          asset: esNe ? assetNe : assetCi,
+          urlRemoto: 'https://ejemplo.invalido/no-existe.json',
+          archivoLocal: 'no-se-guarda.json',
+          leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+          cliente: MockClient((_) async => http.Response('', 404)),
+          carpeta: () async => null,
+        );
+        await deParticelle.cargar();
+        await dibujar(
+          tester,
+          cual,
+          comoEnLaApp(
+            PantallaParticella(
+              repositorio: deParticelle,
+              tituloAyuda: esNe ? 'Cómo se usa el «ne»' : 'Cómo se usa el «ci»',
+              ayuda: esNe ? ayudaDelNe : ayudaDelCi,
+              etiquetaEscribir: esNe
+                  ? 'Escribí en italiano, con el ne'
+                  : 'Escribí en italiano, con el ci',
             ),
           ),
         );
