@@ -18,6 +18,7 @@ enum Dibujo {
   telefono,
   villa,
   cupola,
+  guglie,
   libro,
 }
 
@@ -47,6 +48,8 @@ const portadas = <String, Portada>{
   'mistero': Portada(dibujo: Dibujo.villa, color: Color(0xFF6E4463)),
   // El terracota de las tejas de Firenze, que es el color de la cúpula.
   'firenze': Portada(dibujo: Dibujo.cupola, color: Color(0xFFB2553C)),
+  // El gris de la piedra del Duomo de Milano, que de lejos es casi azul.
+  'milano': Portada(dibujo: Dibujo.guglie, color: Color(0xFF5A6B82)),
 };
 
 /// La que se usa cuando el cuento no dice ninguna, o dice una que esta versión
@@ -299,6 +302,8 @@ class DibujoPortada extends CustomPainter {
         _villa(canvas, lado);
       case Dibujo.cupola:
         _cupola(canvas, lado);
+      case Dibujo.guglie:
+        _guglie(canvas, lado);
       case Dibujo.libro:
         _libro(canvas, lado);
     }
@@ -653,6 +658,41 @@ class DibujoPortada extends CustomPainter {
   }
 
   /// Una villa de noche, con dos ventanas encendidas: la novela.
+  /// Las agujas del Duomo de Milano.
+  ///
+  /// La contraria de la de Firenze: ahí una cúpula redonda, acá un bosque
+  /// de puntas. Son más de cien en el edificio de verdad; acá van siete,
+  /// la del medio más alta, que es lo que lo hace reconocible de lejos sin
+  /// convertirse en una mancha.
+  void _guglie(Canvas canvas, double l) {
+    // Las agujas, de los costados hacia el centro: la del medio es la más
+    // alta y las otras bajan parejo a cada lado.
+    const cuantas = 7;
+    for (var i = 0; i < cuantas; i++) {
+      final x = 0.2 + i * 0.1;
+      final delCentro = (i - (cuantas - 1) / 2).abs();
+      final arriba = 0.18 + delCentro * 0.07;
+      canvas.drawPath(
+        Path()
+          ..moveTo(l * x, l * arriba)
+          ..lineTo(l * (x + 0.035), l * 0.72)
+          ..lineTo(l * (x - 0.035), l * 0.72)
+          ..close(),
+        _relleno(_lleno),
+      );
+    }
+
+    // El cuerpo del edificio, que las sostiene.
+    canvas.drawRect(
+      Rect.fromLTRB(l * 0.14, l * 0.72, l * 0.86, l * 0.86),
+      _relleno(_lleno),
+    );
+    canvas.drawRect(
+      Rect.fromLTRB(l * 0.1, l * 0.86, l * 0.9, l * 0.9),
+      _relleno(_tenue),
+    );
+  }
+
   /// La cúpula del Duomo de Firenze.
   ///
   /// No es una media esfera: es ojival, se va cerrando hacia arriba en punta,
