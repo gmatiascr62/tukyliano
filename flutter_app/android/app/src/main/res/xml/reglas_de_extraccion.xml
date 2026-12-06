@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Lo mismo que reglas_de_copia.xml, para Android 12 en adelante.
+  Android partió aquello en dos casos y hay que contestarlos por separado:
+
+  - cloud-backup: la copia que va al Drive del usuario y vuelve al
+    reinstalar.
+  - device-transfer: el pase directo de un teléfono al otro cuando se
+    configura el nuevo.
+
+  Van iguales a propósito. El riesgo de restaurar contenido viejo encima
+  del nuevo es el mismo en los dos casos, así que no hay motivo para que
+  uno se lleve más que el otro.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="root" path="app_flutter/progreso.json"/>
+        <include domain="root" path="app_flutter/invitacion.txt"/>
+    </cloud-backup>
+    <device-transfer>
+        <include domain="root" path="app_flutter/progreso.json"/>
+        <include domain="root" path="app_flutter/invitacion.txt"/>
+    </device-transfer>
+</data-extraction-rules>

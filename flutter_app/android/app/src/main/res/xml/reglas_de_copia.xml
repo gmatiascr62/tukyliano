@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Qué se lleva la copia de seguridad de Android, en Android 11 y anteriores.
+  Para Android 12 en adelante manda reglas_de_extraccion.xml, que dice lo
+  mismo: hay que tocar los dos.
+
+  La ruta es app_flutter y no files, que es donde uno la buscaría.
+  path_provider pide la carpeta con getDir("flutter"), y Android a ésas les
+  pone el prefijo "app_". Escribir "files" acá no da error: simplemente no
+  se copia nada, y eso recién se nota cuando alguien cambia de teléfono.
+
+  Con un solo <include> presente, se copia SÓLO lo que está listado. Lo que
+  no está, no viaja. Es a propósito.
+-->
+<full-backup-content>
+    <!-- Lo único irrecuperable: las lecciones hechas, las pruebas
+         aprobadas, las luces, los días practicados. Pesa kilobytes. -->
+    <include domain="root" path="app_flutter/progreso.json"/>
+
+    <!-- Para que el código de invitación siga al teléfono nuevo y no haya
+         que pedírselo de vuelta a Matías. -->
+    <include domain="root" path="app_flutter/invitacion.txt"/>
+
+    <!--
+      Lo que NO viaja, y por qué:
+
+      - frases.json, racconti.json, verbos_local.json, articoli.json,
+        preposizioni.json, via.json, ci.json, ne.json: son copias de
+        contenido que también viaja adentro del APK y se actualiza desde
+        GitHub. Al leerlos la app prefiere SIEMPRE el archivo bajado por
+        encima del que trae adentro, sin mirar cuál es más nuevo. Si se
+        restaurara uno viejo en un teléfono nuevo, taparía al que viene en
+        el APK y el alumno se quedaría con contenido viejo en silencio,
+        sin error y sin forma de darse cuenta.
+
+      - quien_soy.txt: es el número con el que el servidor reparte los
+        topes diarios. Si se copiara, dos teléfonos compartirían el mismo
+        cupo.
+
+      - cargando_modelo.marca: una marca temporal, no tiene sentido fuera
+        de la sesión que la escribió.
+    -->
+</full-backup-content>
