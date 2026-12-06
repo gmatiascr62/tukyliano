@@ -7529,12 +7529,1538 @@
     {
       "id": "firenze",
       "nombre": "Firenze",
-      "subtitulo": "hablar del futuro",
+      "subtitulo": "el futuro y lo que pasa",
       "nivel": 5,
       "icono": "firenze",
       "x": 0.49,
       "y": 0.42,
-      "lecciones": []
+      "lecciones": [
+        {
+          "id": "firenze-1",
+          "titulo": "Domani andrò",
+          "deQueVa": "Hablar de lo que va a pasar: andrò, sarà, farò",
+          "explicaciones": [
+            {
+              "titulo": "El italiano tiene un futuro propio",
+              "texto": "En castellano decís \"voy a ir\" y también \"iré\". En italiano pasa igual: domani vado está bien, pero para lo que está más lejos o es más seguro se usa el futuro, que es una forma sola.",
+              "ejemplos": [
+                {
+                  "it": "Domani andrò a Firenze.",
+                  "es": "Mañana iré a Florencia.",
+                  "suena": "dománi andró a firéntse"
+                },
+                {
+                  "it": "Sarà una bella giornata.",
+                  "es": "Será un lindo día.",
+                  "suena": "sará úna bélla yornáta"
+                }
+              ]
+            },
+            {
+              "titulo": "Terminan todos en -ò para yo y en -à para él",
+              "texto": "andare da andrò, essere da sarà, fare da farò, avere da avrò. Son cuatro de los más usados y conviene aprenderlos de memoria: los demás siguen la misma música.",
+              "ejemplos": [
+                {
+                  "it": "Avrò tempo la prossima settimana.",
+                  "es": "Tendré tiempo la próxima semana.",
+                  "suena": "avró témpo la próssima settimána"
+                },
+                {
+                  "it": "Ci vedrò fra due giorni.",
+                  "es": "Nos veremos dentro de dos días.",
+                  "suena": "chi vedró fra dúe yórni"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "andrò",
+              "es": "iré",
+              "suena": "andró"
+            },
+            {
+              "it": "andrai",
+              "es": "irás",
+              "suena": "andrái"
+            },
+            {
+              "it": "sarà",
+              "es": "será, estará",
+              "suena": "sará"
+            },
+            {
+              "it": "sarai",
+              "es": "serás, estarás",
+              "suena": "sarái"
+            },
+            {
+              "it": "farò",
+              "es": "haré",
+              "suena": "faró"
+            },
+            {
+              "it": "avrò",
+              "es": "tendré",
+              "suena": "avró"
+            },
+            {
+              "it": "vedrò",
+              "es": "veré",
+              "suena": "vedró"
+            },
+            {
+              "it": "fra",
+              "es": "dentro de",
+              "suena": "fra"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Domani andrò a Firenze.",
+              "es": "Mañana iré a Florencia.",
+              "suena": "dománi andró a firéntse"
+            },
+            {
+              "it": "Sarà un giorno lungo, ma avrò tempo.",
+              "es": "Será un día largo, pero tendré tiempo.",
+              "suena": "sará un yórno lúngo ma avró témpo"
+            },
+            {
+              "it": "Fra una settimana vedrò la chiesa.",
+              "es": "Dentro de una semana veré la iglesia.",
+              "suena": "fra úna settimána vedró la quiésa"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Arreglando con una amiga el viaje del fin de semana",
+              "renglones": [
+                {
+                  "quien": "Amica",
+                  "it": "Quando andrai a Firenze?",
+                  "es": "¿Cuándo irás a Florencia?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Andrò domenica. Farò tutto in un giorno.",
+                  "es": "Iré el domingo. Haré todo en un día."
+                },
+                {
+                  "quien": "Amica",
+                  "it": "Sarà stanco la sera!",
+                  "es": "¡Estarás cansado a la noche!"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, ma fra una settimana avrò più tempo.",
+                  "es": "Sí, pero dentro de una semana tendré más tiempo."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Andrò domenica\" quiere decir...",
+                  "enunciado": "Andrò domenica. Farò tutto in un giorno.",
+                  "opciones": [
+                    "Iré el domingo",
+                    "Fui el domingo",
+                    "Voy todos los domingos"
+                  ],
+                  "correcta": "Iré el domingo",
+                  "porque": "andrò es el futuro de andare: todavía no pasó."
+                },
+                {
+                  "consigna": "¿Cuándo va a tener más tiempo?",
+                  "enunciado": "Fra una settimana avrò più tempo.",
+                  "opciones": [
+                    "Dentro de una semana",
+                    "Hace una semana",
+                    "Todas las semanas"
+                  ],
+                  "correcta": "Dentro de una semana",
+                  "porque": "fra marca cuánto falta para algo, no cuánto pasó."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-2",
+          "titulo": "Sto mangiando",
+          "deQueVa": "Lo que está pasando justo ahora",
+          "explicaciones": [
+            {
+              "titulo": "Es el \"estoy comiendo\" del castellano",
+              "texto": "Se arma igual: stare más el verbo terminado en -ando o -endo. Sirve para lo que pasa en este momento, no para lo de siempre. Mangio es \"como\"; sto mangiando es \"estoy comiendo\".",
+              "ejemplos": [
+                {
+                  "it": "Sto mangiando adesso.",
+                  "es": "Estoy comiendo ahora.",
+                  "suena": "sto manyándo adésso"
+                },
+                {
+                  "it": "Cosa stai facendo?",
+                  "es": "¿Qué estás haciendo?",
+                  "suena": "cósa stai fachéndo"
+                }
+              ]
+            },
+            {
+              "titulo": "-are da -ando, -ere e -ire dan -endo",
+              "texto": "parlare da parlando, scrivere da scrivendo, dormire da dormendo. No cambia nunca según quién: lo que cambia es el stare de adelante.",
+              "ejemplos": [
+                {
+                  "it": "Lui sta dormendo.",
+                  "es": "Él está durmiendo.",
+                  "suena": "lui sta dormén do"
+                },
+                {
+                  "it": "Stiamo lavorando.",
+                  "es": "Estamos trabajando.",
+                  "suena": "stiámo lavorándo"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "mangiando",
+              "es": "comiendo",
+              "suena": "manyándo"
+            },
+            {
+              "it": "facendo",
+              "es": "haciendo",
+              "suena": "fachéndo"
+            },
+            {
+              "it": "parlando",
+              "es": "hablando",
+              "suena": "parlándo"
+            },
+            {
+              "it": "scrivendo",
+              "es": "escribiendo",
+              "suena": "scrivéndo"
+            },
+            {
+              "it": "dormendo",
+              "es": "durmiendo",
+              "suena": "dormén do"
+            },
+            {
+              "it": "leggendo",
+              "es": "leyendo",
+              "suena": "lleyén do"
+            },
+            {
+              "it": "lavorando",
+              "es": "trabajando",
+              "suena": "lavorándo"
+            },
+            {
+              "it": "proprio",
+              "es": "justo, justamente",
+              "suena": "própio"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Sto mangiando adesso.",
+              "es": "Estoy comiendo ahora.",
+              "suena": "sto manyándo adésso"
+            },
+            {
+              "it": "Cosa stai facendo? Sto leggendo.",
+              "es": "¿Qué estás haciendo? Estoy leyendo.",
+              "suena": "cósa stai fachéndo sto lleyén do"
+            },
+            {
+              "it": "Stiamo lavorando proprio adesso.",
+              "es": "Estamos trabajando justo ahora.",
+              "suena": "stiámo lavorándo própio adésso"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Te llaman por teléfono en mal momento",
+              "renglones": [
+                {
+                  "quien": "Amico",
+                  "it": "Pronto! Cosa stai facendo?",
+                  "es": "¡Hola! ¿Qué estás haciendo?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sto mangiando proprio adesso.",
+                  "es": "Estoy comiendo justo ahora."
+                },
+                {
+                  "quien": "Amico",
+                  "it": "E Marco?",
+                  "es": "¿Y Marco?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sta dormendo. Ti richiamo più tardi.",
+                  "es": "Está durmiendo. Te llamo más tarde."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Sto mangiando\" quiere decir...",
+                  "enunciado": "Sto mangiando proprio adesso.",
+                  "opciones": [
+                    "Estoy comiendo",
+                    "Como todos los días",
+                    "Comí"
+                  ],
+                  "correcta": "Estoy comiendo",
+                  "porque": "stare más -ando es lo que está pasando en este momento."
+                },
+                {
+                  "consigna": "¿Qué hace la hermana?",
+                  "enunciado": "Sta dormendo.",
+                  "opciones": [
+                    "Está durmiendo",
+                    "Durmió",
+                    "Va a dormir"
+                  ],
+                  "correcta": "Está durmiendo",
+                  "porque": "sta dormendo: justo ahora, mientras hablan."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-3",
+          "titulo": "Se piove, resto a casa",
+          "deQueVa": "Decir qué pasa si pasa otra cosa, y hablar del tiempo",
+          "explicaciones": [
+            {
+              "titulo": "Lo seguro va con el presente de los dos lados",
+              "texto": "Si la condición es algo que puede pasar de verdad, el italiano usa presente y presente, igual que el castellano: se piove, resto a casa. Para lo imaginario hay otra forma, pero eso viene después.",
+              "ejemplos": [
+                {
+                  "it": "Se piove, resto a casa.",
+                  "es": "Si llueve, me quedo en casa.",
+                  "suena": "se pióve résto a cása"
+                },
+                {
+                  "it": "Se fa freddo, prendo il cappotto.",
+                  "es": "Si hace frío, agarro el abrigo.",
+                  "suena": "se fa fréddo préndo il cappótto"
+                }
+              ]
+            },
+            {
+              "titulo": "Y también se puede mezclar con el futuro",
+              "texto": "se piove, resterò a casa es igual de correcto. El presente suena más natural en la charla; el futuro, un poco más formal.",
+              "ejemplos": [
+                {
+                  "it": "Se fa caldo, andrò al mare.",
+                  "es": "Si hace calor, iré al mar.",
+                  "suena": "se fa cáldo andró al máre"
+                },
+                {
+                  "it": "A Firenze d'inverno c'è vento.",
+                  "es": "En Florencia en invierno hay viento.",
+                  "suena": "a firéntse dinvérno che vénto"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "se",
+              "es": "si",
+              "suena": "se"
+            },
+            {
+              "it": "piove",
+              "es": "llueve",
+              "suena": "pióve"
+            },
+            {
+              "it": "resto",
+              "es": "me quedo",
+              "suena": "résto"
+            },
+            {
+              "it": "freddo",
+              "es": "frío",
+              "suena": "fréddo"
+            },
+            {
+              "it": "caldo",
+              "es": "calor",
+              "suena": "cáldo"
+            },
+            {
+              "it": "neve",
+              "es": "nieve",
+              "suena": "néve"
+            },
+            {
+              "it": "vento",
+              "es": "viento",
+              "suena": "vénto"
+            },
+            {
+              "it": "bagnato",
+              "es": "mojado",
+              "suena": "banyáto"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Se piove, resto a casa.",
+              "es": "Si llueve, me quedo en casa.",
+              "suena": "se pióve résto a cása"
+            },
+            {
+              "it": "Se fa caldo, andrò al mare.",
+              "es": "Si hace calor, iré al mar.",
+              "suena": "se fa cáldo andró al máre"
+            },
+            {
+              "it": "C'è vento e sono tutto bagnato.",
+              "es": "Hay viento y estoy todo mojado.",
+              "suena": "che vénto e sóno tútto banyáto"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Mirando el cielo antes de salir",
+              "renglones": [
+                {
+                  "quien": "Amica",
+                  "it": "Fa freddo oggi. Prendiamo un caffè?",
+                  "es": "Hace frío hoy. ¿Tomamos un café?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Se piove, resto a casa.",
+                  "es": "Si llueve, me quedo en casa."
+                },
+                {
+                  "quien": "Amica",
+                  "it": "Non piove. C'è vento.",
+                  "es": "No llueve. Hay viento."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Va bene, allora andrò adesso.",
+                  "es": "Está bien, entonces iré ahora."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Qué pasa si llueve?",
+                  "enunciado": "Se piove, resto a casa.",
+                  "opciones": [
+                    "Se queda en casa",
+                    "Sale igual",
+                    "Va al mar"
+                  ],
+                  "correcta": "Se queda en casa",
+                  "porque": "se es \"si\": lo de atrás pasa sólo si pasa lo de adelante."
+                },
+                {
+                  "consigna": "\"Fa freddo\" quiere decir...",
+                  "enunciado": "Fa freddo oggi. Prendiamo un caffè?",
+                  "opciones": [
+                    "Hace frío",
+                    "Tengo frío",
+                    "Hace calor"
+                  ],
+                  "correcta": "Hace frío",
+                  "porque": "el tiempo va con fare: fa freddo, fa caldo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-4",
+          "titulo": "In Italia si mangia bene",
+          "deQueVa": "Decir lo que se hace, sin decir quién",
+          "explicaciones": [
+            {
+              "titulo": "El si del \"se dice\", \"se come\", \"se vive\"",
+              "texto": "Cuando no importa quién hace algo, el italiano pone si adelante del verbo, igual que el castellano. In Italia si mangia bene. Es muy común y se escucha todo el tiempo.",
+              "ejemplos": [
+                {
+                  "it": "In Italia si mangia bene.",
+                  "es": "En Italia se come bien.",
+                  "suena": "in itália si mánya béne"
+                },
+                {
+                  "it": "A Firenze si vive bene.",
+                  "es": "En Florencia se vive bien.",
+                  "suena": "a firéntse si víve béne"
+                }
+              ]
+            },
+            {
+              "titulo": "Cuidado con no confundirlo con el otro si",
+              "texto": "Es el mismo si de si chiama o si sveglia, pero acá no se le hace a nadie en particular: no hay un él ni un ella. Lo dice el sentido de la frase.",
+              "ejemplos": [
+                {
+                  "it": "Come si dice in italiano?",
+                  "es": "¿Cómo se dice en italiano?",
+                  "suena": "cóme si díche in italiáno"
+                },
+                {
+                  "it": "Qui non si paga.",
+                  "es": "Acá no se paga.",
+                  "suena": "cui non si pága"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "dice",
+              "es": "dice",
+              "suena": "díche"
+            },
+            {
+              "it": "mangia",
+              "es": "come",
+              "suena": "mánya"
+            },
+            {
+              "it": "vive",
+              "es": "vive",
+              "suena": "víve"
+            },
+            {
+              "it": "gente",
+              "es": "gente",
+              "suena": "yénte"
+            },
+            {
+              "it": "tutti",
+              "es": "todos",
+              "suena": "tútti"
+            },
+            {
+              "it": "spesso",
+              "es": "seguido, a menudo",
+              "suena": "spésso"
+            },
+            {
+              "it": "nessuno",
+              "es": "nadie",
+              "suena": "nessúno"
+            },
+            {
+              "it": "qualcuno",
+              "es": "alguien",
+              "suena": "cualcúno"
+            }
+          ],
+          "frases": [
+            {
+              "it": "In Italia si mangia bene.",
+              "es": "En Italia se come bien.",
+              "suena": "in itália si mánya béne"
+            },
+            {
+              "it": "Come si dice in italiano?",
+              "es": "¿Cómo se dice en italiano?",
+              "suena": "cóme si díche in italiáno"
+            },
+            {
+              "it": "Qui la gente parla spesso di lavoro.",
+              "es": "Acá la gente habla seguido de trabajo.",
+              "suena": "cui la yénte párla spésso di lavóro"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Un turista te pregunta por el barrio",
+              "renglones": [
+                {
+                  "quien": "Turista",
+                  "it": "Come si vive qui?",
+                  "es": "¿Cómo se vive acá?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Si vive bene. Tutti parlano con tutti.",
+                  "es": "Se vive bien. Todos hablan con todos."
+                },
+                {
+                  "quien": "Turista",
+                  "it": "E di sera? C'è qualcuno?",
+                  "es": "¿Y de noche? ¿Hay alguien?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Di sera non c'è nessuno, ma non è un problema.",
+                  "es": "De noche no hay nadie, pero no es un problema."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Si vive bene\" quiere decir...",
+                  "enunciado": "Si vive bene. Tutti parlano con tutti.",
+                  "opciones": [
+                    "Se vive bien",
+                    "Vivo bien",
+                    "Él vive bien"
+                  ],
+                  "correcta": "Se vive bien",
+                  "porque": "el si no nombra a nadie: habla de cualquiera que viva ahí."
+                },
+                {
+                  "consigna": "¿Qué pasa de noche?",
+                  "enunciado": "Di sera non c'è nessuno.",
+                  "opciones": [
+                    "No hay nadie",
+                    "Hay mucha gente",
+                    "Hay alguien"
+                  ],
+                  "correcta": "No hay nadie",
+                  "porque": "nessuno es nadie, y en italiano va con non adelante."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-5",
+          "titulo": "Glielo dico io",
+          "deQueVa": "Juntar los dos pronombres: se lo digo, te lo traigo",
+          "explicaciones": [
+            {
+              "titulo": "Cuando van los dos juntos, se pegan",
+              "texto": "En Roma aprendiste lo, la para la cosa, y gli, le para la persona. Cuando van los dos en la misma frase el italiano los junta en una palabra: a él + lo da glielo.",
+              "ejemplos": [
+                {
+                  "it": "Glielo dico io.",
+                  "es": "Se lo digo yo.",
+                  "suena": "lliélo díco ío"
+                },
+                {
+                  "it": "Gliela porto domani.",
+                  "es": "Se la llevo mañana.",
+                  "suena": "lliéla pórto dománi"
+                }
+              ]
+            },
+            {
+              "titulo": "Con mí y con vos se separan, pero cambian",
+              "texto": "mi + lo no da \"milo\": da me lo. Y ti + lo da te lo. La i se vuelve e. Es la misma cuenta de siempre, sólo que suena distinto.",
+              "ejemplos": [
+                {
+                  "it": "Me lo porti tu?",
+                  "es": "¿Me lo traés vos?",
+                  "suena": "me lo pórti tu"
+                },
+                {
+                  "it": "Te lo dico domani.",
+                  "es": "Te lo digo mañana.",
+                  "suena": "te lo díco dománi"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "glielo",
+              "es": "se lo (a él, a ella)",
+              "suena": "lliélo"
+            },
+            {
+              "it": "gliela",
+              "es": "se la (a él, a ella)",
+              "suena": "lliéla"
+            },
+            {
+              "it": "me lo",
+              "es": "me lo",
+              "suena": "me lo"
+            },
+            {
+              "it": "te lo",
+              "es": "te lo",
+              "suena": "te lo"
+            },
+            {
+              "it": "dico",
+              "es": "digo",
+              "suena": "díco"
+            },
+            {
+              "it": "porti",
+              "es": "llevás, traés",
+              "suena": "pórti"
+            },
+            {
+              "it": "porto",
+              "es": "llevo, traigo",
+              "suena": "pórto"
+            },
+            {
+              "it": "chiedo",
+              "es": "pido, pregunto",
+              "suena": "quiédo"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Glielo dico io domani.",
+              "es": "Se lo digo yo mañana.",
+              "suena": "lliélo díco ío dománi"
+            },
+            {
+              "it": "Me lo porti tu?",
+              "es": "¿Me lo traés vos?",
+              "suena": "me lo pórti tu"
+            },
+            {
+              "it": "Se vuole la lettera, gliela porto.",
+              "es": "Si quiere la carta, se la llevo.",
+              "suena": "se vuóle la léttera lliéla pórto"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Un vecino te pide que le avises algo a otro",
+              "renglones": [
+                {
+                  "quien": "Vicino",
+                  "it": "Marco viene domani?",
+                  "es": "¿Marco viene mañana?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Sì, glielo chiedo domani.",
+                  "es": "Sí, se lo pregunto mañana."
+                },
+                {
+                  "quien": "Vicino",
+                  "it": "E la lettera? Me la porti tu?",
+                  "es": "¿Y la carta? ¿Me la traés vos?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Te la porto domani, non è un problema.",
+                  "es": "Te la traigo mañana, no es problema."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Glielo chiedo\" quiere decir...",
+                  "enunciado": "Sì, glielo chiedo domani.",
+                  "opciones": [
+                    "Se lo pregunto a él",
+                    "Me lo pregunto",
+                    "Te lo pregunto"
+                  ],
+                  "correcta": "Se lo pregunto a él",
+                  "porque": "glielo junta gli (a él) con lo (la cosa)."
+                },
+                {
+                  "consigna": "\"Me la porti tu?\" quiere decir...",
+                  "enunciado": "E la lettera? Me la porti tu?",
+                  "opciones": [
+                    "¿Me la traés vos?",
+                    "¿Se la traés?",
+                    "¿Te la traigo?"
+                  ],
+                  "correcta": "¿Me la traés vos?",
+                  "porque": "mi se vuelve me cuando viene otro pronombre atrás."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-6",
+          "titulo": "La ragazza che...",
+          "deQueVa": "Pegar dos frases en una: che y cui",
+          "explicaciones": [
+            {
+              "titulo": "che sirve para todo",
+              "texto": "Es el \"que\" del castellano y no cambia nunca: ni por varón o mujer, ni por uno o muchos. La ragazza che parla, il libro che leggo. Con esto solo ya armás frases largas.",
+              "ejemplos": [
+                {
+                  "it": "La ragazza che parla è mia sorella.",
+                  "es": "La chica que habla es mi hermana.",
+                  "suena": "la ragátsa que párla e mía soréla"
+                },
+                {
+                  "it": "Il quadro che vedo è bellissimo.",
+                  "es": "El cuadro que veo es bellísimo.",
+                  "suena": "il cuádro que védo e bellíssimo"
+                }
+              ]
+            },
+            {
+              "titulo": "cui aparece cuando hay una preposición en el medio",
+              "texto": "Si en castellano decís \"la ciudad en la que vivo\", el italiano usa cui: la città in cui vivo. Siempre va detrás de in, a, di, con. Es la única diferencia que hay que aprender.",
+              "ejemplos": [
+                {
+                  "it": "La città in cui vivo è Firenze.",
+                  "es": "La ciudad en la que vivo es Florencia.",
+                  "suena": "la chittá in cui vívo e firéntse"
+                },
+                {
+                  "it": "La persona a cui scrivo è un amico.",
+                  "es": "La persona a la que escribo es un amigo.",
+                  "suena": "la persóna a cui scrívo e un amíco"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "cui",
+              "es": "que (con preposición)",
+              "suena": "cui"
+            },
+            {
+              "it": "quello",
+              "es": "aquel, ese",
+              "suena": "cuéllo"
+            },
+            {
+              "it": "quella",
+              "es": "aquella, esa",
+              "suena": "cuélla"
+            },
+            {
+              "it": "chi",
+              "es": "quién",
+              "suena": "qui"
+            },
+            {
+              "it": "persona",
+              "es": "persona",
+              "suena": "persóna"
+            },
+            {
+              "it": "storia",
+              "es": "historia",
+              "suena": "stória"
+            },
+            {
+              "it": "momento",
+              "es": "momento",
+              "suena": "moménto"
+            },
+            {
+              "it": "vero",
+              "es": "verdadero, cierto",
+              "suena": "véro"
+            }
+          ],
+          "frases": [
+            {
+              "it": "La ragazza che parla è mia sorella.",
+              "es": "La chica que habla es mi hermana.",
+              "suena": "la ragátsa que párla e mía soréla"
+            },
+            {
+              "it": "La città in cui abito è bella.",
+              "es": "La ciudad en la que vivo es linda.",
+              "suena": "la chittá in cui abíto e bélla"
+            },
+            {
+              "it": "Quella persona dice che è vero.",
+              "es": "Esa persona dice que es cierto.",
+              "suena": "cuélla persóna díche que e véro"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Señalando gente en una plaza con una amiga",
+              "renglones": [
+                {
+                  "quien": "Amica",
+                  "it": "Chi è quella persona?",
+                  "es": "¿Quién es esa persona?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "È la ragazza che vive qui.",
+                  "es": "Es la chica que vive acá."
+                },
+                {
+                  "quien": "Amica",
+                  "it": "E quello con cui parla?",
+                  "es": "¿Y aquel con el que habla?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Non lo conosco. Ma è un momento, adesso glielo chiedo.",
+                  "es": "No lo conozco. Pero es un momento, ahora se lo pregunto."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"La ragazza che vive\" quiere decir...",
+                  "enunciado": "È la ragazza che vive qui.",
+                  "opciones": [
+                    "La chica que vive",
+                    "La chica vive",
+                    "A la chica que vive"
+                  ],
+                  "correcta": "La chica que vive",
+                  "porque": "che pega las dos frases y no cambia nunca de forma."
+                },
+                {
+                  "consigna": "¿Por qué dice cui y no che?",
+                  "enunciado": "E quello con cui parla?",
+                  "opciones": [
+                    "Porque va detrás de con",
+                    "Porque es plural",
+                    "Porque es una persona"
+                  ],
+                  "correcta": "Porque va detrás de con",
+                  "porque": "detrás de una preposición —con, in, a, di— siempre va cui."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-7",
+          "titulo": "Avevo già visto",
+          "deQueVa": "Lo que ya había pasado antes de otra cosa",
+          "explicaciones": [
+            {
+              "titulo": "El pasado de antes del pasado",
+              "texto": "Cuando contás algo que pasó y querés decir que otra cosa ya había pasado antes, el italiano usa avevo más el participio: avevo già visto. Es igual que el castellano \"ya había visto\".",
+              "ejemplos": [
+                {
+                  "it": "Quando sono arrivato, avevo già mangiato.",
+                  "es": "Cuando llegué, ya había comido.",
+                  "suena": "cuándo sóno arriváto avévo yá manyáto"
+                },
+                {
+                  "it": "Non sono entrato: ero già uscito.",
+                  "es": "No entré: ya había salido.",
+                  "suena": "non sóno entráto éro yá uscíto"
+                }
+              ]
+            },
+            {
+              "titulo": "Con avere o con essere, los mismos de siempre",
+              "texto": "Los verbos que ya iban con essere en el pasado siguen yendo con essere: ero andato, ero venuto. Los otros van con avevo. No hay regla nueva que aprender, es la misma de Palermo.",
+              "ejemplos": [
+                {
+                  "it": "Eravamo rimasti a casa.",
+                  "es": "Nos habíamos quedado en casa.",
+                  "suena": "eravámo rimásti a cása"
+                },
+                {
+                  "it": "Avevamo finito prima.",
+                  "es": "Habíamos terminado antes.",
+                  "suena": "avevámo finíto príma"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "ero",
+              "es": "era, estaba (yo)",
+              "suena": "éro"
+            },
+            {
+              "it": "eravamo",
+              "es": "éramos, estábamos",
+              "suena": "eravámo"
+            },
+            {
+              "it": "avevamo",
+              "es": "teníamos",
+              "suena": "avevámo"
+            },
+            {
+              "it": "finito",
+              "es": "terminado",
+              "suena": "finíto"
+            },
+            {
+              "it": "uscito",
+              "es": "salido",
+              "suena": "uscíto"
+            },
+            {
+              "it": "venuto",
+              "es": "venido",
+              "suena": "venúto"
+            },
+            {
+              "it": "rimasto",
+              "es": "quedado",
+              "suena": "rimásto"
+            },
+            {
+              "it": "prima",
+              "es": "antes",
+              "suena": "príma"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Quando sono arrivato, avevo già mangiato.",
+              "es": "Cuando llegué, ya había comido.",
+              "suena": "cuándo sóno arriváto avévo yá manyáto"
+            },
+            {
+              "it": "Non ho visto Marco: ero già uscito.",
+              "es": "No vi a Marco: ya había salido.",
+              "suena": "non o vísto márco éro yá uscíto"
+            },
+            {
+              "it": "Avevamo finito prima di cena.",
+              "es": "Habíamos terminado antes de la cena.",
+              "suena": "avevámo finíto príma di chéna"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Explicando por qué no te cruzaste con alguien",
+              "renglones": [
+                {
+                  "quien": "Amico",
+                  "it": "Ieri sono venuto al bar, ma non ti ho visto.",
+                  "es": "Ayer vine al bar, pero no te vi."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Ero già uscito. Avevo finito prima.",
+                  "es": "Ya había salido. Había terminado antes."
+                },
+                {
+                  "quien": "Amico",
+                  "it": "E Marco? Era rimasto?",
+                  "es": "¿Y Marco? ¿Se había quedado?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "No, è uscito prima di me.",
+                  "es": "No, había salido antes que yo."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "¿Qué pasó primero?",
+                  "enunciado": "Ero già uscito. Avevo finito prima.",
+                  "opciones": [
+                    "Salió antes de que el amigo llegara",
+                    "Salió después",
+                    "Salieron juntos"
+                  ],
+                  "correcta": "Salió antes de que el amigo llegara",
+                  "porque": "ero uscito cuenta algo que ya había pasado cuando el otro llegó."
+                },
+                {
+                  "consigna": "\"Avevamo finito\" quiere decir...",
+                  "enunciado": "Avevamo finito prima di cena.",
+                  "opciones": [
+                    "Habíamos terminado",
+                    "Terminamos ahora",
+                    "Vamos a terminar"
+                  ],
+                  "correcta": "Habíamos terminado",
+                  "porque": "avevamo más el participio: ya estaba hecho antes de lo que se cuenta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-8",
+          "titulo": "Agli Uffizi",
+          "deQueVa": "El museo, los cuadros y hablar de lo que ves",
+          "explicaciones": [
+            {
+              "titulo": "Lo que vas a leer en una sala",
+              "texto": "quadro es cuadro, statua es estatua, sala es sala y mostra es una muestra que dura unos meses. El que lo pintó es il pittore, y lo que hizo, la sua opera.",
+              "ejemplos": [
+                {
+                  "it": "In questa sala c'è una statua famosa.",
+                  "es": "En esta sala hay una estatua famosa.",
+                  "suena": "in cuésta sála che úna státua famósa"
+                },
+                {
+                  "it": "Il quadro è del quindicesimo secolo.",
+                  "es": "El cuadro es del siglo quince.",
+                  "suena": "il cuádro e del cuindichésimo sécolo"
+                }
+              ]
+            },
+            {
+              "titulo": "Bellissimo: el -issimo del italiano",
+              "texto": "Para decir \"muy lindo\" se puede decir molto bello, pero el italiano prefiere pegarle -issimo: bellissimo. Funciona con casi todo y suena mucho más natural.",
+              "ejemplos": [
+                {
+                  "it": "Questo quadro è bellissimo.",
+                  "es": "Este cuadro es bellísimo.",
+                  "suena": "cuésto cuádro e bellíssimo"
+                },
+                {
+                  "it": "Chi è il pittore di quella opera?",
+                  "es": "¿Quién es el pintor de esa obra?",
+                  "suena": "qui e il pittóre di cuélla ópera"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "quadro",
+              "es": "cuadro",
+              "suena": "cuádro"
+            },
+            {
+              "it": "statua",
+              "es": "estatua",
+              "suena": "státua"
+            },
+            {
+              "it": "sala",
+              "es": "sala",
+              "suena": "sála"
+            },
+            {
+              "it": "mostra",
+              "es": "muestra, exposición",
+              "suena": "móstra"
+            },
+            {
+              "it": "pittore",
+              "es": "pintor",
+              "suena": "pittóre"
+            },
+            {
+              "it": "secolo",
+              "es": "siglo",
+              "suena": "sécolo"
+            },
+            {
+              "it": "opera",
+              "es": "obra",
+              "suena": "ópera"
+            },
+            {
+              "it": "bellissimo",
+              "es": "bellísimo",
+              "suena": "bellíssimo"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Questo quadro è bellissimo.",
+              "es": "Este cuadro es bellísimo.",
+              "suena": "cuésto cuádro e bellíssimo"
+            },
+            {
+              "it": "Nella sala c'è una statua antica.",
+              "es": "En la sala hay una estatua antigua.",
+              "suena": "nélla sála che úna státua antíca"
+            },
+            {
+              "it": "Chi è il pittore di quella opera?",
+              "es": "¿Quién es el pintor de esa obra?",
+              "suena": "qui e il pittóre di cuélla ópera"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Adentro del museo, con una guía que pasa cerca",
+              "renglones": [
+                {
+                  "quien": "Guida",
+                  "it": "Questo quadro è di un pittore famoso.",
+                  "es": "Este cuadro es de un pintor famoso."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Chi è? Come si chiama?",
+                  "es": "¿Quién es? ¿Cómo se llama?"
+                },
+                {
+                  "quien": "Guida",
+                  "it": "Non lo dice. Ma è molto famoso.",
+                  "es": "No lo dice. Pero es muy famoso."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "È bellissimo. Quanto costa la mostra?",
+                  "es": "Es bellísimo. ¿Cuánto cuesta la muestra?"
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Bellissimo\" quiere decir...",
+                  "enunciado": "È bellissimo. Quanto costa la mostra?",
+                  "opciones": [
+                    "Bellísimo",
+                    "Un poco lindo",
+                    "Feo"
+                  ],
+                  "correcta": "Bellísimo",
+                  "porque": "el -issimo pegado atrás es el \"muy\" del italiano."
+                },
+                {
+                  "consigna": "¿Qué dice la guía del cuadro?",
+                  "enunciado": "Questo quadro è di un pittore famoso.",
+                  "opciones": [
+                    "Que lo pintó alguien famoso",
+                    "Que cuesta mucho",
+                    "Que es del siglo quince"
+                  ],
+                  "correcta": "Que lo pintó alguien famoso",
+                  "porque": "il pittore es el pintor, y famoso es famoso."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-9",
+          "titulo": "Che taglia porta?",
+          "deQueVa": "Comprar ropa: talles, colores y probarse algo",
+          "explicaciones": [
+            {
+              "titulo": "Lo primero que te preguntan",
+              "texto": "Che taglia porta? es \"¿qué talle usa?\". El verbo es portare, el mismo de llevar. Y para probarse algo se usa provare: posso provare?",
+              "ejemplos": [
+                {
+                  "it": "Che taglia porta?",
+                  "es": "¿Qué talle usa?",
+                  "suena": "que tália pórta"
+                },
+                {
+                  "it": "Posso provare questa camicia?",
+                  "es": "¿Puedo probarme esta camisa?",
+                  "suena": "pósso prováre cuésta camícha"
+                }
+              ]
+            },
+            {
+              "titulo": "Y lo que vas a querer decir vos",
+              "texto": "Si no te va, se cambia: posso cambiare? Firenze es ciudad de cuero, así que pelle es una palabra que vas a ver en cada vidriera.",
+              "ejemplos": [
+                {
+                  "it": "Le scarpe sono di pelle.",
+                  "es": "Los zapatos son de cuero.",
+                  "suena": "le scárpe sóno di pélle"
+                },
+                {
+                  "it": "Di che colore è il vestito?",
+                  "es": "¿De qué color es el vestido?",
+                  "suena": "di que colóre e il vestíto"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "taglia",
+              "es": "talle",
+              "suena": "tália"
+            },
+            {
+              "it": "camicia",
+              "es": "camisa",
+              "suena": "camícha"
+            },
+            {
+              "it": "scarpe",
+              "es": "zapatos",
+              "suena": "scárpe"
+            },
+            {
+              "it": "vestito",
+              "es": "vestido, traje",
+              "suena": "vestíto"
+            },
+            {
+              "it": "provare",
+              "es": "probar, probarse",
+              "suena": "prováre"
+            },
+            {
+              "it": "colore",
+              "es": "color",
+              "suena": "colóre"
+            },
+            {
+              "it": "cambiare",
+              "es": "cambiar",
+              "suena": "cambiáre"
+            },
+            {
+              "it": "pelle",
+              "es": "cuero, piel",
+              "suena": "pélle"
+            },
+            {
+              "it": "porta",
+              "es": "usa, lleva (un talle)",
+              "suena": "pórta"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Posso provare la camicia?",
+              "es": "¿Puedo probarme la camisa?",
+              "suena": "pósso prováre la camícha"
+            },
+            {
+              "it": "Il vestito di pelle costa troppo.",
+              "es": "El vestido de cuero cuesta demasiado.",
+              "suena": "il vestíto di pélle cósta tróppo"
+            },
+            {
+              "it": "Di che colore è il vestito?",
+              "es": "¿De qué color es el vestido?",
+              "suena": "di que colóre e il vestíto"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "En un negocio de cuero cerca del mercado",
+              "renglones": [
+                {
+                  "quien": "Commessa",
+                  "it": "Buongiorno! Che taglia porta?",
+                  "es": "¡Buen día! ¿Qué talle usa?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Posso provare la camicia?",
+                  "es": "¿Puedo probarme la camisa?"
+                },
+                {
+                  "quien": "Commessa",
+                  "it": "Sì. Di che colore la vuole?",
+                  "es": "Sí. ¿De qué color la quiere?"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Se non va bene, posso cambiare domani?",
+                  "es": "Si no me queda bien, ¿puedo cambiarla mañana?"
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Che taglia porta?\" quiere decir...",
+                  "enunciado": "Buongiorno! Che taglia porta?",
+                  "opciones": [
+                    "¿Qué talle usa?",
+                    "¿Qué se lleva?",
+                    "¿Cuánto cuesta?"
+                  ],
+                  "correcta": "¿Qué talle usa?",
+                  "porque": "portare acá no es llevar algo: es usar un talle."
+                },
+                {
+                  "consigna": "¿Qué pide al final?",
+                  "enunciado": "Se non va bene, posso cambiare domani?",
+                  "opciones": [
+                    "Poder cambiarla",
+                    "Pagar mañana",
+                    "Probar otra"
+                  ],
+                  "correcta": "Poder cambiarla",
+                  "porque": "cambiare es cambiar, y el se arma la condición."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-10",
+          "titulo": "Ci vediamo sabato?",
+          "deQueVa": "Invitar, quedar en algo y decir que no se puede",
+          "explicaciones": [
+            {
+              "titulo": "Quedar en verse",
+              "texto": "Ci vediamo es \"nos vemos\" y es la forma normal de despedirse arreglando algo. Para invitar, invitare; y lo que se arma, una festa.",
+              "ejemplos": [
+                {
+                  "it": "Ci vediamo sabato?",
+                  "es": "¿Nos vemos el sábado?",
+                  "suena": "chi vediámo sábato"
+                },
+                {
+                  "it": "Ti invito a casa mia.",
+                  "es": "Te invito a mi casa.",
+                  "suena": "ti invíto a cása mía"
+                }
+              ]
+            },
+            {
+              "titulo": "Decir que sí, que no, y que no se sabe",
+              "texto": "volentieri es \"con gusto\" y es el sí más cálido que hay. certo es \"claro\". Si no podés, sono occupato. Y si no estás seguro, magari: quizás.",
+              "ejemplos": [
+                {
+                  "it": "Volentieri! A che ora?",
+                  "es": "¡Con gusto! ¿A qué hora?",
+                  "suena": "volentiéri a que óra"
+                },
+                {
+                  "it": "Non posso, sono occupato.",
+                  "es": "No puedo, estoy ocupado.",
+                  "suena": "non pósso sóno occupáto"
+                }
+              ]
+            }
+          ],
+          "palabras": [
+            {
+              "it": "vediamo",
+              "es": "vemos",
+              "suena": "vediámo"
+            },
+            {
+              "it": "invito",
+              "es": "invito",
+              "suena": "invíto"
+            },
+            {
+              "it": "festa",
+              "es": "fiesta",
+              "suena": "fésta"
+            },
+            {
+              "it": "occupato",
+              "es": "ocupado",
+              "suena": "occupáto"
+            },
+            {
+              "it": "magari",
+              "es": "quizás, ojalá",
+              "suena": "magári"
+            },
+            {
+              "it": "certo",
+              "es": "claro, por supuesto",
+              "suena": "chérto"
+            },
+            {
+              "it": "volentieri",
+              "es": "con gusto",
+              "suena": "volentiéri"
+            },
+            {
+              "it": "accordo",
+              "es": "acuerdo",
+              "suena": "accórdo"
+            }
+          ],
+          "frases": [
+            {
+              "it": "Ci vediamo sabato?",
+              "es": "¿Nos vemos el sábado?",
+              "suena": "chi vediámo sábato"
+            },
+            {
+              "it": "Ti invito alla festa. Volentieri?",
+              "es": "Te invito a la fiesta. ¿Con gusto?",
+              "suena": "ti invíto álla fésta volentiéri"
+            },
+            {
+              "it": "Non posso, sono occupato. Magari domenica.",
+              "es": "No puedo, estoy ocupado. Quizás el domingo.",
+              "suena": "non pósso sóno occupáto magári doménica"
+            }
+          ],
+          "dialogos": [
+            {
+              "situacion": "Una amiga te invita y vos no podés ese día",
+              "renglones": [
+                {
+                  "quien": "Amica",
+                  "it": "Sabato faccio una festa. Ti invito!",
+                  "es": "El sábado hago una fiesta. ¡Te invito!"
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Volentieri! Ma sabato sono occupato.",
+                  "es": "¡Con gusto! Pero el sábado estoy ocupado."
+                },
+                {
+                  "quien": "Amica",
+                  "it": "Magari domenica? Ci vediamo al bar.",
+                  "es": "¿Quizás el domingo? Nos vemos en el bar."
+                },
+                {
+                  "quien": "Tú",
+                  "it": "Certo, d'accordo. Te lo dico domani.",
+                  "es": "Claro, de acuerdo. Te lo digo mañana."
+                }
+              ],
+              "preguntas": [
+                {
+                  "consigna": "\"Volentieri\" quiere decir...",
+                  "enunciado": "Volentieri! Ma sabato sono occupato.",
+                  "opciones": [
+                    "Con gusto",
+                    "No quiero",
+                    "Tal vez"
+                  ],
+                  "correcta": "Con gusto",
+                  "porque": "es el sí más cálido del italiano: acepta con ganas."
+                },
+                {
+                  "consigna": "¿Qué quedaron?",
+                  "enunciado": "Magari domenica? Ci vediamo al bar.",
+                  "opciones": [
+                    "Verse el domingo en el bar",
+                    "Verse el sábado",
+                    "No verse"
+                  ],
+                  "correcta": "Verse el domingo en el bar",
+                  "porque": "ci vediamo es nos vemos, y magari deja la puerta abierta."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "firenze-prueba",
+          "titulo": "La prueba de Firenze",
+          "deQueVa": "Si la pasás, se abre el cuento de Firenze",
+          "prueba": true,
+          "paraAprobar": 8,
+          "cuantas": 12
+        }
+      ],
+      "album": [
+        {
+          "archivo": "firenze-1.jpg",
+          "texto": "Selfie en el Duomo"
+        },
+        {
+          "archivo": "firenze-2.jpg",
+          "texto": "Gelato en una plaza de Florencia"
+        },
+        {
+          "archivo": "firenze-3.jpg",
+          "texto": "Selfie en el Ponte Vecchio"
+        },
+        {
+          "archivo": "firenze-4.jpg",
+          "texto": "Bistecca alla fiorentina"
+        },
+        {
+          "archivo": "firenze-5.jpg",
+          "texto": "Selfie frente al David"
+        }
+      ]
     },
     {
       "id": "milano",
