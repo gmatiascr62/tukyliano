@@ -1,0 +1,98 @@
+REVISIÓN DE GPT PARA CLAUDE — TUKYLIANO (rama main, 05/12/2026)
+==============================================================
+
+OBJETIVO
+Revisé la estructura Flutter, el camino de ciudades (assets/percorso.json), las pantallas y lógica de lecciones, el progreso local, el chat y el Worker de Cloudflare, README y pruebas existentes. Este documento es una propuesta de trabajo, NO un diagnóstico de fallos reproducidos: no ejecuté la app ni flutter test. Antes de modificar código, verificá cada observación y evitá romper funcionalidades ya probadas.
+
+IMPORTANTE: Roma, Firenze y Milano tienen lecciones vacías a propósito: todavía NO fueron desarrolladas. No clasificarlas como bugs. Hay que planificar su contenido y construirlas de manera progresiva, respetando el estilo de las ciudades ya creadas.
+
+LO QUE YA ESTÁ BIEN Y HAY QUE CONSERVAR
+- Arquitectura Flutter separada en pantallas, lógica, modelos, datos y assets.
+- Camino ordenado: Olbia (11 lecciones), Cagliari (11), Palermo (11), Napoli (11), con prueba final por ciudad; Roma/Firenze/Milano están pendientes.
+- Ejercicios variados: explicaciones, vocabulario, diálogo, preguntas, relacionar, construir frases, repaso y pruebas.
+- Pruebas automáticas abundantes, especialmente sobre contenido y el orden «enseñar antes de preguntar».
+- Progreso en archivo local y sistema de luces; TTS, lecturas, audios, radio, diccionario, conjugaciones y chat.
+- Chat ACTUAL: app -> servidor Cloudflare Worker -> modelo Workers AI; Gemini en servidor para consultas de diccionario. NO proponer reinstalar un modelo local pesado ni pedir clave Gemini en la app. El README principal contiene una descripción antigua del chat.
+
+PRIORIDAD 1 — CALIDAD Y COHERENCIA (COMPROBAR Y CORREGIR)
+1. Actualizar documentación desfasada: README.md todavía describe el chat como Gemini con clave ingresada por usuario, mientras flutter_app/lib/ia/servidor.dart y servidor/src/index.js describen Worker sin clave en el móvil. También hay comentarios de tests/servidor/README.md heredados del flujo viejo. Alinear todos con el comportamiento real y documentar que Gemini del servidor se usa para palabras desconocidas, no para el chat.
+2. Revisar cuidadosamente la pedagogía y naturalidad del italiano del camino y del material: acentos, ortografía, contracciones (a Roma, in Italia, in Calabria), artículos, uso de essere/avere y passato prossimo, concordancia, registro formal/informal. En Olbia-1 hay simplificaciones muy tajantes («las vocales ... se leen igual ... siempre»); en Olbia-2 «La Z suena TS ... nunca S» y equivalencias GLI/G demasiado rígidas. Reformular como aproximaciones para hispanohablantes y priorizar audio auténtico; la z italiana puede ser /ts/ o /dz/, y la pronunciación tiene diferencias que una transliteración no refleja. Revisar también los ejemplos y las traducciones del español para no enseñar reglas falsas.
+3. Auditar los datos JSON de cada ciudad: ids únicos, preguntas con correcta incluida en opciones, distractores válidos/no duplicados, explicaciones consistentes, frases presentadas antes de evaluarlas, términos introducidos antes de usarlos, escalado de dificultad, accesibilidad de frases para principiantes y correspondencia entre texto y TTS. Extender tests de integridad de contenido para todas las ciudades y datos descargados.
+4. Corregir un caso a verificar en flutter_app/lib/logica/leccion.dart: opcionesPara agrega traducciones de dondeElegir con usadas.add dentro de una comprensión antes de mezclar; comprobar que nunca entra la propia traducción duplicada, que genera exactamente cuatro opciones diferentes y que no se introduce material aún no enseñado. Agregar tests para datos con traducciones repetidas y pools escasos.
+5. Examinar la pantalla de lección para que los errores tengan explicación útil y el usuario pueda repetir el ejercicio errado (sin penalizaciones confusas). Evitar que múltiples toques rápidos pasen pantallas sin querer; probar interrupción, reanudación y salir/volver durante una lección.
+6. Revisar pantalla de mapa/ciudad y cómo se señalan las tres ciudades futuras: mostrar «Próximamente» sin permitir entradas vacías ni bloquear navegación de forma confusa. Mantener el avance/luces y las ciudades completas sin alteraciones.
+
+PRIORIDAD 2 — CHAT Y SERVIDOR (SEGURIDAD, ROBUSTEZ, CALIDAD)
+7. La app realmente llama a servidor/src/*.js mediante Cloudflare, no a un modelo en el teléfono. Revisar respuestas ante falta de red, timeout, respuestas HTTP inesperadas, JSON inválido y cierre de la pantalla durante una petición. flutter_app/lib/ia/servidor.dart colapsa fallas de conexión en un mismo mensaje; distinguir donde sea útil sin complicarle la interfaz al alumno. Añadir tests de errores y cancelación/dispose.
+8. Revisar servidor/src/atender.js: loQueMando valida tipos pero no se ven límites explícitos de longitud del saludo, cada mensaje, cantidad de mensajes ni tamaño total. Imponer límites razonables en el servidor ANTES de gastar tokens o base de datos, y tests de carga malformada y enorme. Mantener compatibilidad con APKs antiguos.
+9. Revisar topes y abuso: servidor/src/atender.js llama sumarUno antes de preguntarle al modelo; verificar si fallos/timeout consumen el cupo del alumno y decidir una política explícita. El identificador anónimo de la app es autogenerado: no tratarlo como autenticación segura. Verificar rate limiting, costo global y por IP/dispositivo con límites sensatos y privacidad; no exponer secretos.
+10. Validar la calidad del tutor con conversaciones de prueba repetibles: no corregir frases válidas solo por estilo; corregir infinitivos mal usados, concordancias, tiempos y preposiciones; preservar el significado y tiempo verbal del alumno; no inventar errores. En servidor/src/prompt.js, el ejemplo de «io volere un caffè» indica «vorrei un caffè», que cambia modo/valor respecto de «voglio un caffè» y contradice la regla de preservar la forma verbal. Revisar y probar ese ejemplo.
+11. El texto de correcciones del chat depende de marcas literales «Hai scritto:» y «Volevi dire:»; agregar pruebas de tolerancia a variaciones, formato inesperado y texto malicioso del usuario. Si más adelante se cambia a salida estructurada del modelo, contemplar fallback sin romper la UI.
+12. Agregar nuevas escenas conversacionales SOLO después de asegurar el bar y la libre: farmacia, pedir indicaciones, alojamiento, entrevista de trabajo, tren. Hacerlas con un escenario y objetivo concreto, mantener las intervenciones de la IA breves, pedir una respuesta cada turno y explicar errores sin interrumpir la escena. Evitar sobrecargar el menú inicial.
+
+PRIORIDAD 3 — EXPERIENCIA DE APRENDIZAJE
+13. Repaso inteligente opcional, aprovechando progresos que ya existen: guardar por término o concepto los errores y aciertos, programar repasos espaciados, dar prioridad a lo que cuesta y permitir «repasar mis errores». No cambiar de golpe el sistema de luces ni penalizar a quien tiene pocos días para practicar.
+14. Mostrar con claridad por qué la respuesta es correcta, sobre todo con preposiciones a/in/da/di, verbo essere/avere, passato prossimo y diferencia entre «faccio il cameriere», «lavoro come cameriere» y «lavoro di cameriere». Aceptar respuestas equivalentes cuando corresponda y no dar como errónea una variante correcta.
+15. Activar una opción voluntaria de modo «escucha y respondé» o dictado oral con el speech_to_text existente, con fallback escrito si el reconocimiento falla. Marcar que la voz del móvil es una aproximación, especialmente para pronunciación.
+16. Mejorar accesibilidad (tamaño de letra del sistema, lector de pantalla, botones accesibles, contraste, teclados y foco), modo sin red para clases y recursos locales, y mensajes de error concretos. Testear en móviles pequeños y distintos tamaños de fuente.
+17. Examinar persistencia y actualizaciones: progreso.json se guarda localmente y se pierde al desinstalar (decisión actual). Si se agrega exportar/importar respaldo manual en JSON, hacerlo como opción voluntaria y documentar versión/migración de esquema. Comprobar que actualizaciones remotas de JSON con version no pierdan progreso ni corrompan contenido si se corta una descarga. Evitar introducir cuentas o nube sin decisión del dueño.
+18. Revisar documentación/licencias/atribución de diccionario, voces, audios, lecturas e imágenes; asegurar URLs de radio y descargas con fallbacks y verificar metadatos Android de permisos mínimos. Evitar introducir telemetría invasiva.
+
+PRIORIDAD 4 — ROMA, FIRENZE Y MILANO (PROPUESTA DIDÁCTICA, AÚN NO IMPLEMENTADAS)
+Conservar esquema y dificultad creciente actual, con 10 lecciones didácticas + 1 prueba por ciudad, como las anteriores, pero adaptando al nivel real del curso. Cada tema debe tener explicación sencilla, vocabulario de uso real, ejemplos it/es, audio, diálogo, preguntas variadas y repaso; conectar ciudades con historia coherente de un viajero que vive/trabaja en Italia. No inventar como terminadas las lecciones. Confirmar vocabulario previo y cubrir prerequisitos; introducir construcciones nuevas antes de evaluarlas.
+
+ROMA — nivel 4: «el trabajo y la ciudad» (A2 en progreso, orientativo, no certificación)
+1. Cercare lavoro: anuncios, ofertas, «cerco lavoro», «lavoro come…».
+2. Che lavoro fai?: oficios, actividades y describir una jornada, «faccio il tornitore», «lavoro in officina».
+3. Un colloquio di lavoro: presentarse, experiencia y preguntas típicas (formal Lei, «ha esperienza?»).
+4. L'orario e i turni: turnos, horarios, duración, «dalle otto alle cinque».
+5. In officina e al lavoro: herramientas, seguridad básica y pedir aclaraciones.
+6. Devo / posso / bisogna: obligación, permiso y necesidad en situaciones reales.
+7. La città e i mezzi: metro, autobús, transbordos, «a Roma», «in centro», «alla stazione».
+8. Chiedere e dare indicazioni: imperativo de cortesía sencillo, «giri», «vada», «prenda».
+9. La casa e le spese: alquiler, facturas, gastos, reparaciones y mensajes breves.
+10. La giornata a Roma: situación mixta (empleo, transporte, vivienda), conversaciones encadenadas.
+11. La prova di Roma: comprensión + producción usando temas anteriores; refuerzo de errores antes de aprobar.
+
+FIRENZE — nivel 5: «contar lo que pasó» (A2/B1 inicial orientativo)
+1. Passato prossimo: elegir essere o avere (repaso y profundización).
+2. Il participio passato: regulares e irregulares frecuentes.
+3. Ieri e la settimana scorsa: narrar hechos en orden.
+4. Imperfetto: hábitos y descripciones del pasado.
+5. Passato prossimo o imperfetto?: acciones y contexto («mentre…», «quando…»).
+6. Raccontare un viaggio: una visita a Firenze y anécdotas.
+7. Ci e ne: usos frecuentes en contexto, sin amontonar excepciones.
+8. I pronomi indiretti: mi, ti, gli, le, ci, vi.
+9. Un imprevisto: explicar una avería, incidente menor o problema laboral.
+10. Racconta la tua storia: conversación y relato corto, pasado + presente.
+11. La prova di Firenze: escuchar un relato, ordenar sucesos, escribir o hablar de un recuerdo.
+
+MILANO — nivel 6: «hablar de todo» (B1 orientativo, sujeto a validación)
+1. Il futuro semplice: planes, predicciones y promesas.
+2. Il condizionale presente: pedir con cortesía y expresar deseos.
+3. Dare opinioni: «secondo me», «penso che» (sin forzar aún congiuntivo complejo).
+4. Confrontare e scegliere: comparativos, superlativos, justificar decisiones.
+5. Proposte e accordi: invitar, aceptar, rechazar, negociar.
+6. Connettivi: perché, quindi, però, mentre, anche se, infatti.
+7. Problemi e soluzioni: quejas respetuosas, pedir ayuda, resolver malentendidos.
+8. Al lavoro a Milano: entrevistas avanzadas, llamadas y correos simples.
+9. Notizie e racconti: comprender textos cotidianos y resumirlos.
+10. Una conversazione vera: conversaciones más largas que mezclan todos los tiempos aprendidos.
+11. La prova di Milano: producción oral/escrita y comprensión integradora; nivel práctico, no título oficial.
+
+REGLAS PARA IMPLEMENTAR LAS NUEVAS CIUDADES
+- Primero acordar orden y objetivos; luego completar Roma; probar; después Firenze; por último Milano. Evitar subir tres ciudades incompletas como si estuvieran activas.
+- Usar exactamente la estructura de flutter_app/assets/percorso.json, los mismos IDs/esquemas de ejercicios y la lógica actual. Respetar «palabra enseñada antes de exigirla», progresión entre ciudades, prueba final y consistencia de estilo.
+- Sincronizar assets locales con tukylingo_repo (según README) y subir versión de los JSON remotos cuando corresponda.
+- Actualizar tests de percorso y modelos para ciudades nuevas, incluyendo vocabulario de niveles anteriores y estructura de pruebas. Asegurar que nombres y recursos de las nuevas ciudades existan.
+- Revisión editorial por hablante competente: no traducir literalmente modismos ni presentar una única manera de expresarse donde hay variantes.
+- Cada cambio acompañado de pruebas Flutter y Node; corregir regresiones antes de publicar APK.
+
+ORDEN DE EJECUCIÓN QUE PROPONGO A CLAUDE
+A. Diagnóstico reproducible y cambios pequeños: corregir documentación antigua y el ejemplo contradictorio del prompt; revisar seguridad de tamaño de pedidos.
+B. Corregir errores didácticos verificados y agregar tests sobre frases/opciones/contenido sin tocar lo estable por gusto.
+C. Pulir tutor, manejo de errores y accesibilidad; mejoras opcionales de repaso sin rehacer la app.
+D. Diseñar y entregar Roma completa, luego Firenze, luego Milano; validar cada paso y assets remotos.
+E. Informe final: archivos tocados, qué problemas se reprodujeron, qué se corrigió y qué quedó como propuesta.
+
+No hacer una refactorización masiva solo por estética. Priorizar que Tukyliano enseñe italiano verdadero y que siga funcionando bien.
