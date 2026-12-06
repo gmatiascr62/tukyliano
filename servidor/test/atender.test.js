@@ -294,3 +294,100 @@ test('la escena del bar le cambia las instrucciones al modelo', async () => {
 
   assert.ok(turnos[0].content.includes('barista'));
 });
+
+// ---------------------------------------------------------------------
+// El tamaño de lo que entra, y el cupo que no se cobra si el modelo falla.
+// ---------------------------------------------------------------------
+
+/// Cuántos mensajes lleva hoy, mirando la base por dentro.
+function lleva(mundo, quien = 'celular-1') {
+  return mundo.base.filas.get(`${quien}\u00002026-10-24`) ?? 0;
+}
+
+test('un mensaje enorme no entra: eso no es charlar, es pegar un texto', () => {
+  const largo = 'a'.repeat(2001);
+
+  assert.equal(
+    loQueMando(unPedido({ mensajes: [{ quien: 'yo', texto: largo }] })),
+    null,
+  );
+  // Justo en el borde sí entra: el límite no puede comerse un mensaje
+  // legítimo.
+  assert.notEqual(
+    loQueMando(unPedido({ mensajes: [{ quien: 'yo', texto: 'a'.repeat(2000) }] })),
+    null,
+  );
+});
+
+test('un saludo o un nombre enormes tampoco', () => {
+  assert.equal(loQueMando(unPedido({ saludo: 'a'.repeat(2001) })), null);
+  assert.equal(loQueMando(unPedido({ quien: 'a'.repeat(201) })), null);
+});
+
+test('una charla larguísima se recorta, no se rechaza', () => {
+  // El que charló toda la tarde no tiene la culpa de que la app mande
+  // todo. Se queda con los últimos, que es lo que el modelo mira.
+  const mensajes = [];
+  for (let i = 0; i < 200; i++) {
+    mensajes.push({ quien: i % 2 === 0 ? 'ia' : 'yo', texto: `turno ${i}` });
+  }
+  const pedido = loQueMando(unPedido({ mensajes }));
+
+  assert.notEqual(pedido, null);
+  assert.equal(pedido.mensajes.length, 60);
+  assert.equal(pedido.mensajes.at(-1).texto, 'turno 199');
+});
+
+test('al recortar, el último sigue siendo del alumno', () => {
+  // Si se recortara antes de chequearlo, una charla podría quedar
+  // terminando en un turno de Tuky y el modelo se contestaría a sí mismo.
+  const mensajes = [];
+  for (let i = 0; i < 200; i++) {
+    mensajes.push({ quien: i % 2 === 0 ? 'ia' : 'yo', texto: `turno ${i}` });
+  }
+
+  assert.equal(loQueMando(unPedido({ mensajes })).mensajes.at(-1).quien, 'yo');
+
+  // Y una que termina en Tuky se sigue rechazando aunque sea larga.
+  mensajes.push({ quien: 'ia', texto: 'y yo' });
+  assert.equal(loQueMando(unPedido({ mensajes })), null);
+});
+
+test('si el modelo falla, el alumno no pierde el mensaje', async () => {
+  const mundo = unMundo({ ia: falla('capacity exceeded') });
+
+  const salida = await atenderLaCharla(unPedido(), mundo);
+
+  assert.equal((await salida.json()).error, 'cuota');
+  assert.equal(lleva(mundo), 0, 'no recibió nada, no se le cobra');
+});
+
+test('pero el contador del servidor se queda con el intento', async () => {
+  // Es la red de seguridad contra un error que se reintenta solo: si
+  // también se devolviera, un bucle podría pedir para siempre.
+  const mundo = unMundo({ ia: falla('boom') });
+
+  await atenderLaCharla(unPedido(), mundo);
+
+  assert.equal(lleva(mundo, '* todos *'), 1);
+});
+
+test('cuando contesta bien, el mensaje se cobra', async () => {
+  const mundo = unMundo();
+
+  await atenderLaCharla(unPedido(), mundo);
+
+  assert.equal(lleva(mundo), 1);
+  assert.equal(lleva(mundo, '* todos *'), 1);
+});
+
+test('el cupo del alumno no baja de cero por muchas fallas que haya', async () => {
+  const mundo = unMundo({ ia: falla('boom') });
+
+  for (let i = 0; i < 5; i++) {
+    await atenderLaCharla(unPedido(), mundo);
+  }
+
+  assert.equal(lleva(mundo), 0);
+  assert.equal(lleva(mundo, '* todos *'), 5);
+});

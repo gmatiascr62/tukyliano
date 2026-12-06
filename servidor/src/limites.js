@@ -26,10 +26,16 @@ export const TODOS = '* todos *';
 
 /** Suma uno a los dos contadores y devuelve cómo quedaron.
  *
- * Se suma antes de preguntarle a Gemini, no después: si el pedido falla
+ * Se suma antes de preguntarle al modelo, no después: si el pedido falla
  * igual contamos el intento. Es a propósito —un error que se reintenta solo
- * es justo lo que puede vaciar la cuota— y el precio es que un día con
- * muchas fallas gasta tope sin haber hablado.
+ * es justo lo que puede vaciar la cuota— y es lo único que separa "se gastó
+ * la cuota" de "llegó una factura".
+ *
+ * Lo que el intento fallido no tiene por qué gastar es el cupo **del
+ * alumno**, que no reparte plata sino turnos entre personas: él no recibió
+ * nada. Por eso, cuando el modelo falla, `devolverUno` le devuelve el suyo
+ * y el del servidor queda gastado. Así la red de seguridad sigue entera y
+ * el que se comió el error no paga por él.
  */
 export async function sumarUno(base, quien, dia = elDiaDeHoy()) {
   const [deEl, deTodos] = await Promise.all([
@@ -49,6 +55,31 @@ async function unoMas(base, quien, dia) {
     .bind(quien, dia)
     .first();
   return fila?.cuantos ?? 0;
+}
+
+/** Le devuelve a [quien] el mensaje que gastó sin recibir respuesta.
+ *
+ * Sólo el suyo: el contador del servidor entero se queda con el intento
+ * gastado a propósito, porque ése es el que frena un error que se
+ * reintenta solo.
+ *
+ * No baja de cero y nunca revienta: esto corre justo cuando algo ya falló,
+ * y el alumno tiene que ver el error del modelo, no uno del servidor
+ * encima. Si la devolución no entra, lo peor que pasa es que perdió uno
+ * de sesenta.
+ */
+export async function devolverUno(base, quien, dia = elDiaDeHoy()) {
+  try {
+    await base
+      .prepare(
+        `UPDATE mensajes SET cuantos = cuantos - 1
+         WHERE quien = ? AND dia = ? AND cuantos > 0`,
+      )
+      .bind(quien, dia)
+      .run();
+  } catch (error) {
+    console.error('no se pudo devolver el mensaje', error);
+  }
 }
 
 /** Qué pasa con los topes. Devuelve null si puede seguir, o el motivo si no. */
