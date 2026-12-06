@@ -39,10 +39,28 @@
          cortaba, sin notificación y sin ningún error. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
 
+    <!-- La copia de seguridad de Android: guarda los archivos privados de
+         la app en el Drive del usuario y los devuelve al reinstalar o al
+         estrenar teléfono. Es lo más parecido a lo que hacen las apps con
+         cuenta, sin tener que pedirle una cuenta a nadie.
+
+         allowBackup ya venía en true, que es el valor por omisión, así que
+         esto no lo enciende: lo deja escrito. Lo que cambia son las reglas,
+         que hasta ahora no existían y hacían que se copiara todo, incluido
+         el contenido que la app se baja sola. Restaurar una copia vieja de
+         eso encima de la nueva deja al alumno con contenido viejo sin que
+         se entere.
+
+         Hay que declarar los dos archivos: fullBackupContent lo usa Android
+         11 y anteriores, dataExtractionRules de Android 12 en adelante.
+         Dicen lo mismo. -->
     <application
         android:label="DueParole"
         android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/reglas_de_copia"
+        android:dataExtractionRules="@xml/reglas_de_extraccion">
         <!-- Con el nombre completo del paquete: el namespace ahora es
              org.gmatiascr62.tukyliano.flutter —tiene que coincidir con el
              applicationId, ver build.gradle.kts— y el código Kotlin sigue en
