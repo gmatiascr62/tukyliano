@@ -1,3 +1,6 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -46,6 +49,22 @@ Future<void> _abrir(WidgetTester tester, {Widget? app}) async {
 Future<void> _volver(WidgetTester tester) async {
   await tester.tap(find.byIcon(Icons.arrow_back));
   await tester.pumpAndSettle();
+}
+
+/// Cuántas fotos tiene el álbum entero, contadas del camino de verdad.
+///
+/// Estaba escrito a mano —"20 fotos"— y se rompía cada vez que una ciudad
+/// nueva traía las suyas, que es justo cuando uno no quiere que un test
+/// falle por algo que no es un error.
+int get _cuantasFotos {
+  final json =
+      jsonDecode(File('assets/percorso.json').readAsStringSync())
+          as Map<String, dynamic>;
+  var cuantas = 0;
+  for (final ciudad in json['ciudades'] as List) {
+    cuantas += ((ciudad as Map)['album'] as List? ?? const []).length;
+  }
+  return cuantas;
 }
 
 void main() {
@@ -155,7 +174,7 @@ void main() {
 
     // De cero no hay ninguna abierta, pero el álbum se ve igual: las
     // tapadas dicen cuánto falta.
-    expect(find.text('0 de 20 fotos'), findsOneWidget);
+    expect(find.text('0 de $_cuantasFotos fotos'), findsOneWidget);
     // Una por ciudad con álbum: la primera foto de cada una se abre a
     // las dos lecciones de esa ciudad.
     expect(find.text('Faltan 2 lecciones'), findsWidgets);
@@ -179,7 +198,7 @@ void main() {
     await tester.tap(find.byTooltip('El álbum del viaje'));
     await tester.pumpAndSettle();
 
-    expect(find.text('1 de 20 fotos'), findsOneWidget);
+    expect(find.text('1 de $_cuantasFotos fotos'), findsOneWidget);
     expect(find.text('Selfie en la playa de Pittulongu'), findsOneWidget);
   });
 
