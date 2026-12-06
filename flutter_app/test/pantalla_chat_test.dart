@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:tukyliano/datos/invitacion.dart';
 import 'package:tukyliano/datos/quien_soy.dart';
 import 'package:tukyliano/datos/repositorio_diccionario.dart';
 import 'package:tukyliano/ia/chat.dart';
@@ -120,6 +121,7 @@ Future<_Espia> _abrir(
               demora: demora,
             ),
             quienSoy: QuienSoy(carpeta: () async => dir),
+            invitacion: Invitacion(carpeta: () async => null),
             voz: voz ?? VozFalsa(),
             diccionario: RepositorioDiccionario(
               leerAsset: (_) async => _diccionarioDePrueba,

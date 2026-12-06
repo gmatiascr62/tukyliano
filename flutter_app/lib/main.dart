@@ -9,6 +9,7 @@ import 'datos/repositorio_frases.dart';
 import 'datos/repositorio_particelle.dart';
 import 'datos/repositorio_preposizioni.dart';
 import 'datos/repositorio_racconti.dart';
+import 'datos/invitacion.dart';
 import 'datos/progreso.dart';
 import 'datos/repositorio_percorso.dart';
 import 'datos/reproductor.dart';
@@ -63,6 +64,7 @@ class TukylianoApp extends StatelessWidget {
     this.racconti,
     this.camino,
     this.via,
+    this.invitacion,
     this.ci,
     this.ne,
     this.voz,
@@ -81,6 +83,7 @@ class TukylianoApp extends StatelessWidget {
   final RepositorioRacconti? racconti;
   final RepositorioPercorso? camino;
   final RepositorioParticelle? via;
+  final Invitacion? invitacion;
   final RepositorioParticelle? ci;
   final RepositorioParticelle? ne;
   final Voz? voz;
@@ -104,6 +107,7 @@ class TukylianoApp extends StatelessWidget {
         racconti: racconti,
         camino: camino,
         via: via,
+        invitacion: invitacion,
         ci: ci,
         ne: ne,
         voz: voz,
@@ -130,6 +134,7 @@ class PantallaPrincipal extends StatefulWidget {
     this.racconti,
     this.camino,
     this.via,
+    this.invitacion,
     this.ci,
     this.ne,
     this.voz,
@@ -146,6 +151,7 @@ class PantallaPrincipal extends StatefulWidget {
   final RepositorioRacconti? racconti;
   final RepositorioPercorso? camino;
   final RepositorioParticelle? via;
+  final Invitacion? invitacion;
   final RepositorioParticelle? ci;
   final RepositorioParticelle? ne;
   final Voz? voz;
@@ -203,6 +209,10 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
   late final Voz _voz = widget.voz ?? VozDelSistema();
   late final Servidor _servidor = widget.servidor ?? Servidor();
 
+  /// El código de invitación, uno solo para toda la app: el que se escribe
+  /// en el chat habilita también las palabras nuevas de los cuentos.
+  late final Invitacion _invitacion = widget.invitacion ?? Invitacion();
+
   /// Lo que se lleva hecho. Vive acá porque lo alimentan casi todas las
   /// secciones y lo muestra el inicio.
   late final Progreso _progreso = widget.progreso ?? Progreso();
@@ -259,6 +269,7 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
     _cargarRacconti();
     _cargarVia();
     _cargarParticelle();
+    _invitacion.listo();
     _cargarProgreso();
     _cargarCamino();
   }
@@ -680,7 +691,11 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
       case Seccion.chat:
         // Sin key ni nada que guarde el estado: al cambiar de sección esta
         // pantalla se destruye y la charla se olvida, que es lo que se pidió.
-        return PantallaConversacion(servidor: _servidor, voz: _voz);
+        return PantallaConversacion(
+          servidor: _servidor,
+          voz: _voz,
+          invitacion: _invitacion,
+        );
     }
   }
 
