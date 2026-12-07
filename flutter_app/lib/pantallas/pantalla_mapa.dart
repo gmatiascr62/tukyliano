@@ -558,7 +558,7 @@ class _ElAlbum extends StatelessWidget {
           children: [
             Image.asset(
               'assets/camino/perrito_album.png',
-              height: 42,
+              height: 48,
               fit: BoxFit.contain,
             ),
             const SizedBox(width: 7),
