@@ -10,6 +10,7 @@ import 'datos/repositorio_particelle.dart';
 import 'datos/repositorio_preposizioni.dart';
 import 'datos/repositorio_racconti.dart';
 import 'datos/invitacion.dart';
+import 'datos/avisos.dart';
 import 'datos/progreso.dart';
 import 'datos/repositorio_percorso.dart';
 import 'datos/reproductor.dart';
@@ -71,6 +72,7 @@ class TukylianoApp extends StatelessWidget {
     this.progreso,
     this.actualizacion,
     this.reproductor,
+    this.avisos,
   });
 
   /// Inyectables para los tests; en la app real se usan los de verdad.
@@ -90,6 +92,7 @@ class TukylianoApp extends StatelessWidget {
   final Progreso? progreso;
   final Actualizacion? actualizacion;
   final Reproductor? reproductor;
+  final Avisos? avisos;
 
   @override
   Widget build(BuildContext context) {
@@ -114,6 +117,7 @@ class TukylianoApp extends StatelessWidget {
         progreso: progreso,
         actualizacion: actualizacion,
         reproductor: reproductor,
+        avisos: avisos,
       ),
     );
   }
@@ -140,6 +144,7 @@ class PantallaPrincipal extends StatefulWidget {
     this.escucha,
     this.progreso,
     this.actualizacion,
+    this.avisos,
   });
 
   final Servidor? servidor;
@@ -158,12 +163,14 @@ class PantallaPrincipal extends StatefulWidget {
   final Progreso? progreso;
   final Actualizacion? actualizacion;
   final Reproductor? reproductor;
+  final Avisos? avisos;
 
   @override
   State<PantallaPrincipal> createState() => _PantallaPrincipalState();
 }
 
-class _PantallaPrincipalState extends State<PantallaPrincipal> {
+class _PantallaPrincipalState extends State<PantallaPrincipal>
+    with WidgetsBindingObserver {
   late final RepositorioVerbos _repositorio =
       widget.repositorio ?? RepositorioVerbos();
   late final RepositorioFrases _frasesLocales =
@@ -216,6 +223,9 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
   /// secciones y lo muestra el inicio.
   late final Progreso _progreso = widget.progreso ?? Progreso();
 
+  /// El aviso de los tres días sin practicar.
+  late final Avisos _avisos = widget.avisos ?? AvisosDeAndroid();
+
   /// El reproductor, uno solo para toda la app.
   ///
   /// Lo usan el podcast y la radio, nunca las dos a la vez. Vive acá y no
@@ -261,6 +271,7 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addObserver(this);
     _cargarDatos();
     _cargarFrases();
     _cargarArticoli();
@@ -282,12 +293,34 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
 
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _reproductor.soltar();
     super.dispose();
   }
 
+  /// Cuando la app se va a segundo plano, el aviso se corre tres días
+  /// para adelante.
+  ///
+  /// Es el único momento en que vale reprogramarlo: ahí el que estuvo
+  /// practicando ya terminó y el último día está al día. Hacerlo en cada
+  /// lección sería pedirle a Android que reescriba la alarma veinte veces
+  /// por sesión para terminar en el mismo lugar.
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState estado) {
+    if (estado == AppLifecycleState.paused) {
+      acomodarElAviso(_avisos, _progreso);
+    }
+  }
+
   Future<void> _cargarProgreso() async {
     await _progreso.cargar();
+    // Se prepara el aviso recién acá, con el progreso leído: si se
+    // programara antes, el último día practicado todavía sería null y el
+    // aviso caería tres días después de abrir la app en vez de tres días
+    // después de la última vez que practicó.
+    if (await _avisos.preparar()) {
+      await acomodarElAviso(_avisos, _progreso);
+    }
     // Acá se cobraban las semanas sin estudiar, apagando una luz por
     // cada una. No hay nada que cobrar: desde que la barra cuenta días
     // seguidos, no venir corta la racha y nada más, que es castigo

@@ -76,6 +76,12 @@ class Progreso {
   /// Cero cuando se cortó, y cero también el que nunca practicó.
   int get racha => practicoHace(0) || practicoHace(1) ? _racha : 0;
 
+  /// El último día que se practicó, o null si nunca.
+  ///
+  /// De acá sale el momento del aviso: tres días contados desde éste.
+  DateTime? get ultimoDiaPracticado =>
+      _dias.isEmpty ? null : _comoFecha((_dias.toList()..sort()).last);
+
   /// De los últimos siete días, en cuántos se practicó.
   int get diasPracticados {
     var cuantos = 0;
