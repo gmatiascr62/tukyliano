@@ -66,6 +66,44 @@ respuestas por charla, el mejor de ellos contestó sobre lo que el alumno acabab
 de decir 11 veces de 18. Está todo en el historial, en los PRs #101 a #142, por
 si alguna vez los modelos chicos dan para esto.
 
+## El audio del podcast
+
+Los episodios se generan con **ElevenLabs**, y esto queda escrito acá porque ya
+se perdió una vez: el dato no estaba en ningún archivo y hubo que reconstruirlo
+leyendo los PRs #145 a #157.
+
+```
+voz      0LVgsGv7iIw8nIYdxLEw   (masculina italiana, elegida a oído entre cuatro)
+modelo   eleven_turbo_v2_5
+idioma   language_code: "it"
+formato  mp3_44100_128
+```
+
+El `language_code` no es opcional: sin él el modelo no sabe que el texto es
+italiano y dice *Leonardo*, *Michelangelo* y *Brunelleschi* con acento inglés.
+
+Se pide con [`scripts/generar_podcast.py`](scripts/generar_podcast.py), que
+escribe el MP3 y los tiempos de cada frase en `podcast.json`. **La clave no está
+en el repo**: en la nube la inyecta el proxy del entorno, y fuera de ahí el
+script lee `ELEVENLABS_API_KEY`. El ID de la voz sí puede estar, no da acceso a
+nada.
+
+Lo que importa de ese script es de dónde salen los tiempos. La pantalla marca la
+frase que suena, y si a **una sola** le falta el tiempo la app descarta el audio
+y lee el episodio con el motor de voz del celular. Los tiempos no se deducen:
+ElevenLabs devuelve a qué segundo corresponde cada carácter del texto, y el
+arranque de una frase es el tiempo de su primer carácter. Si el texto devuelto
+no coincide carácter por carácter con el enviado, el script corta ahí en vez de
+publicar tiempos inventados.
+
+Deducirlos se probó de tres formas y las tres fallaron, así que no vale la pena
+volver a intentarlo: pedirle los tiempos a Gemini por tramos pega todo al cero,
+pedírselos del audio entero los estira un 17%, y detectar los silencios da 241
+pausas para 141 frases porque también se respira en el medio.
+
+Los tres audios van adentro del APK (20 MB) a propósito: un podcast se escucha
+sin internet y sin gastar datos. Si algún día son cuarenta episodios habrá que
+bajarlos a demanda.
 
 ## Correr los tests
 
