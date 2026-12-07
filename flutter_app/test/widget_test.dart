@@ -155,27 +155,23 @@ void main() {
     expect(find.text('día practicando'), findsNothing);
   });
 
-  testWidgets('la barra nombra la lección que toca', (
+  testWidgets('la barra ya no nombra la lección que toca', (
     WidgetTester tester,
   ) async {
+    // Había un tercer renglón, "Seguís en Olbia · La prueba de Olbia".
+    // Lo sacó Matías: sólo los días. El test queda para que no vuelva
+    // solo, porque es el tipo de cosa que se repone sin querer.
     final progreso = _progresoDePrueba();
     for (var i = 1; i <= 10; i++) {
       progreso.termino('olbia-$i');
-    }
-    for (var i = 1; i <= 2; i++) {
-      progreso.termino('cagliari-$i');
     }
     await _abrir(
       tester,
       app: TukylianoApp(progreso: progreso, camino: caminoDePrueba()),
     );
 
-    // El renglón de abajo de todo es lo único que nombra la lección que
-    // toca. Acá son las diez de Olbia hechas y la prueba todavía no, así
-    // que es la prueba, aunque también haya dos de Cagliari hechas: el
-    // camino se sigue en orden.
-    expect(find.text('Seguís en Olbia · La prueba de Olbia'), findsOneWidget);
-    expect(find.textContaining('perder'), findsNothing);
+    expect(find.textContaining('Seguís en'), findsNothing);
+    expect(find.textContaining('La prueba de Olbia'), findsNothing);
   });
 
   testWidgets('el botón de abajo abre el álbum del viaje, y la flecha vuelve', (

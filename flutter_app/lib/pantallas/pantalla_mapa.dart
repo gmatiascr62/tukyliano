@@ -134,11 +134,7 @@ class PantallaMapa extends StatelessWidget {
               left: 14,
               right: 14,
               bottom: 14,
-              child: _LaBarra(
-                progreso: progreso,
-                queHacer: queHacerAhora(sigue: loQueSigue(ciudades, progreso)),
-                alVerElAlbum: alVerElAlbum,
-              ),
+              child: _LaBarra(progreso: progreso, alVerElAlbum: alVerElAlbum),
             ),
             if (alIrA != null)
               Positioned(
@@ -364,21 +360,14 @@ class _Banner extends StatelessWidget {
 /// no lo encontraba nadie, porque una marca de posición no parece un
 /// botón. Ahora lo dice con todas las letras y en italiano.
 ///
-/// El renglón de qué hacer va abajo de todo, cruzando las dos mitades:
-/// no es "cómo venís" ni es el álbum, es la lección que toca, y es lo
-/// único de la pantalla que la nombra.
+/// Abajo había un tercer renglón, cruzando las dos mitades, que nombraba
+/// la lección que tocaba: "Seguís en Olbia · Di dove sei?". Lo sacó
+/// Matías —"no quiero que diga más la frase, solo los días"—, así que la
+/// barra son las dos mitades y nada más.
 class _LaBarra extends StatelessWidget {
-  const _LaBarra({
-    required this.progreso,
-    required this.queHacer,
-    this.alVerElAlbum,
-  });
+  const _LaBarra({required this.progreso, this.alVerElAlbum});
 
   final Progreso progreso;
-
-  /// Qué conviene hacer ahora. Lo calcula la pantalla y llega armado, así
-  /// que esto no sabe nada de la regla.
-  final String queHacer;
 
   final VoidCallback? alVerElAlbum;
 
@@ -397,37 +386,17 @@ class _LaBarra extends StatelessWidget {
           ),
         ],
       ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                Expanded(child: _ComoVenis(progreso: progreso)),
-                // La raya del medio: sin ella las dos mitades se leen
-                // como una sola cosa desordenada.
-                const VerticalDivider(
-                  width: 17,
-                  thickness: 1,
-                  color: Tema.borde,
-                ),
-                Expanded(child: _ElAlbum(alVerElAlbum: alVerElAlbum)),
-              ],
-            ),
-          ),
-          const SizedBox(height: 9),
-          Text(
-            queHacer,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: const TextStyle(
-              fontSize: 13.5,
-              fontWeight: FontWeight.w700,
-              color: Tema.verdeOscuro,
-            ),
-          ),
-        ],
+      child: IntrinsicHeight(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(child: _ComoVenis(progreso: progreso)),
+            // La raya del medio: sin ella las dos mitades se leen
+            // como una sola cosa desordenada.
+            const VerticalDivider(width: 17, thickness: 1, color: Tema.borde),
+            Expanded(child: _ElAlbum(alVerElAlbum: alVerElAlbum)),
+          ],
+        ),
       ),
     );
   }

@@ -4,7 +4,6 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tukyliano/datos/progreso.dart';
 import 'package:tukyliano/logica/racha.dart';
-import 'package:tukyliano/modelos/percorso.dart';
 
 /// Reemplaza a `luces_test.dart`. Lo que se prueba acá es otra cosa: no
 /// cuántas luces quedan prendidas sino cuántos días seguidos se viene
@@ -56,12 +55,19 @@ void main() {
       expect(progreso.racha, 0);
     });
 
-    test('volver después de cortarla la reinicia en uno, no la retoma', () async {
-      final progreso = await _conDias([9, 8, 7, 6, 5]);
-      expect(progreso.racha, 0, reason: 'cortada antes de practicar');
-      progreso.practico();
-      expect(progreso.racha, 1, reason: 'empieza una nueva, no sigue la de cinco');
-    });
+    test(
+      'volver después de cortarla la reinicia en uno, no la retoma',
+      () async {
+        final progreso = await _conDias([9, 8, 7, 6, 5]);
+        expect(progreso.racha, 0, reason: 'cortada antes de practicar');
+        progreso.practico();
+        expect(
+          progreso.racha,
+          1,
+          reason: 'empieza una nueva, no sigue la de cinco',
+        );
+      },
+    );
 
     test('sobrevive al recorte de los días viejos', () async {
       // `_dias` sólo conserva los últimos 60 y el recorte pasa al
@@ -99,39 +105,6 @@ void main() {
       expect(comoVaLaRacha(2), 'días seguidos');
       expect(comoVaLaRacha(80), 'días seguidos');
     });
-
-    test('el renglón de abajo nombra la lección que toca', () {
-      expect(
-        queHacerAhora(sigue: (ciudad: 'Olbia', leccion: 'Di dove sei?')),
-        'Seguís en Olbia · Di dove sei?',
-      );
-    });
-
-    test('sin nada que seguir lo dice, en vez de quedar vacío', () {
-      expect(queHacerAhora(), 'Terminaste todo lo que hay por ahora');
-    });
-  });
-
-  group('loQueSigue', () {
-    test('devuelve la primera sin hacer', () {
-      final progreso = _progreso()..termino('olbia-1');
-      final sigue = loQueSigue(_camino(), progreso);
-      expect(sigue?.ciudad, 'Olbia');
-      expect(sigue?.leccion, 'Segunda');
-    });
-
-    test('de una ciudad sin lecciones no se pasa', () {
-      // Es la regla con la que el mapa decide qué ciudad está abierta:
-      // ofrecer algo de más adelante sería mandar a una puerta cerrada.
-      final progreso = _progreso()
-        ..termino('olbia-1')
-        ..termino('olbia-2');
-      expect(loQueSigue(_camino(), progreso), isNull);
-    });
-
-    test('sin camino no hay nada que seguir', () {
-      expect(loQueSigue(const [], _progreso()), isNull);
-    });
   });
 }
 
@@ -148,7 +121,8 @@ Future<Progreso> _conDias(List<int> diasAtras, {bool viejo = false}) async {
 
   final carpeta = await Directory.systemTemp.createTemp('racha');
   final dias = [
-    for (final atras in diasAtras) comoTexto(hoy.subtract(Duration(days: atras))),
+    for (final atras in diasAtras)
+      comoTexto(hoy.subtract(Duration(days: atras))),
   ];
   File('${carpeta.path}/$archivoProgreso').writeAsStringSync(
     jsonEncode({
@@ -185,15 +159,3 @@ int _seguidosDesdeElFinal(List<String> dias) {
   }
   return cuantos;
 }
-
-List<Ciudad> _camino() => [
-  const Ciudad(
-    id: 'olbia',
-    nombre: 'Olbia',
-    lecciones: [
-      Leccion(id: 'olbia-1', titulo: 'Primera'),
-      Leccion(id: 'olbia-2', titulo: 'Segunda'),
-    ],
-  ),
-  const Ciudad(id: 'roma', nombre: 'Roma', lecciones: []),
-];
