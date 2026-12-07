@@ -226,26 +226,36 @@ Future<Progreso> progresoDeMentira({
   return p;
 }
 
-/// Un progreso con [cuantas] luces prendidas, para mirar la fila de abajo
-/// del mapa en cada color.
+/// Un progreso con [cuantas] lecciones hechas, para mirar la barra de
+/// abajo del mapa.
 ///
 /// Las lecciones se hacen sobre [camino], en orden, porque el renglón de
-/// abajo nombra la que sigue: con lecciones inventadas la fila se prendía
-/// igual pero el renglón decía siempre la primera de Olbia, y la captura
-/// mentía sobre lo único que había que mirar.
-/// Con LECCIONES=13 se hacen esas trece en vez de las que salen de
-/// [cuantas], que es la forma de pararse justo antes de una lección en
-/// particular: sirve para mirar el renglón con el título más largo del
-/// camino, que es el que puede no entrar.
-Future<Progreso> progresoConLuces(int cuantas, List<Ciudad> camino) async {
-  final progreso = await progresoDeMentira();
+/// abajo nombra la que sigue: con lecciones inventadas el renglón decía
+/// siempre la primera de Olbia, y la captura mentía sobre lo único que
+/// había que mirar.
+///
+/// Con LECCIONES=13 se hacen esas trece en vez de [cuantas], que es la
+/// forma de pararse justo antes de una lección en particular: sirve para
+/// mirar el renglón con el título más largo del camino, que es el que
+/// puede no entrar.
+///
+/// Con RACHA=5 la mitad izquierda muestra cinco días seguidos y la semana
+/// llena hasta ahí. Sin RACHA quedan los cuatro días salteados de
+/// [progresoDeMentira], que tienen el hueco del medio y son los que hay
+/// que mirar para juzgar la semana dibujada.
+Future<Progreso> progresoConLecciones(int cuantas, List<Ciudad> camino) async {
+  final racha = int.tryParse(Platform.environment['RACHA'] ?? '');
+  final progreso = await progresoDeMentira(
+    diasAtras: racha == null
+        ? const [0, 1, 3, 5]
+        : [for (var atras = 0; atras < racha; atras++) atras],
+  );
   final todas = [
     for (final ciudad in camino)
       for (final leccion in ciudad.lecciones) leccion.id,
   ];
   final hasta =
-      int.tryParse(Platform.environment['LECCIONES'] ?? '') ??
-      cuantas * leccionesPorLuz;
+      int.tryParse(Platform.environment['LECCIONES'] ?? '') ?? cuantas;
   for (var i = 0; i < hasta && i < todas.length; i++) {
     progreso.termino(todas[i]);
   }
@@ -353,11 +363,9 @@ void main() {
     switch (cual) {
       case 'inicio':
         // El inicio ES el mapa desde que el camino pasó al frente.
-        // Con LUCES se mira la fila de abajo en otro color, y con eso
-        // cambia también el renglón: en verde nombra la lección que toca,
-        // más abajo cuenta lo que falta para la próxima luz.
-        final cuantasPrendidas =
-            int.tryParse(Platform.environment['LUCES'] ?? '') ?? 3;
+        // Con LECCIONES y RACHA se mira la barra de abajo en otros
+        // estados: la de la izquierda cambia la racha y la semana, la de
+        // la derecha el renglón que nombra la lección que toca.
         final deEntrada = RepositorioPercorso(
           leerAsset: (_) async =>
               File('assets/percorso.json').readAsStringSync(),
@@ -369,8 +377,8 @@ void main() {
           Scaffold(
             body: PantallaMapa(
               ciudades: deEntrada.camino.ciudades,
-              progreso: await progresoConLuces(
-                cuantasPrendidas,
+              progreso: await progresoConLecciones(
+                6,
                 deEntrada.camino.ciudades,
               ),
               alElegir: (_) {},

@@ -8,13 +8,6 @@ const String archivoProgreso = 'progreso.json';
 /// Cuántos días para atrás se miran para el "practicaste X de los últimos 7".
 const int diasDeLaSemana = 7;
 
-/// Cuántas luces tiene la fila de abajo del mapa: dos rojas, dos amarillas
-/// y dos verdes.
-const int cuantasLuces = 6;
-
-/// Cada cuántas lecciones se prende una luz.
-const int leccionesPorLuz = 2;
-
 /// Lo que se lleva hecho en la app, guardado en el celular.
 ///
 /// Son dos cosas nada más: cuántas veces se acertó desde siempre —de ahí sale
@@ -42,24 +35,18 @@ class Progreso {
   int _aciertos = 0;
   final Set<String> _dias = {};
 
-  /// Las luces prendidas, de cero a [cuantasLuces].
-  int _luces = 0;
-
-  /// Lecciones contadas desde la última luz: cuando llega a
-  /// [leccionesPorLuz] se prende una.
-  int _haciaLaLuz = 0;
-
-  /// La última lección que contó para la luz. Hacer dos veces seguidas la
-  /// misma no suma: lo pidió así Matías para que no se pueda sumar luz
-  /// repitiendo la lección 1 una y otra vez.
-  String _ultimaContada = '';
-
-  /// El día de la última lección, en texto. De acá sale el reloj del
-  /// olvido: cada semana entera sin hacer ninguna cuesta una luz.
+  /// Días seguidos practicando, contando hasta el último día que se
+  /// practicó.
   ///
-  /// Vacío mientras no se hizo ninguna lección, y ahí no se castiga nada:
-  /// no se puede perder lo que todavía no se empezó.
-  String _diaDeLaUltima = '';
+  /// Se guarda en vez de calcularse de [_dias] porque [_dias] sólo
+  /// conserva los últimos [_cuantosDiasGuardar]: una racha más larga que
+  /// eso no se podría contar mirando la lista, y justo la racha larga es
+  /// la que vale la pena mostrar.
+  ///
+  /// Puede estar vieja: es la racha del último día practicado, no la de
+  /// hoy. El que la lee es [racha], que la da por cortada si ese día ya
+  /// quedó lejos.
+  int _racha = 0;
 
   /// Las lecciones del camino que ya se hicieron, por id.
   ///
@@ -77,6 +64,17 @@ class Progreso {
   /// Cuántas de esas lecciones están hechas.
   int cuantasHechas(Iterable<String> lecciones) =>
       lecciones.where(_hechas.contains).length;
+
+  /// Los días seguidos que se viene practicando.
+  ///
+  /// Está viva mientras el último día practicado sea hoy o ayer. Ayer
+  /// cuenta a propósito: si la racha se cortara a la medianoche, el que
+  /// practica todas las noches la perdería por abrir la app a las 23:58 un
+  /// día y a las 00:02 el otro. Con ayer adentro, el día de hoy es el
+  /// plazo para sostenerla, que es lo que invita a volver.
+  ///
+  /// Cero cuando se cortó, y cero también el que nunca practicó.
+  int get racha => practicoHace(0) || practicoHace(1) ? _racha : 0;
 
   /// De los últimos siete días, en cuántos se practicó.
   int get diasPracticados {
@@ -131,16 +129,12 @@ class Progreso {
         ..addAll([
           for (final hecha in datos['hechas'] as List? ?? []) hecha.toString(),
         ]);
-      // Lo de las luces tampoco está en los archivos viejos: ahí se
-      // arranca con cero prendidas y sin reloj corriendo, que es lo mismo
-      // que le pasa al que instala la app por primera vez.
-      _luces = (datos['luces'] as int? ?? 0).clamp(0, cuantasLuces);
-      _haciaLaLuz = (datos['haciaLaLuz'] as int? ?? 0).clamp(
-        0,
-        leccionesPorLuz - 1,
-      );
-      _ultimaContada = datos['ultimaContada']?.toString() ?? '';
-      _diaDeLaUltima = datos['diaDeLaUltima']?.toString() ?? '';
+      // Los archivos guardados por la versión de las luces no traen la
+      // racha, pero sí traen los días, así que se cuenta de ahí y nadie
+      // empieza de cero por haber actualizado la app. Lo que esos
+      // archivos sí traen —luces, haciaLaLuz, ultimaContada,
+      // diaDeLaUltima— se ignora y se va solo en el próximo guardado.
+      _racha = datos['racha'] as int? ?? _rachaSegunLosDias();
     } catch (_) {
       // Un archivo roto no tiene que impedir usar la app: se arranca de cero.
     }
@@ -157,70 +151,36 @@ class Progreso {
   void practico() {
     final hoy = _comoTexto(DateTime.now());
     final esNuevo = _dias.add(hoy);
-    if (esNuevo) _limpiarViejos();
+    if (esNuevo) {
+      // Ayer, que acá ya es "el día anterior al que se acaba de agregar".
+      // Si estaba, la racha sigue; si no, hoy es el primer día de una
+      // racha nueva, aunque la vieja hubiera sido de cien días.
+      _racha = practicoHace(1) ? _racha + 1 : 1;
+      _limpiarViejos();
+    }
     _guardar();
   }
 
   /// Se terminó una lección del camino.
-  ///
-  /// Suma para la luz **aunque ya estuviera hecha**: si sólo contaran las
-  /// nuevas, el día que se termine todo el contenido no habría forma de
-  /// mantener las luces y se perderían ciudades sin poder hacer nada. Lo
-  /// que no vale es repetir siempre la misma, así que tiene que ser
-  /// distinta de la última que contó.
-  ///
-  /// El reloj del olvido se reinicia igual, cuente o no: el que repite la
-  /// misma lección está estudiando, aunque no sume.
   void termino(String leccion) {
     _hechas.add(leccion);
-    _diaDeLaUltima = _comoTexto(DateTime.now());
-    if (leccion != _ultimaContada) {
-      _ultimaContada = leccion;
-      _haciaLaLuz++;
-      if (_haciaLaLuz >= leccionesPorLuz) {
-        _haciaLaLuz = 0;
-        if (_luces < cuantasLuces) _luces++;
-      }
-    }
     practico();
   }
 
-  /// Las luces prendidas.
-  int get luces => _luces;
-
-  /// Cuántas semanas enteras pasaron desde la última lección.
-  ///
-  /// Cero mientras no se hizo ninguna: el castigo es por dejar algo
-  /// empezado, no por no haber empezado.
-  int semanasSinEstudiar({DateTime? hoy}) {
-    final ultima = _comoFecha(_diaDeLaUltima);
-    if (ultima == null) return 0;
-    final dias = (hoy ?? DateTime.now()).difference(ultima).inDays;
-    return dias < 0 ? 0 : dias ~/ diasDeLaSemana;
+  /// La racha contada caminando [_dias] para atrás desde el último día
+  /// practicado. Sólo se usa para los archivos viejos, que no la traen
+  /// guardada; de ahí en adelante la lleva [practico].
+  int _rachaSegunLosDias() {
+    if (_dias.isEmpty) return 0;
+    var dia = _comoFecha((_dias.toList()..sort()).last);
+    if (dia == null) return 0;
+    var cuantos = 0;
+    while (_dias.contains(_comoTexto(dia!))) {
+      cuantos++;
+      dia = dia.subtract(const Duration(days: 1));
+    }
+    return cuantos;
   }
-
-  /// Da por cobradas [semanas] semanas de olvido, corriendo el reloj para
-  /// adelante. Sin esto el mismo castigo se cobraría en cada arranque.
-  void cobrarSemanas(int semanas) {
-    final ultima = _comoFecha(_diaDeLaUltima);
-    if (ultima == null || semanas <= 0) return;
-    _diaDeLaUltima = _comoTexto(
-      ultima.add(Duration(days: semanas * diasDeLaSemana)),
-    );
-    _guardar();
-  }
-
-  /// Se apaga una luz. No baja de cero.
-  void perderUnaLuz() {
-    if (_luces > 0) _luces--;
-    _guardar();
-  }
-
-  /// Cuántas lecciones faltan para prender la próxima luz.
-  ///
-  /// Nunca es cero: cuando llega a cero la luz ya se prendió y vuelve a
-  /// hacer falta la cuenta entera.
-  int get faltanParaLaLuz => leccionesPorLuz - _haciaLaLuz;
 
   static DateTime? _comoFecha(String texto) {
     final partes = texto.split('-');
@@ -248,10 +208,7 @@ class Progreso {
           'aciertos': _aciertos,
           'dias': _dias.toList()..sort(),
           'hechas': _hechas.toList()..sort(),
-          'luces': _luces,
-          'haciaLaLuz': _haciaLaLuz,
-          'ultimaContada': _ultimaContada,
-          'diaDeLaUltima': _diaDeLaUltima,
+          'racha': _racha,
         }),
       );
     } catch (_) {

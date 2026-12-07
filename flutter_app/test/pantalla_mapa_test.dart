@@ -148,7 +148,17 @@ void main() {
         _ciudad('palermo', lecciones: _conLecciones),
       ], progreso: _progresoCon(['palermo-1']));
 
-      expect(find.textContaining('Ha fame'), findsNothing);
+      // Se busca el título solo, que es como lo ponía la tarjeta. Antes
+      // acá decía `textContaining` y alcanzaba, pero sólo porque con una
+      // luz prendida el renglón de abajo no nombraba la lección: decía
+      // cuánto faltaba para la próxima luz. Desde que no hay luces, ese
+      // renglón dice siempre "Seguís en Palermo · Ha fame", y con
+      // `textContaining` el test lo confundía con la tarjeta. No es lo
+      // mismo: la tarjeta repetía la ciudad que el mapa ya muestra
+      // encendida, y el renglón agrega el título de la lección, que el
+      // mapa no muestra en ningún lado.
+      expect(find.text('Ha fame'), findsNothing);
+      expect(find.text('Seguís en Palermo · Ha fame'), findsOneWidget);
       expect(find.byIcon(Icons.play_arrow_rounded), findsNothing);
     });
   });

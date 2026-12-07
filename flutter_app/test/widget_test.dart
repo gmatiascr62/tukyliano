@@ -121,41 +121,43 @@ void main() {
     expect(find.byIcon(Icons.arrow_back), findsNothing);
   });
 
-  testWidgets('el mapa muestra las seis luces y la palabra del color', (
+  testWidgets('la barra de abajo cuenta los días seguidos, no las luces', (
     WidgetTester tester,
   ) async {
-    // Antes abajo había una semana dibujada —siete marcas, una por día— y
-    // el renglón "faltan 32". La semana contaba días; esto cuenta
-    // lecciones, que es lo que de verdad hace avanzar. Lo pidió Matías
-    // así: seis luces, dos rojas, dos amarillas y dos verdes.
-    final progreso = _progresoDePrueba()
-      ..termino('olbia-1')
-      ..termino('olbia-2');
+    // Acá hubo seis luces, y antes de las luces una semana dibujada. Lo
+    // pidió Matías: vuelve la semana, con los días seguidos adelante. Con
+    // la racha no se pierde nada por no venir; se corta y se empieza otra.
+    final progreso = _progresoDePrueba()..termino('olbia-1');
     await _abrir(
       tester,
       app: TukylianoApp(progreso: progreso, camino: caminoDePrueba()),
     );
 
-    // Dos lecciones: una luz, y con una luz se está en rojo. El renglón
-    // no dice en qué color estás —eso se ve—, dice qué hacer para prender
-    // la que sigue.
-    expect(find.text('Dos lecciones y prendés otra luz'), findsOneWidget);
+    // Practicó hoy y nada más: un día, y en singular.
+    expect(find.text('día practicando'), findsOneWidget);
+    expect(find.text('días seguidos'), findsNothing);
 
-    // Las letras de los días se fueron, y el número también.
-    expect(find.textContaining('faltan'), findsNothing);
-    final iniciales = find
-        .byWidgetPredicate(
-          (w) =>
-              w is Text &&
-              (w.data ?? '').length == 1 &&
-              'LMXJVSD'.contains(w.data!),
-        )
-        .evaluate();
-    expect(iniciales, isEmpty, reason: 'sin letras de días');
+    // De las luces no quedó nada, ni la fila ni el renglón que contaba
+    // cuánto faltaba para la próxima.
+    expect(find.textContaining('luz'), findsNothing);
+    expect(find.textContaining('luces'), findsNothing);
+    expect(find.textContaining('prendés'), findsNothing);
   });
 
-  testWidgets('con las seis luces prendidas el mapa nombra la lección '
-      'que toca', (WidgetTester tester) async {
+  testWidgets('sin practicar hoy ni ayer la racha está cortada', (
+    WidgetTester tester,
+  ) async {
+    // Sin ninguna lección hecha no se practicó nunca, así que no hay
+    // racha. En cero el cartel no reta con un "0 días": dice qué hacer.
+    await _abrir(tester);
+
+    expect(find.text('Arrancá hoy'), findsOneWidget);
+    expect(find.text('día practicando'), findsNothing);
+  });
+
+  testWidgets('la barra nombra la lección que toca', (
+    WidgetTester tester,
+  ) async {
     final progreso = _progresoDePrueba();
     for (var i = 1; i <= 10; i++) {
       progreso.termino('olbia-$i');
@@ -168,24 +170,26 @@ void main() {
       app: TukylianoApp(progreso: progreso, camino: caminoDePrueba()),
     );
 
-    // Con la fila llena no hay nada que contar, así que el renglón usa el
-    // lugar para lo único que el mapa no puede mostrar solo: el nombre de
-    // la lección que toca. Acá son las diez de Olbia hechas y la prueba
-    // todavía no, así que es la prueba, aunque también haya dos de
-    // Cagliari hechas: el camino se sigue en orden.
+    // El renglón de abajo de todo es lo único que nombra la lección que
+    // toca. Acá son las diez de Olbia hechas y la prueba todavía no, así
+    // que es la prueba, aunque también haya dos de Cagliari hechas: el
+    // camino se sigue en orden.
     expect(find.text('Seguís en Olbia · La prueba de Olbia'), findsOneWidget);
     expect(find.textContaining('perder'), findsNothing);
   });
 
-  testWidgets('tocar al perrito abre el álbum del viaje, y la flecha vuelve', (
+  testWidgets('el botón de abajo abre el álbum del viaje, y la flecha vuelve', (
     WidgetTester tester,
   ) async {
-    // El perrito no es un adorno: es la puerta del álbum. Y la puerta se
-    // prueba desde la app entera, no desde el mapa suelto, porque lo que
-    // se rompe fácil es el cableado —quién abre qué y adónde vuelve—.
+    // Antes el álbum se abría tocando al perrito del mapa, y no lo
+    // encontraba nadie: una marca de posición no parece un botón. Ahora
+    // es la mitad derecha de la barra y lo dice con todas las letras. La
+    // puerta se prueba desde la app entera y no desde el mapa suelto,
+    // porque lo que se rompe fácil es el cableado —quién abre qué y
+    // adónde vuelve—.
     await _abrir(tester);
 
-    await tester.tap(find.byTooltip('El álbum del viaje'));
+    await tester.tap(find.text('Guarda il mio album'));
     await tester.pumpAndSettle();
     expect(find.text('El álbum del viaje'), findsWidgets);
 
@@ -212,7 +216,7 @@ void main() {
       app: TukylianoApp(progreso: progreso, camino: caminoDePrueba()),
     );
 
-    await tester.tap(find.byTooltip('El álbum del viaje'));
+    await tester.tap(find.text('Guarda il mio album'));
     await tester.pumpAndSettle();
 
     expect(find.text('1 de $_cuantasFotos fotos'), findsOneWidget);

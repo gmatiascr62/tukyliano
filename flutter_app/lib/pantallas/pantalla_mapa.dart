@@ -3,7 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../datos/progreso.dart';
-import '../logica/luces.dart';
+import '../logica/racha.dart';
 import '../modelos/destino.dart';
 import '../modelos/percorso.dart';
 import '../tema.dart';
@@ -134,13 +134,10 @@ class PantallaMapa extends StatelessWidget {
               left: 14,
               right: 14,
               bottom: 14,
-              child: _LasLuces(
+              child: _LaBarra(
                 progreso: progreso,
-                queHacer: queHacerAhora(
-                  luces: progreso.luces,
-                  faltanParaLaLuz: progreso.faltanParaLaLuz,
-                  sigue: loQueSigue(ciudades, progreso),
-                ),
+                queHacer: queHacerAhora(sigue: loQueSigue(ciudades, progreso)),
+                alVerElAlbum: alVerElAlbum,
               ),
             ),
             if (alIrA != null)
@@ -199,18 +196,11 @@ class PantallaMapa extends StatelessWidget {
           altoDelPerrito,
       width: anchoDelPerrito,
       height: altoDelPerrito,
-      // Tocarlo abre el álbum del viaje. `opaque` porque el dibujo tiene
-      // fondo transparente: sin eso solo contarían los toques que caen
-      // justo sobre el perro y no los del aire de alrededor, que en un
-      // muñequito flaco es casi todo el rectángulo.
-      child: GestureDetector(
-        onTap: alVerElAlbum,
-        behavior: HitTestBehavior.opaque,
-        child: Tooltip(
-          message: 'El álbum del viaje',
-          child: Image.asset('assets/camino/perrito.png', fit: BoxFit.contain),
-        ),
-      ),
+      // Ya no se toca: al álbum se entra por el botón de la barra de
+      // abajo, que lo dice con todas las letras. Acá el perrito es la
+      // marca de en qué ciudad vas, y una marca que además fuera botón
+      // obligaba a adivinar que se podía tocar.
+      child: Image.asset('assets/camino/perrito.png', fit: BoxFit.contain),
     );
   }
 
@@ -367,35 +357,35 @@ class _Banner extends StatelessWidget {
 ///
 /// Va abajo y no arriba porque arriba está el nombre de la app, y porque
 /// es lo último que mirás antes de guardar el teléfono.
-/// La fila de luces de abajo: cómo venís.
+/// La barra de abajo del mapa, partida al medio.
 ///
-/// Reemplazó a la semana dibujada, y no es lo mismo de otra forma: la
-/// semana contaba días y esto cuenta **lecciones**, que es lo que de
-/// verdad hace avanzar. Cada dos se prende una luz y cada semana entera
-/// sin hacer ninguna se apaga una, y ahí termina: una fila apagada no
-/// saca nada. Lo ganado queda ganado.
+/// A la izquierda cómo venís: los días seguidos y la semana dibujada. A
+/// la derecha el álbum, que antes se abría tocando al perrito del mapa y
+/// no lo encontraba nadie, porque una marca de posición no parece un
+/// botón. Ahora lo dice con todas las letras y en italiano.
 ///
-/// Los colores son fijos por posición —dos rojas, dos amarillas, dos
-/// verdes— así que la fila se lee como un termómetro aunque esté apagada:
-/// se ve de entrada que las dos primeras son la zona de peligro.
-///
-/// El renglón de abajo no repite el color: dice qué hacer. Con la fila
-/// llena, el nombre de la lección que toca; más abajo, cuánto falta para
-/// la próxima luz.
-class _LasLuces extends StatelessWidget {
-  const _LasLuces({required this.progreso, required this.queHacer});
+/// El renglón de qué hacer va abajo de todo, cruzando las dos mitades:
+/// no es "cómo venís" ni es el álbum, es la lección que toca, y es lo
+/// único de la pantalla que la nombra.
+class _LaBarra extends StatelessWidget {
+  const _LaBarra({
+    required this.progreso,
+    required this.queHacer,
+    this.alVerElAlbum,
+  });
 
   final Progreso progreso;
 
-  /// El renglón de abajo: qué conviene hacer ahora. Lo calcula la pantalla
-  /// y llega armado, así que esto no sabe nada de la regla.
+  /// Qué conviene hacer ahora. Lo calcula la pantalla y llega armado, así
+  /// que esto no sabe nada de la regla.
   final String queHacer;
+
+  final VoidCallback? alVerElAlbum;
 
   @override
   Widget build(BuildContext context) {
-    final animo = animoDe(progreso.luces);
     return Container(
-      padding: const EdgeInsets.fromLTRB(14, 11, 14, 11),
+      padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
       decoration: BoxDecoration(
         color: Colors.white.withValues(alpha: 0.94),
         borderRadius: BorderRadius.circular(16),
@@ -410,25 +400,31 @@ class _LasLuces extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              for (var cual = 0; cual < cuantasLuces; cual++)
-                _Luz(
-                  color: animoDeLaLuz(cual).color,
-                  prendida: cual < progreso.luces,
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(child: _ComoVenis(progreso: progreso)),
+                // La raya del medio: sin ella las dos mitades se leen
+                // como una sola cosa desordenada.
+                const VerticalDivider(
+                  width: 17,
+                  thickness: 1,
+                  color: Tema.borde,
                 ),
-            ],
+                Expanded(child: _ElAlbum(alVerElAlbum: alVerElAlbum)),
+              ],
+            ),
           ),
           const SizedBox(height: 9),
           Text(
             queHacer,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: TextStyle(
+            style: const TextStyle(
               fontSize: 13.5,
               fontWeight: FontWeight.w700,
-              color: animo.color,
+              color: Tema.verdeOscuro,
             ),
           ),
         ],
@@ -437,26 +433,149 @@ class _LasLuces extends StatelessWidget {
   }
 }
 
-class _Luz extends StatelessWidget {
-  const _Luz({required this.color, required this.prendida});
+/// La mitad izquierda: los días seguidos y la semana.
+class _ComoVenis extends StatelessWidget {
+  const _ComoVenis({required this.progreso});
 
-  final Color color;
-  final bool prendida;
+  final Progreso progreso;
 
   @override
   Widget build(BuildContext context) {
-    // Apagada se dibuja igual, en gris: el lugar vacío es la mitad del
-    // mensaje. Si las apagadas no se vieran, tener una luz y tener seis
-    // se verían parecido.
+    final racha = progreso.racha;
+    return Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.baseline,
+          textBaseline: TextBaseline.alphabetic,
+          children: [
+            Text(
+              '$racha',
+              style: TextStyle(
+                fontSize: 26,
+                height: 1,
+                fontWeight: FontWeight.w800,
+                // En cero el número no grita: todavía no hay nada que
+                // festejar y un 0 en verde fuerte se lee como un error.
+                color: racha == 0 ? Tema.textoTenue : Tema.verde,
+              ),
+            ),
+            const SizedBox(width: 6),
+            Flexible(
+              child: Text(
+                comoVaLaRacha(racha),
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(
+                  fontSize: 11.5,
+                  height: 1.15,
+                  fontWeight: FontWeight.w600,
+                  color: Tema.textoTenue,
+                ),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 7),
+        _LaSemana(progreso: progreso),
+      ],
+    );
+  }
+}
+
+/// Los siete días, del más viejo al de hoy.
+///
+/// El hueco del día que falta es la mitad del mensaje: un número solo
+/// dice cómo venís, y el agujero del martes vacío es lo que hace abrir la
+/// app. Por eso los días sin practicar se dibujan, en gris, y no se
+/// esconden.
+class _LaSemana extends StatelessWidget {
+  const _LaSemana({required this.progreso});
+
+  final Progreso progreso;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        for (var atras = diasDeLaSemana - 1; atras >= 0; atras--)
+          Padding(
+            padding: EdgeInsets.only(right: atras == 0 ? 0 : 5),
+            child: _UnDia(
+              practico: progreso.practicoHace(atras),
+              esHoy: atras == 0,
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+class _UnDia extends StatelessWidget {
+  const _UnDia({required this.practico, required this.esHoy});
+
+  final bool practico;
+  final bool esHoy;
+
+  @override
+  Widget build(BuildContext context) {
     return Container(
-      width: 34,
-      height: 34,
+      width: 11,
+      height: 11,
       decoration: BoxDecoration(
-        color: prendida ? color : const Color(0xFFEDF1EE),
+        color: practico ? Tema.verde : const Color(0xFFEDF1EE),
         shape: BoxShape.circle,
-        border: prendida
+        // Hoy lleva anillo aunque todavía no se haya practicado: marca
+        // cuál de los siete es el que está en juego ahora.
+        border: esHoy && !practico
+            ? Border.all(color: Tema.verde, width: 1.6)
+            : practico
             ? null
-            : Border.all(color: const Color(0xFFDDE3E0), width: 2),
+            : Border.all(color: const Color(0xFFDDE3E0), width: 1.4),
+      ),
+    );
+  }
+}
+
+/// La mitad derecha: el álbum del viaje.
+///
+/// El texto va en italiano porque lo dice el perrito, y porque es de las
+/// pocas frases de la app que se entienden sin saber italiano.
+class _ElAlbum extends StatelessWidget {
+  const _ElAlbum({this.alVerElAlbum});
+
+  final VoidCallback? alVerElAlbum;
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: alVerElAlbum,
+      borderRadius: BorderRadius.circular(Tema.radioChico),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 4),
+        child: Row(
+          children: [
+            Image.asset(
+              'assets/camino/perrito_album.png',
+              height: 42,
+              fit: BoxFit.contain,
+            ),
+            const SizedBox(width: 7),
+            const Expanded(
+              child: Text(
+                'Guarda il mio album',
+                maxLines: 2,
+                style: TextStyle(
+                  fontSize: 12.5,
+                  height: 1.2,
+                  fontWeight: FontWeight.w700,
+                  color: Tema.verdeOscuro,
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

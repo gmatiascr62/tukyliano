@@ -16,7 +16,6 @@ import 'datos/reproductor.dart';
 import 'datos/repositorio_verbos.dart';
 import 'datos/voz.dart';
 import 'ia/servidor.dart';
-import 'logica/luces.dart';
 import 'modelos/destino.dart';
 import 'modelos/percorso.dart';
 import 'modelos/seccion.dart';
@@ -289,11 +288,10 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
 
   Future<void> _cargarProgreso() async {
     await _progreso.cargar();
-    // Las semanas sin estudiar se cobran una sola vez, al arrancar, y
-    // sólo apagan luces. Antes esto también hacía falta cuando terminaba
-    // de cargar el camino, porque el castigo necesitaba saber qué ciudad
-    // retroceder; desde que no retrocede ninguna, con el progreso alcanza.
-    cobrarElOlvido(_progreso);
+    // Acá se cobraban las semanas sin estudiar, apagando una luz por
+    // cada una. No hay nada que cobrar: desde que la barra cuenta días
+    // seguidos, no venir corta la racha y nada más, que es castigo
+    // suficiente y no hace falta escribirlo en ningún lado.
     if (!mounted) return;
     setState(() {});
   }
