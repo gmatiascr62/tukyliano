@@ -19,7 +19,11 @@ pluginManagement {
 
 plugins {
     id("dev.flutter.flutter-plugin-loader") version "1.0.0"
-    id("com.android.application") version "9.0.1" apply false
+    // 9.1.1 y no 9.0.1 porque flutter_local_notifications y la versión de
+    // androidx.core que arrastra exigen 9.1.0 o más. El build falló con
+    // 9.0.1 diciéndolo con todas las letras: "requires Android Gradle
+    // plugin 9.1.0 or higher".
+    id("com.android.application") version "9.1.1" apply false
     id("org.jetbrains.kotlin.android") version "2.3.20" apply false
 }
 
