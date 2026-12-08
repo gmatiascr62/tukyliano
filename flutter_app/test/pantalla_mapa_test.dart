@@ -148,6 +148,9 @@ void main() {
         _ciudad('palermo', lecciones: _conLecciones),
       ], progreso: _progresoCon(['palermo-1']));
 
+      // Vuelve a alcanzar con buscar el título en cualquier lado: desde
+      // que se sacó el renglón de "Seguís en…", la lección que toca no se
+      // nombra en ninguna parte de la pantalla.
       expect(find.textContaining('Ha fame'), findsNothing);
       expect(find.byIcon(Icons.play_arrow_rounded), findsNothing);
     });

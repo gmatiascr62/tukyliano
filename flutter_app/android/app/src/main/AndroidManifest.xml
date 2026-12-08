@@ -39,6 +39,18 @@
          cortaba, sin notificación y sin ningún error. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
 
+    <!-- Para que el aviso de los tres días sin practicar sobreviva al
+         reinicio del celular. Android borra todas las alarmas al apagarse,
+         así que el receiver de abajo las vuelve a poner al arrancar. Sin
+         esto el aviso se pierde en silencio y el único que se entera es el
+         que no vuelve nunca más.
+
+         NO se pide SCHEDULE_EXACT_ALARM a propósito: el aviso se programa
+         inexacto, que no necesita permiso y que Google no mira con lupa al
+         publicar. Un recordatorio de tres días no se arruina porque suene
+         a las siete y cuarto en vez de a las siete. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+
     <!-- La copia de seguridad de Android: guarda los archivos privados de
          la app en el Drive del usuario y los devuelve al reinstalar o al
          estrenar teléfono. Es lo más parecido a lo que hacen las apps con
@@ -111,6 +123,21 @@
                 <action android:name="android.intent.action.MEDIA_BUTTON"/>
             </intent-filter>
         </receiver>
+
+        <!-- Vuelve a programar el aviso de los tres días después de que
+             el celular se reinicia. Lo trae flutter_local_notifications. -->
+        <receiver
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver"
+            android:exported="false"/>
 
         <!-- Don't delete the meta-data below.
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
