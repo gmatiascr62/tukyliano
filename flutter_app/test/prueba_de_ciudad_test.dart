@@ -69,7 +69,7 @@ const _prueba = Leccion(
 
 Future<void> _abrir(
   WidgetTester tester, {
-  VoidCallback? alTerminar,
+  void Function(int)? alTerminar,
   int semilla = 3,
 }) async {
   usarPantallaDeCelular(tester);
@@ -153,7 +153,7 @@ void main() {
 
   testWidgets('aprobada: avisa y la da por hecha', (tester) async {
     var termino = false;
-    await _abrir(tester, alTerminar: () => termino = true);
+    await _abrir(tester, alTerminar: (_) => termino = true);
 
     final pasos = pasosDePrueba(_prueba, _dadas, Random(3));
     await jugarHasta(tester, pasos, pasos.length);
@@ -172,7 +172,7 @@ void main() {
     tester,
   ) async {
     var termino = false;
-    await _abrir(tester, alTerminar: () => termino = true);
+    await _abrir(tester, alTerminar: (_) => termino = true);
 
     final pasos = pasosDePrueba(_prueba, _dadas, Random(3));
     for (final paso in pasos) {

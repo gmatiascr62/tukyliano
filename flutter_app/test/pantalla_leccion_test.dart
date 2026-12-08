@@ -38,7 +38,7 @@ const _leccion = Leccion(
 
 Future<VozFalsa> _abrir(
   WidgetTester tester, {
-  VoidCallback? alTerminar,
+  void Function(int)? alTerminar,
   VoidCallback? alSalir,
   int semilla = 7,
 }) async {
@@ -78,7 +78,7 @@ void main() {
     tester,
   ) async {
     var termino = false;
-    await _abrir(tester, alTerminar: () => termino = true);
+    await _abrir(tester, alTerminar: (_) => termino = true);
 
     final pasos = pasosDe(_leccion, azar: Random(7));
     await jugarHasta(tester, pasos, pasos.length);
@@ -93,6 +93,54 @@ void main() {
     expect(termino, isFalse, reason: 'todavía no se apretó Terminar');
     await botonDeAbajo(tester);
     expect(termino, isTrue);
+  });
+
+  testWidgets('al terminar informa cuántos errores costó: sin ninguno, cero', (
+    tester,
+  ) async {
+    // De este número salen las estrellas de la ciudad. Se calculaba desde
+    // siempre —es el de "7 de 8 bien"— y se tiraba al salir; ahora sale.
+    int? errores;
+    await _abrir(tester, alTerminar: (cuantos) => errores = cuantos);
+
+    final pasos = pasosDe(_leccion, azar: Random(7));
+    await jugarHasta(tester, pasos, pasos.length);
+    await botonDeAbajo(tester);
+
+    expect(errores, 0);
+  });
+
+  testWidgets('una respuesta equivocada se informa como un error', (
+    tester,
+  ) async {
+    // Lo que importa es que el número sea el de verdad y no una
+    // constante: con cero siempre, todas las ciudades darían tres
+    // estrellas y nadie lo notaría hasta mucho después.
+    int? errores;
+    await _abrir(tester, alTerminar: (cuantos) => errores = cuantos);
+
+    final pasos = pasosDe(_leccion, azar: Random(7));
+    final cual = pasos.indexWhere((p) => p is ElegirTraduccion);
+    expect(cual, isNot(-1), reason: 'la lección de prueba tiene que tener una');
+
+    await jugarHasta(tester, pasos, cual);
+    final paso = pasos[cual] as ElegirTraduccion;
+    final equivocada = paso.opciones.firstWhere(
+      (opcion) => opcion != paso.palabra.espanol,
+    );
+    await tester.tap(find.text(equivocada).last);
+    await tester.pumpAndSettle();
+    await botonDeAbajo(tester);
+    await botonDeAbajo(tester);
+
+    for (var i = cual + 1; i < pasos.length; i++) {
+      await contestarBien(tester, pasos[i]);
+      await botonDeAbajo(tester);
+      if (seContesta(pasos[i])) await botonDeAbajo(tester);
+    }
+    await botonDeAbajo(tester);
+
+    expect(errores, 1);
   });
 
   testWidgets('no se puede comprobar sin haber elegido nada', (tester) async {
@@ -201,7 +249,7 @@ void main() {
             voz: VozFalsa(),
             azar: Random(5),
             alSalir: () {},
-            alTerminar: () {},
+            alTerminar: (_) {},
           ),
         ),
       ),
@@ -221,7 +269,7 @@ void main() {
     await _abrir(
       tester,
       alSalir: () => salio = true,
-      alTerminar: () => termino = true,
+      alTerminar: (_) => termino = true,
     );
 
     await tester.tap(find.byTooltip('Salir'));

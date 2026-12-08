@@ -45,7 +45,12 @@ class PantallaLeccion extends StatefulWidget {
   final String abre;
 
   /// La lección se dio por hecha. Lo llama el botón del final.
-  final VoidCallback? alTerminar;
+  /// Avisa que se terminó, con cuántas respuestas salieron mal.
+  ///
+  /// Los errores se contaban acá desde siempre —son los que se muestran
+  /// en "7 de 8 bien"— y se tiraban al salir. Ahora salen, porque de
+  /// ellos vienen las estrellas de la ciudad.
+  final void Function(int errores)? alTerminar;
 
   /// La flecha de atrás: se sale sin darla por hecha.
   final VoidCallback? alSalir;
@@ -473,7 +478,12 @@ class _PantallaLeccionState extends State<PantallaLeccion> {
   Widget _abajo() {
     final (texto, alTocar) = switch (_termino) {
       true when !_aprobo => ('Volver a intentar', _volverAIntentar),
-      true => ('Terminar', widget.alTerminar),
+      true => (
+        'Terminar',
+        widget.alTerminar == null
+            ? null
+            : () => widget.alTerminar!(_contestadas - _bien),
+      ),
       false when _hayQueComprobar && !_comprobado => (
         'Comprobar',
         _sePuedeComprobar ? _comprobar : null,

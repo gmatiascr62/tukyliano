@@ -37,13 +37,21 @@ final _conLecciones = [
   const Leccion(id: 'palermo-2', titulo: 'Ha fame'),
 ];
 
-Progreso _progresoCon(List<String> hechas) {
+Progreso _progresoCon(List<String> hechas, {int? errores}) {
   final progreso = Progreso(carpeta: () async => null);
   for (final id in hechas) {
-    progreso.termino(id);
+    progreso.termino(id, errores: errores);
   }
   return progreso;
 }
+
+/// Cuántas estrellas doradas hay en pantalla. Se dibujan las tres
+/// siempre —las que faltan en gris— así que contar iconos no alcanza:
+/// hay que mirar el color.
+int _doradas(WidgetTester tester) => tester
+    .widgetList<Icon>(find.byIcon(Icons.star_rounded))
+    .where((estrella) => estrella.color == const Color(0xFFF5B301))
+    .length;
 
 Future<void> _abrir(
   WidgetTester tester,
@@ -156,97 +164,63 @@ void main() {
     });
   });
 
-  group('el perrito', () {
-    // Se para al lado de la ciudad que toca y se desliza a la siguiente
-    // cuando esa se termina. Lo que se mide acá es **dónde queda**, que es
-    // justo lo que a ojo no se ve: en una foto chiquita un perrito 20
-    // puntos corrido parece bien puesto igual.
-    const pantalla = Size(420, 900);
-    final mapa = dondeEntraElMapa(pantalla);
-    double bordeIzquierdoDe(double x) =>
-        mapa.left + x * mapa.width - ladoDeLaChapa / 2;
-    double baseDe(double y) =>
-        mapa.top + y * mapa.height - loQueSubeLaChapa + ladoDeLaChapa;
+  group('las estrellas', () {
 
-    AnimatedPositioned donde(WidgetTester tester) =>
-        tester.widget<AnimatedPositioned>(find.byType(AnimatedPositioned));
-
-    final dosCiudades = [
-      _ciudad('palermo', lecciones: _conLecciones, x: 0.2, y: 0.3),
-      _ciudad(
-        'napoli',
-        lecciones: [const Leccion(id: 'napoli-1', titulo: 'Due caffè')],
-        x: 0.8,
-        y: 0.7,
-      ),
-    ];
-
-    testWidgets('está parado al lado de la ciudad que toca, no encima', (
+    testWidgets('la ciudad terminada sin un error lleva las tres', (
       tester,
     ) async {
-      await _abrir(tester, dosCiudades);
-      final perrito = donde(tester);
+      await _abrir(tester, [
+        _ciudad('palermo', lecciones: _conLecciones),
+      ], progreso: _progresoCon(['palermo-1', 'palermo-2'], errores: 0));
 
-      // Pegado al borde izquierdo de la chapita, sin pisarla.
-      final aLaDerechaDelPerrito = perrito.left! + anchoDelPerrito;
-      expect(aLaDerechaDelPerrito, lessThanOrEqualTo(bordeIzquierdoDe(0.2)));
-      expect(aLaDerechaDelPerrito, greaterThan(bordeIzquierdoDe(0.2) - 8));
-
-      // Y apoyado en la base de la chapita, para que no quede flotando.
-      expect(perrito.top! + altoDelPerrito, closeTo(baseDe(0.3), 1));
-
-      // Angosto: ocupa menos de lo que ocupa la chapita de la ciudad.
-      //
-      // Era "más bajo que la chapita" hasta que Matías lo pidió más
-      // grande, y de alto ahora la pasa un poco. Lo que sigue valiendo es
-      // esto: el perrito es flaco y la chapita cuadrada, así que al lado
-      // de la ciudad sigue siendo el acompañante y no el protagonista.
-      expect(anchoDelPerrito, lessThan(ladoDeLaChapa));
+      expect(find.byIcon(Icons.star_rounded), findsNWidgets(3));
+      expect(_doradas(tester), 3);
     });
 
-    testWidgets(
-      'se corre a la ciudad siguiente cuando se termina la de ahora',
-      (tester) async {
-        await _abrir(
-          tester,
-          dosCiudades,
-          progreso: _progresoCon(['palermo-1', 'palermo-2']),
-        );
-        final perrito = donde(tester);
-
-        expect(
-          perrito.left! + anchoDelPerrito,
-          closeTo(bordeIzquierdoDe(0.8), 8),
-          reason: 'Palermo está hecha: el perrito ya tiene que estar en Napoli',
-        );
-        expect(perrito.top! + altoDelPerrito, closeTo(baseDe(0.7), 1));
-      },
-    );
-
-    testWidgets('sin ciudades no se cae la pantalla', (tester) async {
-      // Mientras el camino carga, la lista viene vacía. La primera versión
-      // buscaba igual la ciudad del perrito y se caía entera, con la
-      // pantalla en blanco: lo agarraron los tests de las otras secciones,
-      // que abren la app sin camino. Queda acá para que no vuelva.
-      await _abrir(tester, const []);
-
-      expect(tester.takeException(), isNull);
-      expect(find.byType(AnimatedPositioned), findsNothing);
-    });
-
-    testWidgets('con todo terminado se queda en la última, no desaparece', (
+    testWidgets('con errores quedan dos doradas y una apagada', (
       tester,
     ) async {
-      await _abrir(
-        tester,
-        dosCiudades,
-        progreso: _progresoCon(['palermo-1', 'palermo-2', 'napoli-1']),
-      );
+      await _abrir(tester, [
+        _ciudad('palermo', lecciones: _conLecciones),
+      ], progreso: _progresoCon(['palermo-1', 'palermo-2'], errores: 2));
 
-      expect(
-        donde(tester).left! + anchoDelPerrito,
-        closeTo(bordeIzquierdoDe(0.8), 8),
-      );
+      expect(find.byIcon(Icons.star_rounded), findsNWidgets(3));
+      expect(_doradas(tester), 2);
     });
+
+    testWidgets('sin terminar no hay ninguna, ni apagada', (tester) async {
+      // Ni siquiera el hueco: una ciudad a medias con tres estrellas
+      // grises arriba parece que te están puntuando mal.
+      await _abrir(tester, [
+        _ciudad('palermo', lecciones: _conLecciones),
+      ], progreso: _progresoCon(['palermo-1'], errores: 0));
+
+      expect(find.byIcon(Icons.star_rounded), findsNothing);
+    });
+
+    testWidgets('terminada antes de que se guardaran las notas, tampoco', (
+      tester,
+    ) async {
+      // El caso de los diez que ya tienen la app instalada.
+      await _abrir(tester, [
+        _ciudad('palermo', lecciones: _conLecciones),
+      ], progreso: _progresoCon(['palermo-1', 'palermo-2']));
+
+      expect(find.byIcon(Icons.star_rounded), findsNothing);
+    });
+  });
+
+  // Acá había un grupo entero sobre el perrito del mapa: dónde se
+  // paraba, cómo se deslizaba a la ciudad siguiente, qué pasaba sin
+  // ciudades. Lo sacó Matías —"solo dejamos el del botón del álbum"—,
+  // así que los tests se van con él. El perrito que queda, el del botón,
+  // lo prueba widget_test desde la app entera, que es donde importa.
+  testWidgets('el perrito ya no está en el mapa', (tester) async {
+    await _abrir(tester, [_ciudad('palermo', lecciones: _conLecciones)]);
+
+    final dibujos = tester
+        .widgetList<Image>(find.byType(Image))
+        .map((i) => (i.image as AssetImage).assetName);
+    expect(dibujos, isNot(contains('assets/camino/perrito.png')));
   });
 }

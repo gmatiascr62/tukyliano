@@ -256,8 +256,14 @@ Future<Progreso> progresoConLecciones(int cuantas, List<Ciudad> camino) async {
   ];
   final hasta =
       int.tryParse(Platform.environment['LECCIONES'] ?? '') ?? cuantas;
+  // Con ERRORES=2 todas las lecciones se dan por hechas con dos errores,
+  // que es como se mira la ciudad con dos estrellas en vez de tres. Sin
+  // ERRORES salen perfectas. Con ERRORES=-1 no se anota nota ninguna,
+  // que es el caso del que ya tenía la app antes de las estrellas: la
+  // ciudad queda terminada y sin estrellas.
+  final errores = int.tryParse(Platform.environment['ERRORES'] ?? '') ?? 0;
   for (var i = 0; i < hasta && i < todas.length; i++) {
-    progreso.termino(todas[i]);
+    progreso.termino(todas[i], errores: errores < 0 ? null : errores);
   }
   return progreso;
 }
@@ -766,7 +772,7 @@ void main() {
               voz: VozFalsa(),
               azar: Random(7),
               alSalir: () {},
-              alTerminar: () {},
+              alTerminar: (_) {},
             ),
           ),
           despuesDeAbrir: (tester) async {

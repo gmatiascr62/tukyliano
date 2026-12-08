@@ -48,6 +48,18 @@ class Progreso {
   /// quedó lejos.
   int _racha = 0;
 
+  /// Cuántos errores costó cada lección, por id.
+  ///
+  /// De acá salen las estrellas de la ciudad. Se guarda **el mejor
+  /// intento**, nunca el último: si rehacer una lección pudiera bajar las
+  /// estrellas, las estrellas empujarían a no practicar, que es lo
+  /// contrario de para qué están.
+  ///
+  /// Una lección hecha puede no estar acá, y eso no es un error: son las
+  /// que se hicieron antes de que esto existiera. Ahí no hay nota, y lo
+  /// que corresponde es no mostrar estrellas en vez de inventar uná.
+  final Map<String, int> _errores = {};
+
   /// Las lecciones del camino que ya se hicieron, por id.
   ///
   /// Van acá y no en un archivo aparte porque es lo mismo: cuánto llevás
@@ -141,6 +153,17 @@ class Progreso {
       // archivos sí traen —luces, haciaLaLuz, ultimaContada,
       // diaDeLaUltima— se ignora y se va solo en el próximo guardado.
       _racha = datos['racha'] as int? ?? _rachaSegunLosDias();
+      // Los archivos anteriores a las estrellas no traen esto, y queda
+      // vacío a propósito: las ciudades ya terminadas se ven sin
+      // estrellas hasta que se rehagan sus lecciones. Lo decidió Matías
+      // sabiendo el costo, porque la alternativa era inventar una nota
+      // que nadie midió.
+      _errores
+        ..clear()
+        ..addAll({
+          for (final cual in (datos['errores'] as Map? ?? {}).entries)
+            cual.key.toString(): (cual.value as num).toInt(),
+        });
     } catch (_) {
       // Un archivo roto no tiene que impedir usar la app: se arranca de cero.
     }
@@ -167,11 +190,23 @@ class Progreso {
     _guardar();
   }
 
-  /// Se terminó una lección del camino.
-  void termino(String leccion) {
+  /// Se terminó una lección del camino, con [errores] respuestas
+  /// erradas.
+  ///
+  /// Con [errores] en null no se anota nota ninguna: es lo que pasa
+  /// cuando la lección no tiene nada que contestar —leer un cuento, por
+  /// ejemplo—, y ahí no hay nada que puntuar.
+  void termino(String leccion, {int? errores}) {
     _hechas.add(leccion);
+    if (errores != null) {
+      final antes = _errores[leccion];
+      if (antes == null || errores < antes) _errores[leccion] = errores;
+    }
     practico();
   }
+
+  /// Cuántos errores costó esa lección, o null si no hay nota.
+  int? erroresDe(String leccion) => _errores[leccion];
 
   /// La racha contada caminando [_dias] para atrás desde el último día
   /// practicado. Sólo se usa para los archivos viejos, que no la traen
@@ -215,6 +250,7 @@ class Progreso {
           'dias': _dias.toList()..sort(),
           'hechas': _hechas.toList()..sort(),
           'racha': _racha,
+          'errores': _errores,
         }),
       );
     } catch (_) {
