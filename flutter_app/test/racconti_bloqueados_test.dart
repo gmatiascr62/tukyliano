@@ -171,7 +171,7 @@ void main() {
             voz: VozFalsa(),
             azar: Random(2),
             alSalir: () {},
-            alTerminar: () {},
+            alTerminar: (_) {},
           ),
         ),
       ),

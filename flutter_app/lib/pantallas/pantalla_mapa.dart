@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../datos/progreso.dart';
+import '../logica/estrellas.dart';
 import '../logica/racha.dart';
 import '../modelos/destino.dart';
 import '../modelos/percorso.dart';
@@ -38,18 +39,9 @@ Rect dondeEntraElMapa(Size pantalla, {double proporcion = proporcionDelMapa}) {
 
 /// Cuánto mide de lado la chapita de una ciudad, y cuánto sube respecto
 /// del punto del mapa.
-///
-/// Está acá arriba y no adentro de [_Ciudad] porque el perrito se para
-/// **al lado** de la chapita: si las dos medidas no son las mismas, queda
-/// flotando o pisándola.
 const double ladoDeLaChapa = 54;
 const double ladoApagada = 46;
 const double loQueSubeLaChapa = 34;
-
-/// El perrito que acompaña el camino: cuánto mide y la proporción del
-/// dibujo (124 x 220, ya recortado).
-const double altoDelPerrito = 72;
-const double anchoDelPerrito = altoDelPerrito * 124 / 220;
 
 /// El mapa de Italia: la primera pantalla de la app.
 ///
@@ -82,8 +74,7 @@ class PantallaMapa extends StatelessWidget {
   final Progreso progreso;
   final void Function(Ciudad)? alElegir;
 
-  /// Tocar al perrito abre el álbum del viaje. Si no viene, el perrito se
-  /// dibuja igual pero no se toca.
+  /// Abre el álbum del viaje, desde el botón de la barra de abajo.
   final VoidCallback? alVerElAlbum;
 
   /// Las herramientas de siempre: la radio, el chat, los cuentos. Si no
@@ -123,12 +114,6 @@ class PantallaMapa extends StatelessWidget {
                 abierta: _abierta(i),
                 terminada: _terminada(ciudades[i]),
               ),
-            // Mientras el camino no terminó de cargar no hay ciudades, y
-            // entonces no hay dónde pararlo. Sin esto la pantalla se caía
-            // entera en ese momento: lo encontraron los tests de las otras
-            // secciones, que abren la app sin camino.
-            if (ciudades.isNotEmpty)
-              _elPerrito(ciudades[_dondeVaElPerrito], mapa),
             const Positioned(top: 10, left: 14, right: 14, child: _Banner()),
             Positioned(
               left: 14,
@@ -148,57 +133,11 @@ class PantallaMapa extends StatelessWidget {
     );
   }
 
-  /// En qué ciudad está parado el perrito: la que toca.
-  ///
-  /// Si ya están todas hechas se queda en la última, que es hasta donde
-  /// llegó; y si no hay ninguna abierta todavía, en la primera.
-  int get _dondeVaElPerrito {
-    for (var i = 0; i < ciudades.length; i++) {
-      if (_abierta(i) && !_terminada(ciudades[i])) return i;
-    }
-    for (var i = ciudades.length - 1; i >= 0; i--) {
-      if (_terminada(ciudades[i])) return i;
-    }
-    return 0;
-  }
-
-  /// El perrito, parado al lado de la chapita de la ciudad que toca.
-  ///
-  /// **No camina: se desliza.** Lo pidió así Matías —"que no tenga
-  /// animación de los pies caminando, solo que se desplace"— y además es
-  /// lo honesto: un muñequito moviendo las patas sin avanzar queda peor
-  /// que uno que no las mueve. Cuando se termina una ciudad y se abre la
-  /// siguiente, [AnimatedPositioned] lo lleva solo de una a la otra.
-  ///
-  /// Mide menos que la chapita a propósito: lo que manda en la pantalla
-  /// es el camino, y el perrito acompaña.
-  Widget _elPerrito(Ciudad donde, Rect mapa) {
-    return AnimatedPositioned(
-      duration: const Duration(milliseconds: 900),
-      curve: Curves.easeInOut,
-      // A la izquierda de la chapita y apoyado en su base, para que se
-      // lea como que está parado al lado y no encima.
-      left:
-          mapa.left +
-          donde.x * mapa.width -
-          ladoDeLaChapa / 2 -
-          anchoDelPerrito -
-          2,
-      top:
-          mapa.top +
-          donde.y * mapa.height -
-          loQueSubeLaChapa +
-          ladoDeLaChapa -
-          altoDelPerrito,
-      width: anchoDelPerrito,
-      height: altoDelPerrito,
-      // Ya no se toca: al álbum se entra por el botón de la barra de
-      // abajo, que lo dice con todas las letras. Acá el perrito es la
-      // marca de en qué ciudad vas, y una marca que además fuera botón
-      // obligaba a adivinar que se podía tocar.
-      child: Image.asset('assets/camino/perrito.png', fit: BoxFit.contain),
-    );
-  }
+  // Acá vivían `_dondeVaElPerrito` y `_elPerrito`, que ponían al
+  // perrito al lado de la ciudad que tocaba y lo deslizaban a la
+  // siguiente al terminarla. Los sacó Matías: "solo dejamos el del botón
+  // del álbum". La marca de dónde vas la da ahora la chapita encendida,
+  // que ya la daba.
 
   Widget _ponerla(
     Ciudad ciudad,
@@ -215,6 +154,7 @@ class PantallaMapa extends StatelessWidget {
         ciudad: ciudad,
         abierta: abierta,
         terminada: terminada,
+        estrellas: estrellasDeLaCiudad(ciudad, progreso),
         alTocar: abierta && alElegir != null ? () => alElegir!(ciudad) : null,
       ),
     );
@@ -226,12 +166,18 @@ class _Ciudad extends StatelessWidget {
     required this.ciudad,
     required this.abierta,
     required this.terminada,
+    required this.estrellas,
     this.alTocar,
   });
 
   final Ciudad ciudad;
   final bool abierta;
   final bool terminada;
+
+  /// Las estrellas ganadas, o null si todavía no corresponde mostrarlas.
+  /// Lo decide `estrellasDeLaCiudad`; acá sólo se dibuja.
+  final int? estrellas;
+
   final VoidCallback? alTocar;
 
   @override
@@ -244,11 +190,25 @@ class _Ciudad extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
+          // Las estrellas van arriba de la chapita y ocupan lugar sólo
+          // cuando están: si reservaran el hueco siempre, las ciudades
+          // sin estrellas quedarían con un agujero arriba y el camino se
+          // vería desprolijo.
+          if (estrellas != null) _LasEstrellas(cuantas: estrellas!),
           Container(
             width: lado,
             height: lado,
             decoration: BoxDecoration(
-              color: encendida ? Colors.white : const Color(0xFFE8EBE9),
+              // Terminada, el fondo es la bandera italiana en pastel.
+              // Sólo el color: el dibujo de la ciudad va encima y tiene
+              // que seguir leyéndose, así que los tres colores son casi
+              // blancos. Una bandera saturada acá convertiría el mapa en
+              // una fila de banderitas y taparía los dibujos, que son lo
+              // que distingue una ciudad de otra.
+              color: terminada
+                  ? null
+                  : (encendida ? Colors.white : const Color(0xFFE8EBE9)),
+              gradient: terminada ? _laBandera : null,
               borderRadius: BorderRadius.circular(16),
               border: abierta && !terminada
                   ? Border.all(color: Tema.verde, width: 3)
@@ -295,6 +255,25 @@ class _Ciudad extends StatelessWidget {
       ),
     );
   }
+
+  /// La bandera de Italia en pastel, para el fondo de la ciudad hecha.
+  ///
+  /// Van franjas duras y no un degradé suave —los `stops` repetidos
+  /// cortan seco en cada tercio— porque una bandera con los colores
+  /// mezclados entre sí no se lee como una bandera.
+  static const LinearGradient _laBandera = LinearGradient(
+    begin: Alignment.centerLeft,
+    end: Alignment.centerRight,
+    colors: [
+      Color(0xFFDDEFDC),
+      Color(0xFFDDEFDC),
+      Color(0xFFFBFBF8),
+      Color(0xFFFBFBF8),
+      Color(0xFFFADEDC),
+      Color(0xFFFADEDC),
+    ],
+    stops: [0, 1 / 3, 1 / 3, 2 / 3, 2 / 3, 1],
+  );
 
   /// La matriz que deja una imagen en blanco y negro. Así el mismo dibujo
   /// sirve apagado y encendido: no hacen falta dos versiones de cada uno.
@@ -546,6 +525,42 @@ class _ElAlbum extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// Las estrellas de una ciudad terminada.
+///
+/// Se dibujan las tres siempre: las que faltan en gris y apagadas. El
+/// hueco es la mitad del mensaje —dos estrellas con una apagada al lado
+/// dicen "te faltó poco", dos sueltas no dicen nada—, y es lo mismo que
+/// hacen los puntitos de la semana en la barra de abajo.
+class _LasEstrellas extends StatelessWidget {
+  const _LasEstrellas({required this.cuantas});
+
+  final int cuantas;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        for (var cual = 0; cual < cuantasEstrellas; cual++)
+          Icon(
+            Icons.star_rounded,
+            size: 19,
+            color: cual < cuantas
+                ? const Color(0xFFF5B301)
+                : const Color(0x66FFFFFF),
+            shadows: const [
+              Shadow(
+                color: Color(0x99000000),
+                blurRadius: 3,
+                offset: Offset(0, 1),
+              ),
+            ],
+          ),
+      ],
     );
   }
 }

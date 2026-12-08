@@ -630,8 +630,8 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
           antes: _loDadoAntesDe(haciendo),
           abre: _cuentoQueAbre(haciendo),
           alSalir: _cerrarLeccion,
-          alTerminar: () {
-            _progreso.termino(haciendo.id);
+          alTerminar: (errores) {
+            _progreso.termino(haciendo.id, errores: errores);
             _cerrarLeccion();
           },
         );

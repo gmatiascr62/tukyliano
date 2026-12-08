@@ -3,8 +3,14 @@ import 'package:flutter/material.dart';
 import '../datos/progreso.dart';
 import '../logica/album.dart';
 import '../modelos/percorso.dart';
-import '../pantallas/pantalla_mapa.dart' show altoDelPerrito;
 import '../tema.dart';
+
+/// Cuánto mide el perrito de la cabecera.
+///
+/// Era una constante del mapa, que es donde el perrito vivía. Desde que
+/// se lo sacó del mapa, esta pantalla es la única que lo dibuja grande y
+/// la medida vive acá.
+const double altoDelPerrito = 72;
 
 /// Dónde viven las fotos del álbum.
 const String carpetaDeFotos = 'assets/album';
