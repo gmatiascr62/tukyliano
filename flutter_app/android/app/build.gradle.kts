@@ -28,7 +28,15 @@ android {
     // Android y cambiarlo obligaría a desinstalar y reinstalar. Mover el
     // namespace no le cambia nada al usuario.
     namespace = "org.gmatiascr62.tukyliano.flutter"
-    compileSdk = flutter.compileSdkVersion
+    // 37 a mano en vez del que trae Flutter (36), porque
+    // flutter_local_notifications pide compilar contra 37 o más.
+    //
+    // Esto NO cambia nada para el que ya tiene la app instalada:
+    // compileSdk es contra qué APIs se compila, y es independiente de
+    // targetSdk —que opta por comportamientos nuevos de Android— y de
+    // minSdk —que decide en qué celulares se puede instalar—. Los dos
+    // siguen siendo los que trae Flutter.
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
