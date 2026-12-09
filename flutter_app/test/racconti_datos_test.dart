@@ -72,6 +72,16 @@ RepositorioRacconti _repo({
 ///
 /// El apóstrofo queda pegado a lo de la izquierda, que es como funciona la
 /// elisión: "l'acqua" son dos palabras, l' y acqua.
+/// Los renglones que valen para decidir si algo es «largo».
+///
+/// De un cuento suelto, los suyos. De un capítulo, los de la obra entera:
+/// la excusa de ser largo la tiene la novela, no cada uno de sus pedazos.
+int _loQueCuentaDeLargo(Racconto r) => r.serie.isEmpty
+    ? r.lineas.length
+    : _datos.racconti
+          .where((otro) => otro.serie == r.serie)
+          .fold(0, (suma, otro) => suma + otro.lineas.length);
+
 Set<String> _palabras(String texto) {
   final limpio = texto
       .toLowerCase()
@@ -207,16 +217,25 @@ void main() {
     test('un cuento corto no puede zafar de ser graduado', () {
       // La marca es una excepción para los largos, no una puerta para dejar
       // de glosar. Contar cuántos son graduados no sirve como límite: una
-      // novela de diez capítulos gana por número siendo una sola obra. Lo
-      // que sí se puede exigir es que quien no glosa tenga la excusa de ser
-      // largo. Un cuento de doce renglones no la tiene.
+      // novela de veinticinco capítulos gana por número siendo una sola
+      // obra. Lo que sí se puede exigir es que quien no glosa tenga la
+      // excusa de ser largo. Un cuento de doce renglones no la tiene.
+      //
+      // En un capítulo, esa excusa es la de la obra y no la suya: el que
+      // lee el capítulo 23 de «Tuky» viene de leer seiscientos renglones,
+      // aunque ese capítulo tenga diecisiete. Antes esto se medía por
+      // capítulo y pasaba de casualidad, porque los diez de Ferrante son
+      // todos de más de treinta. Donde la regla sigue mordiendo igual es
+      // donde importa: un cuento suelto corto sigue teniendo que glosar.
       for (final r in _datos.racconti.where((r) => !r.graduado)) {
-        expect(r.lineas.length, greaterThanOrEqualTo(30), reason: r.id);
+        expect(_loQueCuentaDeLargo(r), greaterThanOrEqualTo(30), reason: r.id);
       }
     });
 
     test('los cortos siguen todos graduados', () {
-      for (final r in _datos.racconti.where((r) => r.lineas.length < 30)) {
+      for (final r in _datos.racconti.where(
+        (r) => _loQueCuentaDeLargo(r) < 30,
+      )) {
         expect(r.graduado, isTrue, reason: r.id);
       }
     });
@@ -232,29 +251,58 @@ void main() {
     test('los capítulos de la novela salen en orden', () {
       // Comparten nivel, así que el desempate tiene que ser el orden del
       // JSON. Sin eso saldrían barajados y la novela no se podría leer.
-      final capitulos = _datos.racconti
-          .where((r) => r.id.startsWith('ferrante-'))
-          .map((r) => r.id)
-          .toList();
-      expect(capitulos, isNotEmpty);
-      expect(capitulos, orderedEquals(List.of(capitulos)..sort()));
+      for (final prefijo in ['ferrante-', 'tuky-']) {
+        final capitulos = _datos.racconti
+            .where((r) => r.id.startsWith(prefijo))
+            .map((r) => r.id)
+            .toList();
+        expect(capitulos, isNotEmpty, reason: prefijo);
+        expect(
+          capitulos,
+          orderedEquals(List.of(capitulos)..sort()),
+          reason: prefijo,
+        );
+      }
     });
 
-    test('la novela es una sola entrada de la lista, con sus 10 capítulos', () {
-      // Diez capítulos son una obra, no diez cuentos: en la lista tiene que
-      // ocupar un renglón.
-      final novelas = _datos.obras.where((o) => o.tieneCapitulos).toList();
-
-      expect(novelas.length, 1);
-      expect(novelas.single.titulo, 'Il segreto dei Ferrante');
-      expect(novelas.single.capitulos.length, 10);
+    test('cada novela es una sola entrada de la lista, con sus capítulos', () {
+      // Los capítulos de una novela son una obra, no veinticinco cuentos:
+      // en la lista tiene que ocupar un renglón.
+      //
+      // Antes esto decía `novelas.length == 1` y nombraba a Ferrante. Con
+      // la segunda novela eso se volvió falso, y el número escrito a mano
+      // habría vuelto a romperse con la tercera. Ahora se comprueba cada
+      // una contra el prefijo de sus ids, que es lo que de verdad importa:
+      // que estén todos, en orden, y que ninguno se escape de la serie.
+      final novelas = {
+        for (final o in _datos.obras.where((o) => o.tieneCapitulos))
+          o.titulo: o,
+      };
       expect(
-        novelas.single.capitulos.map((c) => c.id),
-        orderedEquals([
-          for (var i = 1; i <= 10; i++)
-            'ferrante-${i.toString().padLeft(2, '0')}',
+        novelas.keys,
+        containsAll(<String>[
+          'Il segreto dei Ferrante',
+          'Tuky e il messaggio di domani',
         ]),
       );
+
+      for (final esperada in <(String, String, int)>[
+        ('Il segreto dei Ferrante', 'ferrante', 10),
+        ('Tuky e il messaggio di domani', 'tuky', 25),
+      ]) {
+        final (titulo, prefijo, cuantos) = esperada;
+        final novela = novelas[titulo];
+        expect(novela, isNotNull, reason: titulo);
+        expect(novela!.capitulos.length, cuantos, reason: titulo);
+        expect(
+          novela.capitulos.map((c) => c.id),
+          orderedEquals([
+            for (var i = 1; i <= cuantos; i++)
+              '$prefijo-${i.toString().padLeft(2, '0')}',
+          ]),
+          reason: titulo,
+        );
+      }
     });
 
     test('los cuentos sueltos siguen siendo uno cada uno', () {
