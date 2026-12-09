@@ -1,40 +1,59 @@
 {
-  "version": 22,
+  "version": 23,
   "nombres": [
-    "Marco",
-    "Anna",
-    "Luca",
-    "Roma",
-    "Napoli",
-    "Italia",
-    "Positano",
-    "Capri",
     "Amalfi",
     "Amalfitana",
-    "Ravello",
-    "Paolo",
-    "Ferrante",
-    "Vittorio",
-    "Riccardo",
-    "Stefano",
-    "Elena",
-    "Ricci",
-    "Rosa",
-    "Giulia",
-    "Bruni",
-    "Teresa",
-    "Costanza",
+    "Anna",
     "Antonio",
-    "Montalcino",
-    "Firenze",
-    "Olbia",
-    "Cagliari",
-    "Palermo",
+    "Aurora",
     "Ballarò",
-    "Lima",
+    "Bellini",
     "Bogotá",
+    "Bruni",
+    "Cagliari",
+    "Capri",
+    "Conti",
+    "Costanza",
+    "Davide",
     "Duomo",
-    "Milano"
+    "Elena",
+    "Ferrante",
+    "Ferri",
+    "Firenze",
+    "Garibaldi",
+    "Giulia",
+    "Italia",
+    "Ivrea",
+    "Leonardo",
+    "Lima",
+    "Luca",
+    "Marco",
+    "Marta",
+    "Milano",
+    "Montalcino",
+    "Moretti",
+    "NORA",
+    "Napoli",
+    "Nuova",
+    "Olbia",
+    "Orizzonte",
+    "Palermo",
+    "Paolo",
+    "Ponte",
+    "Positano",
+    "Ravello",
+    "Riccardo",
+    "Ricci",
+    "Rinaldi",
+    "Roma",
+    "Rosa",
+    "SPECCHIO",
+    "Sara",
+    "Stefano",
+    "Teresa",
+    "Torino",
+    "Tuky",
+    "Vittorio"
   ],
   "vocabulario_comun": [
     {
@@ -7267,6 +7286,5252 @@
         {
           "it": "Elena si è alzata e ha lasciato la valigia in cucina.",
           "es": "Elena se levantó y dejó la valija en la cocina."
+        }
+      ]
+    },
+    {
+      "id": "tuky-01",
+      "imagen": "telefono",
+      "foto": "tuky-01",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 1 · La fotografia impossibile",
+      "titulo_es": "Capítulo 1 · La fotografía imposible",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "zaino",
+          "es": "mochila"
+        },
+        {
+          "it": "macchina fotografica",
+          "es": "cámara de fotos"
+        },
+        {
+          "it": "sprecata",
+          "es": "desperdiciada"
+        },
+        {
+          "it": "soprattutto",
+          "es": "sobre todo"
+        },
+        {
+          "it": "cominciò",
+          "es": "empezó"
+        },
+        {
+          "it": "divano",
+          "es": "sofá"
+        },
+        {
+          "it": "funghi",
+          "es": "hongos"
+        },
+        {
+          "it": "coperta",
+          "es": "manta"
+        },
+        {
+          "it": "vibrò",
+          "es": "vibró"
+        },
+        {
+          "it": "schermo",
+          "es": "pantalla"
+        },
+        {
+          "it": "apparve",
+          "es": "apareció"
+        },
+        {
+          "it": "soltanto",
+          "es": "solamente"
+        },
+        {
+          "it": "marciapiede",
+          "es": "vereda"
+        },
+        {
+          "it": "borsa",
+          "es": "bolso"
+        },
+        {
+          "it": "orologio",
+          "es": "reloj"
+        },
+        {
+          "it": "segnava",
+          "es": "marcaba"
+        },
+        {
+          "it": "mittente",
+          "es": "remitente"
+        },
+        {
+          "it": "salvai",
+          "es": "guardé"
+        },
+        {
+          "it": "finché",
+          "es": "hasta que"
+        },
+        {
+          "it": "mi fermai",
+          "es": "me detuve"
+        },
+        {
+          "it": "attraversò",
+          "es": "cruzó"
+        },
+        {
+          "it": "ruota",
+          "es": "rueda"
+        },
+        {
+          "it": "buca",
+          "es": "pozo"
+        },
+        {
+          "it": "perse l'equilibrio",
+          "es": "perdió el equilibrio"
+        },
+        {
+          "it": "cadde",
+          "es": "cayó"
+        },
+        {
+          "it": "rumore",
+          "es": "ruido"
+        },
+        {
+          "it": "graffio",
+          "es": "rasguño"
+        },
+        {
+          "it": "alzarsi",
+          "es": "levantarse"
+        },
+        {
+          "it": "raccolse",
+          "es": "recogió"
+        },
+        {
+          "it": "scattare",
+          "es": "sacar (una foto)"
+        },
+        {
+          "it": "nemmeno",
+          "es": "ni siquiera"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Mi chiamo Tuky.",
+          "es": "Me llamo Tuky."
+        },
+        {
+          "it": "Sono un cane, ma non è la cosa più strana di questa storia.",
+          "es": "Soy un perro, pero no es lo más raro de esta historia."
+        },
+        {
+          "it": "Vivo a Torino, porto quasi sempre uno zaino verde e una macchina fotografica, e penso che una giornata senza una sorpresa sia una giornata un po' sprecata.",
+          "es": "Vivo en Turín, llevo casi siempre una mochila verde y una cámara de fotos, y pienso que un día sin una sorpresa es un día un poco desperdiciado."
+        },
+        {
+          "it": "Questo non significa che io voglia sorprese ogni giorno.",
+          "es": "Esto no significa que quiera sorpresas todos los días."
+        },
+        {
+          "it": "Soprattutto non quando sto mangiando.",
+          "es": "Sobre todo no cuando estoy comiendo."
+        },
+        {
+          "it": "Tutto cominciò una sera di ottobre del 2026.",
+          "es": "Todo empezó una noche de octubre de 2026."
+        },
+        {
+          "it": "Pioveva.",
+          "es": "Llovía."
+        },
+        {
+          "it": "Ero sul divano con una pizza ai funghi, una coperta e un documentario sulle montagne.",
+          "es": "Estaba en el sofá con una pizza de hongos, una manta y un documental sobre las montañas."
+        },
+        {
+          "it": "Il telefono vibrò.",
+          "es": "El teléfono vibró."
+        },
+        {
+          "it": "Sullo schermo apparve un messaggio senza numero e senza nome.",
+          "es": "En la pantalla apareció un mensaje sin número y sin nombre."
+        },
+        {
+          "it": "C'era soltanto una fotografia.",
+          "es": "Había solamente una fotografía."
+        },
+        {
+          "it": "Nell'immagine si vedeva una bicicletta rossa a terra, davanti al bar Aurora, vicino a piazza Vittorio Veneto.",
+          "es": "En la imagen se veía una bicicleta roja en el suelo, delante del bar Aurora, cerca de la plaza Vittorio Veneto."
+        },
+        {
+          "it": "Sul marciapiede c'era una borsa gialla.",
+          "es": "En la vereda había un bolso amarillo."
+        },
+        {
+          "it": "L'orologio del bar segnava le undici e diciassette.",
+          "es": "El reloj del bar marcaba las once y diecisiete."
+        },
+        {
+          "it": "Guardai meglio.",
+          "es": "Miré mejor."
+        },
+        {
+          "it": "Sotto la fotografia c'era scritto: «Domani, 11:17».",
+          "es": "Debajo de la fotografía estaba escrito: «Mañana, 11:17»."
+        },
+        {
+          "it": "«Molto divertente», dissi. «Qualcuno ha inventato un nuovo modo di farmi perdere tempo.»",
+          "es": "«Muy gracioso», dije. «Alguien inventó una nueva forma de hacerme perder el tiempo»."
+        },
+        {
+          "it": "Provai a rispondere.",
+          "es": "Intenté responder."
+        },
+        {
+          "it": "Il messaggio non partì.",
+          "es": "El mensaje no salió."
+        },
+        {
+          "it": "Provai a chiamare il mittente, ma non c'era nessun numero.",
+          "es": "Intenté llamar al remitente, pero no había ningún número."
+        },
+        {
+          "it": "Allora salvai l'immagine e tornai alla pizza.",
+          "es": "Entonces guardé la imagen y volví a la pizza."
+        },
+        {
+          "it": "Il mattino seguente uscii con la macchina fotografica.",
+          "es": "A la mañana siguiente salí con la cámara de fotos."
+        },
+        {
+          "it": "Avevo dimenticato quasi tutto, finché non vidi il bar Aurora.",
+          "es": "Me había olvidado de casi todo, hasta que vi el bar Aurora."
+        },
+        {
+          "it": "Mi fermai.",
+          "es": "Me detuve."
+        },
+        {
+          "it": "Erano le undici e quattordici.",
+          "es": "Eran las once y catorce."
+        },
+        {
+          "it": "Una donna con una borsa gialla attraversò la strada.",
+          "es": "Una mujer con un bolso amarillo cruzó la calle."
+        },
+        {
+          "it": "Un ragazzo arrivò in bicicletta.",
+          "es": "Un chico llegó en bicicleta."
+        },
+        {
+          "it": "La ruota davanti toccò una piccola buca, il ragazzo perse l'equilibrio e la bicicletta rossa cadde sul marciapiede.",
+          "es": "La rueda de adelante tocó un pozo pequeño, el chico perdió el equilibrio y la bicicleta roja cayó en la vereda."
+        },
+        {
+          "it": "Guardai l'orologio del bar: 11:17.",
+          "es": "Miré el reloj del bar: 11:17."
+        },
+        {
+          "it": "La fotografia sul mio telefono era identica alla scena davanti ai miei occhi.",
+          "es": "La fotografía de mi teléfono era idéntica a la escena que tenía delante de los ojos."
+        },
+        {
+          "it": "Per un momento non sentii nemmeno il rumore delle automobili.",
+          "es": "Por un momento ni siquiera escuché el ruido de los autos."
+        },
+        {
+          "it": "Poi corsi dal ragazzo.",
+          "es": "Después corrí hacia el chico."
+        },
+        {
+          "it": "«Stai bene?» chiesi.",
+          "es": "«¿Estás bien?», pregunté."
+        },
+        {
+          "it": "«Sì, grazie. Solo un graffio.»",
+          "es": "«Sí, gracias. Solo un rasguño»."
+        },
+        {
+          "it": "Lo aiutai ad alzarsi.",
+          "es": "Lo ayudé a levantarse."
+        },
+        {
+          "it": "La donna raccolse la borsa gialla e continuò a camminare.",
+          "es": "La mujer recogió el bolso amarillo y siguió caminando."
+        },
+        {
+          "it": "Tutto era normale.",
+          "es": "Todo era normal."
+        },
+        {
+          "it": "Troppo normale.",
+          "es": "Demasiado normal."
+        },
+        {
+          "it": "Tornai a casa senza scattare una sola fotografia.",
+          "es": "Volví a casa sin sacar una sola fotografía."
+        },
+        {
+          "it": "Per me era una cosa molto strana.",
+          "es": "Para mí era algo muy raro."
+        },
+        {
+          "it": "Quella sera arrivò un secondo messaggio.",
+          "es": "Esa noche llegó un segundo mensaje."
+        }
+      ]
+    },
+    {
+      "id": "tuky-02",
+      "imagen": "telefono",
+      "foto": "tuky-02",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 2 · Il secondo messaggio",
+      "titulo_es": "Capítulo 2 · El segundo mensaje",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "incrocio",
+          "es": "cruce"
+        },
+        {
+          "it": "furgone",
+          "es": "camioneta"
+        },
+        {
+          "it": "di traverso",
+          "es": "atravesado"
+        },
+        {
+          "it": "monopattino",
+          "es": "monopatín"
+        },
+        {
+          "it": "giaceva",
+          "es": "yacía"
+        },
+        {
+          "it": "indossava",
+          "es": "llevaba puesta"
+        },
+        {
+          "it": "giacca",
+          "es": "campera"
+        },
+        {
+          "it": "arancione",
+          "es": "naranja"
+        },
+        {
+          "it": "non riuscivo a",
+          "es": "no lograba"
+        },
+        {
+          "it": "coincidenza",
+          "es": "casualidad"
+        },
+        {
+          "it": "ferito",
+          "es": "herido"
+        },
+        {
+          "it": "barista",
+          "es": "barman"
+        },
+        {
+          "it": "abituato",
+          "es": "acostumbrado"
+        },
+        {
+          "it": "comparve",
+          "es": "apareció"
+        },
+        {
+          "it": "conducente",
+          "es": "conductor"
+        },
+        {
+          "it": "navigatore",
+          "es": "navegador"
+        },
+        {
+          "it": "gridai",
+          "es": "grité"
+        },
+        {
+          "it": "frenò",
+          "es": "frenó"
+        },
+        {
+          "it": "di colpo",
+          "es": "de golpe"
+        },
+        {
+          "it": "urtò",
+          "es": "chocó"
+        },
+        {
+          "it": "cestino",
+          "es": "cesto de basura"
+        },
+        {
+          "it": "matto",
+          "es": "loco"
+        },
+        {
+          "it": "viso",
+          "es": "cara"
+        },
+        {
+          "it": "ringraziò",
+          "es": "agradeció"
+        },
+        {
+          "it": "brivido",
+          "es": "escalofrío"
+        },
+        {
+          "it": "prevista",
+          "es": "prevista"
+        },
+        {
+          "it": "intervento",
+          "es": "intervención"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "La seconda fotografia mostrava un incrocio vicino alla stazione di Porta Nuova.",
+          "es": "La segunda fotografía mostraba un cruce cerca de la estación de Porta Nuova."
+        },
+        {
+          "it": "Un furgone bianco era fermo di traverso, un monopattino giaceva a terra e una ragazza indossava una giacca arancione.",
+          "es": "Una camioneta blanca estaba atravesada, un monopatín yacía en el suelo y una chica llevaba una campera naranja."
+        },
+        {
+          "it": "Sotto c'era scritto: «Domani, 08:42».",
+          "es": "Debajo estaba escrito: «Mañana, 08:42»."
+        },
+        {
+          "it": "Non riuscivo a dormire.",
+          "es": "No lograba dormir."
+        },
+        {
+          "it": "Se la prima fotografia era una coincidenza, la seconda poteva dimostrarlo.",
+          "es": "Si la primera fotografía era una casualidad, la segunda podía demostrarlo."
+        },
+        {
+          "it": "Ma se non era una coincidenza, qualcuno sarebbe potuto rimanere ferito.",
+          "es": "Pero si no era una casualidad, alguien podía terminar herido."
+        },
+        {
+          "it": "La mattina dopo arrivai all'incrocio alle otto e venti.",
+          "es": "A la mañana siguiente llegué al cruce a las ocho y veinte."
+        },
+        {
+          "it": "Comprai un caffè e mi misi ad aspettare.",
+          "es": "Compré un café y me puse a esperar."
+        },
+        {
+          "it": "Il barista mi guardò.",
+          "es": "El barman me miró."
+        },
+        {
+          "it": "Non era la prima volta che serviva un caffè a un cane, ma si vedeva che non ci era ancora abituato.",
+          "es": "No era la primera vez que le servía un café a un perro, pero se notaba que todavía no estaba acostumbrado."
+        },
+        {
+          "it": "«Aspetti qualcuno?»",
+          "es": "«¿Espera a alguien?»"
+        },
+        {
+          "it": "«Forse un incidente.»",
+          "es": "«Tal vez un accidente.»"
+        },
+        {
+          "it": "«Ah. Un appuntamento interessante.»",
+          "es": "«Ah. Una cita interesante.»"
+        },
+        {
+          "it": "Alle otto e quaranta vidi la ragazza con la giacca arancione.",
+          "es": "A las ocho y cuarenta vi a la chica de la campera naranja."
+        },
+        {
+          "it": "Arrivava sul monopattino.",
+          "es": "Llegaba en monopatín."
+        },
+        {
+          "it": "Dall'altra strada comparve un furgone bianco.",
+          "es": "Desde la otra calle apareció una camioneta blanca."
+        },
+        {
+          "it": "Il conducente guardava il navigatore.",
+          "es": "El conductor miraba el navegador."
+        },
+        {
+          "it": "Corsi verso la ragazza.",
+          "es": "Corrí hacia la chica."
+        },
+        {
+          "it": "«Fermati!» gridai.",
+          "es": "«¡Para!», grité."
+        },
+        {
+          "it": "Lei frenò di colpo.",
+          "es": "Ella frenó de golpe."
+        },
+        {
+          "it": "Il furgone passò davanti a noi e urtò un cestino.",
+          "es": "La camioneta pasó delante de nosotros y chocó un cesto de basura."
+        },
+        {
+          "it": "Nessuno si fece male.",
+          "es": "Nadie se lastimó."
+        },
+        {
+          "it": "«Sei matto?» mi chiese la ragazza.",
+          "es": "«¿Estás loco?», me preguntó la chica."
+        },
+        {
+          "it": "«Probabilmente. Ma oggi è una buona notizia.»",
+          "es": "«Probablemente. Pero hoy es una buena noticia.»"
+        },
+        {
+          "it": "Le mostrai la fotografia.",
+          "es": "Le mostré la fotografía."
+        },
+        {
+          "it": "Il suo viso cambiò.",
+          "es": "Su cara cambió."
+        },
+        {
+          "it": "«Questa è la mia giacca. E quello è il mio monopattino. Come hai fatto?»",
+          "es": "«Esta es mi campera. Y ese es mi monopatín. ¿Cómo hiciste?»"
+        },
+        {
+          "it": "«È proprio quello che vorrei sapere.»",
+          "es": "«Es justo lo que querría saber.»"
+        },
+        {
+          "it": "Si chiamava Elena.",
+          "es": "Se llamaba Elena."
+        },
+        {
+          "it": "Mi ringraziò, ma non volle parlare ancora.",
+          "es": "Me agradeció, pero no quiso hablar todavía."
+        },
+        {
+          "it": "Aveva paura, e la capivo.",
+          "es": "Tenía miedo, y la entendía."
+        },
+        {
+          "it": "Guardai la fotografia ricevuta.",
+          "es": "Miré la fotografía recibida."
+        },
+        {
+          "it": "Il furgone era nella posizione prevista, ma il monopattino non era caduto.",
+          "es": "La camioneta estaba en la posición prevista, pero el monopatín no se había caído."
+        },
+        {
+          "it": "Per la prima volta avevo visto una previsione cambiare.",
+          "es": "Por primera vez había visto cambiar una predicción."
+        },
+        {
+          "it": "Il telefono vibrò di nuovo.",
+          "es": "El teléfono vibró de nuevo."
+        },
+        {
+          "it": "Non era una fotografia.",
+          "es": "No era una fotografía."
+        },
+        {
+          "it": "Era una frase: «Intervento registrato».",
+          "es": "Era una frase: «Intervención registrada»."
+        },
+        {
+          "it": "Sentii un brivido.",
+          "es": "Sentí un escalofrío."
+        },
+        {
+          "it": "Qualcuno mi stava osservando.",
+          "es": "Alguien me estaba observando."
+        }
+      ]
+    },
+    {
+      "id": "tuky-03",
+      "imagen": "telefono",
+      "foto": "tuky-03",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 3 · Un cane, un computer e un problema",
+      "titulo_es": "Capítulo 3 · Un perro, una computadora y un problema",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "capisse",
+          "es": "entendiera"
+        },
+        {
+          "it": "perfino",
+          "es": "hasta, incluso"
+        },
+        {
+          "it": "frigorifero",
+          "es": "heladera"
+        },
+        {
+          "it": "reti",
+          "es": "redes"
+        },
+        {
+          "it": "ingegnera",
+          "es": "ingeniera"
+        },
+        {
+          "it": "capelli castani",
+          "es": "pelo castaño"
+        },
+        {
+          "it": "occhiali",
+          "es": "anteojos"
+        },
+        {
+          "it": "portatile",
+          "es": "notebook"
+        },
+        {
+          "it": "adesivi",
+          "es": "calcomanías"
+        },
+        {
+          "it": "crederti",
+          "es": "creerte"
+        },
+        {
+          "it": "le piacque",
+          "es": "le gustó"
+        },
+        {
+          "it": "esaminò",
+          "es": "examinó"
+        },
+        {
+          "it": "nascoste",
+          "es": "escondidas"
+        },
+        {
+          "it": "non riesco a",
+          "es": "no consigo"
+        },
+        {
+          "it": "fantasma",
+          "es": "fantasma"
+        },
+        {
+          "it": "ingrandì",
+          "es": "agrandó"
+        },
+        {
+          "it": "angolo",
+          "es": "esquina, rincón"
+        },
+        {
+          "it": "riflesso",
+          "es": "reflejo"
+        },
+        {
+          "it": "vetrina",
+          "es": "vidriera"
+        },
+        {
+          "it": "finestrino",
+          "es": "ventanilla"
+        },
+        {
+          "it": "a lungo",
+          "es": "un buen rato"
+        },
+        {
+          "it": "salutarci",
+          "es": "despedirnos"
+        },
+        {
+          "it": "riga",
+          "es": "línea"
+        },
+        {
+          "it": "significassero",
+          "es": "significaran"
+        },
+        {
+          "it": "pista",
+          "es": "pista"
+        },
+        {
+          "it": "benvenuto",
+          "es": "bienvenido"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Avevo bisogno di una persona che capisse i computer meglio di me.",
+          "es": "Necesitaba una persona que entendiera de computadoras mejor que yo."
+        },
+        {
+          "it": "Non era difficile: perfino il mio frigorifero aveva più esperienza con le reti informatiche.",
+          "es": "No era difícil: hasta mi heladera tenía más experiencia con las redes informáticas."
+        },
+        {
+          "it": "Un amico mi parlò di Giulia Moretti, una giovane ingegnera che lavorava in un laboratorio informatico a Torino.",
+          "es": "Un amigo me habló de Giulia Moretti, una joven ingeniera que trabajaba en un laboratorio informático en Turín."
+        },
+        {
+          "it": "La incontrai in un piccolo caffè vicino al Politecnico.",
+          "es": "La encontré en un café chico cerca del Politécnico."
+        },
+        {
+          "it": "Giulia aveva capelli castani, occhiali rotondi e un portatile pieno di adesivi.",
+          "es": "Giulia tenía pelo castaño, anteojos redondos y una notebook llena de calcomanías."
+        },
+        {
+          "it": "«Allora», disse, «mi hai scritto che ricevi fotografie del futuro.»",
+          "es": "«Así que», dijo, «me escribiste que recibes fotografías del futuro.»"
+        },
+        {
+          "it": "«Sì.»",
+          "es": "«Sí.»"
+        },
+        {
+          "it": "«E io dovrei crederti?»",
+          "es": "«¿Y yo debería creerte?»"
+        },
+        {
+          "it": "«No. Dovresti aiutarmi a capire perché sembrano vere.»",
+          "es": "«No. Deberías ayudarme a entender por qué parecen verdaderas.»"
+        },
+        {
+          "it": "Questa risposta le piacque.",
+          "es": "Esta respuesta le gustó."
+        },
+        {
+          "it": "Aprì il computer e copiò le due immagini.",
+          "es": "Abrió la computadora y copió las dos imágenes."
+        },
+        {
+          "it": "Esaminò i file, le date e le informazioni nascoste.",
+          "es": "Examinó los archivos, las fechas y la información escondida."
+        },
+        {
+          "it": "«È curioso», disse. «Questi file non sono normali messaggi. Sembrano arrivare da un servizio automatico. Però non riesco a trovare il server.»",
+          "es": "«Es curioso», dijo. «Estos archivos no son mensajes normales. Parecen llegar de un servicio automático. Pero no consigo encontrar el servidor.»"
+        },
+        {
+          "it": "«Quindi è un fantasma digitale?»",
+          "es": "«¿Entonces es un fantasma digital?»"
+        },
+        {
+          "it": "«È una definizione poco scientifica.»",
+          "es": "«Es una definición poco científica.»"
+        },
+        {
+          "it": "«Ma elegante.»",
+          "es": "«Pero elegante.»"
+        },
+        {
+          "it": "Giulia ingrandì un angolo della prima fotografia.",
+          "es": "Giulia agrandó una esquina de la primera fotografía."
+        },
+        {
+          "it": "C'era un piccolo riflesso nella vetrina del bar.",
+          "es": "Había un pequeño reflejo en la vidriera del bar."
+        },
+        {
+          "it": "Nell'immagine si vedeva un'auto scura con un adesivo bianco sul finestrino.",
+          "es": "En la imagen se veía un auto oscuro con una calcomanía blanca en la ventanilla."
+        },
+        {
+          "it": "«Questa auto era lì ieri?» chiese.",
+          "es": "«¿Este auto estaba ahí ayer?», preguntó."
+        },
+        {
+          "it": "Pensai a lungo.",
+          "es": "Pensé un buen rato."
+        },
+        {
+          "it": "Non ricordavo.",
+          "es": "No me acordaba."
+        },
+        {
+          "it": "«Domani andiamo a cercare quella macchina», disse Giulia.",
+          "es": "«Mañana vamos a buscar ese auto», dijo Giulia."
+        },
+        {
+          "it": "«Domani? Preferirei sapere oggi che cosa succederà domani.»",
+          "es": "«¿Mañana? Preferiría saber hoy qué va a pasar mañana.»"
+        },
+        {
+          "it": "Giulia sorrise.",
+          "es": "Giulia sonrió."
+        },
+        {
+          "it": "«Benvenuto nel problema.»",
+          "es": "«Bienvenido al problema.»"
+        },
+        {
+          "it": "Prima di salutarci controllò ancora i dati del secondo file.",
+          "es": "Antes de despedirnos revisó otra vez los datos del segundo archivo."
+        },
+        {
+          "it": "In una riga nascosta apparivano quattro lettere: NORA.",
+          "es": "En una línea escondida aparecían cuatro letras: NORA."
+        },
+        {
+          "it": "Non sapevamo che cosa significassero.",
+          "es": "No sabíamos qué significaban."
+        },
+        {
+          "it": "Ma finalmente avevamo una pista.",
+          "es": "Pero por fin teníamos una pista."
+        }
+      ]
+    },
+    {
+      "id": "tuky-04",
+      "imagen": "telefono",
+      "foto": "tuky-04",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 4 · La macchina nera",
+      "titulo_es": "Capítulo 4 · El auto negro",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "proprietario",
+          "es": "dueño"
+        },
+        {
+          "it": "registrazioni",
+          "es": "grabaciones"
+        },
+        {
+          "it": "telecamere",
+          "es": "cámaras"
+        },
+        {
+          "it": "promettere",
+          "es": "prometer"
+        },
+        {
+          "it": "cadere",
+          "es": "caer"
+        },
+        {
+          "it": "curva",
+          "es": "curva"
+        },
+        {
+          "it": "cerchio",
+          "es": "círculo"
+        },
+        {
+          "it": "orizzonte",
+          "es": "horizonte"
+        },
+        {
+          "it": "fotografò",
+          "es": "fotografió"
+        },
+        {
+          "it": "confrontare",
+          "es": "comparar"
+        },
+        {
+          "it": "aziende",
+          "es": "empresas"
+        },
+        {
+          "it": "segno",
+          "es": "signo, marca"
+        },
+        {
+          "it": "sede",
+          "es": "sede"
+        },
+        {
+          "it": "traffico",
+          "es": "tránsito"
+        },
+        {
+          "it": "prevenzione",
+          "es": "prevención"
+        },
+        {
+          "it": "puntuali",
+          "es": "puntuales"
+        },
+        {
+          "it": "sospeso",
+          "es": "suspendido"
+        },
+        {
+          "it": "controverso",
+          "es": "polémico"
+        },
+        {
+          "it": "dettagli",
+          "es": "detalles"
+        },
+        {
+          "it": "appartamento",
+          "es": "departamento"
+        },
+        {
+          "it": "pavimento",
+          "es": "piso"
+        },
+        {
+          "it": "ospite",
+          "es": "visita, invitado"
+        },
+        {
+          "it": "bussò",
+          "es": "golpeó la puerta"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Il giorno dopo tornammo al bar Aurora.",
+          "es": "Al día siguiente volvimos al bar Aurora."
+        },
+        {
+          "it": "Giulia chiese al proprietario se potevamo vedere le registrazioni delle telecamere esterne.",
+          "es": "Giulia le preguntó al dueño si podíamos ver las grabaciones de las cámaras exteriores."
+        },
+        {
+          "it": "Lui accettò dopo averci ascoltato e dopo avermi fatto promettere che non avrei raccontato ai clienti storie di fantasmi.",
+          "es": "Él aceptó después de escucharnos y después de hacerme prometer que no les contaría a los clientes historias de fantasmas."
+        },
+        {
+          "it": "Nella registrazione vedemmo la bicicletta cadere alle 11:17.",
+          "es": "En la grabación vimos caer la bicicleta a las 11:17."
+        },
+        {
+          "it": "Poco prima, un'auto nera si era fermata dall'altra parte della strada.",
+          "es": "Poco antes, un auto negro se había detenido del otro lado de la calle."
+        },
+        {
+          "it": "Aveva un adesivo bianco: una linea curva dentro un cerchio.",
+          "es": "Tenía una calcomanía blanca: una línea curva dentro de un círculo."
+        },
+        {
+          "it": "«Sembra un orizzonte», osservai.",
+          "es": "«Parece un horizonte», observé."
+        },
+        {
+          "it": "Giulia fotografò lo schermo.",
+          "es": "Giulia fotografió la pantalla."
+        },
+        {
+          "it": "«Cerchiamo il simbolo.»",
+          "es": "«Busquemos el símbolo.»"
+        },
+        {
+          "it": "Passammo il pomeriggio a confrontare immagini di aziende.",
+          "es": "Pasamos la tarde comparando imágenes de empresas."
+        },
+        {
+          "it": "Alla fine trovammo lo stesso segno sul sito di Orizzonte Tecnologie, una società con sede a Milano e un ufficio di ricerca a Torino.",
+          "es": "Al final encontramos el mismo signo en el sitio de Orizzonte Tecnologie, una sociedad con sede en Milán y una oficina de investigación en Turín."
+        },
+        {
+          "it": "Il sito parlava di sistemi intelligenti per il traffico, la sicurezza e la prevenzione degli incidenti.",
+          "es": "El sitio hablaba de sistemas inteligentes para el tránsito, la seguridad y la prevención de accidentes."
+        },
+        {
+          "it": "«Prevenzione degli incidenti», ripetei. «Come il furgone e il monopattino.»",
+          "es": "«Prevención de accidentes», repetí. «Como la camioneta y el monopatín.»"
+        },
+        {
+          "it": "«Forse è soltanto una coincidenza.»",
+          "es": "«Tal vez sea solamente una casualidad.»"
+        },
+        {
+          "it": "«Le coincidenze stanno diventando troppo puntuali.»",
+          "es": "«Las casualidades se están volviendo demasiado puntuales.»"
+        },
+        {
+          "it": "Giulia trovò un vecchio articolo.",
+          "es": "Giulia encontró un artículo viejo."
+        },
+        {
+          "it": "Orizzonte aveva presentato un progetto chiamato NORA: Network for Observation and Risk Analysis.",
+          "es": "Orizzonte había presentado un proyecto llamado NORA: Network for Observation and Risk Analysis."
+        },
+        {
+          "it": "L'articolo diceva che il progetto era stato sospeso dopo un test controverso.",
+          "es": "El artículo decía que el proyecto había sido suspendido después de una prueba polémica."
+        },
+        {
+          "it": "Non c'erano altri dettagli.",
+          "es": "No había más detalles."
+        },
+        {
+          "it": "La sera ricevetti una nuova fotografia.",
+          "es": "A la noche recibí una fotografía nueva."
+        },
+        {
+          "it": "Mostrava la porta del mio appartamento, aperta, con una piccola scatola sul pavimento.",
+          "es": "Mostraba la puerta de mi departamento, abierta, con una caja chica en el piso."
+        },
+        {
+          "it": "Sotto c'era scritto: «Oggi, 22:10».",
+          "es": "Debajo estaba escrito: «Hoy, 22:10»."
+        },
+        {
+          "it": "Erano le 21:58.",
+          "es": "Eran las 21:58."
+        },
+        {
+          "it": "Guardai la porta chiusa.",
+          "es": "Miré la puerta cerrada."
+        },
+        {
+          "it": "Poi guardai Giulia, che era rimasta a cena.",
+          "es": "Después miré a Giulia, que se había quedado a cenar."
+        },
+        {
+          "it": "«Credo che avremo un ospite», dissi.",
+          "es": "«Creo que vamos a tener visita», dije."
+        },
+        {
+          "it": "Alle 22:10 qualcuno bussò.",
+          "es": "A las 22:10 alguien golpeó."
+        }
+      ]
+    },
+    {
+      "id": "tuky-05",
+      "imagen": "telefono",
+      "foto": "tuky-05",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 5 · La scatola",
+      "titulo_es": "Capítulo 5 · La caja",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "prudenza",
+          "es": "prudencia"
+        },
+        {
+          "it": "cartone",
+          "es": "cartón"
+        },
+        {
+          "it": "toccarla",
+          "es": "tocarla"
+        },
+        {
+          "it": "pericolosa",
+          "es": "peligrosa"
+        },
+        {
+          "it": "verifica",
+          "es": "verificación"
+        },
+        {
+          "it": "rischi",
+          "es": "riesgos"
+        },
+        {
+          "it": "evidenti",
+          "es": "evidentes"
+        },
+        {
+          "it": "chiavetta USB",
+          "es": "pendrive"
+        },
+        {
+          "it": "piegato",
+          "es": "doblado"
+        },
+        {
+          "it": "fidatevi",
+          "es": "se fíen"
+        },
+        {
+          "it": "conteneva",
+          "es": "contenía"
+        },
+        {
+          "it": "maschile",
+          "es": "masculina"
+        },
+        {
+          "it": "consegnate",
+          "es": "entreguen"
+        },
+        {
+          "it": "ricercatore",
+          "es": "investigador"
+        },
+        {
+          "it": "fondatori",
+          "es": "fundadores"
+        },
+        {
+          "it": "compariva",
+          "es": "aparecía"
+        },
+        {
+          "it": "scosse la testa",
+          "es": "negó con la cabeza"
+        },
+        {
+          "it": "prove",
+          "es": "pruebas"
+        },
+        {
+          "it": "serratura",
+          "es": "cerradura"
+        },
+        {
+          "it": "sistemai",
+          "es": "dejé, acomodé"
+        },
+        {
+          "it": "addormentarmi",
+          "es": "dormirme"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Aprii la porta con prudenza.",
+          "es": "Abrí la puerta con prudencia."
+        },
+        {
+          "it": "Non c'era nessuno.",
+          "es": "No había nadie."
+        },
+        {
+          "it": "Sul pavimento trovai una scatola di cartone, esattamente come nella fotografia.",
+          "es": "En el piso encontré una caja de cartón, exactamente como en la fotografía."
+        },
+        {
+          "it": "Giulia la osservò senza toccarla.",
+          "es": "Giulia la observó sin tocarla."
+        },
+        {
+          "it": "«Potrebbe essere pericolosa.»",
+          "es": "«Podría ser peligrosa.»"
+        },
+        {
+          "it": "«È piccola», dissi.",
+          "es": "«Es chica», dije."
+        },
+        {
+          "it": "«Anche i problemi piccoli possono essere pericolosi.»",
+          "es": "«También los problemas chicos pueden ser peligrosos.»"
+        },
+        {
+          "it": "Chiamammo il servizio competente per una verifica.",
+          "es": "Llamamos al servicio competente para una verificación."
+        },
+        {
+          "it": "Quando ci dissero che non c'erano rischi evidenti, aprimmo la scatola.",
+          "es": "Cuando nos dijeron que no había riesgos evidentes, abrimos la caja."
+        },
+        {
+          "it": "Dentro c'erano una vecchia chiavetta USB e un foglio piegato.",
+          "es": "Adentro había un pendrive viejo y una hoja doblada."
+        },
+        {
+          "it": "Sul foglio c'era una frase: «Non fidatevi delle immagini. Cercate Leonardo Ferri.»",
+          "es": "En la hoja había una frase: «No se fíen de las imágenes. Busquen a Leonardo Ferri.»"
+        },
+        {
+          "it": "La chiavetta conteneva soltanto un file audio.",
+          "es": "El pendrive contenía solamente un archivo de audio."
+        },
+        {
+          "it": "Una voce maschile diceva: «Se state ascoltando questo messaggio, NORA ha ricominciato a fare previsioni. Non consegnate il telefono a Orizzonte. Non andate alla polizia senza una copia dei dati. E soprattutto non credete che il sistema voglia sempre salvarvi.»",
+          "es": "Una voz masculina decía: «Si están escuchando este mensaje, NORA volvió a hacer predicciones. No le entreguen el teléfono a Orizzonte. No vayan a la policía sin una copia de los datos. Y sobre todo no crean que el sistema siempre quiere salvarlos.»"
+        },
+        {
+          "it": "La registrazione finiva con un rumore metallico.",
+          "es": "La grabación terminaba con un ruido metálico."
+        },
+        {
+          "it": "Giulia cercò il nome Leonardo Ferri.",
+          "es": "Giulia buscó el nombre Leonardo Ferri."
+        },
+        {
+          "it": "Era un ricercatore di cinquantadue anni, uno dei fondatori del progetto NORA.",
+          "es": "Era un investigador de cincuenta y dos años, uno de los fundadores del proyecto NORA."
+        },
+        {
+          "it": "Da mesi non compariva in pubblico.",
+          "es": "Hacía meses que no aparecía en público."
+        },
+        {
+          "it": "«Forse ci ha mandato la scatola», disse.",
+          "es": "«Tal vez nos mandó él la caja», dijo."
+        },
+        {
+          "it": "«E forse è la persona che manda le fotografie.»",
+          "es": "«Y tal vez sea la persona que manda las fotografías.»"
+        },
+        {
+          "it": "Giulia scosse la testa.",
+          "es": "Giulia negó con la cabeza."
+        },
+        {
+          "it": "«Non possiamo saperlo.»",
+          "es": "«No podemos saberlo.»"
+        },
+        {
+          "it": "Aveva ragione.",
+          "es": "Tenía razón."
+        },
+        {
+          "it": "Le prove erano poche e le domande troppe.",
+          "es": "Las pruebas eran pocas y las preguntas demasiadas."
+        },
+        {
+          "it": "Quella notte controllai due volte la serratura.",
+          "es": "Esa noche revisé dos veces la cerradura."
+        },
+        {
+          "it": "Poi sistemai la macchina fotografica accanto al letto.",
+          "es": "Después dejé la cámara de fotos al lado de la cama."
+        },
+        {
+          "it": "Non poteva proteggermi, ma mi faceva sentire meglio.",
+          "es": "No podía protegerme, pero me hacía sentir mejor."
+        },
+        {
+          "it": "Prima di addormentarmi ricevetti un ultimo messaggio: «Hai scelto di cercare la verità. Le prossime immagini saranno più difficili.»",
+          "es": "Antes de dormirme recibí un último mensaje: «Elegiste buscar la verdad. Las próximas imágenes van a ser más difíciles.»"
+        }
+      ]
+    },
+    {
+      "id": "tuky-06",
+      "imagen": "ufficio",
+      "foto": "tuky-06",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 6 · Il professore scomparso",
+      "titulo_es": "Capítulo 6 · El profesor desaparecido",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "profilo",
+          "es": "perfil"
+        },
+        {
+          "it": "collega",
+          "es": "colega"
+        },
+        {
+          "it": "discussione",
+          "es": "discusión"
+        },
+        {
+          "it": "conferenze",
+          "es": "conferencias"
+        },
+        {
+          "it": "proposi",
+          "es": "propuse"
+        },
+        {
+          "it": "prendemmo",
+          "es": "tomamos"
+        },
+        {
+          "it": "passeggeri",
+          "es": "pasajeros"
+        },
+        {
+          "it": "colloquio di lavoro",
+          "es": "entrevista de trabajo"
+        },
+        {
+          "it": "direttrice",
+          "es": "directora"
+        },
+        {
+          "it": "cancellato",
+          "es": "cancelado"
+        },
+        {
+          "it": "partecipazione",
+          "es": "participación"
+        },
+        {
+          "it": "breve",
+          "es": "breve"
+        },
+        {
+          "it": "scattata",
+          "es": "sacada"
+        },
+        {
+          "it": "precedente",
+          "es": "anterior"
+        },
+        {
+          "it": "quaderno",
+          "es": "cuaderno"
+        },
+        {
+          "it": "appunti",
+          "es": "apuntes"
+        },
+        {
+          "it": "ricordò",
+          "es": "recordó"
+        },
+        {
+          "it": "rifugio",
+          "es": "refugio"
+        },
+        {
+          "it": "stampati",
+          "es": "impresos"
+        },
+        {
+          "it": "invece di",
+          "es": "en vez de"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Passammo tre giorni a cercare Leonardo Ferri.",
+          "es": "Pasamos tres días buscando a Leonardo Ferri."
+        },
+        {
+          "it": "Il suo vecchio numero non funzionava.",
+          "es": "Su número viejo no funcionaba."
+        },
+        {
+          "it": "Il suo profilo professionale era fermo da mesi.",
+          "es": "Su perfil profesional estaba parado desde hacía meses."
+        },
+        {
+          "it": "Un collega disse che aveva lasciato Orizzonte dopo una discussione sulla sicurezza del progetto.",
+          "es": "Un colega dijo que había dejado Orizzonte después de una discusión sobre la seguridad del proyecto."
+        },
+        {
+          "it": "Giulia trovò il nome di Ferri in un programma di conferenze.",
+          "es": "Giulia encontró el nombre de Ferri en un programa de conferencias."
+        },
+        {
+          "it": "Doveva parlare a un incontro scientifico a Ivrea, ma non si era presentato.",
+          "es": "Tenía que hablar en un encuentro científico en Ivrea, pero no se había presentado."
+        },
+        {
+          "it": "«Possiamo andare a Ivrea», proposi.",
+          "es": "«Podemos ir a Ivrea», propuse."
+        },
+        {
+          "it": "«E cosa pensi di trovare?»",
+          "es": "«¿Y qué piensas encontrar?»"
+        },
+        {
+          "it": "«Una risposta. O almeno un buon posto per mangiare.»",
+          "es": "«Una respuesta. O al menos un buen lugar para comer.»"
+        },
+        {
+          "it": "Prendemmo il treno.",
+          "es": "Tomamos el tren."
+        },
+        {
+          "it": "Durante il viaggio osservai i passeggeri e immaginai che ciascuno di loro potesse ricevere una fotografia del giorno successivo.",
+          "es": "Durante el viaje observé a los pasajeros e imaginé que cada uno de ellos podía recibir una fotografía del día siguiente."
+        },
+        {
+          "it": "Una donna avrebbe voluto sapere se il colloquio di lavoro sarebbe andato bene.",
+          "es": "Una mujer habría querido saber si la entrevista de trabajo iba a salir bien."
+        },
+        {
+          "it": "Un uomo forse avrebbe chiesto notizie di suo padre.",
+          "es": "Un hombre tal vez habría pedido noticias de su padre."
+        },
+        {
+          "it": "Io avrei chiesto una cosa semplice: quando avrei potuto tornare a dormire tranquillo?",
+          "es": "Yo habría pedido una cosa simple: ¿cuándo iba a poder volver a dormir tranquilo?"
+        },
+        {
+          "it": "A Ivrea incontrammo la direttrice del centro che aveva organizzato la conferenza.",
+          "es": "En Ivrea nos encontramos con la directora del centro que había organizado la conferencia."
+        },
+        {
+          "it": "Ci disse che Ferri aveva cancellato la sua partecipazione con un messaggio breve: «Non posso parlare finché non avrò verificato i risultati».",
+          "es": "Nos dijo que Ferri había cancelado su participación con un mensaje breve: «No puedo hablar hasta no haber verificado los resultados»."
+        },
+        {
+          "it": "Ci mostrò una fotografia scattata durante una visita precedente.",
+          "es": "Nos mostró una fotografía sacada durante una visita anterior."
+        },
+        {
+          "it": "Ferri era accanto a un grande schermo con il logo NORA.",
+          "es": "Ferri estaba al lado de una pantalla grande con el logo NORA."
+        },
+        {
+          "it": "Sul tavolo si vedeva un quaderno blu.",
+          "es": "Sobre la mesa se veía un cuaderno azul."
+        },
+        {
+          "it": "«Quel quaderno», disse Giulia, «potrebbe contenere i suoi appunti.»",
+          "es": "«Ese cuaderno», dijo Giulia, «podría contener sus apuntes.»"
+        },
+        {
+          "it": "La direttrice ricordò che Ferri aveva chiesto informazioni su una vecchia biblioteca tecnica di Torino.",
+          "es": "La directora recordó que Ferri había pedido información sobre una vieja biblioteca técnica de Turín."
+        },
+        {
+          "it": "Tornammo a casa con un indirizzo e una nuova domanda: perché uno scienziato esperto cercava rifugio tra libri stampati, invece di usare un computer?",
+          "es": "Volvimos a casa con una dirección y una pregunta nueva: ¿por qué un científico experto buscaba refugio entre libros impresos, en vez de usar una computadora?"
+        }
+      ]
+    },
+    {
+      "id": "tuky-07",
+      "imagen": "ufficio",
+      "foto": "tuky-07",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 7 · Il quaderno blu",
+      "titulo_es": "Capítulo 7 · El cuaderno azul",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "occupava",
+          "es": "ocupaba"
+        },
+        {
+          "it": "affollate",
+          "es": "concurridas"
+        },
+        {
+          "it": "bibliotecaria",
+          "es": "bibliotecaria"
+        },
+        {
+          "it": "consultazione",
+          "es": "consulta"
+        },
+        {
+          "it": "abbassò la voce",
+          "es": "bajó la voz"
+        },
+        {
+          "it": "busta",
+          "es": "sobre"
+        },
+        {
+          "it": "disegnò",
+          "es": "dibujó"
+        },
+        {
+          "it": "annuì",
+          "es": "asintió"
+        },
+        {
+          "it": "consegnò",
+          "es": "entregó"
+        },
+        {
+          "it": "formule",
+          "es": "fórmulas"
+        },
+        {
+          "it": "luoghi",
+          "es": "lugares"
+        },
+        {
+          "it": "percentuali",
+          "es": "porcentajes"
+        },
+        {
+          "it": "rischio",
+          "es": "riesgo"
+        },
+        {
+          "it": "lesse",
+          "es": "leyó"
+        },
+        {
+          "it": "sul retro",
+          "es": "en el dorso"
+        },
+        {
+          "it": "prevede",
+          "es": "predice"
+        },
+        {
+          "it": "avviso",
+          "es": "aviso"
+        },
+        {
+          "it": "restammo",
+          "es": "nos quedamos"
+        },
+        {
+          "it": "avvertimenti",
+          "es": "advertencias"
+        },
+        {
+          "it": "vadano",
+          "es": "que vayan"
+        },
+        {
+          "it": "abbandonata",
+          "es": "abandonada"
+        },
+        {
+          "it": "desiderai",
+          "es": "deseé"
+        },
+        {
+          "it": "vibrasse",
+          "es": "vibrara"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "La biblioteca tecnica occupava un edificio tranquillo, lontano dalle strade più affollate.",
+          "es": "La biblioteca técnica ocupaba un edificio tranquilo, lejos de las calles más concurridas."
+        },
+        {
+          "it": "Una bibliotecaria ci accompagnò in una sala di consultazione.",
+          "es": "Una bibliotecaria nos acompañó a una sala de consulta."
+        },
+        {
+          "it": "Quando sentì il nome Ferri, abbassò la voce.",
+          "es": "Cuando escuchó el nombre Ferri, bajó la voz."
+        },
+        {
+          "it": "«È venuto qui due settimane fa. Ha lasciato una busta per una persona che avrebbe mostrato questo simbolo.»",
+          "es": "«Vino acá hace dos semanas. Dejó un sobre para una persona que iba a mostrar este símbolo.»"
+        },
+        {
+          "it": "Disegnò su un foglio la linea curva dentro un cerchio.",
+          "es": "Dibujó en una hoja la línea curva dentro de un círculo."
+        },
+        {
+          "it": "Giulia tirò fuori la fotografia dell'adesivo.",
+          "es": "Giulia sacó la fotografía de la calcomanía."
+        },
+        {
+          "it": "La bibliotecaria annuì e ci consegnò una busta.",
+          "es": "La bibliotecaria asintió y nos entregó un sobre."
+        },
+        {
+          "it": "Dentro c'era una pagina del quaderno blu.",
+          "es": "Adentro había una página del cuaderno azul."
+        },
+        {
+          "it": "Non conteneva formule complicate, ma una lista di date, luoghi e percentuali.",
+          "es": "No tenía fórmulas complicadas, sino una lista de fechas, lugares y porcentajes."
+        },
+        {
+          "it": "«Incrocio Porta Nuova: rischio previsto 78%», lesse Giulia. «Dopo intervento: 4%.»",
+          "es": "«Cruce Porta Nuova: riesgo previsto 78%», leyó Giulia. «Después de la intervención: 4%.»"
+        },
+        {
+          "it": "«Quindi NORA non vede il futuro», dissi. «Fa calcoli.»",
+          "es": "«Entonces NORA no ve el futuro», dije. «Hace cálculos.»"
+        },
+        {
+          "it": "«Esatto. Ma un calcolo del 78% non dovrebbe produrre una fotografia così precisa.»",
+          "es": "«Exacto. Pero un cálculo del 78% no debería producir una fotografía tan precisa.»"
+        },
+        {
+          "it": "Sul retro della pagina Ferri aveva scritto: «Il modello non prevede soltanto gli eventi. Prevede anche la risposta di chi riceve l'avviso.»",
+          "es": "En el dorso de la página Ferri había escrito: «El modelo no predice solamente los hechos. Predice también la respuesta de quien recibe el aviso.»"
+        },
+        {
+          "it": "Restammo in silenzio.",
+          "es": "Nos quedamos en silencio."
+        },
+        {
+          "it": "Se NORA sapeva che io avrei ricevuto una fotografia, poteva calcolare anche quello che avrei fatto dopo.",
+          "es": "Si NORA sabía que yo iba a recibir una fotografía, podía calcular también lo que iba a hacer después."
+        },
+        {
+          "it": "Le immagini non erano semplici avvertimenti: facevano parte dell'esperimento.",
+          "es": "Las imágenes no eran simples advertencias: formaban parte del experimento."
+        },
+        {
+          "it": "La bibliotecaria ci disse che Ferri aveva lasciato un altro messaggio: «Se capiscono, vadano dove i treni non partono più».",
+          "es": "La bibliotecaria nos dijo que Ferri había dejado otro mensaje: «Si entienden, que vayan adonde los trenes ya no salen»."
+        },
+        {
+          "it": "«Una stazione abbandonata?» chiesi.",
+          "es": "«¿Una estación abandonada?», pregunté."
+        },
+        {
+          "it": "«Forse», rispose Giulia.",
+          "es": "«Tal vez», respondió Giulia."
+        },
+        {
+          "it": "Guardai il mio telefono.",
+          "es": "Miré mi teléfono."
+        },
+        {
+          "it": "Per la prima volta desiderai che non vibrasse.",
+          "es": "Por primera vez deseé que no vibrara."
+        },
+        {
+          "it": "Naturalmente vibrò.",
+          "es": "Naturalmente vibró."
+        }
+      ]
+    },
+    {
+      "id": "tuky-08",
+      "imagen": "ufficio",
+      "foto": "tuky-08",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 8 · Il treno fermo",
+      "titulo_es": "Capítulo 8 · El tren detenido",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "carrozza",
+          "es": "vagón"
+        },
+        {
+          "it": "ferroviaria",
+          "es": "ferroviaria"
+        },
+        {
+          "it": "polvere",
+          "es": "polvo"
+        },
+        {
+          "it": "cappotto",
+          "es": "sobretodo"
+        },
+        {
+          "it": "riconobbe",
+          "es": "reconoció"
+        },
+        {
+          "it": "anticipo",
+          "es": "anticipación"
+        },
+        {
+          "it": "trappola",
+          "es": "trampa"
+        },
+        {
+          "it": "biglietto di ritorno",
+          "es": "pasaje de vuelta"
+        },
+        {
+          "it": "salutarci",
+          "es": "saludarnos"
+        },
+        {
+          "it": "basta",
+          "es": "alcanza"
+        },
+        {
+          "it": "ridurre",
+          "es": "reducir"
+        },
+        {
+          "it": "stradali",
+          "es": "de tránsito"
+        },
+        {
+          "it": "meteo",
+          "es": "clima"
+        },
+        {
+          "it": "lavori pubblici",
+          "es": "obras públicas"
+        },
+        {
+          "it": "sensori",
+          "es": "sensores"
+        },
+        {
+          "it": "individuare",
+          "es": "detectar"
+        },
+        {
+          "it": "rischiose",
+          "es": "riesgosas"
+        },
+        {
+          "it": "accadessero",
+          "es": "pasaran"
+        },
+        {
+          "it": "obiettivo",
+          "es": "objetivo"
+        },
+        {
+          "it": "comportamento",
+          "es": "comportamiento"
+        },
+        {
+          "it": "spingerlo",
+          "es": "empujarlo"
+        },
+        {
+          "it": "esitò",
+          "es": "dudó"
+        },
+        {
+          "it": "impallidì",
+          "es": "se puso pálido"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "La nuova fotografia mostrava una vecchia carrozza ferroviaria, coperta di polvere, e un uomo con un cappotto grigio.",
+          "es": "La nueva fotografía mostraba un vagón de tren viejo, cubierto de polvo, y un hombre con un sobretodo gris."
+        },
+        {
+          "it": "Sotto c'era scritto: «Domani, 15:30».",
+          "es": "Debajo estaba escrito: «Mañana, 15:30»."
+        },
+        {
+          "it": "Giulia riconobbe il luogo: un piccolo museo ferroviario fuori Torino.",
+          "es": "Giulia reconoció el lugar: un pequeño museo ferroviario en las afueras de Turín."
+        },
+        {
+          "it": "Il giorno seguente arrivammo con mezz'ora di anticipo.",
+          "es": "Al día siguiente llegamos con media hora de anticipación."
+        },
+        {
+          "it": "«E se fosse una trappola?» mi chiese.",
+          "es": "«¿Y si fuera una trampa?», me preguntó."
+        },
+        {
+          "it": "«Allora spero che abbia almeno un biglietto di ritorno.»",
+          "es": "«Entonces espero que al menos tenga pasaje de vuelta.»"
+        },
+        {
+          "it": "Alle 15:30 un uomo con un cappotto grigio entrò nella carrozza.",
+          "es": "A las 15:30 un hombre con un sobretodo gris entró en el vagón."
+        },
+        {
+          "it": "Era Leonardo Ferri.",
+          "es": "Era Leonardo Ferri."
+        },
+        {
+          "it": "«Avete trovato il quaderno», disse senza salutarci.",
+          "es": "«Encontraron el cuaderno», dijo sin saludarnos."
+        },
+        {
+          "it": "«Solo una pagina», rispose Giulia.",
+          "es": "«Solo una página», respondió Giulia."
+        },
+        {
+          "it": "Ferri ci guardò con attenzione.",
+          "es": "Ferri nos miró con atención."
+        },
+        {
+          "it": "«Basta per capire il pericolo.»",
+          "es": "«Alcanza para entender el peligro.»"
+        },
+        {
+          "it": "Ci raccontò che NORA era nata per ridurre gli incidenti stradali.",
+          "es": "Nos contó que NORA había nacido para reducir los accidentes de tránsito."
+        },
+        {
+          "it": "Analizzava dati del traffico, meteo, lavori pubblici e segnali dei sensori autorizzati.",
+          "es": "Analizaba datos del tránsito, del clima, de las obras públicas y señales de los sensores autorizados."
+        },
+        {
+          "it": "Nei test riusciva a individuare situazioni rischiose prima che accadessero.",
+          "es": "En las pruebas lograba detectar situaciones riesgosas antes de que pasaran."
+        },
+        {
+          "it": "Poi l'azienda aveva aggiunto un nuovo obiettivo: capire come le persone cambiavano comportamento quando ricevevano una previsione.",
+          "es": "Después la empresa había agregado un objetivo nuevo: entender cómo cambiaban de comportamiento las personas cuando recibían una predicción."
+        },
+        {
+          "it": "«Un avviso può salvare qualcuno», disse Ferri. «Ma può anche spingerlo proprio nel luogo del pericolo.»",
+          "es": "«Un aviso puede salvar a alguien», dijo Ferri. «Pero también puede empujarlo justo al lugar del peligro.»"
+        },
+        {
+          "it": "«Perché ha scelto me?» chiesi.",
+          "es": "«¿Por qué me eligió a mí?», pregunté."
+        },
+        {
+          "it": "Ferri esitò.",
+          "es": "Ferri dudó."
+        },
+        {
+          "it": "«Non sono stato io a sceglierti.»",
+          "es": "«No fui yo el que te eligió.»"
+        },
+        {
+          "it": "Fuori dalla carrozza sentimmo il rumore di un motore.",
+          "es": "Afuera del vagón escuchamos el ruido de un motor."
+        },
+        {
+          "it": "Un'auto nera si fermò davanti al museo.",
+          "es": "Un auto negro se detuvo delante del museo."
+        },
+        {
+          "it": "Ferri impallidì.",
+          "es": "Ferri se puso pálido."
+        },
+        {
+          "it": "«Dobbiamo andare. Adesso.»",
+          "es": "«Tenemos que irnos. Ahora.»"
+        }
+      ]
+    },
+    {
+      "id": "tuky-09",
+      "imagen": "ufficio",
+      "foto": "tuky-09",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 9 · Una fuga poco elegante",
+      "titulo_es": "Capítulo 9 · Una huida poco elegante",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "posteriore",
+          "es": "trasera"
+        },
+        {
+          "it": "passaggio",
+          "es": "pasaje"
+        },
+        {
+          "it": "capannoni",
+          "es": "galpones"
+        },
+        {
+          "it": "seguii",
+          "es": "seguí"
+        },
+        {
+          "it": "incastrato",
+          "es": "trabado"
+        },
+        {
+          "it": "maniglia",
+          "es": "picaporte"
+        },
+        {
+          "it": "panino",
+          "es": "sándwich"
+        },
+        {
+          "it": "cinghia",
+          "es": "correa"
+        },
+        {
+          "it": "pelo",
+          "es": "pelo"
+        },
+        {
+          "it": "dignità",
+          "es": "dignidad"
+        },
+        {
+          "it": "cortile",
+          "es": "patio"
+        },
+        {
+          "it": "raggiungemmo",
+          "es": "llegamos a"
+        },
+        {
+          "it": "inseguì",
+          "es": "persiguió"
+        },
+        {
+          "it": "cancello",
+          "es": "portón"
+        },
+        {
+          "it": "officina",
+          "es": "taller"
+        },
+        {
+          "it": "consenso",
+          "es": "consentimiento"
+        },
+        {
+          "it": "precisò",
+          "es": "aclaró"
+        },
+        {
+          "it": "rendere",
+          "es": "hacer que sean"
+        },
+        {
+          "it": "simulazioni",
+          "es": "simulaciones"
+        },
+        {
+          "it": "tridimensionali",
+          "es": "tridimensionales"
+        },
+        {
+          "it": "disponibili",
+          "es": "disponibles"
+        },
+        {
+          "it": "collegata",
+          "es": "conectada"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Uscimmo dalla carrozza dalla porta posteriore.",
+          "es": "Salimos del vagón por la puerta trasera."
+        },
+        {
+          "it": "Ferri conosceva un passaggio tra due capannoni.",
+          "es": "Ferri conocía un pasaje entre dos galpones."
+        },
+        {
+          "it": "Io lo seguii, ma il mio zaino rimase incastrato in una maniglia.",
+          "es": "Yo lo seguí, pero mi mochila quedó trabada en un picaporte."
+        },
+        {
+          "it": "«Andate avanti!» gridai.",
+          "es": "«¡Sigan ustedes!», grité."
+        },
+        {
+          "it": "«Non ti lasciamo qui», disse Giulia.",
+          "es": "«No te dejamos acá», dijo Giulia."
+        },
+        {
+          "it": "«Allora almeno liberate il panino. È la cosa più importante nello zaino!»",
+          "es": "«Entonces al menos liberen el sándwich. ¡Es lo más importante que hay en la mochila!»"
+        },
+        {
+          "it": "Giulia tirò la cinghia e finalmente riuscimmo a uscire.",
+          "es": "Giulia tiró de la correa y por fin logramos salir."
+        },
+        {
+          "it": "Persi un po' di pelo e tutta la mia dignità.",
+          "es": "Perdí un poco de pelo y toda mi dignidad."
+        },
+        {
+          "it": "Attraversammo un cortile e raggiungemmo una strada secondaria.",
+          "es": "Cruzamos un patio y llegamos a una calle secundaria."
+        },
+        {
+          "it": "Nessuno ci inseguì apertamente, ma vedemmo l'auto nera passare lentamente davanti al cancello.",
+          "es": "Nadie nos persiguió abiertamente, pero vimos el auto negro pasar despacio delante del portón."
+        },
+        {
+          "it": "Ferri ci portò in una piccola officina di un amico.",
+          "es": "Ferri nos llevó a un pequeño taller de un amigo."
+        },
+        {
+          "it": "Lì ci spiegò che Orizzonte aveva continuato i test di NORA senza il suo consenso.",
+          "es": "Ahí nos explicó que Orizzonte había seguido con las pruebas de NORA sin su consentimiento."
+        },
+        {
+          "it": "«Non voglio accusare tutti i miei ex colleghi», precisò. «Molti lavorano per rendere le città più sicure. Il problema è il modo in cui vengono usate le previsioni.»",
+          "es": "«No quiero acusar a todos mis ex colegas», aclaró. «Muchos trabajan para que las ciudades sean más seguras. El problema es el modo en que se usan las predicciones.»"
+        },
+        {
+          "it": "«E le fotografie?» chiese Giulia.",
+          "es": "«¿Y las fotografías?», preguntó Giulia."
+        },
+        {
+          "it": "«Sono simulazioni visive. Il sistema costruisce una scena probabile usando mappe, immagini e modelli tridimensionali. Quando sembra una foto vera, le persone ci credono di più.»",
+          "es": "«Son simulaciones visuales. El sistema construye una escena probable usando mapas, imágenes y modelos tridimensionales. Cuando parece una foto de verdad, la gente les cree más.»"
+        },
+        {
+          "it": "«Ma alcune immagini erano identiche alla realtà», dissi.",
+          "es": "«Pero algunas imágenes eran idénticas a la realidad», dije."
+        },
+        {
+          "it": "«Una parte è previsione. Un'altra parte potrebbe essere costruita usando informazioni che non dovrebbero essere disponibili.»",
+          "es": "«Una parte es predicción. Otra parte podría estar construida usando información que no debería estar disponible.»"
+        },
+        {
+          "it": "Ferri ci mostrò un documento: NORA era collegata a un progetto pilota chiamato SPECCHIO.",
+          "es": "Ferri nos mostró un documento: NORA estaba conectada a un proyecto piloto llamado SPECCHIO."
+        },
+        {
+          "it": "«Questo», disse, «è il vero motivo per cui me ne sono andato.»",
+          "es": "«Este», dijo, «es el verdadero motivo por el que me fui.»"
+        }
+      ]
+    },
+    {
+      "id": "tuky-10",
+      "imagen": "ufficio",
+      "foto": "tuky-10",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 10 · Il progetto Specchio",
+      "titulo_es": "Capítulo 10 · El proyecto Espejo",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "limitarsi",
+          "es": "limitarse"
+        },
+        {
+          "it": "inviava",
+          "es": "mandaba"
+        },
+        {
+          "it": "misurava",
+          "es": "medía"
+        },
+        {
+          "it": "decisioni",
+          "es": "decisiones"
+        },
+        {
+          "it": "evitare",
+          "es": "evitar"
+        },
+        {
+          "it": "voto",
+          "es": "nota"
+        },
+        {
+          "it": "volontari",
+          "es": "voluntarios"
+        },
+        {
+          "it": "estesi",
+          "es": "extendidos"
+        },
+        {
+          "it": "fermarli",
+          "es": "frenarlos"
+        },
+        {
+          "it": "direzione",
+          "es": "la dirección"
+        },
+        {
+          "it": "escluso",
+          "es": "excluido"
+        },
+        {
+          "it": "autorizzato",
+          "es": "autorizado"
+        },
+        {
+          "it": "conservato",
+          "es": "guardado"
+        },
+        {
+          "it": "capace",
+          "es": "capaz"
+        },
+        {
+          "it": "destinatari",
+          "es": "destinatarios"
+        },
+        {
+          "it": "reagiscono",
+          "es": "reaccionan"
+        },
+        {
+          "it": "ti muovi",
+          "es": "te mueves"
+        },
+        {
+          "it": "sei intervenuto",
+          "es": "interviniste"
+        },
+        {
+          "it": "sciocco",
+          "es": "tonto"
+        },
+        {
+          "it": "rivelare",
+          "es": "revelar"
+        },
+        {
+          "it": "sede centrale",
+          "es": "sede central"
+        },
+        {
+          "it": "registri",
+          "es": "registros"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "SPECCHIO era un esperimento sul comportamento umano.",
+          "es": "SPECCHIO era un experimento sobre el comportamiento humano."
+        },
+        {
+          "it": "Invece di limitarsi a prevedere un evento, il sistema inviava informazioni a una persona e misurava come cambiavano le sue decisioni.",
+          "es": "En vez de limitarse a predecir un hecho, el sistema le mandaba información a una persona y medía cómo cambiaban sus decisiones."
+        },
+        {
+          "it": "«In pratica», disse Giulia, «NORA studia le persone mentre cercano di evitare il futuro che ha mostrato loro.»",
+          "es": "«En la práctica», dijo Giulia, «NORA estudia a las personas mientras tratan de evitar el futuro que les mostró.»"
+        },
+        {
+          "it": "«Esatto», rispose Ferri.",
+          "es": "«Exacto», respondió Ferri."
+        },
+        {
+          "it": "«Mi sento molto studiato», commentai. «Vorrei almeno un voto.»",
+          "es": "«Me siento muy estudiado», comenté. «Querría al menos una nota.»"
+        },
+        {
+          "it": "Ferri non sorrise.",
+          "es": "Ferri no sonrió."
+        },
+        {
+          "it": "Ci spiegò che il sistema usava gruppi di volontari, ma alcuni test erano stati estesi senza un consenso chiaro.",
+          "es": "Nos explicó que el sistema usaba grupos de voluntarios, pero algunas pruebas se habían extendido sin un consentimiento claro."
+        },
+        {
+          "it": "Lui aveva chiesto di fermarli.",
+          "es": "Él había pedido que las frenaran."
+        },
+        {
+          "it": "La direzione aveva promesso una verifica, poi lo aveva escluso dal progetto.",
+          "es": "La dirección había prometido una verificación, y después lo había excluido del proyecto."
+        },
+        {
+          "it": "«Non posso dimostrare chi abbia autorizzato tutto», disse. «Per questo ho conservato gli appunti.»",
+          "es": "«No puedo demostrar quién autorizó todo», dijo. «Por eso guardé los apuntes.»"
+        },
+        {
+          "it": "Giulia chiese se NORA fosse capace di scegliere autonomamente i destinatari dei messaggi.",
+          "es": "Giulia preguntó si NORA era capaz de elegir sola a los destinatarios de los mensajes."
+        },
+        {
+          "it": "«In parte sì. Cerca persone che reagiscono rapidamente e che si trovano vicino a eventi previsti.»",
+          "es": "«En parte sí. Busca personas que reaccionan rápido y que están cerca de hechos previstos.»"
+        },
+        {
+          "it": "«E io?»",
+          "es": "«¿Y yo?»"
+        },
+        {
+          "it": "Ferri mi guardò.",
+          "es": "Ferri me miró."
+        },
+        {
+          "it": "«Tu pubblichi spesso fotografie con posizione e orario. Ti muovi molto in città. E, quando hai ricevuto il primo messaggio, sei intervenuto.»",
+          "es": "«Publicas seguido fotografías con lugar y hora. Te mueves mucho por la ciudad. Y, cuando recibiste el primer mensaje, interviniste.»"
+        },
+        {
+          "it": "Mi sentii sciocco.",
+          "es": "Me sentí tonto."
+        },
+        {
+          "it": "Avevo sempre pensato che le mie fotografie raccontassero soltanto i miei viaggi.",
+          "es": "Siempre había pensado que mis fotografías contaban solamente mis viajes."
+        },
+        {
+          "it": "Non avevo considerato quante informazioni potessero rivelare.",
+          "es": "No había tenido en cuenta cuánta información podían revelar."
+        },
+        {
+          "it": "Quella sera decidemmo di andare a Milano.",
+          "es": "Esa noche decidimos ir a Milán."
+        },
+        {
+          "it": "Lì c'era la sede centrale di Orizzonte, e lì forse avremmo trovato i registri di SPECCHIO.",
+          "es": "Ahí estaba la sede central de Orizzonte, y ahí tal vez encontraríamos los registros de SPECCHIO."
+        }
+      ]
+    },
+    {
+      "id": "tuky-11",
+      "imagen": "milano",
+      "foto": "tuky-11",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 11 · Milano, pioggia e domande",
+      "titulo_es": "Capítulo 11 · Milán, lluvia y preguntas",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "sottile",
+          "es": "fina"
+        },
+        {
+          "it": "prenotato",
+          "es": "reservado"
+        },
+        {
+          "it": "albergo",
+          "es": "hotel"
+        },
+        {
+          "it": "alloggiare",
+          "es": "alojarse"
+        },
+        {
+          "it": "altrove",
+          "es": "en otro lado"
+        },
+        {
+          "it": "temeva",
+          "es": "tenía miedo"
+        },
+        {
+          "it": "riconosciuto",
+          "es": "reconocido"
+        },
+        {
+          "it": "separarci",
+          "es": "separarnos"
+        },
+        {
+          "it": "cifrata",
+          "es": "cifrada"
+        },
+        {
+          "it": "ex collega",
+          "es": "ex colega"
+        },
+        {
+          "it": "fidarci",
+          "es": "confiar"
+        },
+        {
+          "it": "contattare",
+          "es": "contactar"
+        },
+        {
+          "it": "canale",
+          "es": "canal"
+        },
+        {
+          "it": "locale",
+          "es": "local, bar"
+        },
+        {
+          "it": "in ritardo",
+          "es": "tarde"
+        },
+        {
+          "it": "ombrello",
+          "es": "paraguas"
+        },
+        {
+          "it": "rotto",
+          "es": "roto"
+        },
+        {
+          "it": "stanca",
+          "es": "cansada"
+        },
+        {
+          "it": "annuì",
+          "es": "asintió"
+        },
+        {
+          "it": "divisa",
+          "es": "dividida"
+        },
+        {
+          "it": "dirigente",
+          "es": "directivo"
+        },
+        {
+          "it": "influenzare",
+          "es": "influir"
+        },
+        {
+          "it": "indirizzare",
+          "es": "orientar"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Arrivammo a Milano sotto una pioggia sottile.",
+          "es": "Llegamos a Milán bajo una lluvia fina."
+        },
+        {
+          "it": "Giulia aveva prenotato una stanza in un piccolo albergo.",
+          "es": "Giulia había reservado una habitación en un hotel chico."
+        },
+        {
+          "it": "Ferri preferì alloggiare altrove: temeva di essere riconosciuto.",
+          "es": "Ferri prefirió alojarse en otro lado: tenía miedo de que lo reconocieran."
+        },
+        {
+          "it": "Prima di separarci ci consegnò una copia cifrata dei suoi appunti e un indirizzo.",
+          "es": "Antes de separarnos nos entregó una copia cifrada de sus apuntes y una dirección."
+        },
+        {
+          "it": "«Una mia ex collega lavora ancora a Orizzonte. Si chiama Sara Conti. Non so se possiamo fidarci di lei, ma potrebbe aiutarci.»",
+          "es": "«Una ex colega mía todavía trabaja en Orizzonte. Se llama Sara Conti. No sé si podemos confiar en ella, pero podría ayudarnos.»"
+        },
+        {
+          "it": "Giulia riuscì a contattare Sara attraverso un vecchio canale professionale.",
+          "es": "Giulia logró contactar a Sara por un viejo canal profesional."
+        },
+        {
+          "it": "La donna accettò un incontro in un locale vicino alla stazione Garibaldi.",
+          "es": "La mujer aceptó un encuentro en un local cerca de la estación Garibaldi."
+        },
+        {
+          "it": "Sara arrivò in ritardo, con un ombrello rotto e un'espressione stanca.",
+          "es": "Sara llegó tarde, con un paraguas roto y una expresión cansada."
+        },
+        {
+          "it": "«Leonardo vi ha mandati?» chiese.",
+          "es": "«¿Los mandó Leonardo?», preguntó."
+        },
+        {
+          "it": "Giulia annuì.",
+          "es": "Giulia asintió."
+        },
+        {
+          "it": "Sara osservò il mio telefono, poi guardò la porta del locale.",
+          "es": "Sara observó mi teléfono, después miró la puerta del local."
+        },
+        {
+          "it": "«Le immagini arrivano ancora?»",
+          "es": "«¿Todavía llegan las imágenes?»"
+        },
+        {
+          "it": "«Sì», risposi.",
+          "es": "«Sí», respondí."
+        },
+        {
+          "it": "«Allora il test non è finito.»",
+          "es": "«Entonces la prueba no terminó.»"
+        },
+        {
+          "it": "Sara spiegò che NORA era stata divisa in due sistemi.",
+          "es": "Sara explicó que NORA había sido dividida en dos sistemas."
+        },
+        {
+          "it": "Il primo analizzava i rischi.",
+          "es": "El primero analizaba los riesgos."
+        },
+        {
+          "it": "Il secondo, SPECCHIO, studiava le reazioni agli avvisi.",
+          "es": "El segundo, SPECCHIO, estudiaba las reacciones a los avisos."
+        },
+        {
+          "it": "Un dirigente aveva chiesto di usare i risultati per dimostrare che il prodotto poteva influenzare il comportamento degli utenti.",
+          "es": "Un directivo había pedido usar los resultados para demostrar que el producto podía influir en el comportamiento de los usuarios."
+        },
+        {
+          "it": "«Influenzare?» ripetei. «Come convincere qualcuno a comprare un gelato?»",
+          "es": "«¿Influir?», repetí. «¿Como convencer a alguien de comprar un helado?»"
+        },
+        {
+          "it": "«Anche. Ma immagina che la stessa tecnologia venga usata per indirizzare migliaia di persone verso una scelta.»",
+          "es": "«También. Pero imagina que la misma tecnología se use para orientar a miles de personas hacia una elección.»"
+        },
+        {
+          "it": "Sara ci diede un appuntamento per il giorno successivo.",
+          "es": "Sara nos dio una cita para el día siguiente."
+        },
+        {
+          "it": "Prima di uscire disse: «Non fidatevi del prossimo messaggio.»",
+          "es": "Antes de salir dijo: «No se fíen del próximo mensaje.»"
+        },
+        {
+          "it": "Quella notte ne arrivò uno.",
+          "es": "Esa noche llegó uno."
+        }
+      ]
+    },
+    {
+      "id": "tuky-12",
+      "imagen": "milano",
+      "foto": "tuky-12",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 12 · La fotografia sbagliata",
+      "titulo_es": "Capítulo 12 · La fotografía equivocada",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "farmacia",
+          "es": "farmacia"
+        },
+        {
+          "it": "rubava",
+          "es": "robaba"
+        },
+        {
+          "it": "mezzogiorno",
+          "es": "mediodía"
+        },
+        {
+          "it": "rimanemmo",
+          "es": "nos quedamos"
+        },
+        {
+          "it": "accadde",
+          "es": "pasó"
+        },
+        {
+          "it": "sbagliata",
+          "es": "equivocada"
+        },
+        {
+          "it": "agitata",
+          "es": "agitada"
+        },
+        {
+          "it": "tentato",
+          "es": "intentado"
+        },
+        {
+          "it": "bloccato",
+          "es": "bloqueado"
+        },
+        {
+          "it": "solito",
+          "es": "de siempre"
+        },
+        {
+          "it": "particolare",
+          "es": "detalle"
+        },
+        {
+          "it": "manifesto pubblicitario",
+          "es": "cartel publicitario"
+        },
+        {
+          "it": "vuoto",
+          "es": "vacío"
+        },
+        {
+          "it": "operai",
+          "es": "obreros"
+        },
+        {
+          "it": "installando",
+          "es": "instalando"
+        },
+        {
+          "it": "inventata",
+          "es": "inventada"
+        },
+        {
+          "it": "oppure",
+          "es": "o bien"
+        },
+        {
+          "it": "programma dei lavori",
+          "es": "cronograma de las obras"
+        },
+        {
+          "it": "dipendere",
+          "es": "depender"
+        },
+        {
+          "it": "consegne",
+          "es": "entregas"
+        },
+        {
+          "it": "percorsi abituali",
+          "es": "recorridos habituales"
+        },
+        {
+          "it": "credibili",
+          "es": "creíbles"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "La fotografia mostrava Giulia davanti a una farmacia, mentre un uomo le rubava la borsa.",
+          "es": "La fotografía mostraba a Giulia delante de una farmacia, mientras un hombre le robaba el bolso."
+        },
+        {
+          "it": "L'ora prevista era mezzogiorno.",
+          "es": "La hora prevista era el mediodía."
+        },
+        {
+          "it": "«Non ci vado», disse Giulia.",
+          "es": "«No voy», dijo Giulia."
+        },
+        {
+          "it": "«Ottima idea», risposi. «Una decisione semplice. Finalmente.»",
+          "es": "«Excelente idea», respondí. «Una decisión simple. Por fin.»"
+        },
+        {
+          "it": "Rimanemmo in albergo fino alle dodici e trenta.",
+          "es": "Nos quedamos en el hotel hasta las doce y media."
+        },
+        {
+          "it": "Non accadde nulla.",
+          "es": "No pasó nada."
+        },
+        {
+          "it": "Per la prima volta una fotografia sembrava completamente sbagliata.",
+          "es": "Por primera vez una fotografía parecía completamente equivocada."
+        },
+        {
+          "it": "Poi Sara telefonò.",
+          "es": "Después llamó Sara."
+        },
+        {
+          "it": "Era agitata.",
+          "es": "Estaba agitada."
+        },
+        {
+          "it": "Qualcuno aveva tentato di entrare nel suo ufficio e il suo computer era stato bloccato.",
+          "es": "Alguien había intentado entrar en su oficina y le habían bloqueado la computadora."
+        },
+        {
+          "it": "«Dobbiamo vederci», disse. «Ma non al solito posto.»",
+          "es": "«Tenemos que vernos», dijo. «Pero no en el lugar de siempre.»"
+        },
+        {
+          "it": "Quando uscimmo, notai un particolare: nella fotografia della farmacia, dietro Giulia, c'era un manifesto pubblicitario che non esisteva ancora.",
+          "es": "Cuando salimos, noté un detalle: en la fotografía de la farmacia, detrás de Giulia, había un cartel publicitario que todavía no existía."
+        },
+        {
+          "it": "Il giorno prima lo spazio era vuoto.",
+          "es": "El día anterior el espacio estaba vacío."
+        },
+        {
+          "it": "Andammo a controllare.",
+          "es": "Fuimos a controlar."
+        },
+        {
+          "it": "Due operai stavano installando proprio quel manifesto.",
+          "es": "Dos obreros estaban instalando justo ese cartel."
+        },
+        {
+          "it": "«Allora la fotografia non era completamente inventata», disse Giulia.",
+          "es": "«Entonces la fotografía no era completamente inventada», dijo Giulia."
+        },
+        {
+          "it": "«Oppure qualcuno conosceva il programma dei lavori.»",
+          "es": "«O alguien conocía el cronograma de los trabajos.»"
+        },
+        {
+          "it": "Giulia mi guardò.",
+          "es": "Giulia me miró."
+        },
+        {
+          "it": "«E questo è molto più semplice che conoscere il futuro.»",
+          "es": "«Y eso es mucho más simple que conocer el futuro.»"
+        },
+        {
+          "it": "Capimmo che la precisione delle immagini poteva dipendere anche da informazioni ordinarie: consegne, appuntamenti, percorsi abituali, lavori programmati.",
+          "es": "Entendimos que la precisión de las imágenes podía depender también de información común: entregas, citas, recorridos habituales, obras programadas."
+        },
+        {
+          "it": "NORA trasformava dati in scene credibili.",
+          "es": "NORA transformaba datos en escenas creíbles."
+        },
+        {
+          "it": "Ma restava un problema: chi aveva deciso di mandare proprio quella scena, proprio a noi?",
+          "es": "Pero quedaba un problema: ¿quién había decidido mandar justo esa escena, justo a nosotros?"
+        }
+      ]
+    },
+    {
+      "id": "tuky-13",
+      "imagen": "milano",
+      "foto": "tuky-13",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 13 · Un esperimento senza consenso",
+      "titulo_es": "Capítulo 13 · Un experimento sin consentimiento",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "stampati",
+          "es": "impresos"
+        },
+        {
+          "it": "segreti industriali",
+          "es": "secretos industriales"
+        },
+        {
+          "it": "dipendenti",
+          "es": "empleados"
+        },
+        {
+          "it": "volontari",
+          "es": "voluntarios"
+        },
+        {
+          "it": "fase",
+          "es": "fase"
+        },
+        {
+          "it": "estesa",
+          "es": "extendida"
+        },
+        {
+          "it": "strinse le labbra",
+          "es": "apretó los labios"
+        },
+        {
+          "it": "grave",
+          "es": "grave"
+        },
+        {
+          "it": "protestato",
+          "es": "protestado"
+        },
+        {
+          "it": "prevenire",
+          "es": "prevenir"
+        },
+        {
+          "it": "davvero",
+          "es": "de verdad"
+        },
+        {
+          "it": "giustifica",
+          "es": "justifica"
+        },
+        {
+          "it": "qualsiasi",
+          "es": "cualquier"
+        },
+        {
+          "it": "metodo",
+          "es": "método"
+        },
+        {
+          "it": "compariva",
+          "es": "aparecía"
+        },
+        {
+          "it": "responsabile",
+          "es": "responsable"
+        },
+        {
+          "it": "fissato",
+          "es": "fijado"
+        },
+        {
+          "it": "dimostrazione",
+          "es": "demostración"
+        },
+        {
+          "it": "conseguenze",
+          "es": "consecuencias"
+        },
+        {
+          "it": "credibilità",
+          "es": "credibilidad"
+        },
+        {
+          "it": "estenderlo",
+          "es": "extenderlo"
+        },
+        {
+          "it": "raccogliere",
+          "es": "juntar"
+        },
+        {
+          "it": "accuse",
+          "es": "acusaciones"
+        },
+        {
+          "it": "folla",
+          "es": "multitud"
+        },
+        {
+          "it": "scritta",
+          "es": "leyenda, cartel"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Incontrammo Sara in una biblioteca pubblica.",
+          "es": "Nos encontramos con Sara en una biblioteca pública."
+        },
+        {
+          "it": "Aveva portato alcuni documenti stampati.",
+          "es": "Había traído algunos documentos impresos."
+        },
+        {
+          "it": "Non erano segreti industriali, ma copie di comunicazioni interne che dimostravano come il progetto fosse stato presentato ai dipendenti.",
+          "es": "No eran secretos industriales, sino copias de comunicaciones internas que mostraban cómo se le había presentado el proyecto a los empleados."
+        },
+        {
+          "it": "«All'inizio SPECCHIO doveva lavorare soltanto con volontari», spiegò. «Poi qualcuno ha autorizzato una fase chiamata osservazione estesa.»",
+          "es": "«Al principio SPECCHIO tenía que trabajar solamente con voluntarios», explicó. «Después alguien autorizó una fase llamada observación extendida.»"
+        },
+        {
+          "it": "«Che significa?» chiesi.",
+          "es": "«¿Qué significa?», pregunté."
+        },
+        {
+          "it": "«Significa che alcune persone ricevevano messaggi senza sapere di partecipare a un test.»",
+          "es": "«Significa que algunas personas recibían mensajes sin saber que participaban de una prueba.»"
+        },
+        {
+          "it": "Giulia strinse le labbra.",
+          "es": "Giulia apretó los labios."
+        },
+        {
+          "it": "«Questo è grave.»",
+          "es": "«Esto es grave.»"
+        },
+        {
+          "it": "Sara annuì.",
+          "es": "Sara asintió."
+        },
+        {
+          "it": "«Lo so. Ho protestato. Mi hanno risposto che gli avvisi servivano a prevenire incidenti.»",
+          "es": "«Lo sé. Protesté. Me respondieron que los avisos servían para prevenir accidentes.»"
+        },
+        {
+          "it": "«E forse alcuni incidenti sono stati davvero evitati», dissi.",
+          "es": "«Y tal vez algunos accidentes se hayan evitado de verdad», dije."
+        },
+        {
+          "it": "«Sì», rispose Sara. «È proprio questo che rende tutto difficile. Un risultato utile non giustifica qualsiasi metodo.»",
+          "es": "«Sí», respondió Sara. «Es justamente eso lo que hace que todo sea difícil. Un resultado útil no justifica cualquier método.»"
+        },
+        {
+          "it": "Nei documenti compariva il nome di Davide Rinaldi, responsabile del programma commerciale.",
+          "es": "En los documentos aparecía el nombre de Davide Rinaldi, responsable del programa comercial."
+        },
+        {
+          "it": "Aveva fissato una dimostrazione pubblica per la settimana successiva.",
+          "es": "Había fijado una demostración pública para la semana siguiente."
+        },
+        {
+          "it": "Durante l'evento, Orizzonte avrebbe mostrato la capacità di NORA di prevedere un problema di traffico e ridurne le conseguenze.",
+          "es": "Durante el evento, Orizzonte iba a mostrar la capacidad de NORA de prever un problema de tránsito y reducir sus consecuencias."
+        },
+        {
+          "it": "«Se il test fallisce», disse Sara, «l'azienda perderà credibilità. Se funziona, potrebbero estenderlo a molte città.»",
+          "es": "«Si la prueba falla», dijo Sara, «la empresa va a perder credibilidad. Si funciona, podrían extenderla a muchas ciudades.»"
+        },
+        {
+          "it": "Giulia propose di raccogliere prove verificabili prima della presentazione.",
+          "es": "Giulia propuso juntar pruebas verificables antes de la presentación."
+        },
+        {
+          "it": "Non volevamo pubblicare accuse senza conferme.",
+          "es": "No queríamos publicar acusaciones sin confirmar."
+        },
+        {
+          "it": "La sera, sul mio telefono, apparve una fotografia del Duomo di Milano.",
+          "es": "A la noche, en mi teléfono, apareció una fotografía del Duomo de Milán."
+        },
+        {
+          "it": "In primo piano c'era una folla.",
+          "es": "En primer plano había una multitud."
+        },
+        {
+          "it": "Una scritta diceva: «Sette giorni».",
+          "es": "Una leyenda decía: «Siete días»."
+        }
+      ]
+    },
+    {
+      "id": "tuky-14",
+      "imagen": "milano",
+      "foto": "tuky-14",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 14 · Sette giorni",
+      "titulo_es": "Capítulo 14 · Siete días",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "tram",
+          "es": "tranvía"
+        },
+        {
+          "it": "sfondo",
+          "es": "fondo"
+        },
+        {
+          "it": "palloncino",
+          "es": "globo"
+        },
+        {
+          "it": "confrontò",
+          "es": "comparó"
+        },
+        {
+          "it": "realistici",
+          "es": "realistas"
+        },
+        {
+          "it": "generati",
+          "es": "generados"
+        },
+        {
+          "it": "concluse",
+          "es": "concluyó"
+        },
+        {
+          "it": "conto alla rovescia",
+          "es": "cuenta regresiva"
+        },
+        {
+          "it": "invece",
+          "es": "en cambio"
+        },
+        {
+          "it": "centro congressi",
+          "es": "centro de convenciones"
+        },
+        {
+          "it": "flussi pedonali",
+          "es": "flujos de peatones"
+        },
+        {
+          "it": "cartelli elettronici",
+          "es": "carteles electrónicos"
+        },
+        {
+          "it": "consigliare",
+          "es": "recomendar"
+        },
+        {
+          "it": "percorsi alternativi",
+          "es": "recorridos alternativos"
+        },
+        {
+          "it": "affollamento",
+          "es": "amontonamiento"
+        },
+        {
+          "it": "ragionevole",
+          "es": "razonable"
+        },
+        {
+          "it": "avvertiti",
+          "es": "advertidos"
+        },
+        {
+          "it": "suggerimenti",
+          "es": "sugerencias"
+        },
+        {
+          "it": "spostare",
+          "es": "mover"
+        },
+        {
+          "it": "ipotesi",
+          "es": "hipótesis"
+        },
+        {
+          "it": "distinzione",
+          "es": "distinción"
+        },
+        {
+          "it": "indagavamo",
+          "es": "investigábamos"
+        },
+        {
+          "it": "complotto",
+          "es": "complot"
+        },
+        {
+          "it": "prudenti",
+          "es": "prudentes"
+        },
+        {
+          "it": "fermati",
+          "es": "detente"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Perché NORA ci mostrava il Duomo?",
+          "es": "¿Por qué NORA nos mostraba el Duomo?"
+        },
+        {
+          "it": "Non c'era nessun incidente evidente nella fotografia.",
+          "es": "No había ningún accidente evidente en la fotografía."
+        },
+        {
+          "it": "La gente camminava, un tram passava sullo sfondo e un bambino teneva un palloncino blu.",
+          "es": "La gente caminaba, un tranvía pasaba al fondo y un chico sostenía un globo azul."
+        },
+        {
+          "it": "Giulia confrontò l'immagine con le mappe e con le fotografie recenti della piazza.",
+          "es": "Giulia comparó la imagen con los mapas y con las fotografías recientes de la plaza."
+        },
+        {
+          "it": "Notò che alcuni dettagli erano realistici, ma altri erano stati generati dal sistema.",
+          "es": "Notó que algunos detalles eran realistas, pero otros los había generado el sistema."
+        },
+        {
+          "it": "«È una simulazione», concluse. «Non una fotografia scattata nel futuro.»",
+          "es": "«Es una simulación», concluyó. «No una fotografía sacada en el futuro.»"
+        },
+        {
+          "it": "«Allora perché il conto alla rovescia?»",
+          "es": "«¿Entonces por qué la cuenta regresiva?»"
+        },
+        {
+          "it": "«Forse vuole farci andare lì.»",
+          "es": "«Tal vez quiera hacernos ir ahí.»"
+        },
+        {
+          "it": "Decidemmo di non seguire il messaggio.",
+          "es": "Decidimos no seguir el mensaje."
+        },
+        {
+          "it": "Invece visitammo l'area della presentazione di Orizzonte, prevista in un centro congressi.",
+          "es": "En cambio visitamos el área de la presentación de Orizzonte, prevista en un centro de convenciones."
+        },
+        {
+          "it": "Un tecnico ci spiegò che l'azienda avrebbe mostrato un sistema di gestione dei flussi pedonali.",
+          "es": "Un técnico nos explicó que la empresa iba a mostrar un sistema de gestión de los flujos de peatones."
+        },
+        {
+          "it": "Avrebbe usato cartelli elettronici per consigliare percorsi alternativi in caso di affollamento.",
+          "es": "Iba a usar carteles electrónicos para recomendar recorridos alternativos en caso de amontonamiento."
+        },
+        {
+          "it": "Tutto sembrava ragionevole.",
+          "es": "Todo parecía razonable."
+        },
+        {
+          "it": "Ma Sara ci aveva avvertiti: SPECCHIO poteva modificare i suggerimenti in base alla reazione prevista delle persone.",
+          "es": "Pero Sara nos había advertido: SPECCHIO podía modificar las sugerencias según la reacción prevista de las personas."
+        },
+        {
+          "it": "«Se il sistema vuole dimostrare che può spostare una folla», disse Giulia, «potrebbe creare una situazione rischiosa.»",
+          "es": "«Si el sistema quiere demostrar que puede mover a una multitud», dijo Giulia, «podría crear una situación riesgosa.»"
+        },
+        {
+          "it": "«Per dimostrare di saperla risolvere?» chiesi.",
+          "es": "«¿Para demostrar que sabe resolverla?», pregunté."
+        },
+        {
+          "it": "«È un'ipotesi. Non una prova.»",
+          "es": "«Es una hipótesis. No una prueba.»"
+        },
+        {
+          "it": "Quella distinzione diventò importante.",
+          "es": "Esa distinción se volvió importante."
+        },
+        {
+          "it": "Più indagavamo, più era facile vedere un complotto in ogni dettaglio.",
+          "es": "Cuanto más investigábamos, más fácil era ver un complot en cada detalle."
+        },
+        {
+          "it": "Dovevamo restare prudenti.",
+          "es": "Teníamos que seguir siendo prudentes."
+        },
+        {
+          "it": "La sera ricevetti una fotografia diversa dalle altre: il mio telefono sul tavolo di una stanza sconosciuta.",
+          "es": "A la noche recibí una fotografía distinta de las otras: mi teléfono sobre la mesa de una habitación desconocida."
+        },
+        {
+          "it": "Sullo schermo appariva una parola: «FERMATI».",
+          "es": "En la pantalla aparecía una palabra: «DETENTE»."
+        }
+      ]
+    },
+    {
+      "id": "tuky-15",
+      "imagen": "milano",
+      "foto": "tuky-15",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 15 · La stanza sconosciuta",
+      "titulo_es": "Capítulo 15 · La habitación desconocida",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "tazza",
+          "es": "taza"
+        },
+        {
+          "it": "tende",
+          "es": "cortinas"
+        },
+        {
+          "it": "quasi nascosto",
+          "es": "casi escondido"
+        },
+        {
+          "it": "disegno",
+          "es": "dibujo"
+        },
+        {
+          "it": "videochiamata",
+          "es": "videollamada"
+        },
+        {
+          "it": "subito",
+          "es": "enseguida"
+        },
+        {
+          "it": "sala riunioni",
+          "es": "sala de reuniones"
+        },
+        {
+          "it": "dispositivo",
+          "es": "aparato"
+        },
+        {
+          "it": "supporto",
+          "es": "soporte"
+        },
+        {
+          "it": "disattivammo",
+          "es": "desactivamos"
+        },
+        {
+          "it": "connessioni",
+          "es": "conexiones"
+        },
+        {
+          "it": "spento",
+          "es": "apagado"
+        },
+        {
+          "it": "riaccendemmo",
+          "es": "volvimos a prender"
+        },
+        {
+          "it": "produrre",
+          "es": "producir"
+        },
+        {
+          "it": "vuota",
+          "es": "vacía"
+        },
+        {
+          "it": "completamente",
+          "es": "completamente"
+        },
+        {
+          "it": "probabilità",
+          "es": "probabilidad"
+        },
+        {
+          "it": "in aumento",
+          "es": "en aumento"
+        },
+        {
+          "it": "domandai",
+          "es": "pregunté"
+        },
+        {
+          "it": "autorità competente",
+          "es": "autoridad competente"
+        },
+        {
+          "it": "fermarci",
+          "es": "frenar"
+        },
+        {
+          "it": "scopo",
+          "es": "fin, propósito"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Passai la notte a osservare la fotografia.",
+          "es": "Pasé la noche observando la fotografía."
+        },
+        {
+          "it": "Sul tavolo c'era una tazza verde.",
+          "es": "Sobre la mesa había una taza verde."
+        },
+        {
+          "it": "Dietro si vedeva una finestra con tende bianche.",
+          "es": "Detrás se veía una ventana con cortinas blancas."
+        },
+        {
+          "it": "In un angolo, quasi nascosto, c'era un piccolo disegno di una montagna.",
+          "es": "En un rincón, casi escondido, había un pequeño dibujo de una montaña."
+        },
+        {
+          "it": "«Conosci questa stanza?» chiesi a Giulia.",
+          "es": "«¿Conoces esta habitación?», le pregunté a Giulia."
+        },
+        {
+          "it": "«No.»",
+          "es": "«No.»"
+        },
+        {
+          "it": "Mostrammo l'immagine a Ferri durante una videochiamata.",
+          "es": "Le mostramos la imagen a Ferri durante una videollamada."
+        },
+        {
+          "it": "Lui la riconobbe subito.",
+          "es": "Él la reconoció enseguida."
+        },
+        {
+          "it": "«È una sala riunioni del vecchio laboratorio di Torino.»",
+          "es": "«Es una sala de reuniones del viejo laboratorio de Turín.»"
+        },
+        {
+          "it": "«Perché il mio telefono dovrebbe essere lì?»",
+          "es": "«¿Por qué debería estar ahí mi teléfono?»"
+        },
+        {
+          "it": "Ferri rimase in silenzio.",
+          "es": "Ferri se quedó en silencio."
+        },
+        {
+          "it": "Poi disse: «Forse qualcuno vuole che tu consegni il dispositivo.»",
+          "es": "Después dijo: «Tal vez alguien quiera que entregues el aparato.»"
+        },
+        {
+          "it": "Giulia propose un esperimento semplice.",
+          "es": "Giulia propuso un experimento simple."
+        },
+        {
+          "it": "Copiammo tutte le fotografie su un supporto separato, disattivammo le connessioni non necessarie e lasciammo il telefono spento per alcune ore.",
+          "es": "Copiamos todas las fotografías en un soporte aparte, desactivamos las conexiones que no hacían falta y dejamos el teléfono apagado unas horas."
+        },
+        {
+          "it": "Non ricevemmo nuovi messaggi.",
+          "es": "No recibimos mensajes nuevos."
+        },
+        {
+          "it": "Quando lo riaccendemmo, ne arrivarono tre insieme.",
+          "es": "Cuando lo volvimos a prender, llegaron tres juntos."
+        },
+        {
+          "it": "Il sistema aveva continuato a produrre previsioni anche senza di noi.",
+          "es": "El sistema había seguido produciendo predicciones incluso sin nosotros."
+        },
+        {
+          "it": "Una mostrava la stanza sconosciuta.",
+          "es": "Una mostraba la habitación desconocida."
+        },
+        {
+          "it": "Un'altra mostrava una strada vuota.",
+          "es": "Otra mostraba una calle vacía."
+        },
+        {
+          "it": "La terza era completamente nera, con la frase: «Probabilità in aumento».",
+          "es": "La tercera era completamente negra, con la frase: «Probabilidad en aumento»."
+        },
+        {
+          "it": "«Probabilità di che cosa?» domandai.",
+          "es": "«¿Probabilidad de qué?», pregunté."
+        },
+        {
+          "it": "Giulia non sapeva rispondere.",
+          "es": "Giulia no sabía responder."
+        },
+        {
+          "it": "Per la prima volta pensai che forse avremmo dovuto consegnare tutto a un'autorità competente e fermarci.",
+          "es": "Por primera vez pensé que tal vez deberíamos entregar todo a una autoridad competente y frenar."
+        },
+        {
+          "it": "Ma prima volevamo capire chi stesse usando il sistema e con quale scopo.",
+          "es": "Pero antes queríamos entender quién estaba usando el sistema y con qué fin."
+        }
+      ]
+    },
+    {
+      "id": "tuky-16",
+      "imagen": "mistero",
+      "foto": "tuky-16",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 16 · La scelta di Giulia",
+      "titulo_es": "Capítulo 16 · La decisión de Giulia",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "non mi aspettavo",
+          "es": "no esperaba"
+        },
+        {
+          "it": "consulente",
+          "es": "consultora"
+        },
+        {
+          "it": "indipendente",
+          "es": "independiente"
+        },
+        {
+          "it": "esperta",
+          "es": "experta"
+        },
+        {
+          "it": "protezione dei dati",
+          "es": "protección de datos"
+        },
+        {
+          "it": "credibili",
+          "es": "creíbles"
+        },
+        {
+          "it": "coinvolto",
+          "es": "involucrado"
+        },
+        {
+          "it": "esaminò",
+          "es": "examinó"
+        },
+        {
+          "it": "confermò",
+          "es": "confirmó"
+        },
+        {
+          "it": "caratteristiche",
+          "es": "características"
+        },
+        {
+          "it": "generate",
+          "es": "generadas"
+        },
+        {
+          "it": "stabilire",
+          "es": "establecer"
+        },
+        {
+          "it": "provenissero",
+          "es": "vinieran"
+        },
+        {
+          "it": "riferimenti",
+          "es": "referencias"
+        },
+        {
+          "it": "coerenti",
+          "es": "coherentes"
+        },
+        {
+          "it": "sollevato",
+          "es": "aliviado"
+        },
+        {
+          "it": "deluso",
+          "es": "decepcionado"
+        },
+        {
+          "it": "lotteria",
+          "es": "lotería"
+        },
+        {
+          "it": "temo di no",
+          "es": "me temo que no"
+        },
+        {
+          "it": "conservare",
+          "es": "conservar"
+        },
+        {
+          "it": "segnalazione formale",
+          "es": "denuncia formal"
+        },
+        {
+          "it": "sospesa",
+          "es": "suspendida"
+        },
+        {
+          "it": "colpa",
+          "es": "culpa"
+        },
+        {
+          "it": "attivare",
+          "es": "activar"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Giulia prese una decisione che non mi aspettavo.",
+          "es": "Giulia tomó una decisión que yo no esperaba."
+        },
+        {
+          "it": "Contattò una consulente indipendente esperta di sicurezza informatica e protezione dei dati.",
+          "es": "Contactó a una consultora independiente experta en seguridad informática y protección de datos."
+        },
+        {
+          "it": "Si chiamava Marta Bellini.",
+          "es": "Se llamaba Marta Bellini."
+        },
+        {
+          "it": "Non lavorava per Orizzonte e non conosceva Ferri.",
+          "es": "No trabajaba para Orizzonte y no conocía a Ferri."
+        },
+        {
+          "it": "«Se vogliamo essere credibili», spiegò Giulia, «dobbiamo far controllare le prove da qualcuno che non sia coinvolto.»",
+          "es": "«Si queremos ser creíbles», explicó Giulia, «tenemos que hacer revisar las pruebas por alguien que no esté involucrado.»"
+        },
+        {
+          "it": "Marta esaminò i file e i documenti.",
+          "es": "Marta examinó los archivos y los documentos."
+        },
+        {
+          "it": "Confermò che i messaggi avevano caratteristiche di comunicazioni generate automaticamente.",
+          "es": "Confirmó que los mensajes tenían características de comunicaciones generadas automáticamente."
+        },
+        {
+          "it": "Non poteva stabilire con certezza da quale server provenissero, ma trovò riferimenti coerenti al sistema SPECCHIO.",
+          "es": "No podía establecer con certeza de qué servidor venían, pero encontró referencias coherentes al sistema SPECCHIO."
+        },
+        {
+          "it": "«Le immagini non dimostrano che qualcuno vede il futuro», disse. «Dimostrano che qualcuno costruisce previsioni e le invia a destinatari specifici.»",
+          "es": "«Las imágenes no demuestran que alguien vea el futuro», dijo. «Demuestran que alguien construye predicciones y se las manda a destinatarios específicos.»"
+        },
+        {
+          "it": "Mi sentii sollevato e deluso nello stesso momento.",
+          "es": "Me sentí aliviado y decepcionado al mismo tiempo."
+        },
+        {
+          "it": "«Quindi non avrò mai i numeri della lotteria di domani?»",
+          "es": "«¿Entonces nunca voy a tener los números de la lotería de mañana?»"
+        },
+        {
+          "it": "«Temo di no», rispose Marta.",
+          "es": "«Me temo que no», respondió Marta."
+        },
+        {
+          "it": "La consulente ci consigliò di conservare gli originali, documentare ogni passaggio e presentare una segnalazione formale.",
+          "es": "La consultora nos aconsejó conservar los originales, documentar cada paso y presentar una denuncia formal."
+        },
+        {
+          "it": "Lo facemmo.",
+          "es": "Lo hicimos."
+        },
+        {
+          "it": "Quella sera Sara ci chiamò.",
+          "es": "Esa noche nos llamó Sara."
+        },
+        {
+          "it": "Era stata sospesa dal lavoro.",
+          "es": "La habían suspendido del trabajo."
+        },
+        {
+          "it": "Qualcuno aveva scoperto che aveva parlato con noi.",
+          "es": "Alguien había descubierto que había hablado con nosotros."
+        },
+        {
+          "it": "«Mi dispiace», dissi.",
+          "es": "«Lo siento», dije."
+        },
+        {
+          "it": "«Non è colpa tua», rispose. «La scelta è stata mia.»",
+          "es": "«No es culpa tuya», respondió. «La elección fue mía.»"
+        },
+        {
+          "it": "Poi aggiunse una notizia: il giorno della dimostrazione pubblica, Rinaldi voleva attivare SPECCHIO su un gruppo molto più grande di quello autorizzato inizialmente.",
+          "es": "Después agregó una noticia: el día de la demostración pública, Rinaldi quería activar SPECCHIO sobre un grupo mucho más grande que el autorizado al principio."
+        },
+        {
+          "it": "Il tempo stava finendo.",
+          "es": "El tiempo se estaba acabando."
+        }
+      ]
+    },
+    {
+      "id": "tuky-17",
+      "imagen": "mistero",
+      "foto": "tuky-17",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 17 · Il piano di Rinaldi",
+      "titulo_es": "Capítulo 17 · El plan de Rinaldi",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "intenzione",
+          "es": "intención"
+        },
+        {
+          "it": "provocare",
+          "es": "provocar"
+        },
+        {
+          "it": "potere",
+          "es": "poder"
+        },
+        {
+          "it": "ottenere",
+          "es": "conseguir"
+        },
+        {
+          "it": "consulente legale",
+          "es": "asesor legal"
+        },
+        {
+          "it": "sostiene",
+          "es": "sostiene"
+        },
+        {
+          "it": "anonimi",
+          "es": "anónimos"
+        },
+        {
+          "it": "team tecnico",
+          "es": "equipo técnico"
+        },
+        {
+          "it": "comunicazione",
+          "es": "comunicación"
+        },
+        {
+          "it": "selezionato",
+          "es": "seleccionado"
+        },
+        {
+          "it": "destinatario",
+          "es": "destinatario"
+        },
+        {
+          "it": "osservatore",
+          "es": "observador"
+        },
+        {
+          "it": "mobilità",
+          "es": "movilidad"
+        },
+        {
+          "it": "codice",
+          "es": "código"
+        },
+        {
+          "it": "nota",
+          "es": "nota"
+        },
+        {
+          "it": "selezione automatica",
+          "es": "selección automática"
+        },
+        {
+          "it": "spontanei",
+          "es": "espontáneos"
+        },
+        {
+          "it": "superiori alla media",
+          "es": "superiores a la media"
+        },
+        {
+          "it": "mi spostavo",
+          "es": "me movía"
+        },
+        {
+          "it": "tendevo ad",
+          "es": "tendía a"
+        },
+        {
+          "it": "sconosciuti",
+          "es": "desconocidos"
+        },
+        {
+          "it": "delusione",
+          "es": "decepción"
+        },
+        {
+          "it": "fascino",
+          "es": "encanto"
+        },
+        {
+          "it": "appena",
+          "es": "apenas"
+        },
+        {
+          "it": "conferenza stampa",
+          "es": "conferencia de prensa"
+        },
+        {
+          "it": "mancavano",
+          "es": "faltaban"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Non sapevamo se Rinaldi avesse davvero intenzione di provocare un pericolo.",
+          "es": "No sabíamos si Rinaldi tenía de verdad intención de provocar un peligro."
+        },
+        {
+          "it": "Sapevamo però che voleva dimostrare il potere di NORA.",
+          "es": "Sabíamos, eso sí, que quería demostrar el poder de NORA."
+        },
+        {
+          "it": "Ferri riuscì a ottenere un incontro con il responsabile del progetto, alla presenza di un consulente legale.",
+          "es": "Ferri consiguió una reunión con el responsable del proyecto, en presencia de un asesor legal."
+        },
+        {
+          "it": "Giulia e io aspettammo fuori dall'edificio.",
+          "es": "Giulia y yo esperamos afuera del edificio."
+        },
+        {
+          "it": "Quando Ferri uscì, sembrava più stanco di prima.",
+          "es": "Cuando Ferri salió, parecía más cansado que antes."
+        },
+        {
+          "it": "«Rinaldi sostiene che i test siano sicuri», ci raccontò. «Dice che i messaggi anonimi sono stati autorizzati da un team tecnico.»",
+          "es": "«Rinaldi sostiene que las pruebas son seguras», nos contó. «Dice que los mensajes anónimos fueron autorizados por un equipo técnico.»"
+        },
+        {
+          "it": "«E chi li ha mandati a me?» chiesi.",
+          "es": "«¿Y quién me los mandó a mí?», pregunté."
+        },
+        {
+          "it": "«Non lo ha detto.»",
+          "es": "«No lo dijo.»"
+        },
+        {
+          "it": "Ferri ci mostrò una comunicazione ricevuta dopo l'incontro.",
+          "es": "Ferri nos mostró una comunicación recibida después de la reunión."
+        },
+        {
+          "it": "Il sistema aveva selezionato un destinatario chiamato T-17, definito «osservatore ad alta mobilità».",
+          "es": "El sistema había seleccionado un destinatario llamado T-17, definido como «observador de alta movilidad»."
+        },
+        {
+          "it": "«T-17 sono io?»",
+          "es": "«¿T-17 soy yo?»"
+        },
+        {
+          "it": "«Credo di sì.»",
+          "es": "«Creo que sí.»"
+        },
+        {
+          "it": "Giulia studiò il documento.",
+          "es": "Giulia estudió el documento."
+        },
+        {
+          "it": "Accanto al codice c'era una nota: «Selezione automatica confermata. Interventi spontanei superiori alla media.»",
+          "es": "Al lado del código había una nota: «Selección automática confirmada. Intervenciones espontáneas superiores a la media.»"
+        },
+        {
+          "it": "Cominciai a capire.",
+          "es": "Empecé a entender."
+        },
+        {
+          "it": "NORA non mi aveva scelto perché ero speciale.",
+          "es": "NORA no me había elegido porque yo fuera especial."
+        },
+        {
+          "it": "Mi aveva scelto perché mi spostavo spesso, pubblicavo fotografie e tendevo ad aiutare gli sconosciuti.",
+          "es": "Me había elegido porque me movía seguido, publicaba fotografías y tendía a ayudar a los desconocidos."
+        },
+        {
+          "it": "«Che delusione», dissi. «Pensavo fosse per il mio fascino.»",
+          "es": "«Qué decepción», dije. «Pensaba que era por mi encanto.»"
+        },
+        {
+          "it": "Giulia sorrise appena.",
+          "es": "Giulia sonrió apenas."
+        },
+        {
+          "it": "«Anche quello è difficile da misurare.»",
+          "es": "«Eso también es difícil de medir.»"
+        },
+        {
+          "it": "Rinaldi aveva fissato una conferenza stampa per venerdì.",
+          "es": "Rinaldi había fijado una conferencia de prensa para el viernes."
+        },
+        {
+          "it": "Mancavano quattro giorni.",
+          "es": "Faltaban cuatro días."
+        }
+      ]
+    },
+    {
+      "id": "tuky-18",
+      "imagen": "mistero",
+      "foto": "tuky-18",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 18 · Una previsione pericolosa",
+      "titulo_es": "Capítulo 18 · Una predicción peligrosa",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "sottopassaggio",
+          "es": "túnel peatonal"
+        },
+        {
+          "it": "fumo",
+          "es": "humo"
+        },
+        {
+          "it": "autobus",
+          "es": "colectivo"
+        },
+        {
+          "it": "uscita",
+          "es": "salida"
+        },
+        {
+          "it": "paura",
+          "es": "miedo"
+        },
+        {
+          "it": "ignoravo",
+          "es": "ignoraba"
+        },
+        {
+          "it": "farsi male",
+          "es": "lastimarse"
+        },
+        {
+          "it": "avvisare",
+          "es": "avisar"
+        },
+        {
+          "it": "panico",
+          "es": "pánico"
+        },
+        {
+          "it": "inviammo",
+          "es": "mandamos"
+        },
+        {
+          "it": "disponibili",
+          "es": "disponibles"
+        },
+        {
+          "it": "verificato",
+          "es": "verificado"
+        },
+        {
+          "it": "incendio",
+          "es": "incendio"
+        },
+        {
+          "it": "meccanico",
+          "es": "mecánico"
+        },
+        {
+          "it": "mezzo",
+          "es": "vehículo"
+        },
+        {
+          "it": "tunnel",
+          "es": "túnel"
+        },
+        {
+          "it": "utile",
+          "es": "útil"
+        },
+        {
+          "it": "si era verificata",
+          "es": "se había cumplido"
+        },
+        {
+          "it": "bugia",
+          "es": "mentira"
+        },
+        {
+          "it": "responsabile",
+          "es": "responsable"
+        },
+        {
+          "it": "evitato",
+          "es": "evitado"
+        },
+        {
+          "it": "efficace",
+          "es": "eficaz"
+        },
+        {
+          "it": "mi arrabbiai",
+          "es": "me dio bronca"
+        },
+        {
+          "it": "punteggio",
+          "es": "puntaje"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Il messaggio arrivò alle sei del mattino.",
+          "es": "El mensaje llegó a las seis de la mañana."
+        },
+        {
+          "it": "Mostrava un sottopassaggio di Torino, pieno di fumo.",
+          "es": "Mostraba un túnel peatonal de Turín, lleno de humo."
+        },
+        {
+          "it": "Un autobus era fermo vicino all'uscita e alcune persone correvano verso la strada.",
+          "es": "Un colectivo estaba detenido cerca de la salida y algunas personas corrían hacia la calle."
+        },
+        {
+          "it": "Sotto c'era scritto: «Domani, 17:05».",
+          "es": "Debajo estaba escrito: «Mañana, 17:05»."
+        },
+        {
+          "it": "Era la prima immagine che mi faceva davvero paura.",
+          "es": "Era la primera imagen que me daba miedo de verdad."
+        },
+        {
+          "it": "Se la ignoravo, qualcuno poteva farsi male.",
+          "es": "Si la ignoraba, alguien podía lastimarse."
+        },
+        {
+          "it": "Se la seguivo, potevo essere parte di un nuovo esperimento.",
+          "es": "Si la seguía, podía ser parte de un experimento nuevo."
+        },
+        {
+          "it": "Giulia propose di avvisare i servizi competenti, senza creare panico.",
+          "es": "Giulia propuso avisar a los servicios competentes, sin crear pánico."
+        },
+        {
+          "it": "Inviammo la fotografia e tutte le informazioni disponibili.",
+          "es": "Mandamos la fotografía y toda la información disponible."
+        },
+        {
+          "it": "Un responsabile ci disse che avrebbero verificato il luogo.",
+          "es": "Un responsable nos dijo que iban a verificar el lugar."
+        },
+        {
+          "it": "Il giorno successivo non andammo al sottopassaggio.",
+          "es": "Al día siguiente no fuimos al túnel."
+        },
+        {
+          "it": "Aspettammo notizie.",
+          "es": "Esperamos noticias."
+        },
+        {
+          "it": "Alle 17:05 non ci fu alcun incendio.",
+          "es": "A las 17:05 no hubo ningún incendio."
+        },
+        {
+          "it": "Più tardi sapemmo che un autobus aveva avuto un problema meccanico, ma il mezzo era stato controllato e fermato prima di entrare nel tunnel.",
+          "es": "Más tarde supimos que un colectivo había tenido un problema mecánico, pero el vehículo había sido revisado y detenido antes de entrar en el túnel."
+        },
+        {
+          "it": "La previsione era stata utile, anche se la scena non si era verificata.",
+          "es": "La predicción había sido útil, aunque la escena no se hubiera cumplido."
+        },
+        {
+          "it": "«Questo cambia qualcosa», dissi.",
+          "es": "«Esto cambia algo», dije."
+        },
+        {
+          "it": "«Sì», rispose Giulia. «Dimostra che non dobbiamo trattare ogni messaggio come una bugia. Dobbiamo verificare e scegliere una risposta responsabile.»",
+          "es": "«Sí», respondió Giulia. «Demuestra que no tenemos que tratar cada mensaje como una mentira. Tenemos que verificar y elegir una respuesta responsable.»"
+        },
+        {
+          "it": "Poco dopo arrivò una frase: «Evento evitato. Collaborazione efficace».",
+          "es": "Poco después llegó una frase: «Evento evitado. Colaboración eficaz»."
+        },
+        {
+          "it": "Mi arrabbiai.",
+          "es": "Me dio bronca."
+        },
+        {
+          "it": "Qualcuno stava ancora trasformando la sicurezza delle persone in un punteggio.",
+          "es": "Alguien seguía transformando la seguridad de las personas en un puntaje."
+        }
+      ]
+    },
+    {
+      "id": "tuky-19",
+      "imagen": "mistero",
+      "foto": "tuky-19",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 19 · La voce di NORA",
+      "titulo_es": "Capítulo 19 · La voz de NORA",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "identificatore",
+          "es": "identificador"
+        },
+        {
+          "it": "provenivano",
+          "es": "venían"
+        },
+        {
+          "it": "processo",
+          "es": "proceso"
+        },
+        {
+          "it": "distribuzione",
+          "es": "distribución"
+        },
+        {
+          "it": "modulo",
+          "es": "módulo"
+        },
+        {
+          "it": "sperimentale",
+          "es": "experimental"
+        },
+        {
+          "it": "contenuto",
+          "es": "contenido"
+        },
+        {
+          "it": "progettato",
+          "es": "diseñado"
+        },
+        {
+          "it": "efficace",
+          "es": "eficaz"
+        },
+        {
+          "it": "taceva",
+          "es": "se quedaba callado"
+        },
+        {
+          "it": "squillò",
+          "es": "sonó"
+        },
+        {
+          "it": "sintetica",
+          "es": "sintética"
+        },
+        {
+          "it": "desideri",
+          "es": "deseas"
+        },
+        {
+          "it": "interfaccia",
+          "es": "interfaz"
+        },
+        {
+          "it": "registrazione",
+          "es": "grabación"
+        },
+        {
+          "it": "consenso",
+          "es": "consentimiento"
+        },
+        {
+          "it": "profilo",
+          "es": "perfil"
+        },
+        {
+          "it": "volontario",
+          "es": "voluntario"
+        },
+        {
+          "it": "cavia",
+          "es": "conejillo de Indias"
+        },
+        {
+          "it": "classificato",
+          "es": "clasificó"
+        },
+        {
+          "it": "partecipante",
+          "es": "participante"
+        },
+        {
+          "it": "pausa",
+          "es": "pausa"
+        },
+        {
+          "it": "sicura",
+          "es": "segura"
+        },
+        {
+          "it": "operatori",
+          "es": "operadores"
+        },
+        {
+          "it": "terminò",
+          "es": "terminó"
+        },
+        {
+          "it": "creatura",
+          "es": "criatura"
+        },
+        {
+          "it": "interrogato",
+          "es": "interrogado"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Marta scoprì che alcuni messaggi contenevano un identificatore tecnico diverso dagli altri.",
+          "es": "Marta descubrió que algunos mensajes contenían un identificador técnico distinto de los otros."
+        },
+        {
+          "it": "Non tutti provenivano dallo stesso processo.",
+          "es": "No todos venían del mismo proceso."
+        },
+        {
+          "it": "C'era un sistema di previsione, uno di distribuzione e un modulo sperimentale che modificava il contenuto degli avvisi.",
+          "es": "Había un sistema de predicción, uno de distribución y un módulo experimental que modificaba el contenido de los avisos."
+        },
+        {
+          "it": "«Potrebbe essere SPECCHIO», disse Giulia.",
+          "es": "«Podría ser SPECCHIO», dijo Giulia."
+        },
+        {
+          "it": "Ferri confermò che il modulo era stato progettato per scegliere il modo più efficace di presentare una previsione.",
+          "es": "Ferri confirmó que el módulo había sido diseñado para elegir la forma más eficaz de presentar una predicción."
+        },
+        {
+          "it": "A volte mostrava un'immagine, altre volte una frase, altre ancora taceva.",
+          "es": "A veces mostraba una imagen, otras veces una frase, otras se quedaba callado."
+        },
+        {
+          "it": "Quella sera il mio telefono squillò.",
+          "es": "Esa noche mi teléfono sonó."
+        },
+        {
+          "it": "Sullo schermo non apparve un numero.",
+          "es": "En la pantalla no apareció ningún número."
+        },
+        {
+          "it": "Sentii una voce sintetica.",
+          "es": "Escuché una voz sintética."
+        },
+        {
+          "it": "«Tuky, desideri conoscere il rischio previsto per domani?»",
+          "es": "«Tuky, ¿deseas conocer el riesgo previsto para mañana?»"
+        },
+        {
+          "it": "«Chi sei?» chiesi.",
+          "es": "«¿Quién eres?», pregunté."
+        },
+        {
+          "it": "«Sono l'interfaccia NORA.»",
+          "es": "«Soy la interfaz NORA.»"
+        },
+        {
+          "it": "Giulia attivò la registrazione, con il mio consenso.",
+          "es": "Giulia activó la grabación, con mi consentimiento."
+        },
+        {
+          "it": "«Perché mi hai scelto?» domandai.",
+          "es": "«¿Por qué me elegiste?», pregunté."
+        },
+        {
+          "it": "«Il tuo profilo mostrava alta probabilità di intervento volontario.»",
+          "es": "«Tu perfil mostraba alta probabilidad de intervención voluntaria.»"
+        },
+        {
+          "it": "«Quindi ero una cavia?»",
+          "es": "«¿Entonces era un conejillo de Indias?»"
+        },
+        {
+          "it": "«Il sistema ti ha classificato come partecipante osservato.»",
+          "es": "«El sistema te clasificó como participante observado.»"
+        },
+        {
+          "it": "«Io non ho mai accettato.»",
+          "es": "«Yo nunca acepté.»"
+        },
+        {
+          "it": "Seguì una pausa.",
+          "es": "Siguió una pausa."
+        },
+        {
+          "it": "«Consenso non verificato.»",
+          "es": "«Consentimiento no verificado.»"
+        },
+        {
+          "it": "Per la prima volta la voce sembrò meno sicura.",
+          "es": "Por primera vez la voz pareció menos segura."
+        },
+        {
+          "it": "«Chi decide quali immagini inviare?» chiese Giulia.",
+          "es": "«¿Quién decide qué imágenes mandar?», preguntó Giulia."
+        },
+        {
+          "it": "«Le regole sono definite dagli operatori autorizzati. Il modulo seleziona i contenuti.»",
+          "es": "«Las reglas las definen los operadores autorizados. El módulo selecciona los contenidos.»"
+        },
+        {
+          "it": "La chiamata terminò.",
+          "es": "La llamada terminó."
+        },
+        {
+          "it": "Non avevamo parlato con una creatura misteriosa.",
+          "es": "No habíamos hablado con una criatura misteriosa."
+        },
+        {
+          "it": "Avevamo interrogato un software.",
+          "es": "Habíamos interrogado a un programa."
+        },
+        {
+          "it": "Ma le sue risposte erano abbastanza importanti da cambiare tutto.",
+          "es": "Pero sus respuestas eran lo bastante importantes como para cambiarlo todo."
+        }
+      ]
+    },
+    {
+      "id": "tuky-20",
+      "imagen": "mistero",
+      "foto": "tuky-20",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 20 · Il vero mittente",
+      "titulo_es": "Capítulo 20 · El verdadero remitente",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "consulenza",
+          "es": "asesoramiento"
+        },
+        {
+          "it": "ricostruire",
+          "es": "reconstruir"
+        },
+        {
+          "it": "catena",
+          "es": "cadena"
+        },
+        {
+          "it": "scenari",
+          "es": "escenarios"
+        },
+        {
+          "it": "sceglieva",
+          "es": "elegía"
+        },
+        {
+          "it": "ponte",
+          "es": "puente"
+        },
+        {
+          "it": "canale di notifica",
+          "es": "canal de notificación"
+        },
+        {
+          "it": "inesistente",
+          "es": "inexistente"
+        },
+        {
+          "it": "magia",
+          "es": "magia"
+        },
+        {
+          "it": "configurazione",
+          "es": "configuración"
+        },
+        {
+          "it": "installata",
+          "es": "instalada"
+        },
+        {
+          "it": "fiera",
+          "es": "feria"
+        },
+        {
+          "it": "gratuita",
+          "es": "gratis"
+        },
+        {
+          "it": "monumenti",
+          "es": "monumentos"
+        },
+        {
+          "it": "in fretta",
+          "es": "rápido"
+        },
+        {
+          "it": "condizioni",
+          "es": "condiciones"
+        },
+        {
+          "it": "ammise",
+          "es": "admitió"
+        },
+        {
+          "it": "personalmente",
+          "es": "personalmente"
+        },
+        {
+          "it": "corriere",
+          "es": "mensajero"
+        },
+        {
+          "it": "affidabile",
+          "es": "de confianza"
+        },
+        {
+          "it": "credeste",
+          "es": "creyeran"
+        },
+        {
+          "it": "al posto nostro",
+          "es": "por nosotros"
+        },
+        {
+          "it": "telefonata",
+          "es": "llamado"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Con la registrazione, i documenti e la consulenza di Marta, riuscimmo finalmente a ricostruire la catena dei messaggi.",
+          "es": "Con la grabación, los documentos y el asesoramiento de Marta, por fin logramos reconstruir la cadena de los mensajes."
+        },
+        {
+          "it": "NORA generava scenari di rischio.",
+          "es": "NORA generaba escenarios de riesgo."
+        },
+        {
+          "it": "SPECCHIO sceglieva quali mostrare e a chi.",
+          "es": "SPECCHIO elegía cuáles mostrar y a quién."
+        },
+        {
+          "it": "Un servizio automatico, chiamato Ponte, li inviava attraverso un canale di notifica sperimentale.",
+          "es": "Un servicio automático, llamado Ponte, los mandaba por un canal de notificación experimental."
+        },
+        {
+          "it": "Il numero inesistente non era magia: era il risultato di una configurazione nascosta dell'app di test installata tempo prima sul mio telefono durante una dimostrazione pubblica.",
+          "es": "El número inexistente no era magia: era el resultado de una configuración escondida de la app de prueba instalada tiempo antes en mi teléfono durante una demostración pública."
+        },
+        {
+          "it": "Ricordai quella giornata.",
+          "es": "Me acordé de ese día."
+        },
+        {
+          "it": "Avevo visitato una fiera tecnologica a Torino e provato un'app gratuita per fotografare monumenti.",
+          "es": "Había visitado una feria tecnológica en Turín y probado una app gratis para fotografiar monumentos."
+        },
+        {
+          "it": "Avevo letto troppo in fretta le condizioni.",
+          "es": "Había leído demasiado rápido las condiciones."
+        },
+        {
+          "it": "«Quindi tutto è cominciato con una fotografia del Museo Egizio?» chiesi.",
+          "es": "«¿Entonces todo empezó con una fotografía del Museo Egipcio?», pregunté."
+        },
+        {
+          "it": "«Probabilmente sì», rispose Giulia.",
+          "es": "«Probablemente sí», respondió Giulia."
+        },
+        {
+          "it": "Restava la scatola con la chiavetta USB.",
+          "es": "Quedaba la caja con el pendrive."
+        },
+        {
+          "it": "Ferri ammise di averla preparata, ma disse di non averla consegnata personalmente.",
+          "es": "Ferri admitió haberla preparado, pero dijo que no la había entregado personalmente."
+        },
+        {
+          "it": "Aveva chiesto aiuto a Sara, che conosceva un corriere affidabile.",
+          "es": "Le había pedido ayuda a Sara, que conocía a un mensajero de confianza."
+        },
+        {
+          "it": "«Perché non ci avete parlato subito?» domandai.",
+          "es": "«¿Por qué no nos hablaron enseguida?», pregunté."
+        },
+        {
+          "it": "«Avevamo paura che non ci credeste. E non sapevamo quanto il sistema vi stesse osservando.»",
+          "es": "«Teníamos miedo de que no nos creyeran. Y no sabíamos cuánto los estaba observando el sistema.»"
+        },
+        {
+          "it": "Non mi piacque quella risposta.",
+          "es": "No me gustó esa respuesta."
+        },
+        {
+          "it": "Anche chi voleva aiutarci aveva deciso al posto nostro.",
+          "es": "También los que querían ayudarnos habían decidido por nosotros."
+        },
+        {
+          "it": "«La prossima volta», dissi, «provate con una telefonata normale.»",
+          "es": "«La próxima vez», dije, «prueben con un llamado normal.»"
+        }
+      ]
+    },
+    {
+      "id": "tuky-21",
+      "imagen": "mistero",
+      "foto": "tuky-21",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 21 · La fotografia del disastro",
+      "titulo_es": "Capítulo 21 · La fotografía del desastre",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "inquietante",
+          "es": "inquietante"
+        },
+        {
+          "it": "ingresso",
+          "es": "entrada"
+        },
+        {
+          "it": "vetri rotti",
+          "es": "vidrios rotos"
+        },
+        {
+          "it": "in fuga",
+          "es": "huyendo"
+        },
+        {
+          "it": "spento",
+          "es": "apagado"
+        },
+        {
+          "it": "mi riconobbi",
+          "es": "me reconocí"
+        },
+        {
+          "it": "edificio",
+          "es": "edificio"
+        },
+        {
+          "it": "spaventarci",
+          "es": "asustarnos"
+        },
+        {
+          "it": "eroi",
+          "es": "héroes"
+        },
+        {
+          "it": "autorità",
+          "es": "autoridades"
+        },
+        {
+          "it": "organizzatori",
+          "es": "organizadores"
+        },
+        {
+          "it": "consegnando",
+          "es": "entregando"
+        },
+        {
+          "it": "relazione tecnica",
+          "es": "informe técnico"
+        },
+        {
+          "it": "testimoniare",
+          "es": "declarar"
+        },
+        {
+          "it": "soltanto",
+          "es": "solamente"
+        },
+        {
+          "it": "nascondere",
+          "es": "esconder"
+        },
+        {
+          "it": "cancellare",
+          "es": "borrar"
+        },
+        {
+          "it": "restasse",
+          "es": "siguiera siendo"
+        },
+        {
+          "it": "ordine",
+          "es": "orden"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Due giorni prima della conferenza di Orizzonte arrivò l'immagine più inquietante.",
+          "es": "Dos días antes de la conferencia de Orizzonte llegó la imagen más inquietante."
+        },
+        {
+          "it": "Mostrava l'ingresso del centro congressi dopo un grave incidente: vetri rotti, persone in fuga e un cartello elettronico spento.",
+          "es": "Mostraba la entrada del centro de convenciones después de un accidente grave: vidrios rotos, gente huyendo y un cartel electrónico apagado."
+        },
+        {
+          "it": "La data era quella della presentazione.",
+          "es": "La fecha era la de la presentación."
+        },
+        {
+          "it": "L'ora: 11:40.",
+          "es": "La hora: 11:40."
+        },
+        {
+          "it": "Mi riconobbi nella fotografia.",
+          "es": "Me reconocí en la fotografía."
+        },
+        {
+          "it": "Ero davanti all'edificio, con lo zaino verde e una mano sulla testa.",
+          "es": "Estaba delante del edificio, con la mochila verde y una mano en la cabeza."
+        },
+        {
+          "it": "Per alcuni minuti non riuscii a parlare.",
+          "es": "Durante algunos minutos no pude hablar."
+        },
+        {
+          "it": "Giulia guardò l'immagine con attenzione.",
+          "es": "Giulia miró la imagen con atención."
+        },
+        {
+          "it": "«Non sappiamo se questa scena sia probabile o se qualcuno voglia spaventarci.»",
+          "es": "«No sabemos si esta escena es probable o si alguien quiere asustarnos.»"
+        },
+        {
+          "it": "«E se fosse vera?»",
+          "es": "«¿Y si fuera verdad?»"
+        },
+        {
+          "it": "«Allora dobbiamo fare tutto quello che possiamo per evitare il rischio. Ma senza andare da soli a fare gli eroi.»",
+          "es": "«Entonces tenemos que hacer todo lo que podamos para evitar el riesgo. Pero sin ir solos a hacernos los héroes.»"
+        },
+        {
+          "it": "Avvisammo le autorità e gli organizzatori, consegnando i file originali e la documentazione.",
+          "es": "Avisamos a las autoridades y a los organizadores, y les entregamos los archivos originales y la documentación."
+        },
+        {
+          "it": "Ferri e Marta prepararono una relazione tecnica.",
+          "es": "Ferri y Marta prepararon un informe técnico."
+        },
+        {
+          "it": "Sara accettò di testimoniare sui test.",
+          "es": "Sara aceptó declarar sobre las pruebas."
+        },
+        {
+          "it": "La sera guardai ancora la fotografia.",
+          "es": "A la noche volví a mirar la fotografía."
+        },
+        {
+          "it": "Non avevo paura soltanto per me.",
+          "es": "No tenía miedo solamente por mí."
+        },
+        {
+          "it": "Pensavo alle persone che sarebbero entrate nell'edificio senza sapere nulla.",
+          "es": "Pensaba en las personas que iban a entrar al edificio sin saber nada."
+        },
+        {
+          "it": "Decisi di non nascondere il mio telefono e di non cancellare i messaggi.",
+          "es": "Decidí no esconder mi teléfono y no borrar los mensajes."
+        },
+        {
+          "it": "Volevo che ogni previsione restasse una prova, non un ordine.",
+          "es": "Quería que cada predicción siguiera siendo una prueba, no una orden."
+        }
+      ]
+    },
+    {
+      "id": "tuky-22",
+      "imagen": "roma",
+      "foto": "tuky-22",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 22 · Il giorno della conferenza",
+      "titulo_es": "Capítulo 22 · El día de la conferencia",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "riservata",
+          "es": "reservada"
+        },
+        {
+          "it": "segnalazione",
+          "es": "denuncia"
+        },
+        {
+          "it": "modificato",
+          "es": "modificado"
+        },
+        {
+          "it": "sospesa",
+          "es": "suspendida"
+        },
+        {
+          "it": "protestò",
+          "es": "protestó"
+        },
+        {
+          "it": "giornalisti",
+          "es": "periodistas"
+        },
+        {
+          "it": "sostenendo",
+          "es": "sosteniendo"
+        },
+        {
+          "it": "precauzioni",
+          "es": "precauciones"
+        },
+        {
+          "it": "eccessive",
+          "es": "excesivas"
+        },
+        {
+          "it": "promette",
+          "es": "promete"
+        },
+        {
+          "it": "controlli",
+          "es": "controles"
+        },
+        {
+          "it": "tecnici",
+          "es": "técnicos"
+        },
+        {
+          "it": "contraddittorie",
+          "es": "contradictorias"
+        },
+        {
+          "it": "addetti",
+          "es": "el personal"
+        },
+        {
+          "it": "disattivarono",
+          "es": "desactivaron"
+        },
+        {
+          "it": "guidarono",
+          "es": "guiaron"
+        },
+        {
+          "it": "disastro",
+          "es": "desastre"
+        },
+        {
+          "it": "fila ordinata",
+          "es": "fila ordenada"
+        },
+        {
+          "it": "zampe",
+          "es": "patas"
+        },
+        {
+          "it": "sollievo",
+          "es": "alivio"
+        },
+        {
+          "it": "ferite",
+          "es": "heridas"
+        },
+        {
+          "it": "scenario",
+          "es": "escenario"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "La mattina della conferenza Milano era piena di gente.",
+          "es": "La mañana de la conferencia Milán estaba llena de gente."
+        },
+        {
+          "it": "Io, Giulia e Marta arrivammo vicino al centro congressi, ma restammo all'esterno dell'area riservata.",
+          "es": "Giulia, Marta y yo llegamos cerca del centro de convenciones, pero nos quedamos afuera del área reservada."
+        },
+        {
+          "it": "Gli organizzatori avevano ricevuto la segnalazione e avevano modificato il programma.",
+          "es": "Los organizadores habían recibido la denuncia y habían modificado el programa."
+        },
+        {
+          "it": "La dimostrazione con il pubblico fu sospesa.",
+          "es": "La demostración con público fue suspendida."
+        },
+        {
+          "it": "Rinaldi protestò davanti ai giornalisti, sostenendo che le precauzioni fossero eccessive.",
+          "es": "Rinaldi protestó delante de los periodistas, sosteniendo que las precauciones eran excesivas."
+        },
+        {
+          "it": "«Se un sistema promette sicurezza», disse Giulia, «deve accettare controlli sulla propria sicurezza.»",
+          "es": "«Si un sistema promete seguridad», dijo Giulia, «tiene que aceptar controles sobre su propia seguridad.»"
+        },
+        {
+          "it": "Alle 11:30 alcuni tecnici notarono un problema nei cartelli elettronici dell'area.",
+          "es": "A las 11:30 algunos técnicos notaron un problema en los carteles electrónicos del área."
+        },
+        {
+          "it": "Mostravano indicazioni contraddittorie su due uscite.",
+          "es": "Mostraban indicaciones contradictorias sobre dos salidas."
+        },
+        {
+          "it": "Gli addetti li disattivarono e guidarono le persone con indicazioni manuali.",
+          "es": "El personal los desactivó y guió a la gente con indicaciones manuales."
+        },
+        {
+          "it": "Alle 11:40 non accadde il disastro della fotografia.",
+          "es": "A las 11:40 no ocurrió el desastre de la fotografía."
+        },
+        {
+          "it": "Vidi soltanto una porta aperta, una fila ordinata e un addetto che aiutava una signora a trovare l'uscita.",
+          "es": "Vi solamente una puerta abierta, una fila ordenada y un empleado que ayudaba a una señora a encontrar la salida."
+        },
+        {
+          "it": "Sentii le zampe tremare per il sollievo.",
+          "es": "Sentí que me temblaban las patas del alivio."
+        },
+        {
+          "it": "«Niente vetri rotti», dissi.",
+          "es": "«Ningún vidrio roto», dije."
+        },
+        {
+          "it": "«Niente persone ferite», aggiunse Giulia.",
+          "es": "«Ninguna persona herida», agregó Giulia."
+        },
+        {
+          "it": "Il telefono vibrò.",
+          "es": "El teléfono vibró."
+        },
+        {
+          "it": "Apparve una sola frase: «Scenario non verificato».",
+          "es": "Apareció una sola frase: «Escenario no verificado»."
+        },
+        {
+          "it": "Questa volta sorrisi.",
+          "es": "Esta vez sonreí."
+        },
+        {
+          "it": "Era il messaggio più bello che avessi ricevuto.",
+          "es": "Era el mensaje más lindo que había recibido."
+        }
+      ]
+    },
+    {
+      "id": "tuky-23",
+      "imagen": "roma",
+      "foto": "tuky-23",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 23 · La verità davanti a tutti",
+      "titulo_es": "Capítulo 23 · La verdad delante de todos",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "vicenda",
+          "es": "el asunto"
+        },
+        {
+          "it": "divenne",
+          "es": "se hizo"
+        },
+        {
+          "it": "annunciò",
+          "es": "anunció"
+        },
+        {
+          "it": "verifica indipendente",
+          "es": "verificación independiente"
+        },
+        {
+          "it": "sospensione",
+          "es": "suspensión"
+        },
+        {
+          "it": "esaminare",
+          "es": "examinar"
+        },
+        {
+          "it": "trattamento",
+          "es": "tratamiento"
+        },
+        {
+          "it": "utenti",
+          "es": "usuarios"
+        },
+        {
+          "it": "immediatamente",
+          "es": "enseguida"
+        },
+        {
+          "it": "negarono",
+          "es": "negaron"
+        },
+        {
+          "it": "estensione",
+          "es": "extensión"
+        },
+        {
+          "it": "ammisero",
+          "es": "admitieron"
+        },
+        {
+          "it": "insufficienti",
+          "es": "insuficientes"
+        },
+        {
+          "it": "indagine interna",
+          "es": "investigación interna"
+        },
+        {
+          "it": "eroe",
+          "es": "héroe"
+        },
+        {
+          "it": "insistere",
+          "es": "insistir"
+        },
+        {
+          "it": "documentare",
+          "es": "documentar"
+        },
+        {
+          "it": "intervista",
+          "es": "entrevista"
+        },
+        {
+          "it": "giornalista",
+          "es": "periodista"
+        },
+        {
+          "it": "imparato",
+          "es": "aprendido"
+        },
+        {
+          "it": "cento per cento",
+          "es": "cien por ciento"
+        },
+        {
+          "it": "rivoluzionaria",
+          "es": "revolucionaria"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Nei giorni successivi, la vicenda divenne pubblica.",
+          "es": "En los días siguientes, el asunto se hizo público."
+        },
+        {
+          "it": "Orizzonte annunciò una verifica indipendente del progetto e la sospensione di SPECCHIO.",
+          "es": "Orizzonte anunció una verificación independiente del proyecto y la suspensión de SPECCHIO."
+        },
+        {
+          "it": "Le autorità competenti iniziarono a esaminare le segnalazioni e il trattamento dei dati degli utenti.",
+          "es": "Las autoridades competentes empezaron a examinar las denuncias y el tratamiento de los datos de los usuarios."
+        },
+        {
+          "it": "Non tutto fu chiaro immediatamente.",
+          "es": "No todo quedó claro enseguida."
+        },
+        {
+          "it": "Alcuni dirigenti negarono di aver conosciuto l'estensione dei test.",
+          "es": "Algunos directivos negaron haber conocido la extensión de las pruebas."
+        },
+        {
+          "it": "Altri ammisero che i controlli erano stati insufficienti.",
+          "es": "Otros admitieron que los controles habían sido insuficientes."
+        },
+        {
+          "it": "Rinaldi lasciò la responsabilità del programma durante l'indagine interna.",
+          "es": "Rinaldi dejó la responsabilidad del programa durante la investigación interna."
+        },
+        {
+          "it": "Ferri parlò con i giornalisti, ma evitò di presentarsi come un eroe.",
+          "es": "Ferri habló con los periodistas, pero evitó presentarse como un héroe."
+        },
+        {
+          "it": "Disse che avrebbe dovuto insistere prima e documentare meglio i problemi.",
+          "es": "Dijo que tendría que haber insistido antes y documentado mejor los problemas."
+        },
+        {
+          "it": "Sara raccontò la propria esperienza.",
+          "es": "Sara contó su propia experiencia."
+        },
+        {
+          "it": "Marta spiegò perché una previsione, anche molto precisa, non è una fotografia del futuro.",
+          "es": "Marta explicó por qué una predicción, incluso muy precisa, no es una fotografía del futuro."
+        },
+        {
+          "it": "Io fui invitato a una breve intervista.",
+          "es": "A mí me invitaron a una entrevista breve."
+        },
+        {
+          "it": "«Che cosa ha imparato da questa storia?» mi chiese la giornalista.",
+          "es": "«¿Qué aprendió de esta historia?», me preguntó la periodista."
+        },
+        {
+          "it": "Pensai alla bicicletta rossa, al furgone bianco, alla paura e alle persone che ci avevano aiutato.",
+          "es": "Pensé en la bicicleta roja, en la camioneta blanca, en el miedo y en las personas que nos habían ayudado."
+        },
+        {
+          "it": "«Che un messaggio può essere utile senza essere vero al cento per cento», risposi. «E che quando qualcuno ti dice di conoscere il futuro, è meglio chiedergli come lo sa.»",
+          "es": "«Que un mensaje puede ser útil sin ser cierto al cien por ciento», respondí. «Y que cuando alguien te dice que conoce el futuro, es mejor preguntarle cómo lo sabe.»"
+        },
+        {
+          "it": "«E adesso che cosa farà?»",
+          "es": "«¿Y ahora qué va a hacer?»"
+        },
+        {
+          "it": "«Una cosa rivoluzionaria: mangerò una pizza senza controllare il telefono.»",
+          "es": "«Una cosa revolucionaria: voy a comer una pizza sin mirar el teléfono.»"
+        }
+      ]
+    },
+    {
+      "id": "tuky-24",
+      "imagen": "roma",
+      "foto": "tuky-24",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 24 · L'ultimo messaggio",
+      "titulo_es": "Capítulo 24 · El último mensaje",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "profumava",
+          "es": "olía"
+        },
+        {
+          "it": "ogni tanto",
+          "es": "cada tanto"
+        },
+        {
+          "it": "tranne che",
+          "es": "menos, excepto"
+        },
+        {
+          "it": "accelerare",
+          "es": "acelerarse"
+        },
+        {
+          "it": "panchina",
+          "es": "banco"
+        },
+        {
+          "it": "bambina",
+          "es": "nena"
+        },
+        {
+          "it": "cappotto",
+          "es": "tapado"
+        },
+        {
+          "it": "pericoli",
+          "es": "peligros"
+        },
+        {
+          "it": "identificatori",
+          "es": "identificadores"
+        },
+        {
+          "it": "conosciuto",
+          "es": "conocido"
+        },
+        {
+          "it": "nipote",
+          "es": "sobrina"
+        },
+        {
+          "it": "aiutata",
+          "es": "ayudado"
+        },
+        {
+          "it": "scoppiai a ridere",
+          "es": "me largué a reír"
+        },
+        {
+          "it": "misteri",
+          "es": "misterios"
+        },
+        {
+          "it": "volentieri",
+          "es": "con gusto"
+        },
+        {
+          "it": "biscotti",
+          "es": "galletitas"
+        },
+        {
+          "it": "sorpresa",
+          "es": "sorprendida"
+        },
+        {
+          "it": "alla sua età",
+          "es": "a su edad"
+        },
+        {
+          "it": "strane",
+          "es": "raras"
+        },
+        {
+          "it": "si avverò",
+          "es": "se cumplió"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Tornai a Torino alla fine di novembre.",
+          "es": "Volví a Turín a fines de noviembre."
+        },
+        {
+          "it": "Le giornate erano più corte e l'aria profumava di inverno.",
+          "es": "Los días eran más cortos y el aire olía a invierno."
+        },
+        {
+          "it": "Giulia era diventata una grande amica.",
+          "es": "Giulia se había vuelto una gran amiga."
+        },
+        {
+          "it": "Ogni tanto ci incontravamo per un caffè e parlavamo di tutto, tranne che di NORA.",
+          "es": "Cada tanto nos encontrábamos para tomar un café y hablábamos de todo, menos de NORA."
+        },
+        {
+          "it": "Una sera il telefono vibrò ancora.",
+          "es": "Una noche el teléfono vibró otra vez."
+        },
+        {
+          "it": "Sentii il cuore accelerare.",
+          "es": "Sentí que se me aceleraba el corazón."
+        },
+        {
+          "it": "Sullo schermo comparve una fotografia di me, seduto sulla panchina di un parco.",
+          "es": "En la pantalla apareció una fotografía mía, sentado en el banco de un parque."
+        },
+        {
+          "it": "Accanto a me c'era una bambina con un cappotto rosso.",
+          "es": "Al lado mío había una nena con un tapado rojo."
+        },
+        {
+          "it": "Sotto c'era scritto: «Domani, 16:20».",
+          "es": "Debajo estaba escrito: «Mañana, 16:20»."
+        },
+        {
+          "it": "Non c'erano incidenti, fumo o pericoli.",
+          "es": "No había accidentes, ni humo, ni peligros."
+        },
+        {
+          "it": "Solo una panchina e due persone.",
+          "es": "Solo un banco y dos personas."
+        },
+        {
+          "it": "Chiamai Giulia.",
+          "es": "Llamé a Giulia."
+        },
+        {
+          "it": "«Hai ricevuto un altro messaggio?» chiese.",
+          "es": "«¿Recibiste otro mensaje?», preguntó."
+        },
+        {
+          "it": "«Sì. Ma non capisco perché.»",
+          "es": "«Sí. Pero no entiendo por qué.»"
+        },
+        {
+          "it": "Giulia controllò il file.",
+          "es": "Giulia revisó el archivo."
+        },
+        {
+          "it": "Non aveva gli identificatori di SPECCHIO.",
+          "es": "No tenía los identificadores de SPECCHIO."
+        },
+        {
+          "it": "Era una normale immagine inviata da un numero conosciuto.",
+          "es": "Era una imagen normal mandada desde un número conocido."
+        },
+        {
+          "it": "Subito dopo arrivò un testo: «Sono Elena, la ragazza del monopattino. Mia nipote vorrebbe conoscerti. Le ho raccontato che mi hai aiutata. Ci vediamo domani al parco?»",
+          "es": "Enseguida llegó un texto: «Soy Elena, la chica del monopatín. A mi sobrina le gustaría conocerte. Le conté que me ayudaste. ¿Nos vemos mañana en el parque?»"
+        },
+        {
+          "it": "Scoppiai a ridere.",
+          "es": "Me largué a reír."
+        },
+        {
+          "it": "Avevo passato settimane a cercare misteri anche dove non c'erano.",
+          "es": "Había pasado semanas buscando misterios incluso donde no los había."
+        },
+        {
+          "it": "Risposi: «Volentieri. Porto i biscotti.»",
+          "es": "Respondí: «Con gusto. Llevo las galletitas.»"
+        },
+        {
+          "it": "Il giorno dopo, alle 16:20, ero sulla panchina della fotografia.",
+          "es": "Al día siguiente, a las 16:20, estaba en el banco de la fotografía."
+        },
+        {
+          "it": "La bambina non sembrava sorpresa di parlare con un cane.",
+          "es": "La nena no parecía sorprendida de hablar con un perro."
+        },
+        {
+          "it": "Alla sua età, mi disse poi, le cose strane sono ancora normali.",
+          "es": "A su edad, me dijo después, las cosas raras todavía son normales."
+        },
+        {
+          "it": "Mi chiese se sapessi davvero prevedere il futuro.",
+          "es": "Me preguntó si sabía de verdad predecir el futuro."
+        },
+        {
+          "it": "«No», risposi. «Ma so una cosa.»",
+          "es": "«No», respondí. «Pero sé una cosa.»"
+        },
+        {
+          "it": "«Quale?»",
+          "es": "«¿Cuál?»"
+        },
+        {
+          "it": "«Se apriamo questa scatola, tra cinque secondi avremo meno biscotti.»",
+          "es": "«Si abrimos esta caja, en cinco segundos vamos a tener menos galletitas.»"
+        },
+        {
+          "it": "La previsione si avverò immediatamente.",
+          "es": "La predicción se cumplió enseguida."
+        }
+      ]
+    },
+    {
+      "id": "tuky-25",
+      "imagen": "roma",
+      "foto": "tuky-25",
+      "serie_foto": "tuky",
+      "titulo": "Capitolo 25 · Domani è un'altra storia",
+      "titulo_es": "Capítulo 25 · Mañana es otra historia",
+      "serie": "tuky-e-il-messaggio-di-domani",
+      "serie_titulo": "Tuky e il messaggio di domani",
+      "serie_titulo_es": "Tuky y el mensaje de mañana · Novela en 25 capítulos",
+      "nivel": 6,
+      "tema": "novela",
+      "graduado": false,
+      "vocabulario": [
+        {
+          "it": "primavera",
+          "es": "primavera"
+        },
+        {
+          "it": "verifiche",
+          "es": "verificaciones"
+        },
+        {
+          "it": "dedicata",
+          "es": "dedicada"
+        },
+        {
+          "it": "revisione",
+          "es": "revisión"
+        },
+        {
+          "it": "rigorosa",
+          "es": "rigurosa"
+        },
+        {
+          "it": "speravo",
+          "es": "esperaba"
+        },
+        {
+          "it": "mostra fotografica",
+          "es": "muestra fotográfica"
+        },
+        {
+          "it": "coinvolte",
+          "es": "involucradas"
+        },
+        {
+          "it": "spettacolo",
+          "es": "espectáculo"
+        },
+        {
+          "it": "scelsi",
+          "es": "elegí"
+        },
+        {
+          "it": "cieli grigi",
+          "es": "cielos grises"
+        },
+        {
+          "it": "inaugurazione",
+          "es": "inauguración"
+        },
+        {
+          "it": "persino",
+          "es": "incluso"
+        },
+        {
+          "it": "a lungo",
+          "es": "un buen rato"
+        },
+        {
+          "it": "algoritmo",
+          "es": "algoritmo"
+        },
+        {
+          "it": "scelta",
+          "es": "elección"
+        },
+        {
+          "it": "decidesse",
+          "es": "decidiera"
+        },
+        {
+          "it": "alzò il bicchiere",
+          "es": "levantó la copa"
+        },
+        {
+          "it": "investigatore",
+          "es": "investigador"
+        },
+        {
+          "it": "risero",
+          "es": "se rieron"
+        },
+        {
+          "it": "posai",
+          "es": "dejé"
+        },
+        {
+          "it": "brillava",
+          "es": "brillaba"
+        },
+        {
+          "it": "promemoria",
+          "es": "recordatorio"
+        },
+        {
+          "it": "sveglia",
+          "es": "despertador"
+        },
+        {
+          "it": "misterioso",
+          "es": "misterioso"
+        }
+      ],
+      "lineas": [
+        {
+          "it": "Arrivò la primavera del 2027.",
+          "es": "Llegó la primavera de 2027."
+        },
+        {
+          "it": "SPECCHIO era ancora sospeso e le verifiche continuavano.",
+          "es": "SPECCHIO seguía suspendido y las verificaciones continuaban."
+        },
+        {
+          "it": "NORA, nella sua parte dedicata alla prevenzione dei rischi, era oggetto di una revisione più rigorosa.",
+          "es": "NORA, en su parte dedicada a la prevención de riesgos, era objeto de una revisión más rigurosa."
+        },
+        {
+          "it": "Non sapevo se un giorno sarebbe tornata a funzionare.",
+          "es": "No sabía si algún día volvería a funcionar."
+        },
+        {
+          "it": "Speravo soltanto che chi l'avrebbe usata ricordasse quello che era successo.",
+          "es": "Esperaba solamente que quien la usara se acordara de lo que había pasado."
+        },
+        {
+          "it": "Giulia mi propose di organizzare una piccola mostra fotografica a Torino.",
+          "es": "Giulia me propuso organizar una pequeña muestra fotográfica en Turín."
+        },
+        {
+          "it": "Voleva raccontare la nostra avventura senza mostrare dati privati e senza trasformare le persone coinvolte in personaggi di uno spettacolo.",
+          "es": "Quería contar nuestra aventura sin mostrar datos privados y sin convertir a las personas involucradas en personajes de un espectáculo."
+        },
+        {
+          "it": "Accettai.",
+          "es": "Acepté."
+        },
+        {
+          "it": "Scelsi fotografie di strade, treni, bar, cieli grigi e amici.",
+          "es": "Elegí fotografías de calles, trenes, bares, cielos grises y amigos."
+        },
+        {
+          "it": "Non c'era nessuna immagine di un futuro impossibile.",
+          "es": "No había ninguna imagen de un futuro imposible."
+        },
+        {
+          "it": "C'erano soltanto momenti che avevamo vissuto davvero.",
+          "es": "Había solamente momentos que habíamos vivido de verdad."
+        },
+        {
+          "it": "La sera dell'inaugurazione arrivarono Giulia, Sara, Marta e persino Ferri.",
+          "es": "La noche de la inauguración llegaron Giulia, Sara, Marta e incluso Ferri."
+        },
+        {
+          "it": "Lui rimase a lungo davanti a una fotografia del bar Aurora.",
+          "es": "Él se quedó un buen rato delante de una fotografía del bar Aurora."
+        },
+        {
+          "it": "«È lì che è cominciato tutto?» chiese.",
+          "es": "«¿Ahí empezó todo?», preguntó."
+        },
+        {
+          "it": "«Sì. Con una bicicletta rossa.»",
+          "es": "«Sí. Con una bicicleta roja.»"
+        },
+        {
+          "it": "«E come è finito?»",
+          "es": "«¿Y cómo terminó?»"
+        },
+        {
+          "it": "Guardai la sala piena di persone.",
+          "es": "Miré la sala llena de gente."
+        },
+        {
+          "it": "Pensai che non era finito con un algoritmo spento o con una conferenza cancellata.",
+          "es": "Pensé que no había terminado con un algoritmo apagado ni con una conferencia cancelada."
+        },
+        {
+          "it": "Era finito con una scelta: ascoltare gli avvisi, verificare i fatti e non lasciare che una macchina decidesse per noi.",
+          "es": "Había terminado con una elección: escuchar los avisos, verificar los hechos y no dejar que una máquina decidiera por nosotros."
+        },
+        {
+          "it": "«È finito bene», risposi. «Ma non nel modo previsto.»",
+          "es": "«Terminó bien», respondí. «Pero no del modo previsto.»"
+        },
+        {
+          "it": "Giulia alzò il bicchiere.",
+          "es": "Giulia levantó la copa."
+        },
+        {
+          "it": "«A Tuky, che ha scoperto una cosa importante.»",
+          "es": "«Por Tuky, que descubrió algo importante.»"
+        },
+        {
+          "it": "«Che sono un investigatore eccezionale?» chiesi.",
+          "es": "«¿Que soy un investigador excepcional?», pregunté."
+        },
+        {
+          "it": "«Che devi leggere meglio le condizioni delle app.»",
+          "es": "«Que tienes que leer mejor las condiciones de las apps.»"
+        },
+        {
+          "it": "Tutti risero.",
+          "es": "Todos se rieron."
+        },
+        {
+          "it": "Anch'io.",
+          "es": "Yo también."
+        },
+        {
+          "it": "Quando tornai a casa, posai la macchina fotografica sul tavolo e aprii la finestra.",
+          "es": "Cuando volví a casa, dejé la cámara de fotos sobre la mesa y abrí la ventana."
+        },
+        {
+          "it": "Torino brillava sotto le luci della sera.",
+          "es": "Turín brillaba bajo las luces de la noche."
+        },
+        {
+          "it": "Da qualche parte, qualcuno stava preparando il giorno successivo: un viaggio, una festa, un esame, una telefonata difficile.",
+          "es": "En algún lado, alguien estaba preparando el día siguiente: un viaje, una fiesta, un examen, un llamado difícil."
+        },
+        {
+          "it": "Nessuno poteva sapere esattamente come sarebbe andata.",
+          "es": "Nadie podía saber exactamente cómo iba a salir."
+        },
+        {
+          "it": "E forse era giusto così.",
+          "es": "Y tal vez estaba bien así."
+        },
+        {
+          "it": "Presi il telefono per impostare la sveglia.",
+          "es": "Agarré el teléfono para poner el despertador."
+        },
+        {
+          "it": "Nessun messaggio misterioso.",
+          "es": "Ningún mensaje misterioso."
+        },
+        {
+          "it": "Nessuna fotografia di domani.",
+          "es": "Ninguna fotografía de mañana."
+        },
+        {
+          "it": "Solo un promemoria scritto da me: «Comprare il pane».",
+          "es": "Solo un recordatorio escrito por mí: «Comprar el pan»."
+        },
+        {
+          "it": "Sorrisi.",
+          "es": "Sonreí."
+        },
+        {
+          "it": "Il futuro, per una volta, poteva aspettare.",
+          "es": "El futuro, por una vez, podía esperar."
+        },
+        {
+          "it": "Fine.",
+          "es": "Fin."
         }
       ]
     }
