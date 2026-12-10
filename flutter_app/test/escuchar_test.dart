@@ -1,4 +1,4 @@
-// Las tres pastillas de Escuchar.
+// Las cuatro pastillas de Escuchar.
 //
 // Lo que se prueba acá no es el contenido de cada una —eso lo prueban sus
 // propios tests— sino que la pastilla lleve a donde dice, y que cambiar de
@@ -35,7 +35,7 @@ Future<void> _abrir(WidgetTester tester, {QueSeEscucha? empezarEn}) async {
 }
 
 void main() {
-  testWidgets('están las tres y se ven', (tester) async {
+  testWidgets('están las cuatro y se ven', (tester) async {
     await _abrir(tester);
 
     for (final cual in QueSeEscucha.values) {
@@ -51,6 +51,8 @@ void main() {
     expect(QueSeEscucha.favole.clave, 'favole');
     expect(QueSeEscucha.pinocchio.archivo, 'assets/pinocchio.json');
     expect(QueSeEscucha.pinocchio.clave, 'capitulos');
+    expect(QueSeEscucha.tuky.archivo, 'assets/tuky.json');
+    expect(QueSeEscucha.tuky.clave, 'capitulos');
 
     // El podcast no es una lectura: sus episodios vienen de otro lado.
     expect(QueSeEscucha.podcast.esLectura, isFalse);

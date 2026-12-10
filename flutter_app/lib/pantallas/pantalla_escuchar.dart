@@ -6,7 +6,7 @@ import '../widgets/pastilla.dart';
 import 'pantalla_lecturas.dart';
 import 'pantalla_podcast.dart';
 
-/// Las tres cosas que se escuchan, una al lado de la otra.
+/// Las cuatro cosas que se escuchan, una al lado de la otra.
 ///
 /// **Podcast**: episodios escritos y grabados para la app, en italiano fácil
 /// y pensados para quien recién empieza.
@@ -21,15 +21,19 @@ import 'pantalla_podcast.dart';
 /// entre en el metro y el orden dado vuelta. Pinocchio es prosa para
 /// chicos.
 ///
-/// Van juntas y no en tres secciones del inicio porque son la misma cosa
-/// —escuchar italiano— con tres escalones distintos. Y porque el inicio ya
+/// **Tuky**: la novela del perrito, contada por él. Es la misma que se lee en
+/// Racconti, con los dibujos de cada escena adentro del texto.
+///
+/// Van juntas y no en cuatro secciones del inicio porque son la misma cosa
+/// —escuchar italiano— con escalones distintos. Y porque el inicio ya
 /// tiene cuatro botones y dos barras: una tercera lo convertiría en una
 /// lista.
 enum QueSeEscucha {
   podcast('Podcast'),
   favole('Favole', archivo: 'assets/favole.json', clave: 'favole'),
   pinocchio('Pinocchio',
-      archivo: 'assets/pinocchio.json', clave: 'capitulos');
+      archivo: 'assets/pinocchio.json', clave: 'capitulos'),
+  tuky('Tuky', archivo: 'assets/tuky.json', clave: 'capitulos');
 
   const QueSeEscucha(this.nombre, {this.archivo = '', this.clave = ''});
 
@@ -69,9 +73,8 @@ class _PantallaEscucharState extends State<PantallaEscuchar> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 6),
-        // Las tres entran en el ancho de un celular, pero apenas: con un
-        // nombre más largo o una pantalla más angosta se desbordan, y por
-        // eso se deja correr de costado en vez de apretarlas.
+        // Las cuatro no entran en todos los celulares, así que la fila se
+        // deja correr de costado en vez de apretarlas.
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
           child: Row(

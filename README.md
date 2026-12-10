@@ -111,6 +111,16 @@ Los cuatro audios van adentro del APK (27 MB) a propósito: un podcast se escuch
 sin internet y sin gastar datos. Si algún día son cuarenta episodios habrá que
 bajarlos a demanda.
 
+## La novela de Tuky para escuchar
+
+Está en Escuchar, al lado de Pinocchio. El texto es el de Racconti; la voz se hizo
+con Qwen3-TTS en Colab y los MP3 se bajan del release `tuky-1`, no van en el APK.
+El catálogo con los tiempos lo arma `scripts/armar_tuky.py`.
+
+**Para sumar dibujos a un capítulo**: dejar los recortes en `flutter_app/assets/tuky/`,
+anotar en `DIBUJOS`, en ese script, con qué empieza la frase de cada uno, y correrlo.
+Cada dibujo se ve justo arriba de su frase.
+
 ## Correr los tests
 
 ```bash

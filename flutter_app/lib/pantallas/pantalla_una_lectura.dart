@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 
 import '../datos/buscador_de_palabras.dart';
 import '../datos/reproductor.dart';
@@ -165,12 +166,30 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
   void _acercarA(int i) {
     final donde = _claves[i].currentContext;
     if (donde == null) return;
+    // En un capítulo con dibujos, mientras el renglón se vea entero no se
+    // mueve nada: si no, el dibujo se iba para arriba con la frase siguiente,
+    // a los dos segundos de haber aparecido.
+    if (widget.lectura.tieneDibujos &&
+        !widget.lectura.renglones[i].tieneDibujo &&
+        _seVeEntero(donde)) {
+      return;
+    }
     Scrollable.ensureVisible(
       donde,
       alignment: 0.35,
       duration: const Duration(milliseconds: 300),
       curve: Curves.easeOut,
     );
+  }
+
+  /// Si el renglón está entero a la vista, con un poco de aire abajo.
+  bool _seVeEntero(BuildContext donde) {
+    final caja = donde.findRenderObject();
+    if (caja == null || !_scroll.hasClients) return false;
+    final ventana = RenderAbstractViewport.of(caja);
+    final va = _scroll.offset;
+    return va <= ventana.getOffsetToReveal(caja, 0).offset &&
+        va >= ventana.getOffsetToReveal(caja, 1).offset + 24;
   }
 
   Future<void> _playOPausa() async {
@@ -438,6 +457,40 @@ class _ElTitulo extends StatelessWidget {
   }
 }
 
+/// El dibujo de una escena, arriba de la frase que ilustra.
+class _ElDibujo extends StatelessWidget {
+  const _ElDibujo({required this.renglon});
+
+  final RenglonDeLectura renglon;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 10),
+      child: Center(
+        child: ConstrainedBox(
+          // Con tope de alto para que siempre quede lugar para el texto.
+          constraints: BoxConstraints(
+            maxHeight: MediaQuery.sizeOf(context).height * 0.38,
+          ),
+          child: AspectRatio(
+            aspectRatio: renglon.proporcion,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(14),
+              child: Image.asset(
+                'assets/tuky/${renglon.dibujo}',
+                fit: BoxFit.cover,
+                // Sin el dibujo, el cuento se lee y se escucha igual.
+                errorBuilder: (_, _, _) => const SizedBox.shrink(),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _ElTexto extends StatefulWidget {
   const _ElTexto({
     required this.lectura,
@@ -544,10 +597,10 @@ class _ElTextoState extends State<_ElTexto> {
         }
 
         final suena = i == widget.enElRenglon;
-        final partes = _enPalabrasQueSeTocan(widget.renglones[i].texto);
+        final renglon = widget.renglones[i];
+        final partes = _enPalabrasQueSeTocan(renglon.texto);
 
-        return Container(
-          key: widget.claves[i],
+        final elRenglon = Container(
           // El que suena se pinta entero, de borde a borde: en un texto en
           // verso los renglones son cortos y desparejos, y subrayar solo las
           // palabras se pierde de vista.
@@ -563,6 +616,17 @@ class _ElTextoState extends State<_ElTexto> {
               color: Tema.texto,
             ),
           ),
+        );
+
+        // El dibujo y su frase son un solo ítem, con una sola clave: así, al
+        // acercarse a la frase, entran los dos en la pantalla.
+        return Column(
+          key: widget.claves[i],
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (renglon.tieneDibujo) _ElDibujo(renglon: renglon),
+            elRenglon,
+          ],
         );
       },
     );
