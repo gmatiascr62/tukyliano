@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "episodios": [
     {
       "titulo": "Il Rinascimento",
@@ -2715,6 +2715,887 @@
         }
       ],
       "audio": "risorgimento.mp3"
+    },
+    {
+      "titulo": "Leonardo da Vinci",
+      "deQueVa": "Lorenzo cuenta la vida de un hombre que no terminaba casi nada: el hijo ilegítimo que no pudo estudiar, la carta donde la pintura va última, el caballo de siete metros que nunca se fundió, y los cuadernos llenos de preguntas.",
+      "glosario": [
+        {
+          "it": "notaio",
+          "es": "notario, escribano"
+        },
+        {
+          "it": "illegittimo",
+          "es": "ilegítimo: nacido fuera del matrimonio"
+        },
+        {
+          "it": "mestiere",
+          "es": "oficio"
+        },
+        {
+          "it": "bottega",
+          "es": "taller de artista"
+        },
+        {
+          "it": "fondere",
+          "es": "fundir"
+        },
+        {
+          "it": "smonta",
+          "es": "desarma"
+        },
+        {
+          "it": "rabbia",
+          "es": "bronca, rabia"
+        },
+        {
+          "it": "scolaro",
+          "es": "alumno de escuela"
+        },
+        {
+          "it": "elenca",
+          "es": "enumera"
+        },
+        {
+          "it": "fossati",
+          "es": "fosos"
+        },
+        {
+          "it": "riga",
+          "es": "renglón"
+        },
+        {
+          "it": "chiunque",
+          "es": "cualquiera"
+        },
+        {
+          "it": "fusione",
+          "es": "fundición"
+        },
+        {
+          "it": "creta",
+          "es": "arcilla"
+        },
+        {
+          "it": "bersaglio",
+          "es": "blanco, lo que se apunta"
+        },
+        {
+          "it": "arcieri",
+          "es": "arqueros"
+        },
+        {
+          "it": "rovinò",
+          "es": "se arruinó (de rovinarsi)"
+        },
+        {
+          "it": "sparì",
+          "es": "desapareció"
+        },
+        {
+          "it": "affresco",
+          "es": "fresco: pintura sobre la pared mojada"
+        },
+        {
+          "it": "bagnato",
+          "es": "mojado"
+        },
+        {
+          "it": "asciutto",
+          "es": "seco"
+        },
+        {
+          "it": "dappertutto",
+          "es": "en todos lados"
+        },
+        {
+          "it": "quaderni",
+          "es": "cuadernos"
+        },
+        {
+          "it": "specchio",
+          "es": "espejo"
+        },
+        {
+          "it": "mancino",
+          "es": "zurdo"
+        },
+        {
+          "it": "inchiostro",
+          "es": "tinta"
+        },
+        {
+          "it": "spesa",
+          "es": "las compras"
+        },
+        {
+          "it": "picchio",
+          "es": "pájaro carpintero"
+        },
+        {
+          "it": "ghiaccio",
+          "es": "hielo"
+        },
+        {
+          "it": "compiti",
+          "es": "tareas"
+        },
+        {
+          "it": "gradevole",
+          "es": "agradable"
+        },
+        {
+          "it": "anticipo",
+          "es": "anticipación"
+        },
+        {
+          "it": "uccelli",
+          "es": "pájaros"
+        },
+        {
+          "it": "ali",
+          "es": "alas"
+        },
+        {
+          "it": "viti",
+          "es": "tornillos"
+        },
+        {
+          "it": "sbagliata",
+          "es": "equivocada"
+        },
+        {
+          "it": "incompiuti",
+          "es": "sin terminar"
+        },
+        {
+          "it": "bastavano",
+          "es": "alcanzaban"
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "lorenzo",
+          "it": "Ciao a tutti e benvenuti.",
+          "es": "Hola a todos y bienvenidos.",
+          "t": 0.0
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Io sono Lorenzo e questo è il podcast dell'app Due Parole.",
+          "es": "Yo soy Lorenzo y este es el podcast de la app Due Parole.",
+          "t": 2.33
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Oggi parliamo di una persona sola.",
+          "es": "Hoy hablamos de una sola persona.",
+          "t": 6.41
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Di solito parlo di città, di famiglie, di secoli interi.",
+          "es": "Por lo general hablo de ciudades, de familias, de siglos enteros.",
+          "t": 8.99
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Oggi parliamo di un uomo che non finiva quasi niente e che, forse per questo, è il più famoso di tutti.",
+          "es": "Hoy hablamos de un hombre que no terminaba casi nada y que, quizás por eso, es el más famoso de todos.",
+          "t": 13.23
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Parliamo di Leonardo da Vinci.",
+          "es": "Hablamos de Leonardo da Vinci.",
+          "t": 20.01
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Ti avviso: oggi racconto una vita, quindi uso molto il passato.",
+          "es": "Te aviso: hoy cuento una vida, así que uso mucho el pasado.",
+          "t": 22.0
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Ascolta con calma. Se serve, metti la velocità lenta.",
+          "es": "Escuchá con calma. Si hace falta, poné la velocidad lenta.",
+          "t": 25.88
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Comincio da una cosa che quasi nessuno dice.",
+          "es": "Empiezo por algo que casi nadie dice.",
+          "t": 29.91
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo non poteva andare all'università.",
+          "es": "Leonardo no podía ir a la universidad.",
+          "t": 32.7
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Non perché fosse povero: suo padre era un notaio importante.",
+          "es": "No porque fuera pobre: su padre era un notario importante.",
+          "t": 35.21
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Ma Leonardo era un figlio illegittimo.",
+          "es": "Pero Leonardo era un hijo ilegítimo.",
+          "t": 39.53
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Sua madre, Caterina, era una donna di campagna.",
+          "es": "Su madre, Caterina, era una mujer de campo.",
+          "t": 42.39
+        },
+        {
+          "quien": "lorenzo",
+          "it": "I suoi genitori non erano sposati.",
+          "es": "Sus padres no estaban casados.",
+          "t": 45.97
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E nella Firenze del Quattrocento questo chiudeva molte porte.",
+          "es": "Y en la Florencia del siglo XV eso cerraba muchas puertas.",
+          "t": 48.53
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Un figlio illegittimo non poteva fare il notaio come il padre,",
+          "es": "Un hijo ilegítimo no podía ser notario como el padre,",
+          "t": 52.33
+        },
+        {
+          "quien": "lorenzo",
+          "it": "non poteva entrare in certe scuole,",
+          "es": "no podía entrar en ciertas escuelas,",
+          "t": 55.9
+        },
+        {
+          "quien": "lorenzo",
+          "it": "non poteva studiare il latino come gli altri ragazzi di buona famiglia.",
+          "es": "no podía estudiar latín como los otros chicos de buena familia.",
+          "t": 57.95
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Allora suo padre scelse un'altra strada.",
+          "es": "Entonces su padre eligió otro camino.",
+          "t": 62.06
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Lo mandò a imparare un mestiere.",
+          "es": "Lo mandó a aprender un oficio.",
+          "t": 64.88
+        },
+        {
+          "quien": "lorenzo",
+          "it": "A quattordici anni Leonardo entrò nella bottega di Andrea del Verrocchio.",
+          "es": "A los catorce años Leonardo entró en el taller de Andrea del Verrocchio.",
+          "t": 66.82
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Una bottega a Firenze non era solo uno studio di pittura.",
+          "es": "Un taller en Florencia no era solo un estudio de pintura.",
+          "t": 71.32
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Si imparava a fondere il bronzo, a costruire macchine, a preparare i colori.",
+          "es": "Se aprendía a fundir el bronce, a construir máquinas, a preparar los colores.",
+          "t": 75.59
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Si imparava a risolvere problemi con le mani.",
+          "es": "Se aprendía a resolver problemas con las manos.",
+          "t": 80.79
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E questo cambia tutto.",
+          "es": "Y eso cambia todo.",
+          "t": 83.56
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo non diventò un intellettuale dei libri.",
+          "es": "Leonardo no se volvió un intelectual de los libros.",
+          "t": 85.66
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Diventò uno che guarda, prova, smonta e rimonta.",
+          "es": "Se volvió uno que mira, prueba, desarma y vuelve a armar.",
+          "t": 88.82
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Lui stesso si definiva «uomo senza lettere».",
+          "es": "Él mismo se definía como «hombre sin letras».",
+          "t": 92.9
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Lo scriveva con un po' di orgoglio e un po' di rabbia, perché gli uomini di lettere lo guardavano dall'alto.",
+          "es": "Lo escribía con un poco de orgullo y un poco de bronca, porque los hombres de letras lo miraban desde arriba.",
+          "t": 96.48
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Il latino lo imparò da solo, dopo i quarant'anni.",
+          "es": "El latín lo aprendió solo, después de los cuarenta.",
+          "t": 104.7
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Comprò una grammatica e si mise a studiare come uno scolaro.",
+          "es": "Compró una gramática y se puso a estudiar como un alumno de escuela.",
+          "t": 108.31
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Adesso andiamo a Milano, perché lì succede la parte più strana.",
+          "es": "Ahora vamos a Milán, porque ahí pasa la parte más rara.",
+          "t": 111.92
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo aveva trent'anni e voleva un lavoro.",
+          "es": "Leonardo tenía treinta años y quería un trabajo.",
+          "t": 116.2
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Allora scrisse una lettera a Ludovico Sforza, il signore di Milano.",
+          "es": "Entonces le escribió una carta a Ludovico Sforza, el señor de Milán.",
+          "t": 119.56
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Quella lettera esiste ancora, e non è la lettera che ti aspetti da un pittore.",
+          "es": "Esa carta todavía existe, y no es la carta que esperás de un pintor.",
+          "t": 124.26
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo elenca dieci cose che sa fare.",
+          "es": "Leonardo enumera diez cosas que sabe hacer.",
+          "t": 128.72
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Ponti leggeri da trasportare, modi per togliere l'acqua dai fossati.",
+          "es": "Puentes livianos para transportar, maneras de sacar el agua de los fosos.",
+          "t": 131.77
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Cannoni, carri coperti, catapulte, macchine per le mine.",
+          "es": "Cañones, carros cubiertos, catapultas, máquinas para las minas.",
+          "t": 136.25
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Nove punti su dieci sono di ingegneria militare.",
+          "es": "Nueve de los diez puntos son de ingeniería militar.",
+          "t": 140.86
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E alla fine, quasi di corsa, aggiunge una riga.",
+          "es": "Y al final, casi a las corridas, agrega un renglón.",
+          "t": 143.92
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Dice anche che sa dipingere, e che in pittura può fare come chiunque altro.",
+          "es": "Dice que también sabe pintar, y que en pintura puede hacer lo mismo que cualquier otro.",
+          "t": 147.48
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Il pittore più famoso della storia mette la pittura all'ultimo posto.",
+          "es": "El pintor más famoso de la historia pone la pintura en el último lugar.",
+          "t": 152.15
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Ludovico lo prese, e gli diede il lavoro più grande della sua vita: un cavallo.",
+          "es": "Ludovico lo tomó, y le dio el trabajo más grande de su vida: un caballo.",
+          "t": 156.75
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Un monumento di bronzo per suo padre, Francesco Sforza.",
+          "es": "Un monumento de bronce para su padre, Francesco Sforza.",
+          "t": 162.36
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Non un cavallo qualsiasi: il più grande mai fatto. Sette metri di altezza.",
+          "es": "No un caballo cualquiera: el más grande jamás hecho. Siete metros de altura.",
+          "t": 166.6
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo ci lavorò più di dieci anni.",
+          "es": "Leonardo trabajó en él más de diez años.",
+          "t": 172.62
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Studiò i cavalli veri, le proporzioni, il modo di camminare.",
+          "es": "Estudió los caballos de verdad, las proporciones, la forma de caminar.",
+          "t": 175.43
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Riempì pagine e pagine di disegni.",
+          "es": "Llenó páginas y páginas de dibujos.",
+          "t": 179.67
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Inventò un sistema nuovo per fare la fusione tutta in una volta.",
+          "es": "Inventó un sistema nuevo para hacer la fundición toda de una vez.",
+          "t": 182.14
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E costruì il modello in creta, a grandezza vera.",
+          "es": "Y construyó el modelo en arcilla, en tamaño real.",
+          "t": 186.09
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Quando la gente di Milano lo vide, rimase senza parole.",
+          "es": "Cuando la gente de Milán lo vio, se quedó sin palabras.",
+          "t": 189.65
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Un cavallo di sette metri in mezzo alla città.",
+          "es": "Un caballo de siete metros en medio de la ciudad.",
+          "t": 193.47
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Poi arrivò la storia, che non chiede permesso.",
+          "es": "Después llegó la historia, que no pide permiso.",
+          "t": 196.49
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Nel 1494 Milano aveva paura di una guerra.",
+          "es": "En 1494 Milán tenía miedo de una guerra.",
+          "t": 199.6
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E il bronzo, tonnellate di bronzo, serviva per un'altra cosa.",
+          "es": "Y el bronce, toneladas de bronce, hacía falta para otra cosa.",
+          "t": 203.61
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Lo usarono per fare cannoni.",
+          "es": "Lo usaron para hacer cañones.",
+          "t": 207.85
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Il cavallo non fu mai fuso. Restò lì, di creta, enorme e inutile.",
+          "es": "El caballo nunca se fundió. Se quedó ahí, de arcilla, enorme e inútil.",
+          "t": 209.92
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Nel 1499 i francesi entrarono a Milano.",
+          "es": "En 1499 los franceses entraron en Milán.",
+          "t": 214.5
+        },
+        {
+          "quien": "lorenzo",
+          "it": "I loro arcieri usarono il cavallo come bersaglio.",
+          "es": "Sus arqueros usaron el caballo como blanco.",
+          "t": 218.31
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Il modello si rovinò e poi sparì.",
+          "es": "El modelo se arruinó y después desapareció.",
+          "t": 221.25
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Dieci anni di lavoro, e oggi restano solo i disegni.",
+          "es": "Diez años de trabajo, y hoy quedan solo los dibujos.",
+          "t": 223.56
+        },
+        {
+          "quien": "lorenzo",
+          "it": "A Milano, però, Leonardo lasciò un'altra cosa.",
+          "es": "En Milán, sin embargo, Leonardo dejó otra cosa.",
+          "t": 226.92
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Dipinse l'Ultima Cena, il Cenacolo, in un convento.",
+          "es": "Pintó la Última Cena, el Cenáculo, en un convento.",
+          "t": 229.9
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E anche lì fece di testa sua.",
+          "es": "Y ahí también hizo lo que quiso.",
+          "t": 233.85
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Un affresco si dipinge sul muro bagnato, veloce, senza poter correggere.",
+          "es": "Un fresco se pinta sobre la pared mojada, rápido, sin poder corregir.",
+          "t": 236.16
+        },
+        {
+          "quien": "lorenzo",
+          "it": "A Leonardo questo non piaceva.",
+          "es": "A Leonardo eso no le gustaba.",
+          "t": 241.34
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Lui voleva tornare indietro, cambiare, pensare.",
+          "es": "Él quería volver atrás, cambiar, pensar.",
+          "t": 243.45
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Allora inventò una tecnica sua, sul muro asciutto.",
+          "es": "Entonces inventó una técnica propia, sobre la pared seca.",
+          "t": 247.48
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Funzionò benissimo per qualche anno.",
+          "es": "Funcionó muy bien durante algunos años.",
+          "t": 250.81
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Poi la pittura cominciò a cadere.",
+          "es": "Después la pintura empezó a caerse.",
+          "t": 253.17
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Cominciò a cadere mentre lui era ancora vivo.",
+          "es": "Empezó a caerse mientras él todavía estaba vivo.",
+          "t": 255.35
+        },
+        {
+          "quien": "lorenzo",
+          "it": "È il quadro più restaurato del mondo, e si rovina ancora oggi.",
+          "es": "Es el cuadro más restaurado del mundo, y se sigue arruinando todavía hoy.",
+          "t": 258.5
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Adesso la parte che a me piace di più: i quaderni.",
+          "es": "Ahora la parte que a mí más me gusta: los cuadernos.",
+          "t": 263.08
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo scriveva sempre, dappertutto, su fogli di ogni misura.",
+          "es": "Leonardo escribía siempre, en todos lados, en hojas de todos los tamaños.",
+          "t": 266.34
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Oggi ne restano circa seimila pagine.",
+          "es": "Hoy quedan unas seis mil páginas.",
+          "t": 270.99
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Sembrano tante, ma sono forse un quarto di quello che scrisse.",
+          "es": "Parecen muchas, pero son quizás un cuarto de lo que escribió.",
+          "t": 274.51
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Il resto si è perso.",
+          "es": "El resto se perdió.",
+          "t": 278.76
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Scriveva da destra a sinistra, al contrario, come allo specchio.",
+          "es": "Escribía de derecha a izquierda, al revés, como en el espejo.",
+          "t": 280.7
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Non era un codice segreto, come si dice spesso.",
+          "es": "No era un código secreto, como se dice seguido.",
+          "t": 285.17
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Era mancino: scrivendo così non si sporcava la mano con l'inchiostro.",
+          "es": "Era zurdo: escribiendo así no se ensuciaba la mano con la tinta.",
+          "t": 288.39
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Nei quaderni c'è di tutto, ed è un disordine meraviglioso.",
+          "es": "En los cuadernos hay de todo, y es un desorden maravilloso.",
+          "t": 293.03
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Disegni di macchine accanto alla lista della spesa.",
+          "es": "Dibujos de máquinas al lado de la lista de las compras.",
+          "t": 296.92
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Studi sull'acqua accanto ai nomi di persone a cui doveva dei soldi.",
+          "es": "Estudios sobre el agua al lado de los nombres de personas a las que les debía plata.",
+          "t": 300.09
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E ci sono le sue liste di cose da fare.",
+          "es": "Y están sus listas de cosas para hacer.",
+          "t": 304.38
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Non «comprare il pane». Altre cose.",
+          "es": "No «comprar el pan». Otras cosas.",
+          "t": 307.14
+        },
+        {
+          "quien": "lorenzo",
+          "it": "«Descrivere la lingua del picchio.»",
+          "es": "«Describir la lengua del pájaro carpintero.»",
+          "t": 310.97
+        },
+        {
+          "quien": "lorenzo",
+          "it": "«Misurare quanto pesa l'aria.»",
+          "es": "«Medir cuánto pesa el aire.»",
+          "t": 313.21
+        },
+        {
+          "quien": "lorenzo",
+          "it": "«Chiedere a quel maestro come si cammina sul ghiaccio.»",
+          "es": "«Preguntarle a ese maestro cómo se camina sobre el hielo.»",
+          "t": 315.38
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Una vita intera di domande, scritte come compiti.",
+          "es": "Una vida entera de preguntas, escritas como tareas.",
+          "t": 318.33
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Poi c'è l'anatomia, e qui bisogna dire la verità.",
+          "es": "Después está la anatomía, y acá hay que decir la verdad.",
+          "t": 321.53
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo aprì circa trenta corpi umani.",
+          "es": "Leonardo abrió unos treinta cuerpos humanos.",
+          "t": 324.69
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Lo faceva di notte, in un ospedale, con poca luce e nessun odore gradevole.",
+          "es": "Lo hacía de noche, en un hospital, con poca luz y ningún olor agradable.",
+          "t": 327.28
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Disegnò il cuore, i muscoli, un bambino dentro il corpo della madre.",
+          "es": "Dibujó el corazón, los músculos, un bebé dentro del cuerpo de la madre.",
+          "t": 332.85
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Capì come funziona una valvola del cuore guardando come gira l'acqua.",
+          "es": "Entendió cómo funciona una válvula del corazón mirando cómo gira el agua.",
+          "t": 337.41
+        },
+        {
+          "quien": "lorenzo",
+          "it": "La sua intuizione fu confermata solo nel Novecento, con le macchine moderne.",
+          "es": "Su intuición se confirmó recién en el siglo XX, con las máquinas modernas.",
+          "t": 341.62
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Aveva ragione con cinquecento anni di anticipo.",
+          "es": "Tenía razón con quinientos años de anticipación.",
+          "t": 346.66
+        },
+        {
+          "quien": "lorenzo",
+          "it": "E le macchine per volare? Questa è la domanda che mi fanno sempre.",
+          "es": "¿Y las máquinas para volar? Esta es la pregunta que me hacen siempre.",
+          "t": 349.83
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo studiò gli uccelli per anni, con una pazienza incredibile.",
+          "es": "Leonardo estudió los pájaros durante años, con una paciencia increíble.",
+          "t": 354.31
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Disegnò ali, viti aeree, paracadute.",
+          "es": "Dibujó alas, tornillos aéreos, paracaídas.",
+          "t": 358.19
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Ma quasi tutte le sue macchine non avrebbero volato.",
+          "es": "Pero casi ninguna de sus máquinas habría volado.",
+          "t": 360.8
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Perché partiva da un'idea sbagliata: che un uomo potesse muovere le ali con le braccia.",
+          "es": "Porque partía de una idea equivocada: que un hombre pudiera mover las alas con los brazos.",
+          "t": 363.83
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Un uomo non è abbastanza forte. Non lo sapeva nessuno, allora.",
+          "es": "Un hombre no es lo bastante fuerte. No lo sabía nadie, en ese entonces.",
+          "t": 368.94
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Questo non toglie niente a Leonardo.",
+          "es": "Eso no le quita nada a Leonardo.",
+          "t": 373.21
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Si sbagliava, ma si sbagliava guardando, misurando e disegnando.",
+          "es": "Se equivocaba, pero se equivocaba mirando, midiendo y dibujando.",
+          "t": 375.56
+        },
+        {
+          "quien": "lorenzo",
+          "it": "È così che si sbagliano gli scienziati, ed è così che poi qualcuno trova la risposta.",
+          "es": "Así se equivocan los científicos, y así es como después alguien encuentra la respuesta.",
+          "t": 380.02
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Gli ultimi anni li passò in Francia.",
+          "es": "Los últimos años los pasó en Francia.",
+          "t": 385.64
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Il re Francesco I lo invitò e gli diede una casa ad Amboise.",
+          "es": "El rey Francisco I lo invitó y le dio una casa en Amboise.",
+          "t": 388.18
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Non gli chiese quadri. Gli chiese di stare lì e di parlare con lui.",
+          "es": "No le pidió cuadros. Le pidió que estuviera ahí y que hablara con él.",
+          "t": 393.25
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo portò con sé tre quadri, e uno era la Gioconda.",
+          "es": "Leonardo llevó consigo tres cuadros, y uno era la Gioconda.",
+          "t": 397.63
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Per questo oggi è a Parigi e non a Firenze.",
+          "es": "Por eso hoy está en París y no en Florencia.",
+          "t": 401.58
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Morì ad Amboise nel 1519, a sessantasette anni.",
+          "es": "Murió en Amboise en 1519, a los sesenta y siete años.",
+          "t": 404.1
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Chiudo con la cosa che trovo più interessante di tutta questa storia.",
+          "es": "Cierro con lo que me parece más interesante de toda esta historia.",
+          "t": 407.86
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Se guardi la lista di quello che Leonardo finì davvero, è corta.",
+          "es": "Si mirás la lista de lo que Leonardo terminó de verdad, es corta.",
+          "t": 411.21
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Pochi quadri, molti incompiuti, un cavallo mai fuso, un libro mai pubblicato.",
+          "es": "Pocos cuadros, muchos sin terminar, un caballo nunca fundido, un libro nunca publicado.",
+          "t": 414.89
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Se guardi la lista di quello che capì, non finisce più.",
+          "es": "Si mirás la lista de lo que entendió, no se termina nunca.",
+          "t": 420.91
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Noi siamo abituati a pensare che conti il risultato.",
+          "es": "Nosotros estamos acostumbrados a pensar que lo que cuenta es el resultado.",
+          "t": 424.39
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Leonardo passò la vita a fare domande, e le domande gli bastavano.",
+          "es": "Leonardo se pasó la vida haciendo preguntas, y con las preguntas le alcanzaba.",
+          "t": 427.6
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Non è un consiglio per tutti, bisogna dirlo.",
+          "es": "No es un consejo para todos, hay que decirlo.",
+          "t": 431.54
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Ma ogni tanto, quando ti sembra di non finire niente, pensaci.",
+          "es": "Pero cada tanto, cuando te parece que no terminás nada, pensá en eso.",
+          "t": 434.98
+        },
+        {
+          "quien": "lorenzo",
+          "it": "Per oggi è tutto. Alla prossima!",
+          "es": "Por hoy es todo. ¡Hasta la próxima!",
+          "t": 439.03
+        }
+      ],
+      "audio": "leonardo.mp3"
     }
   ]
 }
