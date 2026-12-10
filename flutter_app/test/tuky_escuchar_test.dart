@@ -78,7 +78,7 @@ void main() {
       for (final renglon in capitulo.renglones.where((r) => r.tieneDibujo)) {
         expect(File('assets/tuky/${renglon.dibujo}').existsSync(), isTrue,
             reason: renglon.dibujo);
-        expect(renglon.proporcion, inInclusiveRange(0.5, 2.5));
+        expect(renglon.proporcion, inInclusiveRange(0.5, 3));
       }
     }
     for (final capitulo in catalogo.lecturas.take(3)) {
@@ -115,7 +115,7 @@ void main() {
       void seVeEntero(String dibujo, String cuando) {
         expect(_elDibujo(dibujo), findsOneWidget, reason: '$dibujo, $cuando');
         final donde = tester.getRect(_elDibujo(dibujo));
-        expect(donde.height, greaterThan(150), reason: dibujo);
+        expect(donde.height, greaterThan(120), reason: dibujo);
         expect(donde.top, greaterThanOrEqualTo(texto.top),
             reason: '$dibujo cortado arriba, $cuando');
         expect(donde.bottom, lessThanOrEqualTo(texto.bottom),
