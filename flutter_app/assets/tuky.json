@@ -243,7 +243,9 @@
     {
      "t": "La seconda fotografia mostrava un incrocio vicino alla stazione di Porta Nuova.",
      "desde": 4.53,
-     "hasta": 11.0
+     "hasta": 11.0,
+     "dibujo": "tuky-02-1.jpg",
+     "proporcion": 0.986
     },
     {
      "t": "Un furgone bianco era fermo di traverso, un monopattino giaceva a terra e una ragazza indossava una giacca arancione.",
@@ -278,7 +280,9 @@
     {
      "t": "Comprai un caffè e mi misi ad aspettare.",
      "desde": 45.24,
-     "hasta": 49.48
+     "hasta": 49.48,
+     "dibujo": "tuky-02-2.jpg",
+     "proporcion": 0.979
     },
     {
      "t": "Il barista mi guardò.",
@@ -328,7 +332,9 @@
     {
      "t": "Corsi verso la ragazza.",
      "desde": 82.19,
-     "hasta": 84.56
+     "hasta": 84.56,
+     "dibujo": "tuky-02-3.jpg",
+     "proporcion": 1.078
     },
     {
      "t": "«Fermati!» gridai.",
@@ -343,7 +349,9 @@
     {
      "t": "Il furgone passò davanti a noi e urtò un cestino.",
      "desde": 88.89,
-     "hasta": 94.03
+     "hasta": 94.03,
+     "dibujo": "tuky-02-4.jpg",
+     "proporcion": 1.07
     },
     {
      "t": "Nessuno si fece male.",
@@ -363,7 +371,9 @@
     {
      "t": "Le mostrai la fotografia.",
      "desde": 105.31,
-     "hasta": 107.57
+     "hasta": 107.57,
+     "dibujo": "tuky-02-5.jpg",
+     "proporcion": 1.932
     },
     {
      "t": "Il suo viso cambiò.",
