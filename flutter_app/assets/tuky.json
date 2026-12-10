@@ -847,14 +847,14 @@
     {
      "t": "La chiavetta conteneva soltanto un file audio.",
      "desde": 50.13,
-     "hasta": 55.53,
-     "dibujo": "tuky-05-4.jpg",
-     "proporcion": 1.394
+     "hasta": 55.53
     },
     {
      "t": "Una voce maschile diceva: «Se state ascoltando questo messaggio, NORA ha ricominciato a fare previsioni. Non consegnate il telefono a Orizzonte. Non andate alla polizia senza una copia dei dati. E soprattutto non credete che il sistema voglia sempre salvarvi.»",
      "desde": 55.53,
-     "hasta": 74.27
+     "hasta": 74.27,
+     "dibujo": "tuky-05-4.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "La registrazione finiva con un rumore metallico.",

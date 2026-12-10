@@ -61,7 +61,7 @@ DIBUJOS = {
         ('tuky-05-1.jpg', 'Aprii la porta con prudenza'),
         ('tuky-05-2.jpg', 'Chiamammo il servizio competente'),
         ('tuky-05-3.jpg', 'Dentro c\'erano una vecchia chiavetta'),
-        ('tuky-05-4.jpg', 'La chiavetta conteneva'),
+        ('tuky-05-4.jpg', 'Una voce maschile diceva'),
         ('tuky-05-5.jpg', 'Giulia cercò il nome'),
         ('tuky-05-6.jpg', 'Quella notte controllai'),
     ],
