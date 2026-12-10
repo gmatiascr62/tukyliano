@@ -4,11 +4,31 @@
 /// escuchar la fábula e ir anotando en qué segundo arranca cada verso. Las
 /// que todavía no están marcadas muestran el texto quieto, que ya sirve.
 class RenglonDeLectura {
-  const RenglonDeLectura({required this.texto, this.desde, this.hasta});
+  const RenglonDeLectura({
+    required this.texto,
+    this.desde,
+    this.hasta,
+    this.dibujo = '',
+    this.proporcion = 1,
+  });
 
   final String texto;
   final Duration? desde;
   final Duration? hasta;
+
+  /// El dibujo que ilustra este renglón: un archivo de assets/tuky/. Vacío
+  /// en casi todos.
+  ///
+  /// Va pegado al renglón y no en una lista aparte con sus tiempos: así
+  /// aparece cuando la historia llega ahí, y también si se lee sin audio.
+  final String dibujo;
+
+  /// Ancho dividido alto del dibujo. Viene en el catálogo para reservarle el
+  /// lugar antes de abrirlo: si no, al cargar empujaba el texto y el renglón
+  /// que suena quedaba en otro lado.
+  final double proporcion;
+
+  bool get tieneDibujo => dibujo.isNotEmpty;
 
   bool get tieneTiempo => desde != null;
 
@@ -32,6 +52,8 @@ class RenglonDeLectura {
       texto: mapa['t'] as String? ?? '',
       desde: _comoDuracion(mapa['desde']),
       hasta: _comoDuracion(mapa['hasta']),
+      dibujo: mapa['dibujo'] as String? ?? '',
+      proporcion: (mapa['proporcion'] as num? ?? 1).toDouble(),
     );
   }
 }
@@ -126,6 +148,8 @@ class Lectura {
   }
 
   bool get tieneTexto => renglones.isNotEmpty;
+
+  bool get tieneDibujos => renglones.any((r) => r.tieneDibujo);
 
   /// Si se sabe en qué momento se dice cada renglón.
   bool get sigueElAudio => renglones.any((r) => r.tieneTiempo);
