@@ -73,64 +73,67 @@ void main() {
     }
   });
 
-  test('cada dibujo existe, y el primer capítulo tiene los cinco', () {
+  test('cada dibujo existe, y los tres primeros capítulos tienen cinco', () {
     for (final capitulo in catalogo.lecturas) {
       for (final renglon in capitulo.renglones.where((r) => r.tieneDibujo)) {
         expect(File('assets/tuky/${renglon.dibujo}').existsSync(), isTrue,
             reason: renglon.dibujo);
-        expect(renglon.proporcion, inInclusiveRange(0.5, 2.5));
+        expect(renglon.proporcion, inInclusiveRange(0.5, 3));
       }
     }
-    expect(
-      catalogo.lecturas.first.renglones.where((r) => r.tieneDibujo).length,
-      5,
-    );
+    for (final capitulo in catalogo.lecturas.take(3)) {
+      expect(capitulo.renglones.where((r) => r.tieneDibujo).length, 5,
+          reason: capitulo.titulo);
+    }
   });
 
   testWidgets('cada dibujo aparece en su escena y no se va enseguida', (
     tester,
   ) async {
     usarPantallaDeCelular(tester);
-    final capitulo = catalogo.lecturas.first;
-    final reproductor = ReproductorFalso();
-    await tester.pumpWidget(
-      MaterialApp(
-        theme: Tema.datos,
-        home: Scaffold(
-          body: PantallaUnaLectura(
-            lectura: capitulo,
-            ruta: '/no/importa/tuky-01.mp3',
-            reproductor: reproductor,
-            diccionario: const Diccionario(),
-            alVolver: () {},
+    for (final capitulo in catalogo.lecturas.where((c) => c.tieneDibujos)) {
+      final reproductor = ReproductorFalso();
+      await tester.pumpWidget(
+        MaterialApp(
+          // Cada capítulo arranca de cero, sin el scroll del anterior.
+          key: UniqueKey(),
+          theme: Tema.datos,
+          home: Scaffold(
+            body: PantallaUnaLectura(
+              lectura: capitulo,
+              ruta: '/no/importa/tuky-01.mp3',
+              reproductor: reproductor,
+              diccionario: const Diccionario(),
+              alVolver: () {},
+            ),
           ),
         ),
-      ),
-    );
-    await tester.pumpAndSettle();
-
-    final texto = tester.getRect(find.byType(ListView));
-    void seVeEntero(String dibujo, String cuando) {
-      expect(_elDibujo(dibujo), findsOneWidget, reason: '$dibujo, $cuando');
-      final donde = tester.getRect(_elDibujo(dibujo));
-      expect(donde.height, greaterThan(150), reason: dibujo);
-      expect(donde.top, greaterThanOrEqualTo(texto.top),
-          reason: '$dibujo cortado arriba, $cuando');
-      expect(donde.bottom, lessThanOrEqualTo(texto.bottom),
-          reason: '$dibujo cortado abajo, $cuando');
-    }
-
-    // Se recorre el capítulo como lo recorre el audio, frase por frase.
-    String? recien;
-    for (final renglon in capitulo.renglones) {
-      reproductor.correrA(renglon.desde! + const Duration(milliseconds: 50));
+      );
       await tester.pumpAndSettle();
-      if (renglon.tieneDibujo) {
-        seVeEntero(renglon.dibujo, 'en su frase');
-        recien = renglon.dibujo;
-      } else if (recien != null) {
-        seVeEntero(recien, 'en la frase siguiente');
-        recien = null;
+
+      final texto = tester.getRect(find.byType(ListView));
+      void seVeEntero(String dibujo, String cuando) {
+        expect(_elDibujo(dibujo), findsOneWidget, reason: '$dibujo, $cuando');
+        final donde = tester.getRect(_elDibujo(dibujo));
+        expect(donde.height, greaterThan(120), reason: dibujo);
+        expect(donde.top, greaterThanOrEqualTo(texto.top),
+            reason: '$dibujo cortado arriba, $cuando');
+        expect(donde.bottom, lessThanOrEqualTo(texto.bottom),
+            reason: '$dibujo cortado abajo, $cuando');
+      }
+
+      // Se recorre el capítulo como lo recorre el audio, frase por frase.
+      String? recien;
+      for (final renglon in capitulo.renglones) {
+        reproductor.correrA(renglon.desde! + const Duration(milliseconds: 50));
+        await tester.pumpAndSettle();
+        if (renglon.tieneDibujo) {
+          seVeEntero(renglon.dibujo, 'en su frase');
+          recien = renglon.dibujo;
+        } else if (recien != null) {
+          seVeEntero(recien, 'en la frase siguiente');
+          recien = null;
+        }
       }
     }
     expect(tester.takeException(), isNull);

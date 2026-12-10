@@ -243,7 +243,9 @@
     {
      "t": "La seconda fotografia mostrava un incrocio vicino alla stazione di Porta Nuova.",
      "desde": 4.53,
-     "hasta": 11.0
+     "hasta": 11.0,
+     "dibujo": "tuky-02-1.jpg",
+     "proporcion": 0.986
     },
     {
      "t": "Un furgone bianco era fermo di traverso, un monopattino giaceva a terra e una ragazza indossava una giacca arancione.",
@@ -278,7 +280,9 @@
     {
      "t": "Comprai un caffè e mi misi ad aspettare.",
      "desde": 45.24,
-     "hasta": 49.48
+     "hasta": 49.48,
+     "dibujo": "tuky-02-2.jpg",
+     "proporcion": 0.979
     },
     {
      "t": "Il barista mi guardò.",
@@ -328,7 +332,9 @@
     {
      "t": "Corsi verso la ragazza.",
      "desde": 82.19,
-     "hasta": 84.56
+     "hasta": 84.56,
+     "dibujo": "tuky-02-3.jpg",
+     "proporcion": 1.078
     },
     {
      "t": "«Fermati!» gridai.",
@@ -343,7 +349,9 @@
     {
      "t": "Il furgone passò davanti a noi e urtò un cestino.",
      "desde": 88.89,
-     "hasta": 94.03
+     "hasta": 94.03,
+     "dibujo": "tuky-02-4.jpg",
+     "proporcion": 1.07
     },
     {
      "t": "Nessuno si fece male.",
@@ -363,7 +371,9 @@
     {
      "t": "Le mostrai la fotografia.",
      "desde": 105.31,
-     "hasta": 107.57
+     "hasta": 107.57,
+     "dibujo": "tuky-02-5.jpg",
+     "proporcion": 1.932
     },
     {
      "t": "Il suo viso cambiò.",
@@ -464,7 +474,9 @@
     {
      "t": "La incontrai in un piccolo caffè vicino al Politecnico.",
      "desde": 27.96,
-     "hasta": 32.48
+     "hasta": 32.48,
+     "dibujo": "tuky-03-1.jpg",
+     "proporcion": 0.962
     },
     {
      "t": "Giulia aveva capelli castani, occhiali rotondi e un portatile pieno di adesivi.",
@@ -499,7 +511,9 @@
     {
      "t": "Aprì il computer e copiò le due immagini.",
      "desde": 55.36,
-     "hasta": 59.02
+     "hasta": 59.02,
+     "dibujo": "tuky-03-2.jpg",
+     "proporcion": 0.964
     },
     {
      "t": "Esaminò i file, le date e le informazioni nascoste.",
@@ -509,7 +523,9 @@
     {
      "t": "«È curioso», disse. «Questi file non sono normali messaggi. Sembrano arrivare da un servizio automatico. Però non riesco a trovare il server.»",
      "desde": 64.33,
-     "hasta": 76.22
+     "hasta": 76.22,
+     "dibujo": "tuky-03-3.jpg",
+     "proporcion": 2.606
     },
     {
      "t": "«Quindi è un fantasma digitale?»",
@@ -529,7 +545,9 @@
     {
      "t": "Giulia ingrandì un angolo della prima fotografia.",
      "desde": 84.01,
-     "hasta": 87.76
+     "hasta": 87.76,
+     "dibujo": "tuky-03-4.jpg",
+     "proporcion": 0.856
     },
     {
      "t": "C'era un piccolo riflesso nella vetrina del bar.",
@@ -584,7 +602,9 @@
     {
      "t": "In una riga nascosta apparivano quattro lettere: NORA.",
      "desde": 121.56,
-     "hasta": 126.44
+     "hasta": 126.44,
+     "dibujo": "tuky-03-5.jpg",
+     "proporcion": 0.858
     },
     {
      "t": "Non sapevamo che cosa significassero.",
