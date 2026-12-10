@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io';
 
 import 'package:just_audio/just_audio.dart';
 
@@ -121,6 +122,21 @@ class ReproductorDeVerdad implements Reproductor {
   /// barato; escuchar el episodio equivocado no.
   static bool _cacheVaciada = false;
 
+  /// Vacía la caché, y si la carpeta no existe no pasa nada.
+  ///
+  /// just_audio la crea recién al copiar el primer audio, y su
+  /// clearAssetCache la lista sin mirar si está. En un celular que nunca
+  /// había abierto un episodio eso tiraba PathNotFoundException y el primero
+  /// se leía con el motor de voz. Que no haya carpeta es que no hay nada
+  /// viejo para borrar.
+  static Future<void> vaciarCache(Future<void> Function() vaciar) async {
+    try {
+      await vaciar();
+    } on PathNotFoundException {
+      // Nada que vaciar.
+    }
+  }
+
   @override
   String? get porQueFallo => _falla;
 
@@ -148,7 +164,7 @@ class ReproductorDeVerdad implements Reproductor {
     try {
       if (!_cacheVaciada) {
         _cacheVaciada = true;
-        await AudioPlayer.clearAssetCache();
+        await vaciarCache(AudioPlayer.clearAssetCache);
       }
       _esRadio = false;
       await _player.setAsset('assets/audio/$archivo');
