@@ -50,6 +50,13 @@ DIBUJOS = {
         ('tuky-03-4.jpg', 'Giulia ingrandì'),
         ('tuky-03-5.jpg', 'In una riga nascosta'),
     ],
+    'tuky-04': [
+        ('tuky-04-1.jpg', 'Giulia chiese al proprietario'),
+        ('tuky-04-2.jpg', 'Nella registrazione vedemmo'),
+        ('tuky-04-3.jpg', 'Alla fine trovammo lo stesso segno'),
+        ('tuky-04-4.jpg', 'Orizzonte aveva presentato'),
+        ('tuky-04-5.jpg', 'Erano le 21:58'),
+    ],
 }
 
 

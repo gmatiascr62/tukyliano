@@ -635,7 +635,9 @@
     {
      "t": "Giulia chiese al proprietario se potevamo vedere le registrazioni delle telecamere esterne.",
      "desde": 8.81,
-     "hasta": 15.44
+     "hasta": 15.44,
+     "dibujo": "tuky-04-1.jpg",
+     "proporcion": 1.385
     },
     {
      "t": "Lui accettò dopo averci ascoltato e dopo avermi fatto promettere che non avrei raccontato ai clienti storie di fantasmi.",
@@ -645,7 +647,9 @@
     {
      "t": "Nella registrazione vedemmo la bicicletta cadere alle 11:17.",
      "desde": 24.93,
-     "hasta": 30.54
+     "hasta": 30.54,
+     "dibujo": "tuky-04-2.jpg",
+     "proporcion": 1.385
     },
     {
      "t": "Poco prima, un'auto nera si era fermata dall'altra parte della strada.",
@@ -680,7 +684,9 @@
     {
      "t": "Alla fine trovammo lo stesso segno sul sito di Orizzonte Tecnologie, una società con sede a Milano e un ufficio di ricerca a Torino.",
      "desde": 55.53,
-     "hasta": 66.18
+     "hasta": 66.18,
+     "dibujo": "tuky-04-3.jpg",
+     "proporcion": 1.418
     },
     {
      "t": "Il sito parlava di sistemi intelligenti per il traffico, la sicurezza e la prevenzione degli incidenti.",
@@ -710,7 +716,9 @@
     {
      "t": "Orizzonte aveva presentato un progetto chiamato NORA: Network for Observation and Risk Analysis.",
      "desde": 91.44,
-     "hasta": 101.02
+     "hasta": 101.02,
+     "dibujo": "tuky-04-4.jpg",
+     "proporcion": 1.418
     },
     {
      "t": "L'articolo diceva che il progetto era stato sospeso dopo un test controverso.",
@@ -740,7 +748,9 @@
     {
      "t": "Erano le 21:58.",
      "desde": 126.22,
-     "hasta": 129.32
+     "hasta": 129.32,
+     "dibujo": "tuky-04-5.jpg",
+     "proporcion": 2.725
     },
     {
      "t": "Guardai la porta chiusa.",
