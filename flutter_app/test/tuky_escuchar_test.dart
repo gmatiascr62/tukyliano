@@ -34,7 +34,7 @@ void main() {
 
   test('están los veinticinco, con todo lo que hace falta para sonar', () {
     expect(catalogo.lecturas.length, 25);
-    expect(catalogo.base, endsWith('/tuky-1'));
+    expect(catalogo.base, endsWith('/audios-tuky'));
     for (final capitulo in catalogo.lecturas) {
       expect(capitulo.archivo, endsWith('.mp3'), reason: capitulo.titulo);
       expect(capitulo.segundos, greaterThan(60), reason: capitulo.titulo);

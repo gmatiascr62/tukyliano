@@ -5,7 +5,7 @@
 
 CARPETA tiene, por capítulo, tuky-NN.mp3 y tuky-NN.json, que es lo que deja el
 cuaderno de Colab que hizo las voces (Qwen3-TTS). Los MP3 son los mismos que
-están en el release tuky-1, de donde los baja la app.
+están en la rama audios-tuky, de donde los baja la app.
 
 El texto sale de racconti.json y no de acá: es la misma novela que se lee en
 Racconti, y con dos copias a mano una se iba a quedar vieja.
@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 ASSETS = Path(__file__).resolve().parent.parent / 'flutter_app' / 'assets'
-BASE = 'https://github.com/gmatiascr62/tukyliano/releases/download/tuky-1'
+BASE = 'https://raw.githubusercontent.com/gmatiascr62/tukyliano/audios-tuky'
 
 # Qué dibujo va en cada capítulo y con qué empieza la frase que ilustra. El
 # dibujo se muestra justo arriba de esa frase. La proporción es ancho / alto.

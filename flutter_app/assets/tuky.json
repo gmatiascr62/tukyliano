@@ -1,6 +1,6 @@
 {
  "version": 1,
- "base": "https://github.com/gmatiascr62/tukyliano/releases/download/tuky-1",
+ "base": "https://raw.githubusercontent.com/gmatiascr62/tukyliano/audios-tuky",
  "titulo": "Tuky e il messaggio di domani",
  "credito": "Novela escrita para Due Parole. La voz de Tuky está hecha con inteligencia artificial (Qwen3-TTS).",
  "deQuien": "Tuky e il messaggio di domani",

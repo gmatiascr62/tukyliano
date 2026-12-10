@@ -104,7 +104,7 @@ flutter:
     - assets/pinocchio.json
 
     # La novela de Tuky para escuchar: el texto con sus tiempos y los dibujos
-    # de las escenas. Los 47 MB de audio se bajan del release tuky-1. Lo arma
+    # de las escenas. Los 47 MB de audio se bajan de la rama audios-tuky. Lo arma
     # scripts/armar_tuky.py.
     - assets/tuky.json
     - assets/tuky/

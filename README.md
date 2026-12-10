@@ -114,7 +114,8 @@ bajarlos a demanda.
 ## La novela de Tuky para escuchar
 
 Está en Escuchar, al lado de Pinocchio. El texto es el de Racconti; la voz se hizo
-con Qwen3-TTS en Colab y los MP3 se bajan del release `tuky-1`, no van en el APK.
+con Qwen3-TTS en Colab y los MP3 se bajan de la rama `audios-tuky`, que no hay que
+borrar ni mergear: no van en el APK.
 El catálogo con los tiempos lo arma `scripts/armar_tuky.py`.
 
 **Para sumar dibujos a un capítulo**: dejar los recortes en `flutter_app/assets/tuky/`,
