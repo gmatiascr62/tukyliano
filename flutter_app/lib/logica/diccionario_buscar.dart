@@ -102,6 +102,15 @@ Traduccion? traducir(Diccionario diccionario, String pedido) {
   final clave = normalizar(palabra);
   if (clave.isEmpty) return null;
 
+  final tal = diccionario.italiano[clave];
+  if (tal != null && tal.isNotEmpty) return (tal.join(', '), true, '');
+
+  // El acento del final es lo único que distingue "partì" (salió) de
+  // "parti" (partes), y normalizar lo borra. Se mira antes: sin esto
+  // "partì" salía como "parto" y "finì" como "hasta".
+  final delPasado = _pasadoConTilde(diccionario, palabra, clave);
+  if (delPasado != null) return delPasado;
+
   // Primero todo lo que esté tal cual en el diccionario, probando las
   // formas de cada idioma. Esto va antes que la tabla de conjugaciones
   // porque cuando la palabra está, esa es la buena: "vale" es una palabra
@@ -114,6 +123,10 @@ Traduccion? traducir(Diccionario diccionario, String pedido) {
     for (final forma in comoPodriaSer(clave)) {
       final encontrada = mapa[forma];
       if (encontrada != null && encontrada.isNotEmpty) {
+        if (esItaliano && forma != clave) {
+          final lasDos = _siTambienEsVerbo(diccionario, clave, forma);
+          if (lasDos != null) return lasDos;
+        }
         return (encontrada.join(', '), esItaliano, '');
       }
     }
@@ -137,6 +150,68 @@ Traduccion? traducir(Diccionario diccionario, String pedido) {
     }
   }
   return null;
+}
+
+/// Las dos lecturas, cuando la regla de plurales y la tabla de formas
+/// dicen cosas distintas.
+///
+/// La regla adivina un plural: "chiesi" sería el plural de "chiesa", que
+/// es "iglesia". La tabla, que sale de Wiktionary, sabe que es "chiedere".
+/// En la novela de Tuky, contada en pasado, eso pasaba en cada página:
+/// "sorrise" salía "sonrisa", "aprii" salía "abría".
+///
+/// Cuál de las dos es depende de la frase, y eso un diccionario no lo ve.
+/// Así que se muestran las dos, cada una con su palabra, la de la tabla
+/// primero. Pero solo si dicen cosas distintas: "altre" viene de "altra" o
+/// de "altro", y mostrar "otro · otra" sería ruido.
+(String, bool, String)? _siTambienEsVerbo(
+  Diccionario diccionario,
+  String clave,
+  String laDelPlural,
+) {
+  // Con apóstrofo no: "un'auto" se busca por pedazos, y la tabla de la
+  // palabra entera no dice nada de esos pedazos.
+  if (clave.contains("'")) return null;
+  final base = diccionario.formas[clave];
+  if (base == null || base == laDelPlural) return null;
+  final deLaTabla = diccionario.italiano[base];
+  final delPlural = diccionario.italiano[laDelPlural];
+  if (deLaTabla == null || deLaTabla.isEmpty || delPlural == null) {
+    return null;
+  }
+  if (_dicenLoMismo(deLaTabla, delPlural)) return null;
+  return (
+    '${deLaTabla.join(', ')} ($base) · ${delPlural.join(', ')} ($laDelPlural)',
+    true,
+    '',
+  );
+}
+
+/// Si dos traducciones son la misma palabra con otro género o número.
+bool _dicenLoMismo(List<String> unas, List<String> otras) {
+  String raiz(String t) => normalizar(t).replaceAll(RegExp(r'[aos]$'), '');
+  final deUnas = unas.map(raiz).toSet();
+  return otras.map(raiz).any(deUnas.contains);
+}
+
+/// "partì" → partire, "parlò" → parlare, "credè" → credere.
+///
+/// El pasado de la tercera persona termina en vocal con acento, y eso
+/// alcanza para saber de qué verbo viene sin tabla.
+(String, bool, String)? _pasadoConTilde(
+  Diccionario diccionario,
+  String palabra,
+  String clave,
+) {
+  final limpia = palabra.trim().toLowerCase();
+  if (clave.contains(' ') || limpia.length < 3) return null;
+  const finales = {'ì': 'ire', 'ò': 'are', 'è': 'ere'};
+  final terminacion = finales[limpia[limpia.length - 1]];
+  if (terminacion == null) return null;
+  final verbo = '${clave.substring(0, clave.length - 1)}$terminacion';
+  final encontrada = diccionario.italiano[verbo];
+  if (encontrada == null || encontrada.isEmpty) return null;
+  return (encontrada.join(', '), true, verbo);
 }
 
 /// Las formas con las que vale la pena buscar una palabra italiana.

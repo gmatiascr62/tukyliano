@@ -309,6 +309,50 @@ void main() {
       }
     });
 
+    test('el pasado no se confunde con un plural', () {
+      // La novela de Tuky está contada en pasado, y la regla de plurales
+      // convertía "chiesi" en "iglesia" y "sorrise" en "sonrisa". Cuando la
+      // tabla dice que es un verbo se muestran las dos lecturas.
+      for (final (forma, verbo, sustantivo) in [
+        ('chiesi', 'pregunté', 'iglesias'),
+        ('chiese', 'preguntó', 'iglesias'),
+        ('sorrise', 'sonreír', 'sonrisa'),
+        ('aprii', 'abrir', 'abría'),
+        ('fosse', 'estar', 'fosa'),
+        ('arriva', 'llegar', 'llegada'),
+      ]) {
+        final hallada = traducir(diccionario, forma);
+        expect(hallada, isNotNull, reason: forma);
+        expect(hallada!.comoSeDice, contains(verbo), reason: forma);
+        expect(hallada.comoSeDice, contains(sustantivo), reason: forma);
+        // El verbo va primero: es lo que se lee casi siempre.
+        expect(hallada.comoSeDice.indexOf(verbo),
+            lessThan(hallada.comoSeDice.indexOf(sustantivo)),
+            reason: forma);
+      }
+    });
+
+    test('el acento del final dice que es un pasado', () {
+      for (final (forma, verbo) in [
+        ('partì', 'partire'),
+        ('finì', 'finire'),
+        ('capì', 'capire'),
+      ]) {
+        final hallada = traducir(diccionario, forma);
+        expect(hallada?.vieneDe, verbo, reason: forma);
+      }
+      // Sin el acento es otra palabra, y se busca como siempre.
+      expect(traducir(diccionario, 'parti')?.vieneDe, isNot('partire'));
+    });
+
+    test('no muestra dos veces lo mismo con otro género', () {
+      // "altre" viene de "altra" o de "altro": "otra · otro" sería ruido.
+      for (final palabra in ['altre', 'tante', 'ragazzi', 'gambe']) {
+        final hallada = traducir(diccionario, palabra);
+        expect(hallada!.comoSeDice, isNot(contains(' · ')), reason: palabra);
+      }
+    });
+
     test('no trae palabras derivadas disfrazadas de formas', () {
       // Kaikki mezcla, en el mismo campo, las formas de una palabra con las
       // palabras derivadas de ella: "cagnolino" (perrito) y "cagnaccio"
