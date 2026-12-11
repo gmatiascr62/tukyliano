@@ -1082,7 +1082,9 @@
     {
      "t": "Una bibliotecaria ci accompagnò in una sala di consultazione.",
      "desde": 12.06,
-     "hasta": 16.78
+     "hasta": 16.78,
+     "dibujo": "tuky-07-1.jpg",
+     "proporcion": 1.381
     },
     {
      "t": "Quando sentì il nome Ferri, abbassò la voce.",
@@ -1097,7 +1099,9 @@
     {
      "t": "Disegnò su un foglio la linea curva dentro un cerchio.",
      "desde": 28.4,
-     "hasta": 32.62
+     "hasta": 32.62,
+     "dibujo": "tuky-07-2.jpg",
+     "proporcion": 1.381
     },
     {
      "t": "Giulia tirò fuori la fotografia dell'adesivo.",
@@ -1107,7 +1111,9 @@
     {
      "t": "La bibliotecaria annuì e ci consegnò una busta.",
      "desde": 35.79,
-     "hasta": 40.11
+     "hasta": 40.11,
+     "dibujo": "tuky-07-3.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "Dentro c'era una pagina del quaderno blu.",
@@ -1122,7 +1128,9 @@
     {
      "t": "«Incrocio Porta Nuova: rischio previsto 78%», lesse Giulia. «Dopo intervento: 4%.»",
      "desde": 50.93,
-     "hasta": 61.93
+     "hasta": 61.93,
+     "dibujo": "tuky-07-4.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "«Quindi NORA non vede il futuro», dissi. «Fa calcoli.»",
@@ -1137,7 +1145,9 @@
     {
      "t": "Sul retro della pagina Ferri aveva scritto: «Il modello non prevede soltanto gli eventi. Prevede anche la risposta di chi riceve l'avviso.»",
      "desde": 75.51,
-     "hasta": 86.24
+     "hasta": 86.24,
+     "dibujo": "tuky-07-5.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Restammo in silenzio.",
@@ -1157,7 +1167,9 @@
     {
      "t": "La bibliotecaria ci disse che Ferri aveva lasciato un altro messaggio: «Se capiscono, vadano dove i treni non partono più».",
      "desde": 103.8,
-     "hasta": 113.56
+     "hasta": 113.56,
+     "dibujo": "tuky-07-6.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "«Una stazione abbandonata?» chiesi.",

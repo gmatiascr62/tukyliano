@@ -73,6 +73,14 @@ DIBUJOS = {
         ('tuky-06-5.jpg', 'Ci mostrò una fotografia'),
         ('tuky-06-6.jpg', 'Tornammo a casa con un indirizzo'),
     ],
+    'tuky-07': [
+        ('tuky-07-1.jpg', 'Una bibliotecaria ci accompagnò'),
+        ('tuky-07-2.jpg', 'Disegnò su un foglio'),
+        ('tuky-07-3.jpg', 'La bibliotecaria annuì'),
+        ('tuky-07-4.jpg', '«Incrocio Porta Nuova'),
+        ('tuky-07-5.jpg', 'Sul retro della pagina'),
+        ('tuky-07-6.jpg', 'La bibliotecaria ci disse'),
+    ],
 }
 
 
