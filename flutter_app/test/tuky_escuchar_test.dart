@@ -73,7 +73,7 @@ void main() {
     }
   });
 
-  test('cada dibujo existe, y los cinco primeros capítulos tienen los suyos', () {
+  test('cada dibujo existe, y los seis primeros capítulos tienen los suyos', () {
     for (final capitulo in catalogo.lecturas) {
       for (final renglon in capitulo.renglones.where((r) => r.tieneDibujo)) {
         expect(File('assets/tuky/${renglon.dibujo}').existsSync(), isTrue,
@@ -81,7 +81,7 @@ void main() {
         expect(renglon.proporcion, inInclusiveRange(0.5, 3));
       }
     }
-    final cuantos = [5, 5, 5, 5, 6];
+    final cuantos = [5, 5, 5, 5, 6, 6];
     for (var i = 0; i < cuantos.length; i++) {
       final capitulo = catalogo.lecturas[i];
       expect(capitulo.renglones.where((r) => r.tieneDibujo).length,

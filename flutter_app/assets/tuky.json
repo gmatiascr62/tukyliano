@@ -949,7 +949,9 @@
     {
      "t": "Il suo vecchio numero non funzionava.",
      "desde": 8.66,
-     "hasta": 11.43
+     "hasta": 11.43,
+     "dibujo": "tuky-06-1.jpg",
+     "proporcion": 1.388
     },
     {
      "t": "Il suo profilo professionale era fermo da mesi.",
@@ -964,7 +966,9 @@
     {
      "t": "Giulia trovò il nome di Ferri in un programma di conferenze.",
      "desde": 22.39,
-     "hasta": 26.71
+     "hasta": 26.71,
+     "dibujo": "tuky-06-2.jpg",
+     "proporcion": 1.388
     },
     {
      "t": "Doveva parlare a un incontro scientifico a Ivrea, ma non si era presentato.",
@@ -994,7 +998,9 @@
     {
      "t": "Durante il viaggio osservai i passeggeri e immaginai che ciascuno di loro potesse ricevere una fotografia del giorno successivo.",
      "desde": 45.69,
-     "hasta": 55.27
+     "hasta": 55.27,
+     "dibujo": "tuky-06-3.jpg",
+     "proporcion": 1.437
     },
     {
      "t": "Una donna avrebbe voluto sapere se il colloquio di lavoro sarebbe andato bene.",
@@ -1019,12 +1025,16 @@
     {
      "t": "Ci disse che Ferri aveva cancellato la sua partecipazione con un messaggio breve: «Non posso parlare finché non avrò verificato i risultati».",
      "desde": 79.47,
-     "hasta": 91.27
+     "hasta": 91.27,
+     "dibujo": "tuky-06-4.jpg",
+     "proporcion": 1.435
     },
     {
      "t": "Ci mostrò una fotografia scattata durante una visita precedente.",
      "desde": 91.27,
-     "hasta": 96.5
+     "hasta": 96.5,
+     "dibujo": "tuky-06-5.jpg",
+     "proporcion": 1.329
     },
     {
      "t": "Ferri era accanto a un grande schermo con il logo NORA.",
@@ -1049,7 +1059,9 @@
     {
      "t": "Tornammo a casa con un indirizzo e una nuova domanda: perché uno scienziato esperto cercava rifugio tra libri stampati, invece di usare un computer?",
      "desde": 117.07,
-     "hasta": 128.34
+     "hasta": 128.34,
+     "dibujo": "tuky-06-6.jpg",
+     "proporcion": 1.329
     }
    ]
   },
