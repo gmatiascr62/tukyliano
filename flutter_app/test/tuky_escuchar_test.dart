@@ -73,7 +73,7 @@ void main() {
     }
   });
 
-  test('cada dibujo existe, y los tres primeros capítulos tienen cinco', () {
+  test('cada dibujo existe, y los siete primeros capítulos tienen los suyos', () {
     for (final capitulo in catalogo.lecturas) {
       for (final renglon in capitulo.renglones.where((r) => r.tieneDibujo)) {
         expect(File('assets/tuky/${renglon.dibujo}').existsSync(), isTrue,
@@ -81,9 +81,11 @@ void main() {
         expect(renglon.proporcion, inInclusiveRange(0.5, 3));
       }
     }
-    for (final capitulo in catalogo.lecturas.take(3)) {
-      expect(capitulo.renglones.where((r) => r.tieneDibujo).length, 5,
-          reason: capitulo.titulo);
+    final cuantos = [5, 5, 5, 5, 6, 6, 6];
+    for (var i = 0; i < cuantos.length; i++) {
+      final capitulo = catalogo.lecturas[i];
+      expect(capitulo.renglones.where((r) => r.tieneDibujo).length,
+          cuantos[i], reason: capitulo.titulo);
     }
   });
 
@@ -123,15 +125,23 @@ void main() {
       }
 
       // Se recorre el capítulo como lo recorre el audio, frase por frase.
+      // Cada dibujo tiene que verse por lo menos unos segundos. Si la frase
+      // que ilustra es corta, eso es seguir a la vista en la siguiente; si es
+      // larga, ya se vio mientras sonaba.
       String? recien;
+      Duration? desde;
       for (final renglon in capitulo.renglones) {
         reproductor.correrA(renglon.desde! + const Duration(milliseconds: 50));
         await tester.pumpAndSettle();
         if (renglon.tieneDibujo) {
           seVeEntero(renglon.dibujo, 'en su frase');
           recien = renglon.dibujo;
-        } else if (recien != null) {
+          desde = renglon.desde;
+        } else if (recien != null &&
+            renglon.desde! - desde! < const Duration(seconds: 6)) {
           seVeEntero(recien, 'en la frase siguiente');
+          recien = null;
+        } else {
           recien = null;
         }
       }

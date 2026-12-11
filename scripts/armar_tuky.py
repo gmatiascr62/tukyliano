@@ -50,6 +50,37 @@ DIBUJOS = {
         ('tuky-03-4.jpg', 'Giulia ingrandì'),
         ('tuky-03-5.jpg', 'In una riga nascosta'),
     ],
+    'tuky-04': [
+        ('tuky-04-1.jpg', 'Giulia chiese al proprietario'),
+        ('tuky-04-2.jpg', 'Nella registrazione vedemmo'),
+        ('tuky-04-3.jpg', 'Alla fine trovammo lo stesso segno'),
+        ('tuky-04-4.jpg', 'Orizzonte aveva presentato'),
+        ('tuky-04-5.jpg', 'Erano le 21:58'),
+    ],
+    'tuky-05': [
+        ('tuky-05-1.jpg', 'Aprii la porta con prudenza'),
+        ('tuky-05-2.jpg', 'Chiamammo il servizio competente'),
+        ('tuky-05-3.jpg', 'Dentro c\'erano una vecchia chiavetta'),
+        ('tuky-05-4.jpg', 'Una voce maschile diceva'),
+        ('tuky-05-5.jpg', 'Giulia cercò il nome'),
+        ('tuky-05-6.jpg', 'Quella notte controllai'),
+    ],
+    'tuky-06': [
+        ('tuky-06-1.jpg', 'Il suo vecchio numero'),
+        ('tuky-06-2.jpg', 'Giulia trovò il nome di Ferri'),
+        ('tuky-06-3.jpg', 'Durante il viaggio osservai'),
+        ('tuky-06-4.jpg', 'Ci disse che Ferri'),
+        ('tuky-06-5.jpg', 'Ci mostrò una fotografia'),
+        ('tuky-06-6.jpg', 'Tornammo a casa con un indirizzo'),
+    ],
+    'tuky-07': [
+        ('tuky-07-1.jpg', 'Una bibliotecaria ci accompagnò'),
+        ('tuky-07-2.jpg', 'Disegnò su un foglio'),
+        ('tuky-07-3.jpg', 'La bibliotecaria annuì'),
+        ('tuky-07-4.jpg', '«Incrocio Porta Nuova'),
+        ('tuky-07-5.jpg', 'Sul retro della pagina'),
+        ('tuky-07-6.jpg', 'La bibliotecaria ci disse'),
+    ],
 }
 
 

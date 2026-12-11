@@ -635,7 +635,9 @@
     {
      "t": "Giulia chiese al proprietario se potevamo vedere le registrazioni delle telecamere esterne.",
      "desde": 8.81,
-     "hasta": 15.44
+     "hasta": 15.44,
+     "dibujo": "tuky-04-1.jpg",
+     "proporcion": 1.385
     },
     {
      "t": "Lui accettò dopo averci ascoltato e dopo avermi fatto promettere che non avrei raccontato ai clienti storie di fantasmi.",
@@ -645,7 +647,9 @@
     {
      "t": "Nella registrazione vedemmo la bicicletta cadere alle 11:17.",
      "desde": 24.93,
-     "hasta": 30.54
+     "hasta": 30.54,
+     "dibujo": "tuky-04-2.jpg",
+     "proporcion": 1.385
     },
     {
      "t": "Poco prima, un'auto nera si era fermata dall'altra parte della strada.",
@@ -680,7 +684,9 @@
     {
      "t": "Alla fine trovammo lo stesso segno sul sito di Orizzonte Tecnologie, una società con sede a Milano e un ufficio di ricerca a Torino.",
      "desde": 55.53,
-     "hasta": 66.18
+     "hasta": 66.18,
+     "dibujo": "tuky-04-3.jpg",
+     "proporcion": 1.418
     },
     {
      "t": "Il sito parlava di sistemi intelligenti per il traffico, la sicurezza e la prevenzione degli incidenti.",
@@ -710,7 +716,9 @@
     {
      "t": "Orizzonte aveva presentato un progetto chiamato NORA: Network for Observation and Risk Analysis.",
      "desde": 91.44,
-     "hasta": 101.02
+     "hasta": 101.02,
+     "dibujo": "tuky-04-4.jpg",
+     "proporcion": 1.418
     },
     {
      "t": "L'articolo diceva che il progetto era stato sospeso dopo un test controverso.",
@@ -740,7 +748,9 @@
     {
      "t": "Erano le 21:58.",
      "desde": 126.22,
-     "hasta": 129.32
+     "hasta": 129.32,
+     "dibujo": "tuky-04-5.jpg",
+     "proporcion": 2.725
     },
     {
      "t": "Guardai la porta chiusa.",
@@ -776,7 +786,9 @@
     {
      "t": "Aprii la porta con prudenza.",
      "desde": 4.09,
-     "hasta": 7.07
+     "hasta": 7.07,
+     "dibujo": "tuky-05-1.jpg",
+     "proporcion": 1.385
     },
     {
      "t": "Non c'era nessuno.",
@@ -811,7 +823,9 @@
     {
      "t": "Chiamammo il servizio competente per una verifica.",
      "desde": 27.78,
-     "hasta": 31.37
+     "hasta": 31.37,
+     "dibujo": "tuky-05-2.jpg",
+     "proporcion": 1.385
     },
     {
      "t": "Quando ci dissero che non c'erano rischi evidenti, aprimmo la scatola.",
@@ -821,7 +835,9 @@
     {
      "t": "Dentro c'erano una vecchia chiavetta USB e un foglio piegato.",
      "desde": 36.38,
-     "hasta": 42.05
+     "hasta": 42.05,
+     "dibujo": "tuky-05-3.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "Sul foglio c'era una frase: «Non fidatevi delle immagini. Cercate Leonardo Ferri.»",
@@ -836,7 +852,9 @@
     {
      "t": "Una voce maschile diceva: «Se state ascoltando questo messaggio, NORA ha ricominciato a fare previsioni. Non consegnate il telefono a Orizzonte. Non andate alla polizia senza una copia dei dati. E soprattutto non credete che il sistema voglia sempre salvarvi.»",
      "desde": 55.53,
-     "hasta": 74.27
+     "hasta": 74.27,
+     "dibujo": "tuky-05-4.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "La registrazione finiva con un rumore metallico.",
@@ -846,7 +864,9 @@
     {
      "t": "Giulia cercò il nome Leonardo Ferri.",
      "desde": 78.82,
-     "hasta": 82.42
+     "hasta": 82.42,
+     "dibujo": "tuky-05-5.jpg",
+     "proporcion": 1.372
     },
     {
      "t": "Era un ricercatore di cinquantadue anni, uno dei fondatori del progetto NORA.",
@@ -891,7 +911,9 @@
     {
      "t": "Quella notte controllai due volte la serratura.",
      "desde": 107.98,
-     "hasta": 111.47
+     "hasta": 111.47,
+     "dibujo": "tuky-05-6.jpg",
+     "proporcion": 1.372
     },
     {
      "t": "Poi sistemai la macchina fotografica accanto al letto.",
@@ -927,7 +949,9 @@
     {
      "t": "Il suo vecchio numero non funzionava.",
      "desde": 8.66,
-     "hasta": 11.43
+     "hasta": 11.43,
+     "dibujo": "tuky-06-1.jpg",
+     "proporcion": 1.388
     },
     {
      "t": "Il suo profilo professionale era fermo da mesi.",
@@ -942,7 +966,9 @@
     {
      "t": "Giulia trovò il nome di Ferri in un programma di conferenze.",
      "desde": 22.39,
-     "hasta": 26.71
+     "hasta": 26.71,
+     "dibujo": "tuky-06-2.jpg",
+     "proporcion": 1.388
     },
     {
      "t": "Doveva parlare a un incontro scientifico a Ivrea, ma non si era presentato.",
@@ -972,7 +998,9 @@
     {
      "t": "Durante il viaggio osservai i passeggeri e immaginai che ciascuno di loro potesse ricevere una fotografia del giorno successivo.",
      "desde": 45.69,
-     "hasta": 55.27
+     "hasta": 55.27,
+     "dibujo": "tuky-06-3.jpg",
+     "proporcion": 1.437
     },
     {
      "t": "Una donna avrebbe voluto sapere se il colloquio di lavoro sarebbe andato bene.",
@@ -997,12 +1025,16 @@
     {
      "t": "Ci disse che Ferri aveva cancellato la sua partecipazione con un messaggio breve: «Non posso parlare finché non avrò verificato i risultati».",
      "desde": 79.47,
-     "hasta": 91.27
+     "hasta": 91.27,
+     "dibujo": "tuky-06-4.jpg",
+     "proporcion": 1.435
     },
     {
      "t": "Ci mostrò una fotografia scattata durante una visita precedente.",
      "desde": 91.27,
-     "hasta": 96.5
+     "hasta": 96.5,
+     "dibujo": "tuky-06-5.jpg",
+     "proporcion": 1.329
     },
     {
      "t": "Ferri era accanto a un grande schermo con il logo NORA.",
@@ -1027,7 +1059,9 @@
     {
      "t": "Tornammo a casa con un indirizzo e una nuova domanda: perché uno scienziato esperto cercava rifugio tra libri stampati, invece di usare un computer?",
      "desde": 117.07,
-     "hasta": 128.34
+     "hasta": 128.34,
+     "dibujo": "tuky-06-6.jpg",
+     "proporcion": 1.329
     }
    ]
   },
@@ -1048,7 +1082,9 @@
     {
      "t": "Una bibliotecaria ci accompagnò in una sala di consultazione.",
      "desde": 12.06,
-     "hasta": 16.78
+     "hasta": 16.78,
+     "dibujo": "tuky-07-1.jpg",
+     "proporcion": 1.381
     },
     {
      "t": "Quando sentì il nome Ferri, abbassò la voce.",
@@ -1063,7 +1099,9 @@
     {
      "t": "Disegnò su un foglio la linea curva dentro un cerchio.",
      "desde": 28.4,
-     "hasta": 32.62
+     "hasta": 32.62,
+     "dibujo": "tuky-07-2.jpg",
+     "proporcion": 1.381
     },
     {
      "t": "Giulia tirò fuori la fotografia dell'adesivo.",
@@ -1073,7 +1111,9 @@
     {
      "t": "La bibliotecaria annuì e ci consegnò una busta.",
      "desde": 35.79,
-     "hasta": 40.11
+     "hasta": 40.11,
+     "dibujo": "tuky-07-3.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "Dentro c'era una pagina del quaderno blu.",
@@ -1088,7 +1128,9 @@
     {
      "t": "«Incrocio Porta Nuova: rischio previsto 78%», lesse Giulia. «Dopo intervento: 4%.»",
      "desde": 50.93,
-     "hasta": 61.93
+     "hasta": 61.93,
+     "dibujo": "tuky-07-4.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "«Quindi NORA non vede il futuro», dissi. «Fa calcoli.»",
@@ -1103,7 +1145,9 @@
     {
      "t": "Sul retro della pagina Ferri aveva scritto: «Il modello non prevede soltanto gli eventi. Prevede anche la risposta di chi riceve l'avviso.»",
      "desde": 75.51,
-     "hasta": 86.24
+     "hasta": 86.24,
+     "dibujo": "tuky-07-5.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Restammo in silenzio.",
@@ -1123,7 +1167,9 @@
     {
      "t": "La bibliotecaria ci disse che Ferri aveva lasciato un altro messaggio: «Se capiscono, vadano dove i treni non partono più».",
      "desde": 103.8,
-     "hasta": 113.56
+     "hasta": 113.56,
+     "dibujo": "tuky-07-6.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "«Una stazione abbandonata?» chiesi.",
