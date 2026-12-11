@@ -238,6 +238,26 @@ LASQUELAIANOPUDO = {
     'usarlo': ['usarlo'], 'sire': ['señor'],
 }
 
+# Pasados que se escriben igual que un sustantivo, y que ni la tabla de
+# formas distingue: para ella "chiese" es solo el plural de "chiesa". En la
+# novela de Tuky, contada en pasado, "chiese" es casi siempre "preguntó".
+# Cuál de las dos es lo decide la frase, así que van las dos, el verbo
+# primero. Van después de todo y pisan, y no van al revés (es → it): nadie
+# busca "preguntó" para llegar a "chiese".
+DOBLESENTIDO = {
+    'chiese': ['preguntó', 'pidió', 'iglesias'],
+    'chiesi': ['pregunté', 'pedí', 'iglesias'],
+    'corse': ['corrió', 'carreras'],
+    'corsi': ['corrí', 'cursos'],
+    'riprese': ['retomó', 'siguió', 'reanudaciones'],
+    'messe': ['puso', 'misas'],
+    'spese': ['gastó', 'gastos', 'compras'],
+    'pose': ['puso', 'poses'],
+    'mossi': ['moví', 'movidos'],
+    'feci': ['hice', 'heces'],
+    'sedette': ['se sentó'],
+}
+
 SUELTAS_ES = {
     'es': ['è'], 'dificil': ['difficile'], 'vez': ['volta'],
     'anoche': ['ieri sera'], 'mama': ['mamma'], 'papa': ['papà'],
@@ -470,6 +490,9 @@ def main():
         es_it[sin_tilde(clave)] = traducciones + [
             t for t in es_it.get(sin_tilde(clave), []) if t not in traducciones
         ][:TOPE - len(traducciones)]
+
+    for clave, traducciones in DOBLESENTIDO.items():
+        it_es[clave] = traducciones
 
     salida = {
         'version': 1,
