@@ -26,6 +26,7 @@ import 'package:http/testing.dart';
 import 'package:tukyliano/datos/progreso.dart';
 import 'package:tukyliano/datos/repositorio_diccionario.dart';
 import 'package:tukyliano/datos/repositorio_frases.dart';
+import 'package:tukyliano/datos/descargas.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
 import 'package:tukyliano/datos/repositorio_percorso.dart';
 import 'package:tukyliano/ia/chat.dart';
@@ -471,6 +472,34 @@ void main() {
             await t.tap(find.byIcon(Icons.play_arrow));
             await t.pumpAndSettle();
           },
+        );
+
+      // La sección Escuchar, por dentro: la lista de capítulos de una
+      // lectura. Con CATALOGO se elige cuál —ferrante, pinocchio o
+      // favole—; por defecto la novela, que es la que se agregó última.
+      //
+      // Se dibuja PantallaLecturas y no PantallaEscuchar porque ésta se
+      // arma el repositorio sola, con rootBundle, y bajo el reloj falso
+      // leer del bundle no termina nunca: la captura queda colgada.
+      case 'escuchar':
+        final cual = Platform.environment['CATALOGO'] ?? 'ferrante';
+        await dibujar(
+          tester,
+          'escuchar',
+          comoEnLaApp(
+            PantallaLecturas(
+              repositorio: RepositorioLecturas(
+                leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+                archivo: 'assets/$cual.json',
+                clave: cual == 'favole' ? 'favole' : 'capitulos',
+              ),
+              reproductor: ReproductorFalso(),
+              // Sin esto la captura se cuelga: Descargas usa
+              // path_provider, que bajo el reloj falso no contesta ni
+              // falla, se queda. Es la misma trampa de Invitacion.
+              descargas: DescargasEnElCelular(carpeta: () async => null),
+            ),
+          ),
         );
 
       // La lista de cuentos: con el de Olbia cerrado, y el mismo cuento

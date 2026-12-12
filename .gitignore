@@ -9,3 +9,9 @@ herramientas/prompts/0-el-del-codigo.txt
 # El audio de las fábulas que baja alinear_favole.py para no pedirlo
 # de nuevo en cada corrida. Son 17 MB y están publicados en el release.
 .cache/
+
+# Los audios generados de las novelas. No van al repo: se suben a una
+# Release y la app los baja de ahí, igual que los de Pinocchio y las
+# fábulas. Diecisiete megas de MP3 en el historial de git no se pueden
+# sacar después.
+audio-novelas/

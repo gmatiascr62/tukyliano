@@ -33,7 +33,13 @@ enum QueSeEscucha {
   favole('Favole', archivo: 'assets/favole.json', clave: 'favole'),
   pinocchio('Pinocchio',
       archivo: 'assets/pinocchio.json', clave: 'capitulos'),
-  tuky('Tuky', archivo: 'assets/tuky.json', clave: 'capitulos');
+  tuky('Tuky', archivo: 'assets/tuky.json', clave: 'capitulos'),
+  // La otra novela de Matías, leída. El texto vive en racconti.json —ahí
+  // se lee, con la traducción al lado— y este catálogo lo arma un script
+  // a partir de aquél, para no escribirlo dos veces. Un test comprueba
+  // que los dos digan lo mismo.
+  ferrante('Ferrante',
+      archivo: 'assets/ferrante.json', clave: 'capitulos');
 
   const QueSeEscucha(this.nombre, {this.archivo = '', this.clave = ''});
 

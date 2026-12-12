@@ -73,11 +73,19 @@ se perdió una vez: el dato no estaba en ningún archivo y hubo que reconstruirl
 leyendo los PRs #145 a #157.
 
 ```
-voz      0LVgsGv7iIw8nIYdxLEw   (masculina italiana, elegida a oído entre cuatro)
-modelo   eleven_turbo_v2_5
-idioma   language_code: "it"
-formato  mp3_44100_128
+voz del podcast    0LVgsGv7iIw8nIYdxLEw   (masculina italiana, elegida entre cuatro)
+voz de las novelas 7itfebRFmfmZSBSR31JR   (elegida aparte, para que no se confundan)
+modelo             eleven_turbo_v2_5
+idioma             language_code: "it"
+formato            mp3_44100_128
 ```
+
+Son dos voces a propósito. Matías las comparó con el mismo párrafo de
+Ferrante antes de elegir: la de las novelas lee un 13% más despacio —26,7
+segundos contra 23,7 para el mismo texto—, que para una novela va bien y
+para un podcast se arrastraría. Y sobre todo, que suenen distinto es lo
+que deja saber de entrada si lo que estás escuchando es el podcast o un
+cuento.
 
 El `language_code` no es opcional: sin él el modelo no sabe que el texto es
 italiano y dice *Leonardo*, *Michelangelo* y *Brunelleschi* con acento inglés.
