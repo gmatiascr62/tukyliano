@@ -102,6 +102,7 @@ flutter:
     # Los treinta y seis capítulos de Pinocchio, con su texto. El audio no
     # viaja acá: se baja al tocarlo, como el de las fábulas. Son 132 MB.
     - assets/pinocchio.json
+    - assets/ferrante.json
     # Las emisoras italianas en vivo. Es un archivo y no código porque las
     # direcciones de los streams las cambian las emisoras sin avisar.
     - assets/radios.json
