@@ -121,8 +121,13 @@ void main() {
   });
 
   test('el catálogo dice de dónde se bajan los audios', () {
-    // Sin base no hay de dónde bajarlos y la pantalla queda muda.
+    // Sin base no hay de dónde bajarlos y la pantalla queda muda. El
+    // audio vive en la rama audios-ferrante, como el de Tuky vive en
+    // audios-tuky: fuera del APK, que si no pesaría 17 MB más. Si alguien
+    // renombra o borra esa rama, la descarga se rompe y este test no se
+    // entera —no sale a internet—, pero al menos deja escrito a dónde
+    // apunta.
     expect(catalogo['base'] as String, startsWith('https://'));
-    expect(catalogo['base'] as String, contains('ferrante-1'));
+    expect(catalogo['base'] as String, contains('audios-ferrante'));
   });
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "base": "https://github.com/gmatiascr62/tukyliano/releases/download/ferrante-1",
+ "base": "https://raw.githubusercontent.com/gmatiascr62/tukyliano/audios-ferrante",
  "titulo": "Il segreto dei Ferrante",
  "autor": "Matías",
  "credito": "Texto y voz propios de DueParole.",

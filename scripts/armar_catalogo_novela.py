@@ -17,7 +17,12 @@ Los tiempos salen de `audio-novelas/<serie>/tiempos.json`, que escriben
 
 Uso:
     python3 scripts/armar_catalogo_novela.py <serie> <salida.json> \
-        --base <url de la Release> --titulo "..." --autor "..."
+        --base <url de donde se bajan los mp3> --titulo "..." --autor "..."
+
+Para los Ferrante ese --base es
+https://raw.githubusercontent.com/gmatiascr62/tukyliano/audios-ferrante
+—una rama que no tiene código, sólo los diez mp3, igual que
+`audios-tuky`— así el audio no pesa en el APK.
 """
 
 import argparse
