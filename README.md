@@ -109,9 +109,26 @@ volver a intentarlo: pedirle los tiempos a Gemini por tramos pega todo al cero,
 pedírselos del audio entero los estira un 17%, y detectar los silencios da 241
 pausas para 141 frases porque también se respira en el medio.
 
-Los tres audios van adentro del APK (20 MB) a propósito: un podcast se escucha
+**«Leonardo da Vinci» es la excepción**: el MP3 no salió de ese script, lo trajo
+Matías ya hecho junto con una transcripción en SRT. Los tiempos del SRT solos no
+alcanzan, porque corta a mitad de frase. Se usaron para saber cerca de qué segundo
+cae cada frase, y el arranque exacto es el final de la pausa del audio que le
+corresponde. No correr `generar_podcast.py leonardo.mp3`: pisaría esa grabación.
+
+Los cuatro audios van adentro del APK (27 MB) a propósito: un podcast se escucha
 sin internet y sin gastar datos. Si algún día son cuarenta episodios habrá que
 bajarlos a demanda.
+
+## La novela de Tuky para escuchar
+
+Está en Escuchar, al lado de Pinocchio. El texto es el de Racconti; la voz se hizo
+con Qwen3-TTS en Colab y los MP3 se bajan de la rama `audios-tuky`, que no hay que
+borrar ni mergear: no van en el APK.
+El catálogo con los tiempos lo arma `scripts/armar_tuky.py`.
+
+**Para sumar dibujos a un capítulo**: dejar los recortes en `flutter_app/assets/tuky/`,
+anotar en `DIBUJOS`, en ese script, con qué empieza la frase de cada uno, y correrlo.
+Cada dibujo se ve justo arriba de su frase.
 
 ## Correr los tests
 

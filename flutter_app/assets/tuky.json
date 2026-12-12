@@ -1,0 +1,3420 @@
+{
+ "version": 1,
+ "base": "https://raw.githubusercontent.com/gmatiascr62/tukyliano/audios-tuky",
+ "titulo": "Tuky e il messaggio di domani",
+ "credito": "Novela escrita para Due Parole. La voz de Tuky está hecha con inteligencia artificial (Qwen3-TTS).",
+ "deQuien": "Tuky e il messaggio di domani",
+ "capitulos": [
+  {
+   "id": "tuky_01",
+   "titulo": "1. La fotografia impossibile",
+   "archivo": "tuky-01.mp3",
+   "segundos": 177,
+   "bytes": 2830045,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.33,
+   "renglones": [
+    {
+     "t": "Mi chiamo Tuky.",
+     "desde": 5.33,
+     "hasta": 6.88
+    },
+    {
+     "t": "Sono un cane, ma non è la cosa più strana di questa storia.",
+     "desde": 6.88,
+     "hasta": 11.71
+    },
+    {
+     "t": "Vivo a Torino, porto quasi sempre uno zaino verde e una macchina fotografica, e penso che una giornata senza una sorpresa sia una giornata un po' sprecata.",
+     "desde": 11.71,
+     "hasta": 23.51
+    },
+    {
+     "t": "Questo non significa che io voglia sorprese ogni giorno.",
+     "desde": 23.51,
+     "hasta": 27.91
+    },
+    {
+     "t": "Soprattutto non quando sto mangiando.",
+     "desde": 27.91,
+     "hasta": 31.05
+    },
+    {
+     "t": "Tutto cominciò una sera di ottobre del 2026.",
+     "desde": 31.05,
+     "hasta": 35.24
+    },
+    {
+     "t": "Pioveva.",
+     "desde": 35.24,
+     "hasta": 36.73
+    },
+    {
+     "t": "Ero sul divano con una pizza ai funghi, una coperta e un documentario sulle montagne.",
+     "desde": 36.73,
+     "hasta": 43.78
+    },
+    {
+     "t": "Il telefono vibrò.",
+     "desde": 43.78,
+     "hasta": 45.96,
+     "dibujo": "tuky-01-1.jpg",
+     "proporcion": 1.0
+    },
+    {
+     "t": "Sullo schermo apparve un messaggio senza numero e senza nome.",
+     "desde": 45.96,
+     "hasta": 51.29
+    },
+    {
+     "t": "C'era soltanto una fotografia.",
+     "desde": 51.29,
+     "hasta": 54.02
+    },
+    {
+     "t": "Nell'immagine si vedeva una bicicletta rossa a terra, davanti al bar Aurora, vicino a piazza Vittorio Veneto.",
+     "desde": 54.02,
+     "hasta": 62.94,
+     "dibujo": "tuky-01-2.jpg",
+     "proporcion": 0.994
+    },
+    {
+     "t": "Sul marciapiede c'era una borsa gialla.",
+     "desde": 62.94,
+     "hasta": 66.8
+    },
+    {
+     "t": "L'orologio del bar segnava le undici e diciassette.",
+     "desde": 66.8,
+     "hasta": 71.03
+    },
+    {
+     "t": "Guardai meglio.",
+     "desde": 71.03,
+     "hasta": 72.25
+    },
+    {
+     "t": "Sotto la fotografia c'era scritto: «Domani, 11:17».",
+     "desde": 72.25,
+     "hasta": 79.49
+    },
+    {
+     "t": "«Molto divertente», dissi. «Qualcuno ha inventato un nuovo modo di farmi perdere tempo.»",
+     "desde": 79.49,
+     "hasta": 87.5
+    },
+    {
+     "t": "Provai a rispondere.",
+     "desde": 87.5,
+     "hasta": 89.59
+    },
+    {
+     "t": "Il messaggio non partì.",
+     "desde": 89.59,
+     "hasta": 91.91
+    },
+    {
+     "t": "Provai a chiamare il mittente, ma non c'era nessun numero.",
+     "desde": 91.91,
+     "hasta": 96.84
+    },
+    {
+     "t": "Allora salvai l'immagine e tornai alla pizza.",
+     "desde": 96.84,
+     "hasta": 100.79
+    },
+    {
+     "t": "Il mattino seguente uscii con la macchina fotografica.",
+     "desde": 100.79,
+     "hasta": 105.22
+    },
+    {
+     "t": "Avevo dimenticato quasi tutto, finché non vidi il bar Aurora.",
+     "desde": 105.22,
+     "hasta": 110.45
+    },
+    {
+     "t": "Mi fermai.",
+     "desde": 110.45,
+     "hasta": 111.67
+    },
+    {
+     "t": "Erano le undici e quattordici.",
+     "desde": 111.67,
+     "hasta": 114.42
+    },
+    {
+     "t": "Una donna con una borsa gialla attraversò la strada.",
+     "desde": 114.42,
+     "hasta": 118.8,
+     "dibujo": "tuky-01-3.jpg",
+     "proporcion": 0.994
+    },
+    {
+     "t": "Un ragazzo arrivò in bicicletta.",
+     "desde": 118.8,
+     "hasta": 121.97
+    },
+    {
+     "t": "La ruota davanti toccò una piccola buca, il ragazzo perse l'equilibrio e la bicicletta rossa cadde sul marciapiede.",
+     "desde": 121.97,
+     "hasta": 131.22,
+     "dibujo": "tuky-01-4.jpg",
+     "proporcion": 1.514
+    },
+    {
+     "t": "Guardai l'orologio del bar: 11:17.",
+     "desde": 131.22,
+     "hasta": 136.35
+    },
+    {
+     "t": "La fotografia sul mio telefono era identica alla scena davanti ai miei occhi.",
+     "desde": 136.35,
+     "hasta": 142.58
+    },
+    {
+     "t": "Per un momento non sentii nemmeno il rumore delle automobili.",
+     "desde": 142.58,
+     "hasta": 147.19
+    },
+    {
+     "t": "Poi corsi dal ragazzo.",
+     "desde": 147.19,
+     "hasta": 148.97
+    },
+    {
+     "t": "«Stai bene?» chiesi.",
+     "desde": 148.97,
+     "hasta": 150.95
+    },
+    {
+     "t": "«Sì, grazie. Solo un graffio.»",
+     "desde": 150.95,
+     "hasta": 153.72
+    },
+    {
+     "t": "Lo aiutai ad alzarsi.",
+     "desde": 153.72,
+     "hasta": 156.33,
+     "dibujo": "tuky-01-5.jpg",
+     "proporcion": 1.502
+    },
+    {
+     "t": "La donna raccolse la borsa gialla e continuò a camminare.",
+     "desde": 156.33,
+     "hasta": 161.12
+    },
+    {
+     "t": "Tutto era normale.",
+     "desde": 161.12,
+     "hasta": 163.02
+    },
+    {
+     "t": "Troppo normale.",
+     "desde": 163.02,
+     "hasta": 165.1
+    },
+    {
+     "t": "Tornai a casa senza scattare una sola fotografia.",
+     "desde": 165.1,
+     "hasta": 169.64
+    },
+    {
+     "t": "Per me era una cosa molto strana.",
+     "desde": 169.64,
+     "hasta": 173.48
+    },
+    {
+     "t": "Quella sera arrivò un secondo messaggio.",
+     "desde": 173.48,
+     "hasta": 176.85
+    }
+   ]
+  },
+  {
+   "id": "tuky_02",
+   "titulo": "2. Il secondo messaggio",
+   "archivo": "tuky-02.mp3",
+   "segundos": 156,
+   "bytes": 2491916,
+   "tituloDesde": 0.0,
+   "tituloHasta": 4.53,
+   "renglones": [
+    {
+     "t": "La seconda fotografia mostrava un incrocio vicino alla stazione di Porta Nuova.",
+     "desde": 4.53,
+     "hasta": 11.0,
+     "dibujo": "tuky-02-1.jpg",
+     "proporcion": 0.986
+    },
+    {
+     "t": "Un furgone bianco era fermo di traverso, un monopattino giaceva a terra e una ragazza indossava una giacca arancione.",
+     "desde": 11.0,
+     "hasta": 20.93
+    },
+    {
+     "t": "Sotto c'era scritto: «Domani, 08:42».",
+     "desde": 20.93,
+     "hasta": 26.53
+    },
+    {
+     "t": "Non riuscivo a dormire.",
+     "desde": 26.53,
+     "hasta": 28.66
+    },
+    {
+     "t": "Se la prima fotografia era una coincidenza, la seconda poteva dimostrarlo.",
+     "desde": 28.66,
+     "hasta": 35.4
+    },
+    {
+     "t": "Ma se non era una coincidenza, qualcuno sarebbe potuto rimanere ferito.",
+     "desde": 35.4,
+     "hasta": 41.0
+    },
+    {
+     "t": "La mattina dopo arrivai all'incrocio alle otto e venti.",
+     "desde": 41.0,
+     "hasta": 45.24
+    },
+    {
+     "t": "Comprai un caffè e mi misi ad aspettare.",
+     "desde": 45.24,
+     "hasta": 49.48,
+     "dibujo": "tuky-02-2.jpg",
+     "proporcion": 0.979
+    },
+    {
+     "t": "Il barista mi guardò.",
+     "desde": 49.48,
+     "hasta": 51.89
+    },
+    {
+     "t": "Non era la prima volta che serviva un caffè a un cane, ma si vedeva che non ci era ancora abituato.",
+     "desde": 51.89,
+     "hasta": 59.67
+    },
+    {
+     "t": "«Aspetti qualcuno?»",
+     "desde": 59.67,
+     "hasta": 61.42
+    },
+    {
+     "t": "«Forse un incidente.»",
+     "desde": 61.42,
+     "hasta": 63.6
+    },
+    {
+     "t": "«Ah. Un appuntamento interessante.»",
+     "desde": 63.6,
+     "hasta": 67.25
+    },
+    {
+     "t": "Alle otto e quaranta vidi la ragazza con la giacca arancione.",
+     "desde": 67.25,
+     "hasta": 71.97
+    },
+    {
+     "t": "Arrivava sul monopattino.",
+     "desde": 71.97,
+     "hasta": 74.78
+    },
+    {
+     "t": "Dall'altra strada comparve un furgone bianco.",
+     "desde": 74.78,
+     "hasta": 78.92
+    },
+    {
+     "t": "Il conducente guardava il navigatore.",
+     "desde": 78.92,
+     "hasta": 82.19
+    },
+    {
+     "t": "Corsi verso la ragazza.",
+     "desde": 82.19,
+     "hasta": 84.56,
+     "dibujo": "tuky-02-3.jpg",
+     "proporcion": 1.078
+    },
+    {
+     "t": "«Fermati!» gridai.",
+     "desde": 84.56,
+     "hasta": 86.67
+    },
+    {
+     "t": "Lei frenò di colpo.",
+     "desde": 86.67,
+     "hasta": 88.89
+    },
+    {
+     "t": "Il furgone passò davanti a noi e urtò un cestino.",
+     "desde": 88.89,
+     "hasta": 94.03,
+     "dibujo": "tuky-02-4.jpg",
+     "proporcion": 1.07
+    },
+    {
+     "t": "Nessuno si fece male.",
+     "desde": 94.03,
+     "hasta": 96.42
+    },
+    {
+     "t": "«Sei matto?» mi chiese la ragazza.",
+     "desde": 96.42,
+     "hasta": 100.6
+    },
+    {
+     "t": "«Probabilmente. Ma oggi è una buona notizia.»",
+     "desde": 100.6,
+     "hasta": 105.31
+    },
+    {
+     "t": "Le mostrai la fotografia.",
+     "desde": 105.31,
+     "hasta": 107.57,
+     "dibujo": "tuky-02-5.jpg",
+     "proporcion": 1.932
+    },
+    {
+     "t": "Il suo viso cambiò.",
+     "desde": 107.57,
+     "hasta": 109.47
+    },
+    {
+     "t": "«Questa è la mia giacca. E quello è il mio monopattino. Come hai fatto?»",
+     "desde": 109.47,
+     "hasta": 115.66
+    },
+    {
+     "t": "«È proprio quello che vorrei sapere.»",
+     "desde": 115.66,
+     "hasta": 118.8
+    },
+    {
+     "t": "Si chiamava Elena.",
+     "desde": 118.8,
+     "hasta": 121.03
+    },
+    {
+     "t": "Mi ringraziò, ma non volle parlare ancora.",
+     "desde": 121.03,
+     "hasta": 124.73
+    },
+    {
+     "t": "Aveva paura, e la capivo.",
+     "desde": 124.73,
+     "hasta": 127.58
+    },
+    {
+     "t": "Guardai la fotografia ricevuta.",
+     "desde": 127.58,
+     "hasta": 130.51
+    },
+    {
+     "t": "Il furgone era nella posizione prevista, ma il monopattino non era caduto.",
+     "desde": 130.51,
+     "hasta": 137.46
+    },
+    {
+     "t": "Per la prima volta avevo visto una previsione cambiare.",
+     "desde": 137.46,
+     "hasta": 141.83
+    },
+    {
+     "t": "Il telefono vibrò di nuovo.",
+     "desde": 141.83,
+     "hasta": 144.71
+    },
+    {
+     "t": "Non era una fotografia.",
+     "desde": 144.71,
+     "hasta": 147.4
+    },
+    {
+     "t": "Era una frase: «Intervento registrato».",
+     "desde": 147.4,
+     "hasta": 151.26
+    },
+    {
+     "t": "Sentii un brivido.",
+     "desde": 151.26,
+     "hasta": 153.18
+    },
+    {
+     "t": "Qualcuno mi stava osservando.",
+     "desde": 153.18,
+     "hasta": 155.72
+    }
+   ]
+  },
+  {
+   "id": "tuky_03",
+   "titulo": "3. Un cane, un computer e un problema",
+   "archivo": "tuky-03.mp3",
+   "segundos": 133,
+   "bytes": 2127456,
+   "tituloDesde": 0.0,
+   "tituloHasta": 6.4,
+   "renglones": [
+    {
+     "t": "Avevo bisogno di una persona che capisse i computer meglio di me.",
+     "desde": 6.4,
+     "hasta": 11.45
+    },
+    {
+     "t": "Non era difficile: perfino il mio frigorifero aveva più esperienza con le reti informatiche.",
+     "desde": 11.45,
+     "hasta": 18.82
+    },
+    {
+     "t": "Un amico mi parlò di Giulia Moretti, una giovane ingegnera che lavorava in un laboratorio informatico a Torino.",
+     "desde": 18.82,
+     "hasta": 27.96
+    },
+    {
+     "t": "La incontrai in un piccolo caffè vicino al Politecnico.",
+     "desde": 27.96,
+     "hasta": 32.48,
+     "dibujo": "tuky-03-1.jpg",
+     "proporcion": 0.962
+    },
+    {
+     "t": "Giulia aveva capelli castani, occhiali rotondi e un portatile pieno di adesivi.",
+     "desde": 32.48,
+     "hasta": 39.04
+    },
+    {
+     "t": "«Allora», disse, «mi hai scritto che ricevi fotografie del futuro.»",
+     "desde": 39.04,
+     "hasta": 44.72
+    },
+    {
+     "t": "«Sì.»",
+     "desde": 44.72,
+     "hasta": 45.6
+    },
+    {
+     "t": "«E io dovrei crederti?»",
+     "desde": 45.6,
+     "hasta": 47.69
+    },
+    {
+     "t": "«No. Dovresti aiutarmi a capire perché sembrano vere.»",
+     "desde": 47.69,
+     "hasta": 52.8
+    },
+    {
+     "t": "Questa risposta le piacque.",
+     "desde": 52.8,
+     "hasta": 55.36
+    },
+    {
+     "t": "Aprì il computer e copiò le due immagini.",
+     "desde": 55.36,
+     "hasta": 59.02,
+     "dibujo": "tuky-03-2.jpg",
+     "proporcion": 0.964
+    },
+    {
+     "t": "Esaminò i file, le date e le informazioni nascoste.",
+     "desde": 59.02,
+     "hasta": 64.33
+    },
+    {
+     "t": "«È curioso», disse. «Questi file non sono normali messaggi. Sembrano arrivare da un servizio automatico. Però non riesco a trovare il server.»",
+     "desde": 64.33,
+     "hasta": 76.22,
+     "dibujo": "tuky-03-3.jpg",
+     "proporcion": 2.606
+    },
+    {
+     "t": "«Quindi è un fantasma digitale?»",
+     "desde": 76.22,
+     "hasta": 79.2
+    },
+    {
+     "t": "«È una definizione poco scientifica.»",
+     "desde": 79.2,
+     "hasta": 82.41
+    },
+    {
+     "t": "«Ma elegante.»",
+     "desde": 82.41,
+     "hasta": 84.01
+    },
+    {
+     "t": "Giulia ingrandì un angolo della prima fotografia.",
+     "desde": 84.01,
+     "hasta": 87.76,
+     "dibujo": "tuky-03-4.jpg",
+     "proporcion": 0.856
+    },
+    {
+     "t": "C'era un piccolo riflesso nella vetrina del bar.",
+     "desde": 87.76,
+     "hasta": 92.22
+    },
+    {
+     "t": "Nell'immagine si vedeva un'auto scura con un adesivo bianco sul finestrino.",
+     "desde": 92.22,
+     "hasta": 97.96
+    },
+    {
+     "t": "«Questa auto era lì ieri?» chiese.",
+     "desde": 97.96,
+     "hasta": 101.69
+    },
+    {
+     "t": "Pensai a lungo.",
+     "desde": 101.69,
+     "hasta": 103.64
+    },
+    {
+     "t": "Non ricordavo.",
+     "desde": 103.64,
+     "hasta": 104.97
+    },
+    {
+     "t": "«Domani andiamo a cercare quella macchina», disse Giulia.",
+     "desde": 104.97,
+     "hasta": 108.73
+    },
+    {
+     "t": "«Domani? Preferirei sapere oggi che cosa succederà domani.»",
+     "desde": 108.73,
+     "hasta": 113.76
+    },
+    {
+     "t": "Giulia sorrise.",
+     "desde": 113.76,
+     "hasta": 115.64
+    },
+    {
+     "t": "«Benvenuto nel problema.»",
+     "desde": 115.64,
+     "hasta": 117.6
+    },
+    {
+     "t": "Prima di salutarci controllò ancora i dati del secondo file.",
+     "desde": 117.6,
+     "hasta": 121.56
+    },
+    {
+     "t": "In una riga nascosta apparivano quattro lettere: NORA.",
+     "desde": 121.56,
+     "hasta": 126.44,
+     "dibujo": "tuky-03-5.jpg",
+     "proporcion": 0.858
+    },
+    {
+     "t": "Non sapevamo che cosa significassero.",
+     "desde": 126.44,
+     "hasta": 129.59
+    },
+    {
+     "t": "Ma finalmente avevamo una pista.",
+     "desde": 129.59,
+     "hasta": 132.94
+    }
+   ]
+  },
+  {
+   "id": "tuky_04",
+   "titulo": "4. La macchina nera",
+   "archivo": "tuky-04.mp3",
+   "segundos": 142,
+   "bytes": 2275413,
+   "tituloDesde": 0.0,
+   "tituloHasta": 4.8,
+   "renglones": [
+    {
+     "t": "Il giorno dopo tornammo al bar Aurora.",
+     "desde": 4.8,
+     "hasta": 8.81
+    },
+    {
+     "t": "Giulia chiese al proprietario se potevamo vedere le registrazioni delle telecamere esterne.",
+     "desde": 8.81,
+     "hasta": 15.44,
+     "dibujo": "tuky-04-1.jpg",
+     "proporcion": 1.385
+    },
+    {
+     "t": "Lui accettò dopo averci ascoltato e dopo avermi fatto promettere che non avrei raccontato ai clienti storie di fantasmi.",
+     "desde": 15.44,
+     "hasta": 24.93
+    },
+    {
+     "t": "Nella registrazione vedemmo la bicicletta cadere alle 11:17.",
+     "desde": 24.93,
+     "hasta": 30.54,
+     "dibujo": "tuky-04-2.jpg",
+     "proporcion": 1.385
+    },
+    {
+     "t": "Poco prima, un'auto nera si era fermata dall'altra parte della strada.",
+     "desde": 30.54,
+     "hasta": 36.38
+    },
+    {
+     "t": "Aveva un adesivo bianco: una linea curva dentro un cerchio.",
+     "desde": 36.38,
+     "hasta": 41.92
+    },
+    {
+     "t": "«Sembra un orizzonte», osservai.",
+     "desde": 41.92,
+     "hasta": 45.02
+    },
+    {
+     "t": "Giulia fotografò lo schermo.",
+     "desde": 45.02,
+     "hasta": 47.73
+    },
+    {
+     "t": "«Cerchiamo il simbolo.»",
+     "desde": 47.73,
+     "hasta": 50.31
+    },
+    {
+     "t": "Passammo il pomeriggio a confrontare immagini di aziende.",
+     "desde": 50.31,
+     "hasta": 55.53
+    },
+    {
+     "t": "Alla fine trovammo lo stesso segno sul sito di Orizzonte Tecnologie, una società con sede a Milano e un ufficio di ricerca a Torino.",
+     "desde": 55.53,
+     "hasta": 66.18,
+     "dibujo": "tuky-04-3.jpg",
+     "proporcion": 1.418
+    },
+    {
+     "t": "Il sito parlava di sistemi intelligenti per il traffico, la sicurezza e la prevenzione degli incidenti.",
+     "desde": 66.18,
+     "hasta": 74.51
+    },
+    {
+     "t": "«Prevenzione degli incidenti», ripetei. «Come il furgone e il monopattino.»",
+     "desde": 74.51,
+     "hasta": 80.5
+    },
+    {
+     "t": "«Forse è soltanto una coincidenza.»",
+     "desde": 80.5,
+     "hasta": 83.56
+    },
+    {
+     "t": "«Le coincidenze stanno diventando troppo puntuali.»",
+     "desde": 83.56,
+     "hasta": 88.25
+    },
+    {
+     "t": "Giulia trovò un vecchio articolo.",
+     "desde": 88.25,
+     "hasta": 91.44
+    },
+    {
+     "t": "Orizzonte aveva presentato un progetto chiamato NORA: Network for Observation and Risk Analysis.",
+     "desde": 91.44,
+     "hasta": 101.02,
+     "dibujo": "tuky-04-4.jpg",
+     "proporcion": 1.418
+    },
+    {
+     "t": "L'articolo diceva che il progetto era stato sospeso dopo un test controverso.",
+     "desde": 101.02,
+     "hasta": 107.57
+    },
+    {
+     "t": "Non c'erano altri dettagli.",
+     "desde": 107.57,
+     "hasta": 109.94
+    },
+    {
+     "t": "La sera ricevetti una nuova fotografia.",
+     "desde": 109.94,
+     "hasta": 113.98
+    },
+    {
+     "t": "Mostrava la porta del mio appartamento, aperta, con una piccola scatola sul pavimento.",
+     "desde": 113.98,
+     "hasta": 121.12
+    },
+    {
+     "t": "Sotto c'era scritto: «Oggi, 22:10».",
+     "desde": 121.12,
+     "hasta": 126.22
+    },
+    {
+     "t": "Erano le 21:58.",
+     "desde": 126.22,
+     "hasta": 129.32,
+     "dibujo": "tuky-04-5.jpg",
+     "proporcion": 2.725
+    },
+    {
+     "t": "Guardai la porta chiusa.",
+     "desde": 129.32,
+     "hasta": 131.33
+    },
+    {
+     "t": "Poi guardai Giulia, che era rimasta a cena.",
+     "desde": 131.33,
+     "hasta": 134.65
+    },
+    {
+     "t": "«Credo che avremo un ospite», dissi.",
+     "desde": 134.65,
+     "hasta": 138.2
+    },
+    {
+     "t": "Alle 22:10 qualcuno bussò.",
+     "desde": 138.2,
+     "hasta": 142.18
+    }
+   ]
+  },
+  {
+   "id": "tuky_05",
+   "titulo": "5. La scatola",
+   "archivo": "tuky-05.mp3",
+   "segundos": 131,
+   "bytes": 2089004,
+   "tituloDesde": 0.0,
+   "tituloHasta": 4.09,
+   "renglones": [
+    {
+     "t": "Aprii la porta con prudenza.",
+     "desde": 4.09,
+     "hasta": 7.07,
+     "dibujo": "tuky-05-1.jpg",
+     "proporcion": 1.385
+    },
+    {
+     "t": "Non c'era nessuno.",
+     "desde": 7.07,
+     "hasta": 9.01
+    },
+    {
+     "t": "Sul pavimento trovai una scatola di cartone, esattamente come nella fotografia.",
+     "desde": 9.01,
+     "hasta": 15.53
+    },
+    {
+     "t": "Giulia la osservò senza toccarla.",
+     "desde": 15.53,
+     "hasta": 18.92
+    },
+    {
+     "t": "«Potrebbe essere pericolosa.»",
+     "desde": 18.92,
+     "hasta": 21.33
+    },
+    {
+     "t": "«È piccola», dissi.",
+     "desde": 21.33,
+     "hasta": 23.3
+    },
+    {
+     "t": "«Anche i problemi piccoli possono essere pericolosi.»",
+     "desde": 23.3,
+     "hasta": 27.78
+    },
+    {
+     "t": "Chiamammo il servizio competente per una verifica.",
+     "desde": 27.78,
+     "hasta": 31.37,
+     "dibujo": "tuky-05-2.jpg",
+     "proporcion": 1.385
+    },
+    {
+     "t": "Quando ci dissero che non c'erano rischi evidenti, aprimmo la scatola.",
+     "desde": 31.37,
+     "hasta": 36.38
+    },
+    {
+     "t": "Dentro c'erano una vecchia chiavetta USB e un foglio piegato.",
+     "desde": 36.38,
+     "hasta": 42.05,
+     "dibujo": "tuky-05-3.jpg",
+     "proporcion": 1.394
+    },
+    {
+     "t": "Sul foglio c'era una frase: «Non fidatevi delle immagini. Cercate Leonardo Ferri.»",
+     "desde": 42.05,
+     "hasta": 50.13
+    },
+    {
+     "t": "La chiavetta conteneva soltanto un file audio.",
+     "desde": 50.13,
+     "hasta": 55.53
+    },
+    {
+     "t": "Una voce maschile diceva: «Se state ascoltando questo messaggio, NORA ha ricominciato a fare previsioni. Non consegnate il telefono a Orizzonte. Non andate alla polizia senza una copia dei dati. E soprattutto non credete che il sistema voglia sempre salvarvi.»",
+     "desde": 55.53,
+     "hasta": 74.27,
+     "dibujo": "tuky-05-4.jpg",
+     "proporcion": 1.394
+    },
+    {
+     "t": "La registrazione finiva con un rumore metallico.",
+     "desde": 74.27,
+     "hasta": 78.82
+    },
+    {
+     "t": "Giulia cercò il nome Leonardo Ferri.",
+     "desde": 78.82,
+     "hasta": 82.42,
+     "dibujo": "tuky-05-5.jpg",
+     "proporcion": 1.372
+    },
+    {
+     "t": "Era un ricercatore di cinquantadue anni, uno dei fondatori del progetto NORA.",
+     "desde": 82.42,
+     "hasta": 88.78
+    },
+    {
+     "t": "Da mesi non compariva in pubblico.",
+     "desde": 88.78,
+     "hasta": 91.11
+    },
+    {
+     "t": "«Forse ci ha mandato la scatola», disse.",
+     "desde": 91.11,
+     "hasta": 94.76
+    },
+    {
+     "t": "«E forse è la persona che manda le fotografie.»",
+     "desde": 94.76,
+     "hasta": 99.08
+    },
+    {
+     "t": "Giulia scosse la testa.",
+     "desde": 99.08,
+     "hasta": 101.47
+    },
+    {
+     "t": "«Non possiamo saperlo.»",
+     "desde": 101.47,
+     "hasta": 103.18
+    },
+    {
+     "t": "Aveva ragione.",
+     "desde": 103.18,
+     "hasta": 104.27
+    },
+    {
+     "t": "Le prove erano poche e le domande troppe.",
+     "desde": 104.27,
+     "hasta": 107.98
+    },
+    {
+     "t": "Quella notte controllai due volte la serratura.",
+     "desde": 107.98,
+     "hasta": 111.47,
+     "dibujo": "tuky-05-6.jpg",
+     "proporcion": 1.372
+    },
+    {
+     "t": "Poi sistemai la macchina fotografica accanto al letto.",
+     "desde": 111.47,
+     "hasta": 115.14
+    },
+    {
+     "t": "Non poteva proteggermi, ma mi faceva sentire meglio.",
+     "desde": 115.14,
+     "hasta": 119.42
+    },
+    {
+     "t": "Prima di addormentarmi ricevetti un ultimo messaggio: «Hai scelto di cercare la verità. Le prossime immagini saranno più difficili.»",
+     "desde": 119.42,
+     "hasta": 130.53
+    }
+   ]
+  },
+  {
+   "id": "tuky_06",
+   "titulo": "6. Il professore scomparso",
+   "archivo": "tuky-06.mp3",
+   "segundos": 128,
+   "bytes": 2053895,
+   "tituloDesde": 0.0,
+   "tituloHasta": 4.8,
+   "renglones": [
+    {
+     "t": "Passammo tre giorni a cercare Leonardo Ferri.",
+     "desde": 4.8,
+     "hasta": 8.66
+    },
+    {
+     "t": "Il suo vecchio numero non funzionava.",
+     "desde": 8.66,
+     "hasta": 11.43,
+     "dibujo": "tuky-06-1.jpg",
+     "proporcion": 1.388
+    },
+    {
+     "t": "Il suo profilo professionale era fermo da mesi.",
+     "desde": 11.43,
+     "hasta": 15.18
+    },
+    {
+     "t": "Un collega disse che aveva lasciato Orizzonte dopo una discussione sulla sicurezza del progetto.",
+     "desde": 15.18,
+     "hasta": 22.39
+    },
+    {
+     "t": "Giulia trovò il nome di Ferri in un programma di conferenze.",
+     "desde": 22.39,
+     "hasta": 26.71,
+     "dibujo": "tuky-06-2.jpg",
+     "proporcion": 1.388
+    },
+    {
+     "t": "Doveva parlare a un incontro scientifico a Ivrea, ma non si era presentato.",
+     "desde": 26.71,
+     "hasta": 33.28
+    },
+    {
+     "t": "«Possiamo andare a Ivrea», proposi.",
+     "desde": 33.28,
+     "hasta": 36.21
+    },
+    {
+     "t": "«E cosa pensi di trovare?»",
+     "desde": 36.21,
+     "hasta": 38.6
+    },
+    {
+     "t": "«Una risposta. O almeno un buon posto per mangiare.»",
+     "desde": 38.6,
+     "hasta": 43.61
+    },
+    {
+     "t": "Prendemmo il treno.",
+     "desde": 43.61,
+     "hasta": 45.69
+    },
+    {
+     "t": "Durante il viaggio osservai i passeggeri e immaginai che ciascuno di loro potesse ricevere una fotografia del giorno successivo.",
+     "desde": 45.69,
+     "hasta": 55.27,
+     "dibujo": "tuky-06-3.jpg",
+     "proporcion": 1.437
+    },
+    {
+     "t": "Una donna avrebbe voluto sapere se il colloquio di lavoro sarebbe andato bene.",
+     "desde": 55.27,
+     "hasta": 61.02
+    },
+    {
+     "t": "Un uomo forse avrebbe chiesto notizie di suo padre.",
+     "desde": 61.02,
+     "hasta": 65.2
+    },
+    {
+     "t": "Io avrei chiesto una cosa semplice: quando avrei potuto tornare a dormire tranquillo?",
+     "desde": 65.2,
+     "hasta": 72.56
+    },
+    {
+     "t": "A Ivrea incontrammo la direttrice del centro che aveva organizzato la conferenza.",
+     "desde": 72.56,
+     "hasta": 79.47
+    },
+    {
+     "t": "Ci disse che Ferri aveva cancellato la sua partecipazione con un messaggio breve: «Non posso parlare finché non avrò verificato i risultati».",
+     "desde": 79.47,
+     "hasta": 91.27,
+     "dibujo": "tuky-06-4.jpg",
+     "proporcion": 1.435
+    },
+    {
+     "t": "Ci mostrò una fotografia scattata durante una visita precedente.",
+     "desde": 91.27,
+     "hasta": 96.5,
+     "dibujo": "tuky-06-5.jpg",
+     "proporcion": 1.329
+    },
+    {
+     "t": "Ferri era accanto a un grande schermo con il logo NORA.",
+     "desde": 96.5,
+     "hasta": 100.33
+    },
+    {
+     "t": "Sul tavolo si vedeva un quaderno blu.",
+     "desde": 100.33,
+     "hasta": 103.96
+    },
+    {
+     "t": "«Quel quaderno», disse Giulia, «potrebbe contenere i suoi appunti.»",
+     "desde": 103.96,
+     "hasta": 109.8
+    },
+    {
+     "t": "La direttrice ricordò che Ferri aveva chiesto informazioni su una vecchia biblioteca tecnica di Torino.",
+     "desde": 109.8,
+     "hasta": 117.07
+    },
+    {
+     "t": "Tornammo a casa con un indirizzo e una nuova domanda: perché uno scienziato esperto cercava rifugio tra libri stampati, invece di usare un computer?",
+     "desde": 117.07,
+     "hasta": 128.34,
+     "dibujo": "tuky-06-6.jpg",
+     "proporcion": 1.329
+    }
+   ]
+  },
+  {
+   "id": "tuky_07",
+   "titulo": "7. Il quaderno blu",
+   "archivo": "tuky-07.mp3",
+   "segundos": 128,
+   "bytes": 2040520,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.16,
+   "renglones": [
+    {
+     "t": "La biblioteca tecnica occupava un edificio tranquillo, lontano dalle strade più affollate.",
+     "desde": 5.16,
+     "hasta": 12.06
+    },
+    {
+     "t": "Una bibliotecaria ci accompagnò in una sala di consultazione.",
+     "desde": 12.06,
+     "hasta": 16.78,
+     "dibujo": "tuky-07-1.jpg",
+     "proporcion": 1.381
+    },
+    {
+     "t": "Quando sentì il nome Ferri, abbassò la voce.",
+     "desde": 16.78,
+     "hasta": 20.52
+    },
+    {
+     "t": "«È venuto qui due settimane fa. Ha lasciato una busta per una persona che avrebbe mostrato questo simbolo.»",
+     "desde": 20.52,
+     "hasta": 28.4
+    },
+    {
+     "t": "Disegnò su un foglio la linea curva dentro un cerchio.",
+     "desde": 28.4,
+     "hasta": 32.62,
+     "dibujo": "tuky-07-2.jpg",
+     "proporcion": 1.381
+    },
+    {
+     "t": "Giulia tirò fuori la fotografia dell'adesivo.",
+     "desde": 32.62,
+     "hasta": 35.79
+    },
+    {
+     "t": "La bibliotecaria annuì e ci consegnò una busta.",
+     "desde": 35.79,
+     "hasta": 40.11,
+     "dibujo": "tuky-07-3.jpg",
+     "proporcion": 1.394
+    },
+    {
+     "t": "Dentro c'era una pagina del quaderno blu.",
+     "desde": 40.11,
+     "hasta": 44.29
+    },
+    {
+     "t": "Non conteneva formule complicate, ma una lista di date, luoghi e percentuali.",
+     "desde": 44.29,
+     "hasta": 50.93
+    },
+    {
+     "t": "«Incrocio Porta Nuova: rischio previsto 78%», lesse Giulia. «Dopo intervento: 4%.»",
+     "desde": 50.93,
+     "hasta": 61.93,
+     "dibujo": "tuky-07-4.jpg",
+     "proporcion": 1.394
+    },
+    {
+     "t": "«Quindi NORA non vede il futuro», dissi. «Fa calcoli.»",
+     "desde": 61.93,
+     "hasta": 67.6
+    },
+    {
+     "t": "«Esatto. Ma un calcolo del 78% non dovrebbe produrre una fotografia così precisa.»",
+     "desde": 67.6,
+     "hasta": 75.51
+    },
+    {
+     "t": "Sul retro della pagina Ferri aveva scritto: «Il modello non prevede soltanto gli eventi. Prevede anche la risposta di chi riceve l'avviso.»",
+     "desde": 75.51,
+     "hasta": 86.24,
+     "dibujo": "tuky-07-5.jpg",
+     "proporcion": 1.366
+    },
+    {
+     "t": "Restammo in silenzio.",
+     "desde": 86.24,
+     "hasta": 88.9
+    },
+    {
+     "t": "Se NORA sapeva che io avrei ricevuto una fotografia, poteva calcolare anche quello che avrei fatto dopo.",
+     "desde": 88.9,
+     "hasta": 97.16
+    },
+    {
+     "t": "Le immagini non erano semplici avvertimenti: facevano parte dell'esperimento.",
+     "desde": 97.16,
+     "hasta": 103.8
+    },
+    {
+     "t": "La bibliotecaria ci disse che Ferri aveva lasciato un altro messaggio: «Se capiscono, vadano dove i treni non partono più».",
+     "desde": 103.8,
+     "hasta": 113.56,
+     "dibujo": "tuky-07-6.jpg",
+     "proporcion": 1.366
+    },
+    {
+     "t": "«Una stazione abbandonata?» chiesi.",
+     "desde": 113.56,
+     "hasta": 117.56
+    },
+    {
+     "t": "«Forse», rispose Giulia.",
+     "desde": 117.56,
+     "hasta": 120.09
+    },
+    {
+     "t": "Guardai il mio telefono.",
+     "desde": 120.09,
+     "hasta": 122.14
+    },
+    {
+     "t": "Per la prima volta desiderai che non vibrasse.",
+     "desde": 122.14,
+     "hasta": 125.35
+    },
+    {
+     "t": "Naturalmente vibrò.",
+     "desde": 125.35,
+     "hasta": 127.5
+    }
+   ]
+  },
+  {
+   "id": "tuky_08",
+   "titulo": "8. Il treno fermo",
+   "archivo": "tuky-08.mp3",
+   "segundos": 118,
+   "bytes": 1893817,
+   "tituloDesde": 0.0,
+   "tituloHasta": 4.27,
+   "renglones": [
+    {
+     "t": "La nuova fotografia mostrava una vecchia carrozza ferroviaria, coperta di polvere, e un uomo con un cappotto grigio.",
+     "desde": 4.27,
+     "hasta": 13.31
+    },
+    {
+     "t": "Sotto c'era scritto: «Domani, 15:30».",
+     "desde": 13.31,
+     "hasta": 18.47
+    },
+    {
+     "t": "Giulia riconobbe il luogo: un piccolo museo ferroviario fuori Torino.",
+     "desde": 18.47,
+     "hasta": 24.84
+    },
+    {
+     "t": "Il giorno seguente arrivammo con mezz'ora di anticipo.",
+     "desde": 24.84,
+     "hasta": 28.89
+    },
+    {
+     "t": "«E se fosse una trappola?» mi chiese.",
+     "desde": 28.89,
+     "hasta": 32.39
+    },
+    {
+     "t": "«Allora spero che abbia almeno un biglietto di ritorno.»",
+     "desde": 32.39,
+     "hasta": 36.56
+    },
+    {
+     "t": "Alle 15:30 un uomo con un cappotto grigio entrò nella carrozza.",
+     "desde": 36.56,
+     "hasta": 42.29
+    },
+    {
+     "t": "Era Leonardo Ferri.",
+     "desde": 42.29,
+     "hasta": 44.77
+    },
+    {
+     "t": "«Avete trovato il quaderno», disse senza salutarci.",
+     "desde": 44.77,
+     "hasta": 49.16
+    },
+    {
+     "t": "«Solo una pagina», rispose Giulia.",
+     "desde": 49.16,
+     "hasta": 53.24
+    },
+    {
+     "t": "Ferri ci guardò con attenzione.",
+     "desde": 53.24,
+     "hasta": 55.83
+    },
+    {
+     "t": "«Basta per capire il pericolo.»",
+     "desde": 55.83,
+     "hasta": 59.09
+    },
+    {
+     "t": "Ci raccontò che NORA era nata per ridurre gli incidenti stradali.",
+     "desde": 59.09,
+     "hasta": 64.82
+    },
+    {
+     "t": "Analizzava dati del traffico, meteo, lavori pubblici e segnali dei sensori autorizzati.",
+     "desde": 64.82,
+     "hasta": 71.6
+    },
+    {
+     "t": "Nei test riusciva a individuare situazioni rischiose prima che accadessero.",
+     "desde": 71.6,
+     "hasta": 78.24
+    },
+    {
+     "t": "Poi l'azienda aveva aggiunto un nuovo obiettivo: capire come le persone cambiavano comportamento quando ricevevano una previsione.",
+     "desde": 78.24,
+     "hasta": 88.44
+    },
+    {
+     "t": "«Un avviso può salvare qualcuno», disse Ferri. «Ma può anche spingerlo proprio nel luogo del pericolo.»",
+     "desde": 88.44,
+     "hasta": 96.52
+    },
+    {
+     "t": "«Perché ha scelto me?» chiesi.",
+     "desde": 96.52,
+     "hasta": 99.19
+    },
+    {
+     "t": "Ferri esitò.",
+     "desde": 99.19,
+     "hasta": 101.04
+    },
+    {
+     "t": "«Non sono stato io a sceglierti.»",
+     "desde": 101.04,
+     "hasta": 104.62
+    },
+    {
+     "t": "Fuori dalla carrozza sentimmo il rumore di un motore.",
+     "desde": 104.62,
+     "hasta": 109.2
+    },
+    {
+     "t": "Un'auto nera si fermò davanti al museo.",
+     "desde": 109.2,
+     "hasta": 112.68
+    },
+    {
+     "t": "Ferri impallidì.",
+     "desde": 112.68,
+     "hasta": 114.98
+    },
+    {
+     "t": "«Dobbiamo andare. Adesso.»",
+     "desde": 114.98,
+     "hasta": 118.33
+    }
+   ]
+  },
+  {
+   "id": "tuky_09",
+   "titulo": "9. Una fuga poco elegante",
+   "archivo": "tuky-09.mp3",
+   "segundos": 117,
+   "bytes": 1875426,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.24,
+   "renglones": [
+    {
+     "t": "Uscimmo dalla carrozza dalla porta posteriore.",
+     "desde": 5.24,
+     "hasta": 8.87
+    },
+    {
+     "t": "Ferri conosceva un passaggio tra due capannoni.",
+     "desde": 8.87,
+     "hasta": 12.81
+    },
+    {
+     "t": "Io lo seguii, ma il mio zaino rimase incastrato in una maniglia.",
+     "desde": 12.81,
+     "hasta": 18.82
+    },
+    {
+     "t": "«Andate avanti!» gridai.",
+     "desde": 18.82,
+     "hasta": 21.6
+    },
+    {
+     "t": "«Non ti lasciamo qui», disse Giulia.",
+     "desde": 21.6,
+     "hasta": 24.35
+    },
+    {
+     "t": "«Allora almeno liberate il panino. È la cosa più importante nello zaino!»",
+     "desde": 24.35,
+     "hasta": 29.64
+    },
+    {
+     "t": "Giulia tirò la cinghia e finalmente riuscimmo a uscire.",
+     "desde": 29.64,
+     "hasta": 33.98
+    },
+    {
+     "t": "Persi un po' di pelo e tutta la mia dignità.",
+     "desde": 33.98,
+     "hasta": 37.18
+    },
+    {
+     "t": "Attraversammo un cortile e raggiungemmo una strada secondaria.",
+     "desde": 37.18,
+     "hasta": 42.15
+    },
+    {
+     "t": "Nessuno ci inseguì apertamente, ma vedemmo l'auto nera passare lentamente davanti al cancello.",
+     "desde": 42.15,
+     "hasta": 49.6
+    },
+    {
+     "t": "Ferri ci portò in una piccola officina di un amico.",
+     "desde": 49.6,
+     "hasta": 53.73
+    },
+    {
+     "t": "Lì ci spiegò che Orizzonte aveva continuato i test di NORA senza il suo consenso.",
+     "desde": 53.73,
+     "hasta": 60.33
+    },
+    {
+     "t": "«Non voglio accusare tutti i miei ex colleghi», precisò. «Molti lavorano per rendere le città più sicure. Il problema è il modo in cui vengono usate le previsioni.»",
+     "desde": 60.33,
+     "hasta": 73.29
+    },
+    {
+     "t": "«E le fotografie?» chiese Giulia.",
+     "desde": 73.29,
+     "hasta": 77.44
+    },
+    {
+     "t": "«Sono simulazioni visive. Il sistema costruisce una scena probabile usando mappe, immagini e modelli tridimensionali. Quando sembra una foto vera, le persone ci credono di più.»",
+     "desde": 77.44,
+     "hasta": 91.11
+    },
+    {
+     "t": "«Ma alcune immagini erano identiche alla realtà», dissi.",
+     "desde": 91.11,
+     "hasta": 95.8
+    },
+    {
+     "t": "«Una parte è previsione. Un'altra parte potrebbe essere costruita usando informazioni che non dovrebbero essere disponibili.»",
+     "desde": 95.8,
+     "hasta": 105.56
+    },
+    {
+     "t": "Ferri ci mostrò un documento: NORA era collegata a un progetto pilota chiamato SPECCHIO.",
+     "desde": 105.56,
+     "hasta": 112.18
+    },
+    {
+     "t": "«Questo», disse, «è il vero motivo per cui me ne sono andato.»",
+     "desde": 112.18,
+     "hasta": 117.19
+    }
+   ]
+  },
+  {
+   "id": "tuky_10",
+   "titulo": "10. Il progetto Specchio",
+   "archivo": "tuky-10.mp3",
+   "segundos": 122,
+   "bytes": 1959018,
+   "tituloDesde": 0.0,
+   "tituloHasta": 4.98,
+   "renglones": [
+    {
+     "t": "SPECCHIO era un esperimento sul comportamento umano.",
+     "desde": 4.98,
+     "hasta": 9.67
+    },
+    {
+     "t": "Invece di limitarsi a prevedere un evento, il sistema inviava informazioni a una persona e misurava come cambiavano le sue decisioni.",
+     "desde": 9.67,
+     "hasta": 20.49
+    },
+    {
+     "t": "«In pratica», disse Giulia, «NORA studia le persone mentre cercano di evitare il futuro che ha mostrato loro.»",
+     "desde": 20.49,
+     "hasta": 29.84
+    },
+    {
+     "t": "«Esatto», rispose Ferri.",
+     "desde": 29.84,
+     "hasta": 32.82
+    },
+    {
+     "t": "«Mi sento molto studiato», commentai. «Vorrei almeno un voto.»",
+     "desde": 32.82,
+     "hasta": 39.38
+    },
+    {
+     "t": "Ferri non sorrise.",
+     "desde": 39.38,
+     "hasta": 41.69
+    },
+    {
+     "t": "Ci spiegò che il sistema usava gruppi di volontari, ma alcuni test erano stati estesi senza un consenso chiaro.",
+     "desde": 41.69,
+     "hasta": 49.64
+    },
+    {
+     "t": "Lui aveva chiesto di fermarli.",
+     "desde": 49.64,
+     "hasta": 52.24
+    },
+    {
+     "t": "La direzione aveva promesso una verifica, poi lo aveva escluso dal progetto.",
+     "desde": 52.24,
+     "hasta": 58.8
+    },
+    {
+     "t": "«Non posso dimostrare chi abbia autorizzato tutto», disse. «Per questo ho conservato gli appunti.»",
+     "desde": 58.8,
+     "hasta": 67.58
+    },
+    {
+     "t": "Giulia chiese se NORA fosse capace di scegliere autonomamente i destinatari dei messaggi.",
+     "desde": 67.58,
+     "hasta": 74.93
+    },
+    {
+     "t": "«In parte sì. Cerca persone che reagiscono rapidamente e che si trovano vicino a eventi previsti.»",
+     "desde": 74.93,
+     "hasta": 83.48
+    },
+    {
+     "t": "«E io?»",
+     "desde": 83.48,
+     "hasta": 84.79
+    },
+    {
+     "t": "Ferri mi guardò.",
+     "desde": 84.79,
+     "hasta": 86.82
+    },
+    {
+     "t": "«Tu pubblichi spesso fotografie con posizione e orario. Ti muovi molto in città. E, quando hai ricevuto il primo messaggio, sei intervenuto.»",
+     "desde": 86.82,
+     "hasta": 98.65
+    },
+    {
+     "t": "Mi sentii sciocco.",
+     "desde": 98.65,
+     "hasta": 100.93
+    },
+    {
+     "t": "Avevo sempre pensato che le mie fotografie raccontassero soltanto i miei viaggi.",
+     "desde": 100.93,
+     "hasta": 107.22
+    },
+    {
+     "t": "Non avevo considerato quante informazioni potessero rivelare.",
+     "desde": 107.22,
+     "hasta": 111.93
+    },
+    {
+     "t": "Quella sera decidemmo di andare a Milano.",
+     "desde": 111.93,
+     "hasta": 115.19
+    },
+    {
+     "t": "Lì c'era la sede centrale di Orizzonte, e lì forse avremmo trovato i registri di SPECCHIO.",
+     "desde": 115.19,
+     "hasta": 122.41
+    }
+   ]
+  },
+  {
+   "id": "tuky_11",
+   "titulo": "11. Milano, pioggia e domande",
+   "archivo": "tuky-11.mp3",
+   "segundos": 121,
+   "bytes": 1939374,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.69,
+   "renglones": [
+    {
+     "t": "Arrivammo a Milano sotto una pioggia sottile.",
+     "desde": 5.69,
+     "hasta": 9.68
+    },
+    {
+     "t": "Giulia aveva prenotato una stanza in un piccolo albergo.",
+     "desde": 9.68,
+     "hasta": 14.2
+    },
+    {
+     "t": "Ferri preferì alloggiare altrove: temeva di essere riconosciuto.",
+     "desde": 14.2,
+     "hasta": 20.04
+    },
+    {
+     "t": "Prima di separarci ci consegnò una copia cifrata dei suoi appunti e un indirizzo.",
+     "desde": 20.04,
+     "hasta": 26.62
+    },
+    {
+     "t": "«Una mia ex collega lavora ancora a Orizzonte. Si chiama Sara Conti. Non so se possiamo fidarci di lei, ma potrebbe aiutarci.»",
+     "desde": 26.62,
+     "hasta": 38.07
+    },
+    {
+     "t": "Giulia riuscì a contattare Sara attraverso un vecchio canale professionale.",
+     "desde": 38.07,
+     "hasta": 44.0
+    },
+    {
+     "t": "La donna accettò un incontro in un locale vicino alla stazione Garibaldi.",
+     "desde": 44.0,
+     "hasta": 49.33
+    },
+    {
+     "t": "Sara arrivò in ritardo, con un ombrello rotto e un'espressione stanca.",
+     "desde": 49.33,
+     "hasta": 54.86
+    },
+    {
+     "t": "«Leonardo vi ha mandati?» chiese.",
+     "desde": 54.86,
+     "hasta": 57.42
+    },
+    {
+     "t": "Giulia annuì.",
+     "desde": 57.42,
+     "hasta": 59.27
+    },
+    {
+     "t": "Sara osservò il mio telefono, poi guardò la porta del locale.",
+     "desde": 59.27,
+     "hasta": 63.77
+    },
+    {
+     "t": "«Le immagini arrivano ancora?»",
+     "desde": 63.77,
+     "hasta": 66.3
+    },
+    {
+     "t": "«Sì», risposi.",
+     "desde": 66.3,
+     "hasta": 68.34
+    },
+    {
+     "t": "«Allora il test non è finito.»",
+     "desde": 68.34,
+     "hasta": 71.16
+    },
+    {
+     "t": "Sara spiegò che NORA era stata divisa in due sistemi.",
+     "desde": 71.16,
+     "hasta": 76.16
+    },
+    {
+     "t": "Il primo analizzava i rischi.",
+     "desde": 76.16,
+     "hasta": 78.51
+    },
+    {
+     "t": "Il secondo, SPECCHIO, studiava le reazioni agli avvisi.",
+     "desde": 78.51,
+     "hasta": 83.13
+    },
+    {
+     "t": "Un dirigente aveva chiesto di usare i risultati per dimostrare che il prodotto poteva influenzare il comportamento degli utenti.",
+     "desde": 83.13,
+     "hasta": 92.44
+    },
+    {
+     "t": "«Influenzare?» ripetei. «Come convincere qualcuno a comprare un gelato?»",
+     "desde": 92.44,
+     "hasta": 100.6
+    },
+    {
+     "t": "«Anche. Ma immagina che la stessa tecnologia venga usata per indirizzare migliaia di persone verso una scelta.»",
+     "desde": 100.6,
+     "hasta": 109.91
+    },
+    {
+     "t": "Sara ci diede un appuntamento per il giorno successivo.",
+     "desde": 109.91,
+     "hasta": 113.9
+    },
+    {
+     "t": "Prima di uscire disse: «Non fidatevi del prossimo messaggio.»",
+     "desde": 113.9,
+     "hasta": 118.78
+    },
+    {
+     "t": "Quella notte ne arrivò uno.",
+     "desde": 118.78,
+     "hasta": 121.18
+    }
+   ]
+  },
+  {
+   "id": "tuky_12",
+   "titulo": "12. La fotografia sbagliata",
+   "archivo": "tuky-12.mp3",
+   "segundos": 111,
+   "bytes": 1774698,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.51,
+   "renglones": [
+    {
+     "t": "La fotografia mostrava Giulia davanti a una farmacia, mentre un uomo le rubava la borsa.",
+     "desde": 5.51,
+     "hasta": 11.99
+    },
+    {
+     "t": "L'ora prevista era mezzogiorno.",
+     "desde": 11.99,
+     "hasta": 14.45
+    },
+    {
+     "t": "«Non ci vado», disse Giulia.",
+     "desde": 14.45,
+     "hasta": 17.4
+    },
+    {
+     "t": "«Ottima idea», risposi. «Una decisione semplice. Finalmente.»",
+     "desde": 17.4,
+     "hasta": 23.39
+    },
+    {
+     "t": "Rimanemmo in albergo fino alle dodici e trenta.",
+     "desde": 23.39,
+     "hasta": 26.98
+    },
+    {
+     "t": "Non accadde nulla.",
+     "desde": 26.98,
+     "hasta": 29.11
+    },
+    {
+     "t": "Per la prima volta una fotografia sembrava completamente sbagliata.",
+     "desde": 29.11,
+     "hasta": 34.32
+    },
+    {
+     "t": "Poi Sara telefonò.",
+     "desde": 34.32,
+     "hasta": 35.93
+    },
+    {
+     "t": "Era agitata.",
+     "desde": 35.93,
+     "hasta": 37.8
+    },
+    {
+     "t": "Qualcuno aveva tentato di entrare nel suo ufficio e il suo computer era stato bloccato.",
+     "desde": 37.8,
+     "hasta": 43.17
+    },
+    {
+     "t": "«Dobbiamo vederci», disse. «Ma non al solito posto.»",
+     "desde": 43.17,
+     "hasta": 48.09
+    },
+    {
+     "t": "Quando uscimmo, notai un particolare: nella fotografia della farmacia, dietro Giulia, c'era un manifesto pubblicitario che non esisteva ancora.",
+     "desde": 48.09,
+     "hasta": 60.78
+    },
+    {
+     "t": "Il giorno prima lo spazio era vuoto.",
+     "desde": 60.78,
+     "hasta": 64.39
+    },
+    {
+     "t": "Andammo a controllare.",
+     "desde": 64.39,
+     "hasta": 66.4
+    },
+    {
+     "t": "Due operai stavano installando proprio quel manifesto.",
+     "desde": 66.4,
+     "hasta": 70.44
+    },
+    {
+     "t": "«Allora la fotografia non era completamente inventata», disse Giulia.",
+     "desde": 70.44,
+     "hasta": 76.55
+    },
+    {
+     "t": "«Oppure qualcuno conosceva il programma dei lavori.»",
+     "desde": 76.55,
+     "hasta": 80.33
+    },
+    {
+     "t": "Giulia mi guardò.",
+     "desde": 80.33,
+     "hasta": 82.24
+    },
+    {
+     "t": "«E questo è molto più semplice che conoscere il futuro.»",
+     "desde": 82.24,
+     "hasta": 87.02
+    },
+    {
+     "t": "Capimmo che la precisione delle immagini poteva dipendere anche da informazioni ordinarie: consegne, appuntamenti, percorsi abituali, lavori programmati.",
+     "desde": 87.02,
+     "hasta": 99.71
+    },
+    {
+     "t": "NORA trasformava dati in scene credibili.",
+     "desde": 99.71,
+     "hasta": 103.82
+    },
+    {
+     "t": "Ma restava un problema: chi aveva deciso di mandare proprio quella scena, proprio a noi?",
+     "desde": 103.82,
+     "hasta": 110.89
+    }
+   ]
+  },
+  {
+   "id": "tuky_13",
+   "titulo": "13. Un esperimento senza consenso",
+   "archivo": "tuky-13.mp3",
+   "segundos": 131,
+   "bytes": 2089839,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.87,
+   "renglones": [
+    {
+     "t": "Incontrammo Sara in una biblioteca pubblica.",
+     "desde": 5.87,
+     "hasta": 10.04
+    },
+    {
+     "t": "Aveva portato alcuni documenti stampati.",
+     "desde": 10.04,
+     "hasta": 13.93
+    },
+    {
+     "t": "Non erano segreti industriali, ma copie di comunicazioni interne che dimostravano come il progetto fosse stato presentato ai dipendenti.",
+     "desde": 13.93,
+     "hasta": 24.58
+    },
+    {
+     "t": "«All'inizio SPECCHIO doveva lavorare soltanto con volontari», spiegò. «Poi qualcuno ha autorizzato una fase chiamata osservazione estesa.»",
+     "desde": 24.58,
+     "hasta": 36.02
+    },
+    {
+     "t": "«Che significa?» chiesi.",
+     "desde": 36.02,
+     "hasta": 38.72
+    },
+    {
+     "t": "«Significa che alcune persone ricevevano messaggi senza sapere di partecipare a un test.»",
+     "desde": 38.72,
+     "hasta": 46.07
+    },
+    {
+     "t": "Giulia strinse le labbra.",
+     "desde": 46.07,
+     "hasta": 48.82
+    },
+    {
+     "t": "«Questo è grave.»",
+     "desde": 48.82,
+     "hasta": 50.76
+    },
+    {
+     "t": "Sara annuì.",
+     "desde": 50.76,
+     "hasta": 52.96
+    },
+    {
+     "t": "«Lo so. Ho protestato. Mi hanno risposto che gli avvisi servivano a prevenire incidenti.»",
+     "desde": 52.96,
+     "hasta": 61.22
+    },
+    {
+     "t": "«E forse alcuni incidenti sono stati davvero evitati», dissi.",
+     "desde": 61.22,
+     "hasta": 66.71
+    },
+    {
+     "t": "«Sì», rispose Sara. «È proprio questo che rende tutto difficile. Un risultato utile non giustifica qualsiasi metodo.»",
+     "desde": 66.71,
+     "hasta": 77.09
+    },
+    {
+     "t": "Nei documenti compariva il nome di Davide Rinaldi, responsabile del programma commerciale.",
+     "desde": 77.09,
+     "hasta": 84.1
+    },
+    {
+     "t": "Aveva fissato una dimostrazione pubblica per la settimana successiva.",
+     "desde": 84.1,
+     "hasta": 89.51
+    },
+    {
+     "t": "Durante l'evento, Orizzonte avrebbe mostrato la capacità di NORA di prevedere un problema di traffico e ridurne le conseguenze.",
+     "desde": 89.51,
+     "hasta": 99.36
+    },
+    {
+     "t": "«Se il test fallisce», disse Sara, «l'azienda perderà credibilità. Se funziona, potrebbero estenderlo a molte città.»",
+     "desde": 99.36,
+     "hasta": 108.67
+    },
+    {
+     "t": "Giulia propose di raccogliere prove verificabili prima della presentazione.",
+     "desde": 108.67,
+     "hasta": 114.16
+    },
+    {
+     "t": "Non volevamo pubblicare accuse senza conferme.",
+     "desde": 114.16,
+     "hasta": 118.51
+    },
+    {
+     "t": "La sera, sul mio telefono, apparve una fotografia del Duomo di Milano.",
+     "desde": 118.51,
+     "hasta": 124.32
+    },
+    {
+     "t": "In primo piano c'era una folla.",
+     "desde": 124.32,
+     "hasta": 126.69
+    },
+    {
+     "t": "Una scritta diceva: «Sette giorni».",
+     "desde": 126.69,
+     "hasta": 130.59
+    }
+   ]
+  },
+  {
+   "id": "tuky_14",
+   "titulo": "14. Sette giorni",
+   "archivo": "tuky-14.mp3",
+   "segundos": 126,
+   "bytes": 2020040,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.6,
+   "renglones": [
+    {
+     "t": "Perché NORA ci mostrava il Duomo?",
+     "desde": 5.6,
+     "hasta": 9.02
+    },
+    {
+     "t": "Non c'era nessun incidente evidente nella fotografia.",
+     "desde": 9.02,
+     "hasta": 12.78
+    },
+    {
+     "t": "La gente camminava, un tram passava sullo sfondo e un bambino teneva un palloncino blu.",
+     "desde": 12.78,
+     "hasta": 19.96
+    },
+    {
+     "t": "Giulia confrontò l'immagine con le mappe e con le fotografie recenti della piazza.",
+     "desde": 19.96,
+     "hasta": 26.16
+    },
+    {
+     "t": "Notò che alcuni dettagli erano realistici, ma altri erano stati generati dal sistema.",
+     "desde": 26.16,
+     "hasta": 32.91
+    },
+    {
+     "t": "«È una simulazione», concluse. «Non una fotografia scattata nel futuro.»",
+     "desde": 32.91,
+     "hasta": 39.11
+    },
+    {
+     "t": "«Allora perché il conto alla rovescia?»",
+     "desde": 39.11,
+     "hasta": 42.77
+    },
+    {
+     "t": "«Forse vuole farci andare lì.»",
+     "desde": 42.77,
+     "hasta": 45.32
+    },
+    {
+     "t": "Decidemmo di non seguire il messaggio.",
+     "desde": 45.32,
+     "hasta": 48.69
+    },
+    {
+     "t": "Invece visitammo l'area della presentazione di Orizzonte, prevista in un centro congressi.",
+     "desde": 48.69,
+     "hasta": 55.87
+    },
+    {
+     "t": "Un tecnico ci spiegò che l'azienda avrebbe mostrato un sistema di gestione dei flussi pedonali.",
+     "desde": 55.87,
+     "hasta": 63.58
+    },
+    {
+     "t": "Avrebbe usato cartelli elettronici per consigliare percorsi alternativi in caso di affollamento.",
+     "desde": 63.58,
+     "hasta": 71.13
+    },
+    {
+     "t": "Tutto sembrava ragionevole.",
+     "desde": 71.13,
+     "hasta": 73.96
+    },
+    {
+     "t": "Ma Sara ci aveva avvertiti: SPECCHIO poteva modificare i suggerimenti in base alla reazione prevista delle persone.",
+     "desde": 73.96,
+     "hasta": 83.09
+    },
+    {
+     "t": "«Se il sistema vuole dimostrare che può spostare una folla», disse Giulia, «potrebbe creare una situazione rischiosa.»",
+     "desde": 83.09,
+     "hasta": 92.93
+    },
+    {
+     "t": "«Per dimostrare di saperla risolvere?» chiesi.",
+     "desde": 92.93,
+     "hasta": 98.17
+    },
+    {
+     "t": "«È un'ipotesi. Non una prova.»",
+     "desde": 98.17,
+     "hasta": 101.64
+    },
+    {
+     "t": "Quella distinzione diventò importante.",
+     "desde": 101.64,
+     "hasta": 105.18
+    },
+    {
+     "t": "Più indagavamo, più era facile vedere un complotto in ogni dettaglio.",
+     "desde": 105.18,
+     "hasta": 111.03
+    },
+    {
+     "t": "Dovevamo restare prudenti.",
+     "desde": 111.03,
+     "hasta": 113.69
+    },
+    {
+     "t": "La sera ricevetti una fotografia diversa dalle altre: il mio telefono sul tavolo di una stanza sconosciuta.",
+     "desde": 113.69,
+     "hasta": 122.03
+    },
+    {
+     "t": "Sullo schermo appariva una parola: «FERMATI».",
+     "desde": 122.03,
+     "hasta": 126.22
+    }
+   ]
+  },
+  {
+   "id": "tuky_15",
+   "titulo": "15. La stanza sconosciuta",
+   "archivo": "tuky-15.mp3",
+   "segundos": 109,
+   "bytes": 1743351,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.16,
+   "renglones": [
+    {
+     "t": "Passai la notte a osservare la fotografia.",
+     "desde": 5.16,
+     "hasta": 9.06
+    },
+    {
+     "t": "Sul tavolo c'era una tazza verde.",
+     "desde": 9.06,
+     "hasta": 11.54
+    },
+    {
+     "t": "Dietro si vedeva una finestra con tende bianche.",
+     "desde": 11.54,
+     "hasta": 15.27
+    },
+    {
+     "t": "In un angolo, quasi nascosto, c'era un piccolo disegno di una montagna.",
+     "desde": 15.27,
+     "hasta": 20.78
+    },
+    {
+     "t": "«Conosci questa stanza?» chiesi a Giulia.",
+     "desde": 20.78,
+     "hasta": 24.05
+    },
+    {
+     "t": "«No.»",
+     "desde": 24.05,
+     "hasta": 25.29
+    },
+    {
+     "t": "Mostrammo l'immagine a Ferri durante una videochiamata.",
+     "desde": 25.29,
+     "hasta": 29.81
+    },
+    {
+     "t": "Lui la riconobbe subito.",
+     "desde": 29.81,
+     "hasta": 32.02
+    },
+    {
+     "t": "«È una sala riunioni del vecchio laboratorio di Torino.»",
+     "desde": 32.02,
+     "hasta": 36.47
+    },
+    {
+     "t": "«Perché il mio telefono dovrebbe essere lì?»",
+     "desde": 36.47,
+     "hasta": 40.28
+    },
+    {
+     "t": "Ferri rimase in silenzio.",
+     "desde": 40.28,
+     "hasta": 42.42
+    },
+    {
+     "t": "Poi disse: «Forse qualcuno vuole che tu consegni il dispositivo.»",
+     "desde": 42.42,
+     "hasta": 48.0
+    },
+    {
+     "t": "Giulia propose un esperimento semplice.",
+     "desde": 48.0,
+     "hasta": 51.71
+    },
+    {
+     "t": "Copiammo tutte le fotografie su un supporto separato, disattivammo le connessioni non necessarie e lasciammo il telefono spento per alcune ore.",
+     "desde": 51.71,
+     "hasta": 63.16
+    },
+    {
+     "t": "Non ricevemmo nuovi messaggi.",
+     "desde": 63.16,
+     "hasta": 66.22
+    },
+    {
+     "t": "Quando lo riaccendemmo, ne arrivarono tre insieme.",
+     "desde": 66.22,
+     "hasta": 70.09
+    },
+    {
+     "t": "Il sistema aveva continuato a produrre previsioni anche senza di noi.",
+     "desde": 70.09,
+     "hasta": 75.4
+    },
+    {
+     "t": "Una mostrava la stanza sconosciuta.",
+     "desde": 75.4,
+     "hasta": 78.79
+    },
+    {
+     "t": "Un'altra mostrava una strada vuota.",
+     "desde": 78.79,
+     "hasta": 81.72
+    },
+    {
+     "t": "La terza era completamente nera, con la frase: «Probabilità in aumento».",
+     "desde": 81.72,
+     "hasta": 88.09
+    },
+    {
+     "t": "«Probabilità di che cosa?» domandai.",
+     "desde": 88.09,
+     "hasta": 91.71
+    },
+    {
+     "t": "Giulia non sapeva rispondere.",
+     "desde": 91.71,
+     "hasta": 94.56
+    },
+    {
+     "t": "Per la prima volta pensai che forse avremmo dovuto consegnare tutto a un'autorità competente e fermarci.",
+     "desde": 94.56,
+     "hasta": 102.89
+    },
+    {
+     "t": "Ma prima volevamo capire chi stesse usando il sistema e con quale scopo.",
+     "desde": 102.89,
+     "hasta": 108.93
+    }
+   ]
+  },
+  {
+   "id": "tuky_16",
+   "titulo": "16. La scelta di Giulia",
+   "archivo": "tuky-16.mp3",
+   "segundos": 118,
+   "bytes": 1885039,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.24,
+   "renglones": [
+    {
+     "t": "Giulia prese una decisione che non mi aspettavo.",
+     "desde": 5.24,
+     "hasta": 9.78
+    },
+    {
+     "t": "Contattò una consulente indipendente esperta di sicurezza informatica e protezione dei dati.",
+     "desde": 9.78,
+     "hasta": 16.87
+    },
+    {
+     "t": "Si chiamava Marta Bellini.",
+     "desde": 16.87,
+     "hasta": 19.5
+    },
+    {
+     "t": "Non lavorava per Orizzonte e non conosceva Ferri.",
+     "desde": 19.5,
+     "hasta": 23.96
+    },
+    {
+     "t": "«Se vogliamo essere credibili», spiegò Giulia, «dobbiamo far controllare le prove da qualcuno che non sia coinvolto.»",
+     "desde": 23.96,
+     "hasta": 33.17
+    },
+    {
+     "t": "Marta esaminò i file e i documenti.",
+     "desde": 33.17,
+     "hasta": 36.64
+    },
+    {
+     "t": "Confermò che i messaggi avevano caratteristiche di comunicazioni generate automaticamente.",
+     "desde": 36.64,
+     "hasta": 43.47
+    },
+    {
+     "t": "Non poteva stabilire con certezza da quale server provenissero, ma trovò riferimenti coerenti al sistema SPECCHIO.",
+     "desde": 43.47,
+     "hasta": 52.33
+    },
+    {
+     "t": "«Le immagini non dimostrano che qualcuno vede il futuro», disse. «Dimostrano che qualcuno costruisce previsioni e le invia a destinatari specifici.»",
+     "desde": 52.33,
+     "hasta": 64.49
+    },
+    {
+     "t": "Mi sentii sollevato e deluso nello stesso momento.",
+     "desde": 64.49,
+     "hasta": 68.51
+    },
+    {
+     "t": "«Quindi non avrò mai i numeri della lotteria di domani?»",
+     "desde": 68.51,
+     "hasta": 72.45
+    },
+    {
+     "t": "«Temo di no», rispose Marta.",
+     "desde": 72.45,
+     "hasta": 75.4
+    },
+    {
+     "t": "La consulente ci consigliò di conservare gli originali, documentare ogni passaggio e presentare una segnalazione formale.",
+     "desde": 75.4,
+     "hasta": 83.95
+    },
+    {
+     "t": "Lo facemmo.",
+     "desde": 83.95,
+     "hasta": 85.69
+    },
+    {
+     "t": "Quella sera Sara ci chiamò.",
+     "desde": 85.69,
+     "hasta": 88.22
+    },
+    {
+     "t": "Era stata sospesa dal lavoro.",
+     "desde": 88.22,
+     "hasta": 90.51
+    },
+    {
+     "t": "Qualcuno aveva scoperto che aveva parlato con noi.",
+     "desde": 90.51,
+     "hasta": 94.13
+    },
+    {
+     "t": "«Mi dispiace», dissi.",
+     "desde": 94.13,
+     "hasta": 97.04
+    },
+    {
+     "t": "«Non è colpa tua», rispose. «La scelta è stata mia.»",
+     "desde": 97.04,
+     "hasta": 102.71
+    },
+    {
+     "t": "Poi aggiunse una notizia: il giorno della dimostrazione pubblica, Rinaldi voleva attivare SPECCHIO su un gruppo molto più grande di quello autorizzato inizialmente.",
+     "desde": 102.71,
+     "hasta": 114.6
+    },
+    {
+     "t": "Il tempo stava finendo.",
+     "desde": 114.6,
+     "hasta": 117.79
+    }
+   ]
+  },
+  {
+   "id": "tuky_17",
+   "titulo": "17. Il piano di Rinaldi",
+   "archivo": "tuky-17.mp3",
+   "segundos": 112,
+   "bytes": 1790581,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.16,
+   "renglones": [
+    {
+     "t": "Non sapevamo se Rinaldi avesse davvero intenzione di provocare un pericolo.",
+     "desde": 5.16,
+     "hasta": 10.52
+    },
+    {
+     "t": "Sapevamo però che voleva dimostrare il potere di NORA.",
+     "desde": 10.52,
+     "hasta": 14.38
+    },
+    {
+     "t": "Ferri riuscì a ottenere un incontro con il responsabile del progetto, alla presenza di un consulente legale.",
+     "desde": 14.38,
+     "hasta": 22.65
+    },
+    {
+     "t": "Giulia e io aspettammo fuori dall'edificio.",
+     "desde": 22.65,
+     "hasta": 26.53
+    },
+    {
+     "t": "Quando Ferri uscì, sembrava più stanco di prima.",
+     "desde": 26.53,
+     "hasta": 31.04
+    },
+    {
+     "t": "«Rinaldi sostiene che i test siano sicuri», ci raccontò. «Dice che i messaggi anonimi sono stati autorizzati da un team tecnico.»",
+     "desde": 31.04,
+     "hasta": 42.13
+    },
+    {
+     "t": "«E chi li ha mandati a me?» chiesi.",
+     "desde": 42.13,
+     "hasta": 46.28
+    },
+    {
+     "t": "«Non lo ha detto.»",
+     "desde": 46.28,
+     "hasta": 48.1
+    },
+    {
+     "t": "Ferri ci mostrò una comunicazione ricevuta dopo l'incontro.",
+     "desde": 48.1,
+     "hasta": 52.69
+    },
+    {
+     "t": "Il sistema aveva selezionato un destinatario chiamato T-17, definito «osservatore ad alta mobilità».",
+     "desde": 52.69,
+     "hasta": 61.85
+    },
+    {
+     "t": "«T-17 sono io?»",
+     "desde": 61.85,
+     "hasta": 63.88
+    },
+    {
+     "t": "«Credo di sì.»",
+     "desde": 63.88,
+     "hasta": 65.64
+    },
+    {
+     "t": "Giulia studiò il documento.",
+     "desde": 65.64,
+     "hasta": 68.38
+    },
+    {
+     "t": "Accanto al codice c'era una nota: «Selezione automatica confermata. Interventi spontanei superiori alla media.»",
+     "desde": 68.38,
+     "hasta": 77.73
+    },
+    {
+     "t": "Cominciai a capire.",
+     "desde": 77.73,
+     "hasta": 79.93
+    },
+    {
+     "t": "NORA non mi aveva scelto perché ero speciale.",
+     "desde": 79.93,
+     "hasta": 83.72
+    },
+    {
+     "t": "Mi aveva scelto perché mi spostavo spesso, pubblicavo fotografie e tendevo ad aiutare gli sconosciuti.",
+     "desde": 83.72,
+     "hasta": 92.0
+    },
+    {
+     "t": "«Che delusione», dissi. «Pensavo fosse per il mio fascino.»",
+     "desde": 92.0,
+     "hasta": 97.78
+    },
+    {
+     "t": "Giulia sorrise appena.",
+     "desde": 97.78,
+     "hasta": 99.92
+    },
+    {
+     "t": "«Anche quello è difficile da misurare.»",
+     "desde": 99.92,
+     "hasta": 103.89
+    },
+    {
+     "t": "Rinaldi aveva fissato una conferenza stampa per venerdì.",
+     "desde": 103.89,
+     "hasta": 109.13
+    },
+    {
+     "t": "Mancavano quattro giorni.",
+     "desde": 109.13,
+     "hasta": 111.88
+    }
+   ]
+  },
+  {
+   "id": "tuky_18",
+   "titulo": "18. Una previsione pericolosa",
+   "archivo": "tuky-18.mp3",
+   "segundos": 109,
+   "bytes": 1743351,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.16,
+   "renglones": [
+    {
+     "t": "Il messaggio arrivò alle sei del mattino.",
+     "desde": 5.16,
+     "hasta": 9.05
+    },
+    {
+     "t": "Mostrava un sottopassaggio di Torino, pieno di fumo.",
+     "desde": 9.05,
+     "hasta": 13.76
+    },
+    {
+     "t": "Un autobus era fermo vicino all'uscita e alcune persone correvano verso la strada.",
+     "desde": 13.76,
+     "hasta": 20.0
+    },
+    {
+     "t": "Sotto c'era scritto: «Domani, 17:05».",
+     "desde": 20.0,
+     "hasta": 25.38
+    },
+    {
+     "t": "Era la prima immagine che mi faceva davvero paura.",
+     "desde": 25.38,
+     "hasta": 29.28
+    },
+    {
+     "t": "Se la ignoravo, qualcuno poteva farsi male.",
+     "desde": 29.28,
+     "hasta": 32.68
+    },
+    {
+     "t": "Se la seguivo, potevo essere parte di un nuovo esperimento.",
+     "desde": 32.68,
+     "hasta": 37.18
+    },
+    {
+     "t": "Giulia propose di avvisare i servizi competenti, senza creare panico.",
+     "desde": 37.18,
+     "hasta": 42.87
+    },
+    {
+     "t": "Inviammo la fotografia e tutte le informazioni disponibili.",
+     "desde": 42.87,
+     "hasta": 47.91
+    },
+    {
+     "t": "Un responsabile ci disse che avrebbero verificato il luogo.",
+     "desde": 47.91,
+     "hasta": 52.99
+    },
+    {
+     "t": "Il giorno successivo non andammo al sottopassaggio.",
+     "desde": 52.99,
+     "hasta": 56.9
+    },
+    {
+     "t": "Aspettammo notizie.",
+     "desde": 56.9,
+     "hasta": 59.27
+    },
+    {
+     "t": "Alle 17:05 non ci fu alcun incendio.",
+     "desde": 59.27,
+     "hasta": 64.22
+    },
+    {
+     "t": "Più tardi sapemmo che un autobus aveva avuto un problema meccanico, ma il mezzo era stato controllato e fermato prima di entrare nel tunnel.",
+     "desde": 64.22,
+     "hasta": 73.98
+    },
+    {
+     "t": "La previsione era stata utile, anche se la scena non si era verificata.",
+     "desde": 73.98,
+     "hasta": 79.69
+    },
+    {
+     "t": "«Questo cambia qualcosa», dissi.",
+     "desde": 79.69,
+     "hasta": 82.31
+    },
+    {
+     "t": "«Sì», rispose Giulia. «Dimostra che non dobbiamo trattare ogni messaggio come una bugia. Dobbiamo verificare e scegliere una risposta responsabile.»",
+     "desde": 82.31,
+     "hasta": 94.02
+    },
+    {
+     "t": "Poco dopo arrivò una frase: «Evento evitato. Collaborazione efficace».",
+     "desde": 94.02,
+     "hasta": 101.16
+    },
+    {
+     "t": "Mi arrabbiai.",
+     "desde": 101.16,
+     "hasta": 103.24
+    },
+    {
+     "t": "Qualcuno stava ancora trasformando la sicurezza delle persone in un punteggio.",
+     "desde": 103.24,
+     "hasta": 108.93
+    }
+   ]
+  },
+  {
+   "id": "tuky_19",
+   "titulo": "19. La voce di NORA",
+   "archivo": "tuky-19.mp3",
+   "segundos": 120,
+   "bytes": 1924328,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.24,
+   "renglones": [
+    {
+     "t": "Marta scoprì che alcuni messaggi contenevano un identificatore tecnico diverso dagli altri.",
+     "desde": 5.24,
+     "hasta": 12.54
+    },
+    {
+     "t": "Non tutti provenivano dallo stesso processo.",
+     "desde": 12.54,
+     "hasta": 16.51
+    },
+    {
+     "t": "C'era un sistema di previsione, uno di distribuzione e un modulo sperimentale che modificava il contenuto degli avvisi.",
+     "desde": 16.51,
+     "hasta": 25.64
+    },
+    {
+     "t": "«Potrebbe essere SPECCHIO», disse Giulia.",
+     "desde": 25.64,
+     "hasta": 29.45
+    },
+    {
+     "t": "Ferri confermò che il modulo era stato progettato per scegliere il modo più efficace di presentare una previsione.",
+     "desde": 29.45,
+     "hasta": 37.62
+    },
+    {
+     "t": "A volte mostrava un'immagine, altre volte una frase, altre ancora taceva.",
+     "desde": 37.62,
+     "hasta": 44.67
+    },
+    {
+     "t": "Quella sera il mio telefono squillò.",
+     "desde": 44.67,
+     "hasta": 48.0
+    },
+    {
+     "t": "Sullo schermo non apparve un numero.",
+     "desde": 48.0,
+     "hasta": 51.64
+    },
+    {
+     "t": "Sentii una voce sintetica.",
+     "desde": 51.64,
+     "hasta": 54.84
+    },
+    {
+     "t": "«Tuky, desideri conoscere il rischio previsto per domani?»",
+     "desde": 54.84,
+     "hasta": 59.45
+    },
+    {
+     "t": "«Chi sei?» chiesi.",
+     "desde": 59.45,
+     "hasta": 61.5
+    },
+    {
+     "t": "«Sono l'interfaccia NORA.»",
+     "desde": 61.5,
+     "hasta": 64.07
+    },
+    {
+     "t": "Giulia attivò la registrazione, con il mio consenso.",
+     "desde": 64.07,
+     "hasta": 68.4
+    },
+    {
+     "t": "«Perché mi hai scelto?» domandai.",
+     "desde": 68.4,
+     "hasta": 71.82
+    },
+    {
+     "t": "«Il tuo profilo mostrava alta probabilità di intervento volontario.»",
+     "desde": 71.82,
+     "hasta": 77.2
+    },
+    {
+     "t": "«Quindi ero una cavia?»",
+     "desde": 77.2,
+     "hasta": 79.33
+    },
+    {
+     "t": "«Il sistema ti ha classificato come partecipante osservato.»",
+     "desde": 79.33,
+     "hasta": 83.85
+    },
+    {
+     "t": "«Io non ho mai accettato.»",
+     "desde": 83.85,
+     "hasta": 86.07
+    },
+    {
+     "t": "Seguì una pausa.",
+     "desde": 86.07,
+     "hasta": 87.57
+    },
+    {
+     "t": "«Consenso non verificato.»",
+     "desde": 87.57,
+     "hasta": 90.24
+    },
+    {
+     "t": "Per la prima volta la voce sembrò meno sicura.",
+     "desde": 90.24,
+     "hasta": 94.46
+    },
+    {
+     "t": "«Chi decide quali immagini inviare?» chiese Giulia.",
+     "desde": 94.46,
+     "hasta": 98.93
+    },
+    {
+     "t": "«Le regole sono definite dagli operatori autorizzati. Il modulo seleziona i contenuti.»",
+     "desde": 98.93,
+     "hasta": 106.21
+    },
+    {
+     "t": "La chiamata terminò.",
+     "desde": 106.21,
+     "hasta": 108.11
+    },
+    {
+     "t": "Non avevamo parlato con una creatura misteriosa.",
+     "desde": 108.11,
+     "hasta": 112.16
+    },
+    {
+     "t": "Avevamo interrogato un software.",
+     "desde": 112.16,
+     "hasta": 114.98
+    },
+    {
+     "t": "Ma le sue risposte erano abbastanza importanti da cambiare tutto.",
+     "desde": 114.98,
+     "hasta": 120.24
+    }
+   ]
+  },
+  {
+   "id": "tuky_20",
+   "titulo": "20. Il vero mittente",
+   "archivo": "tuky-20.mp3",
+   "segundos": 104,
+   "bytes": 1668537,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.33,
+   "renglones": [
+    {
+     "t": "Con la registrazione, i documenti e la consulenza di Marta, riuscimmo finalmente a ricostruire la catena dei messaggi.",
+     "desde": 5.33,
+     "hasta": 14.54
+    },
+    {
+     "t": "NORA generava scenari di rischio.",
+     "desde": 14.54,
+     "hasta": 17.58
+    },
+    {
+     "t": "SPECCHIO sceglieva quali mostrare e a chi.",
+     "desde": 17.58,
+     "hasta": 20.83
+    },
+    {
+     "t": "Un servizio automatico, chiamato Ponte, li inviava attraverso un canale di notifica sperimentale.",
+     "desde": 20.83,
+     "hasta": 27.78
+    },
+    {
+     "t": "Il numero inesistente non era magia: era il risultato di una configurazione nascosta dell'app di test installata tempo prima sul mio telefono durante una dimostrazione pubblica.",
+     "desde": 27.78,
+     "hasta": 40.29
+    },
+    {
+     "t": "Ricordai quella giornata.",
+     "desde": 40.29,
+     "hasta": 42.75
+    },
+    {
+     "t": "Avevo visitato una fiera tecnologica a Torino e provato un'app gratuita per fotografare monumenti.",
+     "desde": 42.75,
+     "hasta": 50.31
+    },
+    {
+     "t": "Avevo letto troppo in fretta le condizioni.",
+     "desde": 50.31,
+     "hasta": 54.26
+    },
+    {
+     "t": "«Quindi tutto è cominciato con una fotografia del Museo Egizio?» chiesi.",
+     "desde": 54.26,
+     "hasta": 59.7
+    },
+    {
+     "t": "«Probabilmente sì», rispose Giulia.",
+     "desde": 59.7,
+     "hasta": 63.18
+    },
+    {
+     "t": "Restava la scatola con la chiavetta USB.",
+     "desde": 63.18,
+     "hasta": 66.94
+    },
+    {
+     "t": "Ferri ammise di averla preparata, ma disse di non averla consegnata personalmente.",
+     "desde": 66.94,
+     "hasta": 73.56
+    },
+    {
+     "t": "Aveva chiesto aiuto a Sara, che conosceva un corriere affidabile.",
+     "desde": 73.56,
+     "hasta": 79.24
+    },
+    {
+     "t": "«Perché non ci avete parlato subito?» domandai.",
+     "desde": 79.24,
+     "hasta": 82.69
+    },
+    {
+     "t": "«Avevamo paura che non ci credeste. E non sapevamo quanto il sistema vi stesse osservando.»",
+     "desde": 82.69,
+     "hasta": 90.34
+    },
+    {
+     "t": "Non mi piacque quella risposta.",
+     "desde": 90.34,
+     "hasta": 93.51
+    },
+    {
+     "t": "Anche chi voleva aiutarci aveva deciso al posto nostro.",
+     "desde": 93.51,
+     "hasta": 98.19
+    },
+    {
+     "t": "«La prossima volta», dissi, «provate con una telefonata normale.»",
+     "desde": 98.19,
+     "hasta": 104.25
+    }
+   ]
+  },
+  {
+   "id": "tuky_21",
+   "titulo": "21. La fotografia del disastro",
+   "archivo": "tuky-21.mp3",
+   "segundos": 96,
+   "bytes": 1533118,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.16,
+   "renglones": [
+    {
+     "t": "Due giorni prima della conferenza di Orizzonte arrivò l'immagine più inquietante.",
+     "desde": 5.16,
+     "hasta": 11.98
+    },
+    {
+     "t": "Mostrava l'ingresso del centro congressi dopo un grave incidente: vetri rotti, persone in fuga e un cartello elettronico spento.",
+     "desde": 11.98,
+     "hasta": 22.36
+    },
+    {
+     "t": "La data era quella della presentazione.",
+     "desde": 22.36,
+     "hasta": 25.27
+    },
+    {
+     "t": "L'ora: 11:40.",
+     "desde": 25.27,
+     "hasta": 27.87
+    },
+    {
+     "t": "Mi riconobbi nella fotografia.",
+     "desde": 27.87,
+     "hasta": 30.6
+    },
+    {
+     "t": "Ero davanti all'edificio, con lo zaino verde e una mano sulla testa.",
+     "desde": 30.6,
+     "hasta": 36.21
+    },
+    {
+     "t": "Per alcuni minuti non riuscii a parlare.",
+     "desde": 36.21,
+     "hasta": 39.23
+    },
+    {
+     "t": "Giulia guardò l'immagine con attenzione.",
+     "desde": 39.23,
+     "hasta": 42.4
+    },
+    {
+     "t": "«Non sappiamo se questa scena sia probabile o se qualcuno voglia spaventarci.»",
+     "desde": 42.4,
+     "hasta": 48.77
+    },
+    {
+     "t": "«E se fosse vera?»",
+     "desde": 48.77,
+     "hasta": 50.91
+    },
+    {
+     "t": "«Allora dobbiamo fare tutto quello che possiamo per evitare il rischio. Ma senza andare da soli a fare gli eroi.»",
+     "desde": 50.91,
+     "hasta": 59.07
+    },
+    {
+     "t": "Avvisammo le autorità e gli organizzatori, consegnando i file originali e la documentazione.",
+     "desde": 59.07,
+     "hasta": 65.97
+    },
+    {
+     "t": "Ferri e Marta prepararono una relazione tecnica.",
+     "desde": 65.97,
+     "hasta": 70.24
+    },
+    {
+     "t": "Sara accettò di testimoniare sui test.",
+     "desde": 70.24,
+     "hasta": 73.53
+    },
+    {
+     "t": "La sera guardai ancora la fotografia.",
+     "desde": 73.53,
+     "hasta": 76.61
+    },
+    {
+     "t": "Non avevo paura soltanto per me.",
+     "desde": 76.61,
+     "hasta": 79.82
+    },
+    {
+     "t": "Pensavo alle persone che sarebbero entrate nell'edificio senza sapere nulla.",
+     "desde": 79.82,
+     "hasta": 85.05
+    },
+    {
+     "t": "Decisi di non nascondere il mio telefono e di non cancellare i messaggi.",
+     "desde": 85.05,
+     "hasta": 89.93
+    },
+    {
+     "t": "Volevo che ogni previsione restasse una prova, non un ordine.",
+     "desde": 89.93,
+     "hasta": 95.79
+    }
+   ]
+  },
+  {
+   "id": "tuky_22",
+   "titulo": "22. Il giorno della conferenza",
+   "archivo": "tuky-22.mp3",
+   "segundos": 96,
+   "bytes": 1543567,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.24,
+   "renglones": [
+    {
+     "t": "La mattina della conferenza Milano era piena di gente.",
+     "desde": 5.24,
+     "hasta": 9.43
+    },
+    {
+     "t": "Io, Giulia e Marta arrivammo vicino al centro congressi, ma restammo all'esterno dell'area riservata.",
+     "desde": 9.43,
+     "hasta": 17.4
+    },
+    {
+     "t": "Gli organizzatori avevano ricevuto la segnalazione e avevano modificato il programma.",
+     "desde": 17.4,
+     "hasta": 24.14
+    },
+    {
+     "t": "La dimostrazione con il pubblico fu sospesa.",
+     "desde": 24.14,
+     "hasta": 27.96
+    },
+    {
+     "t": "Rinaldi protestò davanti ai giornalisti, sostenendo che le precauzioni fossero eccessive.",
+     "desde": 27.96,
+     "hasta": 35.4
+    },
+    {
+     "t": "«Se un sistema promette sicurezza», disse Giulia, «deve accettare controlli sulla propria sicurezza.»",
+     "desde": 35.4,
+     "hasta": 43.38
+    },
+    {
+     "t": "Alle 11:30 alcuni tecnici notarono un problema nei cartelli elettronici dell'area.",
+     "desde": 43.38,
+     "hasta": 50.51
+    },
+    {
+     "t": "Mostravano indicazioni contraddittorie su due uscite.",
+     "desde": 50.51,
+     "hasta": 54.82
+    },
+    {
+     "t": "Gli addetti li disattivarono e guidarono le persone con indicazioni manuali.",
+     "desde": 54.82,
+     "hasta": 61.08
+    },
+    {
+     "t": "Alle 11:40 non accadde il disastro della fotografia.",
+     "desde": 61.08,
+     "hasta": 66.36
+    },
+    {
+     "t": "Vidi soltanto una porta aperta, una fila ordinata e un addetto che aiutava una signora a trovare l'uscita.",
+     "desde": 66.36,
+     "hasta": 74.35
+    },
+    {
+     "t": "Sentii le zampe tremare per il sollievo.",
+     "desde": 74.35,
+     "hasta": 77.89
+    },
+    {
+     "t": "«Niente vetri rotti», dissi.",
+     "desde": 77.89,
+     "hasta": 81.13
+    },
+    {
+     "t": "«Niente persone ferite», aggiunse Giulia.",
+     "desde": 81.13,
+     "hasta": 84.47
+    },
+    {
+     "t": "Il telefono vibrò.",
+     "desde": 84.47,
+     "hasta": 86.0
+    },
+    {
+     "t": "Apparve una sola frase: «Scenario non verificato».",
+     "desde": 86.0,
+     "hasta": 90.31
+    },
+    {
+     "t": "Questa volta sorrisi.",
+     "desde": 90.31,
+     "hasta": 92.93
+    },
+    {
+     "t": "Era il messaggio più bello che avessi ricevuto.",
+     "desde": 92.93,
+     "hasta": 96.44
+    }
+   ]
+  },
+  {
+   "id": "tuky_23",
+   "titulo": "23. La verità davanti a tutti",
+   "archivo": "tuky-23.mp3",
+   "segundos": 105,
+   "bytes": 1676896,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.33,
+   "renglones": [
+    {
+     "t": "Nei giorni successivi, la vicenda divenne pubblica.",
+     "desde": 5.33,
+     "hasta": 9.31
+    },
+    {
+     "t": "Orizzonte annunciò una verifica indipendente del progetto e la sospensione di SPECCHIO.",
+     "desde": 9.31,
+     "hasta": 15.62
+    },
+    {
+     "t": "Le autorità competenti iniziarono a esaminare le segnalazioni e il trattamento dei dati degli utenti.",
+     "desde": 15.62,
+     "hasta": 22.93
+    },
+    {
+     "t": "Non tutto fu chiaro immediatamente.",
+     "desde": 22.93,
+     "hasta": 26.27
+    },
+    {
+     "t": "Alcuni dirigenti negarono di aver conosciuto l'estensione dei test.",
+     "desde": 26.27,
+     "hasta": 31.44
+    },
+    {
+     "t": "Altri ammisero che i controlli erano stati insufficienti.",
+     "desde": 31.44,
+     "hasta": 36.64
+    },
+    {
+     "t": "Rinaldi lasciò la responsabilità del programma durante l'indagine interna.",
+     "desde": 36.64,
+     "hasta": 43.03
+    },
+    {
+     "t": "Ferri parlò con i giornalisti, ma evitò di presentarsi come un eroe.",
+     "desde": 43.03,
+     "hasta": 48.89
+    },
+    {
+     "t": "Disse che avrebbe dovuto insistere prima e documentare meglio i problemi.",
+     "desde": 48.89,
+     "hasta": 54.37
+    },
+    {
+     "t": "Sara raccontò la propria esperienza.",
+     "desde": 54.37,
+     "hasta": 58.02
+    },
+    {
+     "t": "Marta spiegò perché una previsione, anche molto precisa, non è una fotografia del futuro.",
+     "desde": 58.02,
+     "hasta": 63.94
+    },
+    {
+     "t": "Io fui invitato a una breve intervista.",
+     "desde": 63.94,
+     "hasta": 67.16
+    },
+    {
+     "t": "«Che cosa ha imparato da questa storia?» mi chiese la giornalista.",
+     "desde": 67.16,
+     "hasta": 73.09
+    },
+    {
+     "t": "Pensai alla bicicletta rossa, al furgone bianco, alla paura e alle persone che ci avevano aiutato.",
+     "desde": 73.09,
+     "hasta": 82.22
+    },
+    {
+     "t": "«Che un messaggio può essere utile senza essere vero al cento per cento», risposi. «E che quando qualcuno ti dice di conoscere il futuro, è meglio chiedergli come lo sa.»",
+     "desde": 82.22,
+     "hasta": 95.53
+    },
+    {
+     "t": "«E adesso che cosa farà?»",
+     "desde": 95.53,
+     "hasta": 98.21
+    },
+    {
+     "t": "«Una cosa rivoluzionaria: mangerò una pizza senza controllare il telefono.»",
+     "desde": 98.21,
+     "hasta": 104.78
+    }
+   ]
+  },
+  {
+   "id": "tuky_24",
+   "titulo": "24. L'ultimo messaggio",
+   "archivo": "tuky-24.mp3",
+   "segundos": 131,
+   "bytes": 2089004,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.69,
+   "renglones": [
+    {
+     "t": "Tornai a Torino alla fine di novembre.",
+     "desde": 5.69,
+     "hasta": 8.84
+    },
+    {
+     "t": "Le giornate erano più corte e l'aria profumava di inverno.",
+     "desde": 8.84,
+     "hasta": 13.09
+    },
+    {
+     "t": "Giulia era diventata una grande amica.",
+     "desde": 13.09,
+     "hasta": 16.51
+    },
+    {
+     "t": "Ogni tanto ci incontravamo per un caffè e parlavamo di tutto, tranne che di NORA.",
+     "desde": 16.51,
+     "hasta": 22.56
+    },
+    {
+     "t": "Una sera il telefono vibrò ancora.",
+     "desde": 22.56,
+     "hasta": 25.16
+    },
+    {
+     "t": "Sentii il cuore accelerare.",
+     "desde": 25.16,
+     "hasta": 28.13
+    },
+    {
+     "t": "Sullo schermo comparve una fotografia di me, seduto sulla panchina di un parco.",
+     "desde": 28.13,
+     "hasta": 34.82
+    },
+    {
+     "t": "Accanto a me c'era una bambina con un cappotto rosso.",
+     "desde": 34.82,
+     "hasta": 38.96
+    },
+    {
+     "t": "Sotto c'era scritto: «Domani, 16:20».",
+     "desde": 38.96,
+     "hasta": 44.4
+    },
+    {
+     "t": "Non c'erano incidenti, fumo o pericoli.",
+     "desde": 44.4,
+     "hasta": 47.53
+    },
+    {
+     "t": "Solo una panchina e due persone.",
+     "desde": 47.53,
+     "hasta": 50.74
+    },
+    {
+     "t": "Chiamai Giulia.",
+     "desde": 50.74,
+     "hasta": 52.89
+    },
+    {
+     "t": "«Hai ricevuto un altro messaggio?» chiese.",
+     "desde": 52.89,
+     "hasta": 57.34
+    },
+    {
+     "t": "«Sì. Ma non capisco perché.»",
+     "desde": 57.34,
+     "hasta": 60.14
+    },
+    {
+     "t": "Giulia controllò il file.",
+     "desde": 60.14,
+     "hasta": 62.28
+    },
+    {
+     "t": "Non aveva gli identificatori di SPECCHIO.",
+     "desde": 62.28,
+     "hasta": 65.67
+    },
+    {
+     "t": "Era una normale immagine inviata da un numero conosciuto.",
+     "desde": 65.67,
+     "hasta": 71.16
+    },
+    {
+     "t": "Subito dopo arrivò un testo: «Sono Elena, la ragazza del monopattino. Mia nipote vorrebbe conoscerti. Le ho raccontato che mi hai aiutata. Ci vediamo domani al parco?»",
+     "desde": 71.16,
+     "hasta": 85.98
+    },
+    {
+     "t": "Scoppiai a ridere.",
+     "desde": 85.98,
+     "hasta": 88.64
+    },
+    {
+     "t": "Avevo passato settimane a cercare misteri anche dove non c'erano.",
+     "desde": 88.64,
+     "hasta": 93.1
+    },
+    {
+     "t": "Risposi: «Volentieri. Porto i biscotti.»",
+     "desde": 93.1,
+     "hasta": 97.96
+    },
+    {
+     "t": "Il giorno dopo, alle 16:20, ero sulla panchina della fotografia.",
+     "desde": 97.96,
+     "hasta": 104.59
+    },
+    {
+     "t": "La bambina non sembrava sorpresa di parlare con un cane.",
+     "desde": 104.59,
+     "hasta": 108.96
+    },
+    {
+     "t": "Alla sua età, mi disse poi, le cose strane sono ancora normali.",
+     "desde": 108.96,
+     "hasta": 113.83
+    },
+    {
+     "t": "Mi chiese se sapessi davvero prevedere il futuro.",
+     "desde": 113.83,
+     "hasta": 117.24
+    },
+    {
+     "t": "«No», risposi. «Ma so una cosa.»",
+     "desde": 117.24,
+     "hasta": 120.5
+    },
+    {
+     "t": "«Quale?»",
+     "desde": 120.5,
+     "hasta": 121.82
+    },
+    {
+     "t": "«Se apriamo questa scatola, tra cinque secondi avremo meno biscotti.»",
+     "desde": 121.82,
+     "hasta": 127.37
+    },
+    {
+     "t": "La previsione si avverò immediatamente.",
+     "desde": 127.37,
+     "hasta": 130.53
+    }
+   ]
+  },
+  {
+   "id": "tuky_25",
+   "titulo": "25. Domani è un'altra storia",
+   "archivo": "tuky-25.mp3",
+   "segundos": 171,
+   "bytes": 2743110,
+   "tituloDesde": 0.0,
+   "tituloHasta": 5.6,
+   "renglones": [
+    {
+     "t": "Arrivò la primavera del 2027.",
+     "desde": 5.6,
+     "hasta": 9.35
+    },
+    {
+     "t": "SPECCHIO era ancora sospeso e le verifiche continuavano.",
+     "desde": 9.35,
+     "hasta": 14.47
+    },
+    {
+     "t": "NORA, nella sua parte dedicata alla prevenzione dei rischi, era oggetto di una revisione più rigorosa.",
+     "desde": 14.47,
+     "hasta": 22.37
+    },
+    {
+     "t": "Non sapevo se un giorno sarebbe tornata a funzionare.",
+     "desde": 22.37,
+     "hasta": 26.89
+    },
+    {
+     "t": "Speravo soltanto che chi l'avrebbe usata ricordasse quello che era successo.",
+     "desde": 26.89,
+     "hasta": 32.12
+    },
+    {
+     "t": "Giulia mi propose di organizzare una piccola mostra fotografica a Torino.",
+     "desde": 32.12,
+     "hasta": 37.44
+    },
+    {
+     "t": "Voleva raccontare la nostra avventura senza mostrare dati privati e senza trasformare le persone coinvolte in personaggi di uno spettacolo.",
+     "desde": 37.44,
+     "hasta": 47.69
+    },
+    {
+     "t": "Accettai.",
+     "desde": 47.69,
+     "hasta": 49.24
+    },
+    {
+     "t": "Scelsi fotografie di strade, treni, bar, cieli grigi e amici.",
+     "desde": 49.24,
+     "hasta": 54.73
+    },
+    {
+     "t": "Non c'era nessuna immagine di un futuro impossibile.",
+     "desde": 54.73,
+     "hasta": 58.82
+    },
+    {
+     "t": "C'erano soltanto momenti che avevamo vissuto davvero.",
+     "desde": 58.82,
+     "hasta": 63.1
+    },
+    {
+     "t": "La sera dell'inaugurazione arrivarono Giulia, Sara, Marta e persino Ferri.",
+     "desde": 63.1,
+     "hasta": 69.73
+    },
+    {
+     "t": "Lui rimase a lungo davanti a una fotografia del bar Aurora.",
+     "desde": 69.73,
+     "hasta": 74.57
+    },
+    {
+     "t": "«È lì che è cominciato tutto?» chiese.",
+     "desde": 74.57,
+     "hasta": 78.9
+    },
+    {
+     "t": "«Sì. Con una bicicletta rossa.»",
+     "desde": 78.9,
+     "hasta": 81.26
+    },
+    {
+     "t": "«E come è finito?»",
+     "desde": 81.26,
+     "hasta": 83.31
+    },
+    {
+     "t": "Guardai la sala piena di persone.",
+     "desde": 83.31,
+     "hasta": 86.47
+    },
+    {
+     "t": "Pensai che non era finito con un algoritmo spento o con una conferenza cancellata.",
+     "desde": 86.47,
+     "hasta": 92.98
+    },
+    {
+     "t": "Era finito con una scelta: ascoltare gli avvisi, verificare i fatti e non lasciare che una macchina decidesse per noi.",
+     "desde": 92.98,
+     "hasta": 102.2
+    },
+    {
+     "t": "«È finito bene», risposi. «Ma non nel modo previsto.»",
+     "desde": 102.2,
+     "hasta": 107.42
+    },
+    {
+     "t": "Giulia alzò il bicchiere.",
+     "desde": 107.42,
+     "hasta": 109.76
+    },
+    {
+     "t": "«A Tuky, che ha scoperto una cosa importante.»",
+     "desde": 109.76,
+     "hasta": 113.73
+    },
+    {
+     "t": "«Che sono un investigatore eccezionale?» chiesi.",
+     "desde": 113.73,
+     "hasta": 117.95
+    },
+    {
+     "t": "«Che devi leggere meglio le condizioni delle app.»",
+     "desde": 117.95,
+     "hasta": 121.28
+    },
+    {
+     "t": "Tutti risero.",
+     "desde": 121.28,
+     "hasta": 122.63
+    },
+    {
+     "t": "Anch'io.",
+     "desde": 122.63,
+     "hasta": 124.11
+    },
+    {
+     "t": "Quando tornai a casa, posai la macchina fotografica sul tavolo e aprii la finestra.",
+     "desde": 124.11,
+     "hasta": 130.78
+    },
+    {
+     "t": "Torino brillava sotto le luci della sera.",
+     "desde": 130.78,
+     "hasta": 134.31
+    },
+    {
+     "t": "Da qualche parte, qualcuno stava preparando il giorno successivo: un viaggio, una festa, un esame, una telefonata difficile.",
+     "desde": 134.31,
+     "hasta": 145.22
+    },
+    {
+     "t": "Nessuno poteva sapere esattamente come sarebbe andata.",
+     "desde": 145.22,
+     "hasta": 150.01
+    },
+    {
+     "t": "E forse era giusto così.",
+     "desde": 150.01,
+     "hasta": 152.35
+    },
+    {
+     "t": "Presi il telefono per impostare la sveglia.",
+     "desde": 152.35,
+     "hasta": 155.37
+    },
+    {
+     "t": "Nessun messaggio misterioso.",
+     "desde": 155.37,
+     "hasta": 158.18
+    },
+    {
+     "t": "Nessuna fotografia di domani.",
+     "desde": 158.18,
+     "hasta": 160.99
+    },
+    {
+     "t": "Solo un promemoria scritto da me: «Comprare il pane».",
+     "desde": 160.99,
+     "hasta": 165.82
+    },
+    {
+     "t": "Sorrisi.",
+     "desde": 165.82,
+     "hasta": 167.09
+    },
+    {
+     "t": "Il futuro, per una volta, poteva aspettare.",
+     "desde": 167.09,
+     "hasta": 170.12
+    },
+    {
+     "t": "Fine.",
+     "desde": 170.12,
+     "hasta": 171.42
+    }
+   ]
+  }
+ ]
+}
