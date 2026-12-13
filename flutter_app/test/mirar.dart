@@ -502,6 +502,36 @@ void main() {
           ),
         );
 
+      // Un dibujo de la novela de Tuky en su escena: el capítulo 8 con el
+      // reloj puesto en el segundo 65, que es donde Ferri explica de qué
+      // datos se alimenta NORA. Para ver que el dibujo entra entero y cae
+      // arriba de la frase que ilustra, no en cualquier lado.
+      case 'tuky-dibujo':
+        final reloj = ReproductorFalso();
+        await dibujar(
+          tester,
+          cual,
+          comoEnLaApp(
+            PantallaLecturas(
+              repositorio: RepositorioLecturas(
+                leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+                archivo: 'assets/tuky.json',
+                clave: 'capitulos',
+              ),
+              reproductor: reloj,
+              // Con el capítulo 8 ya bajado: si no, tocarlo lo manda a
+              // descargar en vez de abrirlo y no se ve ningún dibujo.
+              descargas: DescargasFalsas(yaBajadas: const {'tuky-08.mp3'}),
+            ),
+          ),
+          despuesDeAbrir: (t) async {
+            await t.tap(find.textContaining('Il treno fermo'));
+            await t.pumpAndSettle();
+            reloj.correrA(const Duration(seconds: 65));
+            await t.pumpAndSettle();
+          },
+        );
+
       // La lista de cuentos: con el de Olbia cerrado, y el mismo cuento
       // abierto con sus cuadros. Es lo que hay que mirar de los racconti
       // del camino, que son el premio de la ciudad.

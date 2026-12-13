@@ -1210,7 +1210,9 @@
     {
      "t": "La nuova fotografia mostrava una vecchia carrozza ferroviaria, coperta di polvere, e un uomo con un cappotto grigio.",
      "desde": 4.27,
-     "hasta": 13.31
+     "hasta": 13.31,
+     "dibujo": "tuky-08-1.jpg",
+     "proporcion": 1.372
     },
     {
      "t": "Sotto c'era scritto: «Domani, 15:30».",
@@ -1225,7 +1227,9 @@
     {
      "t": "Il giorno seguente arrivammo con mezz'ora di anticipo.",
      "desde": 24.84,
-     "hasta": 28.89
+     "hasta": 28.89,
+     "dibujo": "tuky-08-2.jpg",
+     "proporcion": 1.372
     },
     {
      "t": "«E se fosse una trappola?» mi chiese.",
@@ -1240,7 +1244,9 @@
     {
      "t": "Alle 15:30 un uomo con un cappotto grigio entrò nella carrozza.",
      "desde": 36.56,
-     "hasta": 42.29
+     "hasta": 42.29,
+     "dibujo": "tuky-08-3.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Era Leonardo Ferri.",
@@ -1250,7 +1256,9 @@
     {
      "t": "«Avete trovato il quaderno», disse senza salutarci.",
      "desde": 44.77,
-     "hasta": 49.16
+     "hasta": 49.16,
+     "dibujo": "tuky-08-4.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "«Solo una pagina», rispose Giulia.",
@@ -1275,7 +1283,9 @@
     {
      "t": "Analizzava dati del traffico, meteo, lavori pubblici e segnali dei sensori autorizzati.",
      "desde": 64.82,
-     "hasta": 71.6
+     "hasta": 71.6,
+     "dibujo": "tuky-08-5.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Nei test riusciva a individuare situazioni rischiose prima che accadessero.",
@@ -1315,7 +1325,9 @@
     {
      "t": "Un'auto nera si fermò davanti al museo.",
      "desde": 109.2,
-     "hasta": 112.68
+     "hasta": 112.68,
+     "dibujo": "tuky-08-6.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Ferri impallidì.",
