@@ -142,6 +142,19 @@ por renglón.
 `flutter_app/assets/<novela>/`, anotar en `DIBUJOS`, en ese script, con qué empieza
 la frase de cada uno, y correrlo. Cada dibujo se ve justo arriba de su frase.
 
+**El cuaderno que hace las voces** está en `scripts/ferrante_novela_colab.ipynb`
+(Qwen3-TTS, GPU T4, clonado de voz). Guarda adentro el texto hablado, que no es
+igual al de `racconti.json`: los números van escritos con letras para que el
+modelo los lea bien. Deja en Drive, por capítulo, el MP3 y un JSON con en qué
+segundo arranca cada fragmento, que es lo que come `armar_novela.py`.
+
+**Cuidado con la primera palabra de un fragmento**: en la primera tanda de voces,
+el modelo se comió «Riccardo» en cuatro de los seis fragmentos que empezaban con
+esa palabra, y la dijo bien en todos los lugares donde iba en medio de la frase.
+El control `sospechoso()` del cuaderno no lo agarra: perder nueve caracteres de
+cien casi no mueve los caracteres por segundo. Si se nota una palabra faltante,
+conviene correr el límite del fragmento para que no arranque con ella.
+
 **Al reemplazar un audio por otro con el mismo nombre**: el que ya lo bajó se queda
 con el viejo. La app da por bueno cualquier archivo que ya exista, sin mirar el
 tamaño (`Descargas.bajar`), así que la voz vieja quedaría corriendo contra los
