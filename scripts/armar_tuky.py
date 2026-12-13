@@ -97,6 +97,14 @@ DIBUJOS = {
         ('tuky-09-5.jpg', '«Sono simulazioni visive.'),
         ('tuky-09-6.jpg', 'Ferri ci mostrò un documento'),
     ],
+    'tuky-10': [
+        ('tuky-10-1.jpg', 'Invece di limitarsi a prevedere'),
+        ('tuky-10-2.jpg', '«In pratica»'),
+        ('tuky-10-3.jpg', '«Non posso dimostrare'),
+        ('tuky-10-4.jpg', '«Tu pubblichi spesso fotografie'),
+        ('tuky-10-5.jpg', 'Non avevo considerato'),
+        ('tuky-10-6.jpg', 'Quella sera decidemmo'),
+    ],
 }
 
 
