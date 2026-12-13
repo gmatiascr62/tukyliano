@@ -89,6 +89,14 @@ DIBUJOS = {
         ('tuky-08-5.jpg', 'Analizzava dati del traffico'),
         ('tuky-08-6.jpg', "Un'auto nera si fermò"),
     ],
+    'tuky-09': [
+        ('tuky-09-1.jpg', 'Uscimmo dalla carrozza'),
+        ('tuky-09-2.jpg', 'Giulia tirò la cinghia'),
+        ('tuky-09-3.jpg', 'Nessuno ci inseguì'),
+        ('tuky-09-4.jpg', 'Ferri ci portò in una piccola officina'),
+        ('tuky-09-5.jpg', '«Sono simulazioni visive.'),
+        ('tuky-09-6.jpg', 'Ferri ci mostrò un documento'),
+    ],
 }
 
 

@@ -1353,7 +1353,9 @@
     {
      "t": "Uscimmo dalla carrozza dalla porta posteriore.",
      "desde": 5.24,
-     "hasta": 8.87
+     "hasta": 8.87,
+     "dibujo": "tuky-09-1.jpg",
+     "proporcion": 1.392
     },
     {
      "t": "Ferri conosceva un passaggio tra due capannoni.",
@@ -1383,7 +1385,9 @@
     {
      "t": "Giulia tirò la cinghia e finalmente riuscimmo a uscire.",
      "desde": 29.64,
-     "hasta": 33.98
+     "hasta": 33.98,
+     "dibujo": "tuky-09-2.jpg",
+     "proporcion": 1.392
     },
     {
      "t": "Persi un po' di pelo e tutta la mia dignità.",
@@ -1398,12 +1402,16 @@
     {
      "t": "Nessuno ci inseguì apertamente, ma vedemmo l'auto nera passare lentamente davanti al cancello.",
      "desde": 42.15,
-     "hasta": 49.6
+     "hasta": 49.6,
+     "dibujo": "tuky-09-3.jpg",
+     "proporcion": 1.395
     },
     {
      "t": "Ferri ci portò in una piccola officina di un amico.",
      "desde": 49.6,
-     "hasta": 53.73
+     "hasta": 53.73,
+     "dibujo": "tuky-09-4.jpg",
+     "proporcion": 1.395
     },
     {
      "t": "Lì ci spiegò che Orizzonte aveva continuato i test di NORA senza il suo consenso.",
@@ -1423,7 +1431,9 @@
     {
      "t": "«Sono simulazioni visive. Il sistema costruisce una scena probabile usando mappe, immagini e modelli tridimensionali. Quando sembra una foto vera, le persone ci credono di più.»",
      "desde": 77.44,
-     "hasta": 91.11
+     "hasta": 91.11,
+     "dibujo": "tuky-09-5.jpg",
+     "proporcion": 1.351
     },
     {
      "t": "«Ma alcune immagini erano identiche alla realtà», dissi.",
@@ -1438,7 +1448,9 @@
     {
      "t": "Ferri ci mostrò un documento: NORA era collegata a un progetto pilota chiamato SPECCHIO.",
      "desde": 105.56,
-     "hasta": 112.18
+     "hasta": 112.18,
+     "dibujo": "tuky-09-6.jpg",
+     "proporcion": 1.351
     },
     {
      "t": "«Questo», disse, «è il vero motivo per cui me ne sono andato.»",
