@@ -143,10 +143,22 @@ por renglón.
 la frase de cada uno, y correrlo. Cada dibujo se ve justo arriba de su frase.
 
 **El cuaderno que hace las voces** está en `scripts/ferrante_novela_colab.ipynb`
-(Qwen3-TTS, GPU T4, clonado de voz). Guarda adentro el texto hablado, que no es
-igual al de `racconti.json`: los números van escritos con letras para que el
-modelo los lea bien. Deja en Drive, por capítulo, el MP3 y un JSON con en qué
-segundo arranca cada fragmento, que es lo que come `armar_novela.py`.
+(Qwen3-TTS, GPU T4, clonado de voz). Deja en Drive, por capítulo, el MP3 y un
+JSON con en qué segundo arranca cada fragmento, que es lo que come
+`armar_novela.py`.
+
+Ese cuaderno **no se edita a mano**: lo escribe
+
+```bash
+python3 scripts/armar_cuaderno_novela.py ferrante
+```
+
+a partir de `racconti.json`. En Colab no hay repo, así que el texto tiene que
+viajar adentro del cuaderno, y una copia escrita a mano se queda vieja en
+silencio. Lo único que cambia respecto de la novela son los años, que van con
+letras porque «1990» el modelo lo lee mal; dos asserts comprueban que no se
+pierda ni un renglón ni una palabra. Se verificó contra el cuaderno hecho a
+mano que grabó la primera tanda: reproduce los 141 fragmentos idénticos.
 
 **Cuidado con la primera palabra de un fragmento**: en la primera tanda de voces,
 el modelo se comió «Riccardo» en cuatro de los seis fragmentos que empezaban con
