@@ -55,7 +55,7 @@ void main() {
       expect(
         catalogo.lecturas[i].renglones.map((r) => r.texto).toList(),
         (cuentos[i]['lineas'] as List).map((l) => l['it']).toList(),
-        reason: 'si cambió la novela, correr scripts/armar_tuky.py',
+        reason: 'si cambió la novela, correr scripts/armar_novela.py tuky',
       );
     }
   });

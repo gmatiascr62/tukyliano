@@ -119,16 +119,33 @@ Los cuatro audios van adentro del APK (27 MB) a propósito: un podcast se escuch
 sin internet y sin gastar datos. Si algún día son cuarenta episodios habrá que
 bajarlos a demanda.
 
-## La novela de Tuky para escuchar
+## Las novelas para escuchar
 
-Está en Escuchar, al lado de Pinocchio. El texto es el de Racconti; la voz se hizo
-con Qwen3-TTS en Colab y los MP3 se bajan de la rama `audios-tuky`, que no hay que
-borrar ni mergear: no van en el APK.
-El catálogo con los tiempos lo arma `scripts/armar_tuky.py`.
+Las dos están en Escuchar, al lado de Pinocchio: «Tuky e il messaggio di domani»
+y «Il segreto dei Ferrante». El texto es el de Racconti —no se escribe dos veces—,
+las voces se hicieron en Colab y los MP3 se bajan de una rama por novela,
+`audios-tuky` y `audios-ferrante`, que no hay que borrar ni mergear: no van en el
+APK.
 
-**Para sumar dibujos a un capítulo**: dejar los recortes en `flutter_app/assets/tuky/`,
-anotar en `DIBUJOS`, en ese script, con qué empieza la frase de cada uno, y correrlo.
-Cada dibujo se ve justo arriba de su frase.
+El catálogo con los tiempos lo arma un solo script para las dos:
+
+```bash
+python3 scripts/armar_novela.py tuky      CARPETA_DEL_COLAB
+python3 scripts/armar_novela.py ferrante  CARPETA_DEL_COLAB
+```
+
+Si se corrige una frase en `racconti.json` hay que volver a correrlo, y si alguien
+se olvida lo dice `flutter_app/test/catalogo_novela_test.dart`, que compara renglón
+por renglón.
+
+**Para sumar dibujos a un capítulo**: dejar los recortes en
+`flutter_app/assets/<novela>/`, anotar en `DIBUJOS`, en ese script, con qué empieza
+la frase de cada uno, y correrlo. Cada dibujo se ve justo arriba de su frase.
+
+**Al reemplazar un audio por otro con el mismo nombre**: el que ya lo bajó se queda
+con el viejo. La app da por bueno cualquier archivo que ya exista, sin mirar el
+tamaño (`Descargas.bajar`), así que la voz vieja quedaría corriendo contra los
+tiempos nuevos. Hay que borrar la descarga en la app y bajarla de nuevo.
 
 ## Correr los tests
 

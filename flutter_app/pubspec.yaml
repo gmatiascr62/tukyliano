@@ -105,13 +105,13 @@ flutter:
 
     # La novela de Tuky para escuchar: el texto con sus tiempos y los dibujos
     # de las escenas. Los 47 MB de audio se bajan de la rama audios-tuky. Lo arma
-    # scripts/armar_tuky.py.
+    # scripts/armar_novela.py.
     - assets/tuky.json
     - assets/tuky/
 
     # «Il segreto dei Ferrante» para escuchar: el texto con sus tiempos. Los
-    # 17 MB de audio se bajan de la rama audios-ferrante. Lo arma
-    # scripts/armar_catalogo_novela.py a partir de racconti.json.
+    # 22 MB de audio se bajan de la rama audios-ferrante. Lo arma
+    # scripts/armar_novela.py a partir de racconti.json.
     - assets/ferrante.json
 
     # Las emisoras italianas en vivo. Es un archivo y no código porque las
