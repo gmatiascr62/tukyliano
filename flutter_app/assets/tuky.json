@@ -1210,7 +1210,9 @@
     {
      "t": "La nuova fotografia mostrava una vecchia carrozza ferroviaria, coperta di polvere, e un uomo con un cappotto grigio.",
      "desde": 4.27,
-     "hasta": 13.31
+     "hasta": 13.31,
+     "dibujo": "tuky-08-1.jpg",
+     "proporcion": 1.372
     },
     {
      "t": "Sotto c'era scritto: «Domani, 15:30».",
@@ -1225,7 +1227,9 @@
     {
      "t": "Il giorno seguente arrivammo con mezz'ora di anticipo.",
      "desde": 24.84,
-     "hasta": 28.89
+     "hasta": 28.89,
+     "dibujo": "tuky-08-2.jpg",
+     "proporcion": 1.372
     },
     {
      "t": "«E se fosse una trappola?» mi chiese.",
@@ -1240,7 +1244,9 @@
     {
      "t": "Alle 15:30 un uomo con un cappotto grigio entrò nella carrozza.",
      "desde": 36.56,
-     "hasta": 42.29
+     "hasta": 42.29,
+     "dibujo": "tuky-08-3.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Era Leonardo Ferri.",
@@ -1250,7 +1256,9 @@
     {
      "t": "«Avete trovato il quaderno», disse senza salutarci.",
      "desde": 44.77,
-     "hasta": 49.16
+     "hasta": 49.16,
+     "dibujo": "tuky-08-4.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "«Solo una pagina», rispose Giulia.",
@@ -1275,7 +1283,9 @@
     {
      "t": "Analizzava dati del traffico, meteo, lavori pubblici e segnali dei sensori autorizzati.",
      "desde": 64.82,
-     "hasta": 71.6
+     "hasta": 71.6,
+     "dibujo": "tuky-08-5.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Nei test riusciva a individuare situazioni rischiose prima che accadessero.",
@@ -1315,7 +1325,9 @@
     {
      "t": "Un'auto nera si fermò davanti al museo.",
      "desde": 109.2,
-     "hasta": 112.68
+     "hasta": 112.68,
+     "dibujo": "tuky-08-6.jpg",
+     "proporcion": 1.366
     },
     {
      "t": "Ferri impallidì.",
@@ -1341,7 +1353,9 @@
     {
      "t": "Uscimmo dalla carrozza dalla porta posteriore.",
      "desde": 5.24,
-     "hasta": 8.87
+     "hasta": 8.87,
+     "dibujo": "tuky-09-1.jpg",
+     "proporcion": 1.392
     },
     {
      "t": "Ferri conosceva un passaggio tra due capannoni.",
@@ -1371,7 +1385,9 @@
     {
      "t": "Giulia tirò la cinghia e finalmente riuscimmo a uscire.",
      "desde": 29.64,
-     "hasta": 33.98
+     "hasta": 33.98,
+     "dibujo": "tuky-09-2.jpg",
+     "proporcion": 1.392
     },
     {
      "t": "Persi un po' di pelo e tutta la mia dignità.",
@@ -1386,12 +1402,16 @@
     {
      "t": "Nessuno ci inseguì apertamente, ma vedemmo l'auto nera passare lentamente davanti al cancello.",
      "desde": 42.15,
-     "hasta": 49.6
+     "hasta": 49.6,
+     "dibujo": "tuky-09-3.jpg",
+     "proporcion": 1.395
     },
     {
      "t": "Ferri ci portò in una piccola officina di un amico.",
      "desde": 49.6,
-     "hasta": 53.73
+     "hasta": 53.73,
+     "dibujo": "tuky-09-4.jpg",
+     "proporcion": 1.395
     },
     {
      "t": "Lì ci spiegò che Orizzonte aveva continuato i test di NORA senza il suo consenso.",
@@ -1411,7 +1431,9 @@
     {
      "t": "«Sono simulazioni visive. Il sistema costruisce una scena probabile usando mappe, immagini e modelli tridimensionali. Quando sembra una foto vera, le persone ci credono di più.»",
      "desde": 77.44,
-     "hasta": 91.11
+     "hasta": 91.11,
+     "dibujo": "tuky-09-5.jpg",
+     "proporcion": 1.351
     },
     {
      "t": "«Ma alcune immagini erano identiche alla realtà», dissi.",
@@ -1426,7 +1448,9 @@
     {
      "t": "Ferri ci mostrò un documento: NORA era collegata a un progetto pilota chiamato SPECCHIO.",
      "desde": 105.56,
-     "hasta": 112.18
+     "hasta": 112.18,
+     "dibujo": "tuky-09-6.jpg",
+     "proporcion": 1.351
     },
     {
      "t": "«Questo», disse, «è il vero motivo per cui me ne sono andato.»",
@@ -1452,12 +1476,16 @@
     {
      "t": "Invece di limitarsi a prevedere un evento, il sistema inviava informazioni a una persona e misurava come cambiavano le sue decisioni.",
      "desde": 9.67,
-     "hasta": 20.49
+     "hasta": 20.49,
+     "dibujo": "tuky-10-1.jpg",
+     "proporcion": 1.383
     },
     {
      "t": "«In pratica», disse Giulia, «NORA studia le persone mentre cercano di evitare il futuro che ha mostrato loro.»",
      "desde": 20.49,
-     "hasta": 29.84
+     "hasta": 29.84,
+     "dibujo": "tuky-10-2.jpg",
+     "proporcion": 1.388
     },
     {
      "t": "«Esatto», rispose Ferri.",
@@ -1492,7 +1520,9 @@
     {
      "t": "«Non posso dimostrare chi abbia autorizzato tutto», disse. «Per questo ho conservato gli appunti.»",
      "desde": 58.8,
-     "hasta": 67.58
+     "hasta": 67.58,
+     "dibujo": "tuky-10-3.jpg",
+     "proporcion": 1.38
     },
     {
      "t": "Giulia chiese se NORA fosse capace di scegliere autonomamente i destinatari dei messaggi.",
@@ -1517,7 +1547,9 @@
     {
      "t": "«Tu pubblichi spesso fotografie con posizione e orario. Ti muovi molto in città. E, quando hai ricevuto il primo messaggio, sei intervenuto.»",
      "desde": 86.82,
-     "hasta": 98.65
+     "hasta": 98.65,
+     "dibujo": "tuky-10-4.jpg",
+     "proporcion": 1.385
     },
     {
      "t": "Mi sentii sciocco.",
@@ -1532,12 +1564,16 @@
     {
      "t": "Non avevo considerato quante informazioni potessero rivelare.",
      "desde": 107.22,
-     "hasta": 111.93
+     "hasta": 111.93,
+     "dibujo": "tuky-10-5.jpg",
+     "proporcion": 1.364
     },
     {
      "t": "Quella sera decidemmo di andare a Milano.",
      "desde": 111.93,
-     "hasta": 115.19
+     "hasta": 115.19,
+     "dibujo": "tuky-10-6.jpg",
+     "proporcion": 1.369
     },
     {
      "t": "Lì c'era la sede centrale di Orizzonte, e lì forse avremmo trovato i registri di SPECCHIO.",

@@ -55,7 +55,7 @@ void main() {
       expect(
         catalogo.lecturas[i].renglones.map((r) => r.texto).toList(),
         (cuentos[i]['lineas'] as List).map((l) => l['it']).toList(),
-        reason: 'si cambió la novela, correr scripts/armar_tuky.py',
+        reason: 'si cambió la novela, correr scripts/armar_novela.py tuky',
       );
     }
   });
@@ -73,7 +73,7 @@ void main() {
     }
   });
 
-  test('cada dibujo existe, y los siete primeros capítulos tienen los suyos', () {
+  test('cada dibujo existe, y los diez primeros capítulos tienen los suyos', () {
     for (final capitulo in catalogo.lecturas) {
       for (final renglon in capitulo.renglones.where((r) => r.tieneDibujo)) {
         expect(File('assets/tuky/${renglon.dibujo}').existsSync(), isTrue,
@@ -81,7 +81,7 @@ void main() {
         expect(renglon.proporcion, inInclusiveRange(0.5, 3));
       }
     }
-    final cuantos = [5, 5, 5, 5, 6, 6, 6];
+    final cuantos = [5, 5, 5, 5, 6, 6, 6, 6, 6, 6];
     for (var i = 0; i < cuantos.length; i++) {
       final capitulo = catalogo.lecturas[i];
       expect(capitulo.renglones.where((r) => r.tieneDibujo).length,

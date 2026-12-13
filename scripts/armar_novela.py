@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Arma flutter_app/assets/tuky.json: la novela de Tuky para la sección Escuchar.
+"""Arma el catálogo de una novela para la sección Escuchar.
 
-    python3 scripts/armar_tuky.py CARPETA
+    python3 scripts/armar_novela.py NOVELA CARPETA
 
-CARPETA tiene, por capítulo, tuky-NN.mp3 y tuky-NN.json, que es lo que deja el
-cuaderno de Colab que hizo las voces (Qwen3-TTS). Los MP3 son los mismos que
-están en la rama audios-tuky, de donde los baja la app.
+NOVELA es una de las claves de NOVELAS, acá abajo. CARPETA tiene, por
+capítulo, NN.mp3 y NN.json, que es lo que deja el cuaderno de Colab que hizo
+las voces. Los MP3 son los mismos que están en la rama de audios de esa
+novela, de donde los baja la app.
 
 El texto sale de racconti.json y no de acá: es la misma novela que se lee en
-Racconti, y con dos copias a mano una se iba a quedar vieja.
+Racconti, y con dos copias a mano una se iba a quedar vieja. La otra mitad de
+esa decisión es test/catalogo_novela_test.dart, que compara renglón por
+renglón y avisa si alguien cambió el texto y no volvió a correr esto.
 
 El JSON del cuaderno dice en qué segundo arranca cada fragmento, y eso es
 exacto. Pero un fragmento trae hasta cinco frases. Para separarlas se buscan
@@ -24,7 +27,30 @@ import sys
 from pathlib import Path
 
 ASSETS = Path(__file__).resolve().parent.parent / 'flutter_app' / 'assets'
-BASE = 'https://raw.githubusercontent.com/gmatiascr62/tukyliano/audios-tuky'
+RAMAS = 'https://raw.githubusercontent.com/gmatiascr62/tukyliano'
+
+# Las dos novelas largas. Las dos se leen en Racconti y se escuchan en
+# Escuchar, y las dos salen de acá para que no se separen.
+NOVELAS = {
+    'tuky': {
+        'serie': 'tuky-e-il-messaggio-di-domani',
+        'salida': 'tuky.json',
+        'rama': 'audios-tuky',
+        'dibujos': 'tuky',
+        'titulo': 'Tuky e il messaggio di domani',
+        'credito': 'Novela escrita para Due Parole. La voz de Tuky está '
+                   'hecha con inteligencia artificial (Qwen3-TTS).',
+    },
+    'ferrante': {
+        'serie': 'il-segreto-dei-ferrante',
+        'salida': 'ferrante.json',
+        'rama': 'audios-ferrante',
+        'dibujos': 'ferrante',
+        'titulo': 'Il segreto dei Ferrante',
+        'credito': 'Novela escrita para Due Parole. La voz está hecha con '
+                   'inteligencia artificial.',
+    },
+}
 
 # Qué dibujo va en cada capítulo y con qué empieza la frase que ilustra. El
 # dibujo se muestra justo arriba de esa frase. La proporción es ancho / alto.
@@ -81,6 +107,30 @@ DIBUJOS = {
         ('tuky-07-5.jpg', 'Sul retro della pagina'),
         ('tuky-07-6.jpg', 'La bibliotecaria ci disse'),
     ],
+    'tuky-08': [
+        ('tuky-08-1.jpg', 'La nuova fotografia mostrava'),
+        ('tuky-08-2.jpg', 'Il giorno seguente arrivammo'),
+        ('tuky-08-3.jpg', 'Alle 15:30 un uomo'),
+        ('tuky-08-4.jpg', '«Avete trovato il quaderno»'),
+        ('tuky-08-5.jpg', 'Analizzava dati del traffico'),
+        ('tuky-08-6.jpg', "Un'auto nera si fermò"),
+    ],
+    'tuky-09': [
+        ('tuky-09-1.jpg', 'Uscimmo dalla carrozza'),
+        ('tuky-09-2.jpg', 'Giulia tirò la cinghia'),
+        ('tuky-09-3.jpg', 'Nessuno ci inseguì'),
+        ('tuky-09-4.jpg', 'Ferri ci portò in una piccola officina'),
+        ('tuky-09-5.jpg', '«Sono simulazioni visive.'),
+        ('tuky-09-6.jpg', 'Ferri ci mostrò un documento'),
+    ],
+    'tuky-10': [
+        ('tuky-10-1.jpg', 'Invece di limitarsi a prevedere'),
+        ('tuky-10-2.jpg', '«In pratica»'),
+        ('tuky-10-3.jpg', '«Non posso dimostrare'),
+        ('tuky-10-4.jpg', '«Tu pubblichi spesso fotografie'),
+        ('tuky-10-5.jpg', 'Non avevo considerato'),
+        ('tuky-10-6.jpg', 'Quella sera decidemmo'),
+    ],
 }
 
 
@@ -134,14 +184,14 @@ def repartir(frases, empieza, termina, todas):
     return arranques, peor
 
 
-def proporcion(dibujo):
+def proporcion(dibujos, dibujo):
     ancho, alto = correr('ffprobe', '-v', 'error', '-show_entries',
                          'stream=width,height', '-of', 'csv=p=0',
-                         str(ASSETS / 'tuky' / dibujo)).stdout.strip().split(',')
+                         str(dibujos / dibujo)).stdout.strip().split(',')
     return round(int(ancho) / int(alto), 3)
 
 
-def capitulo(cuento, numero, carpeta):
+def capitulo(cuento, numero, carpeta, dibujos):
     mp3 = carpeta / f"{cuento['id']}.mp3"
     fragmentos = json.loads((carpeta / f"{cuento['id']}.json").read_text())['fragmentos']
     dura = float(correr('ffprobe', '-v', 'error', '-show_entries',
@@ -166,7 +216,7 @@ def capitulo(cuento, numero, carpeta):
         donde = [r for r in renglones if r['t'].startswith(empieza_con)]
         assert len(donde) == 1, (dibujo, empieza_con, len(donde))
         donde[0]['dibujo'] = dibujo
-        donde[0]['proporcion'] = proporcion(dibujo)
+        donde[0]['proporcion'] = proporcion(dibujos, dibujo)
 
     titulo = re.sub(r'^Capitolo \d+ · ', '', cuento['titulo'])
     return {
@@ -182,21 +232,27 @@ def capitulo(cuento, numero, carpeta):
 
 
 def main():
-    carpeta = Path(sys.argv[1])
+    cual = sys.argv[1]
+    if cual not in NOVELAS:
+        raise SystemExit(f'novelas: {", ".join(NOVELAS)}')
+    quien = NOVELAS[cual]
+    carpeta = Path(sys.argv[2])
     cuentos = json.loads((ASSETS / 'racconti.json').read_text())['racconti']
-    novela = [c for c in cuentos if c.get('serie') == 'tuky-e-il-messaggio-di-domani']
+    novela = [c for c in cuentos if c.get('serie') == quien['serie']]
+    if not novela:
+        raise SystemExit(f"racconti.json no tiene la serie {quien['serie']}")
     datos = {
         'version': 1,
-        'base': BASE,
-        'titulo': 'Tuky e il messaggio di domani',
-        'credito': 'Novela escrita para Due Parole. La voz de Tuky está hecha '
-                   'con inteligencia artificial (Qwen3-TTS).',
-        'deQuien': 'Tuky e il messaggio di domani',
-        'capitulos': [capitulo(c, n, carpeta) for n, c in enumerate(novela, 1)],
+        'base': f"{RAMAS}/{quien['rama']}",
+        'titulo': quien['titulo'],
+        'credito': quien['credito'],
+        'deQuien': quien['titulo'],
+        'capitulos': [capitulo(c, n, carpeta, ASSETS / quien['dibujos'])
+                      for n, c in enumerate(novela, 1)],
     }
-    (ASSETS / 'tuky.json').write_text(
+    (ASSETS / quien['salida']).write_text(
         json.dumps(datos, ensure_ascii=False, indent=1) + '\n')
-    print(len(datos['capitulos']), 'capítulos,',
+    print(quien['salida'] + ':', len(datos['capitulos']), 'capítulos,',
           sum(len(c['renglones']) for c in datos['capitulos']), 'frases')
 
 
