@@ -143,10 +143,9 @@ por renglón.
 la frase de cada uno, y correrlo. Cada dibujo se ve justo arriba de su frase.
 
 **El cuaderno que hace las voces** está en `scripts/ferrante_novela_colab.ipynb`
-(Qwen3-TTS, GPU T4, clonado de voz). Se ejecuta entero: se frena una vez para
-hacer escuchar cuatro narradores y se elige con el botón de abajo de cada uno;
-la elección queda guardada en Drive, así que no vuelve a preguntar. Deja en
-Drive, por capítulo, el MP3 y un
+(Qwen3-TTS, GPU T4, clonado de voz). Se ejecuta entero: se frena una vez después
+de hacer escuchar cuatro narradores, se pone el número del elegido en `VOZ`, en
+la celda de abajo, y sigue. Deja en Drive, por capítulo, el MP3 y un
 JSON con en qué segundo arranca cada fragmento, que es lo que come
 `armar_novela.py`.
 
