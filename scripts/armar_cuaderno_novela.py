@@ -157,14 +157,94 @@ import torch
 print("GPU:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "NO HAY GPU: activala en Entorno de ejecución")
 '''
 
+VOZ = '''\
+import gc, torch
+import soundfile as sf
+from IPython.display import Audio, display
+from qwen_tts import Qwen3TTSModel
+
+CAMBIAR_VOZ = False   # True = tirar la voz ya elegida y volver a probar las cuatro
+
+# Si los botones no andan, poné acá el número y volvé a correr SOLO esta celda.
+A_MANO = 0
+
+LENTO = (" Native Italian speaker with a standard Italian accent. Speaks very slowly and calmly, with long pauses "
+         "between sentences, pronouncing every word clearly, as if reading aloud to someone who is learning Italian.")
+VOCES = [
+    ("Narrador grave", "Mature man, about 55 years old, deep, warm and slightly husky voice, "
+     "the narrator of an elegant mystery novel set among Tuscan vineyards. Serious and quietly intriguing."),
+    ("Narrador cálido", "Man around 40, warm, clear and friendly baritone voice, a patient storyteller "
+     "who makes every scene easy to follow."),
+    ("Narradora serena", "Woman around 45, warm, low and velvety voice, calm and elegant, "
+     "the narrator of a family mystery, gently suspenseful."),
+    ("Narradora clara", "Woman around 35, clear, bright and gentle voice, a patient and kind storyteller, "
+     "like a teacher reading a novel to her class."),
+]
+# La voz copia el ritmo de esta muestra: frases cortas, con pausas
+TEXTO_REF = ("Pioveva sulla collina. La villa era silenziosa. Nessuno parlava. "
+             "Poi, piano piano, qualcuno aprì la porta. E tutti si voltarono.")
+
+VOZ_WAV, VOZ_TXT = f"{DIR}/voz_narratore.wav", f"{DIR}/voz_narratore.json"
+ELEGIDA = f"{DIR}/voces/elegida.json"
+if CAMBIAR_VOZ:
+    for f in (VOZ_WAV, VOZ_TXT, ELEGIDA):
+        if os.path.exists(f): os.remove(f)
+
+# Las cuatro muestras se hacen una sola vez y quedan en Drive.
+if not os.path.exists(f"{DIR}/voces/voz_{len(VOCES)}.wav"):
+    tipo = torch.bfloat16 if torch.cuda.get_device_capability()[0] >= 8 else torch.float32
+    disenio = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+                                            device_map="cuda:0", dtype=tipo, attn_implementation="sdpa")
+    for i, (_, como) in enumerate(VOCES, 1):
+        with torch.no_grad():
+            wavs, sr = disenio.generate_voice_design(text=TEXTO_REF, language="Italian",
+                                                     instruct=como + LENTO, max_new_tokens=500)
+        sf.write(f"{DIR}/voces/voz_{i}.wav", wavs[0], sr)
+    del disenio; gc.collect(); torch.cuda.empty_cache()
+
+def quedarse_con(n):
+    """Deja fija la voz n para toda la novela."""
+    with open(ELEGIDA, "w") as f: json.dump({"voz": n}, f)
+    shutil.copy(f"{DIR}/voces/voz_{n}.wav", VOZ_WAV)
+    with open(VOZ_TXT, "w") as f: json.dump({"texto": TEXTO_REF}, f)
+
+if A_MANO:
+    quedarse_con(A_MANO)
+elif os.path.exists(ELEGIDA) and not os.path.exists(VOZ_WAV):
+    quedarse_con(json.load(open(ELEGIDA))["voz"])
+
+if os.path.exists(VOZ_WAV):
+    print("Esta es la voz de toda la novela. Para cambiarla, CAMBIAR_VOZ = True.")
+    display(Audio(VOZ_WAV))
+else:
+    # Escuchás las cuatro y elegís acá mismo, con el botón de abajo de cada una.
+    try:
+        import ipywidgets as widgets
+    except ImportError:
+        widgets = None
+    for i, (nombre, _) in enumerate(VOCES, 1):
+        print(f"Voz {i} - {nombre}")
+        display(Audio(f"{DIR}/voces/voz_{i}.wav"))
+        if widgets:
+            b = widgets.Button(description=f"Quiero la {i}: {nombre}",
+                               layout=widgets.Layout(width="260px"))
+            salida = widgets.Output()
+            def tocado(_, n=i, s=salida):
+                quedarse_con(n)
+                with s: print(f"Listo: voz {n}. Ahora «Entorno de ejecución → Ejecutar todas».")
+            b.on_click(tocado)
+            display(widgets.VBox([b, salida]))
+        print()
+    if widgets:
+        raise SystemExit("Escuchá las cuatro, tocá el botón de la que te guste y después «Ejecutar todas».")
+    raise SystemExit("Escuchá las cuatro, poné su número en A_MANO (arriba, en esta misma celda) y corré esta celda.")
+'''
+
 AJUSTES = '''\
 from google.colab import drive
 import json, os, shutil
 drive.mount("/content/drive")
 
-# La primera vez dejalo en 0: se crean 4 narradores y se para para que elijas.
-# Después poné el número y otra vez "Ejecutar todas".
-VOZ_ELEGIDA = {voz}
 VELOCIDAD = 0.90           # 1.0 = como sale. Más bajo = más lento. Menos de 0.80 suena estirado
 CAPITULOS = range(1, {cuantos})   # para hacer solo algunos: [1, 2]
 
@@ -211,8 +291,8 @@ def armar(cual):
     md(f"# {quien['titulo']}: los {len(caps)} capítulos, narrados despacio\n\n"
        "1. **Entorno de ejecución → Cambiar tipo → GPU T4**\n"
        "2. **Entorno de ejecución → Ejecutar todas**, y aceptá el permiso de Drive\n"
-       "3. Se para en la celda 3 con 4 narradores. Poné el número del que te guste "
-       "en `VOZ_ELEGIDA` (celda 2) y otra vez **Ejecutar todas**.\n\n"
+       "3. Se para en la celda 3 y te hace escuchar cuatro narradores. Tocá el "
+       "botón de abajo del que te guste y volvé a hacer **Ejecutar todas**.\n\n"
        "Si se corta, volvé a hacer **Ejecutar todas**: sigue donde quedó.\n\n"
        "Este cuaderno lo escribe `scripts/armar_cuaderno_novela.py` a partir de\n"
        "`racconti.json`. No editar el texto acá: se corrige en la novela y se\n"
@@ -221,10 +301,10 @@ def armar(cual):
     code(INSTALAR)
     md('## 2. Drive y texto')
     code(AJUSTES.format(
-        voz=2, cuantos=len(caps) + 1, carpeta=quien['carpeta_drive'],
+        cuantos=len(caps) + 1, carpeta=quien['carpeta_drive'],
         texto=json.dumps(caps, ensure_ascii=False, indent=1)))
     md('## 3. Elegir el narrador')
-    code(plantilla['voz'])
+    code(VOZ)
     md('## 4. Generar los capítulos\n'
        'Cada MP3 aparece en Drive apenas termina, así que podés ir escuchando.')
     code(plantilla['generar'])
