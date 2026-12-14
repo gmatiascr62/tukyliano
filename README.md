@@ -142,6 +142,45 @@ por renglón.
 `flutter_app/assets/<novela>/`, anotar en `DIBUJOS`, en ese script, con qué empieza
 la frase de cada uno, y correrlo. Cada dibujo se ve justo arriba de su frase.
 
+**El cuaderno que hace las voces** está en `scripts/ferrante_novela_colab.ipynb`
+(Qwen3-TTS, GPU T4, clonado de voz). Se ejecuta entero: se frena una vez después
+de hacer escuchar cuatro narradores, se pone el número del elegido en `VOZ`, en
+la celda de abajo, y sigue. Deja en Drive, por capítulo, el MP3 y un
+JSON con en qué segundo arranca cada fragmento, que es lo que come
+`armar_novela.py`.
+
+Ese cuaderno **no se edita a mano**: lo escribe
+
+```bash
+python3 scripts/armar_cuaderno_novela.py ferrante
+```
+
+a partir de `racconti.json`. En Colab no hay repo, así que el texto tiene que
+viajar adentro del cuaderno, y una copia escrita a mano se queda vieja en
+silencio. Lo único que cambia respecto de la novela son los años, que van con
+letras porque «1990» el modelo lo lee mal; dos asserts comprueban que no se
+pierda ni un renglón ni una palabra. Se verificó contra el cuaderno hecho a
+mano que grabó la primera tanda: reproduce los 141 fragmentos idénticos.
+
+**Para rehacer un capítulo solo** está `scripts/un_capitulo_colab.ipynb`, que
+lo escribe `scripts/armar_cuaderno_capitulo.py`. Se le sube el `.txt` de un
+capítulo y devuelve su mp3 y su json de tiempos. El `.txt` sale de
+
+```bash
+python3 scripts/armar_cuaderno_novela.py ferrante --txt CARPETA
+```
+
+—un renglón por frase, el primero es el título— así que es el mismo texto que
+usa el cuaderno grande. Trocea igual que aquél: comprobado contra los 141
+fragmentos de los diez capítulos.
+
+**Cuidado con la primera palabra de un fragmento**: en la primera tanda de voces,
+el modelo se comió «Riccardo» en cuatro de los seis fragmentos que empezaban con
+esa palabra, y la dijo bien en todos los lugares donde iba en medio de la frase.
+El control `sospechoso()` del cuaderno no lo agarra: perder nueve caracteres de
+cien casi no mueve los caracteres por segundo. Si se nota una palabra faltante,
+conviene correr el límite del fragmento para que no arranque con ella.
+
 **Al reemplazar un audio por otro con el mismo nombre**: el que ya lo bajó se queda
 con el viejo. La app da por bueno cualquier archivo que ya exista, sin mirar el
 tamaño (`Descargas.bajar`), así que la voz vieja quedaría corriendo contra los
