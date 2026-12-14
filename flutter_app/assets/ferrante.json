@@ -9,235 +9,235 @@
    "id": "ferrante_01",
    "titulo": "1. Il testamento",
    "archivo": "ferrante-01.mp3",
-   "segundos": 168,
-   "bytes": 2695880,
+   "segundos": 183,
+   "bytes": 2932445,
    "tituloDesde": 0.0,
-   "tituloHasta": 4.14,
+   "tituloHasta": 4.78,
    "renglones": [
     {
      "t": "Pioveva sulla collina di Montalcino.",
-     "desde": 4.14,
-     "hasta": 7.11
+     "desde": 4.78,
+     "hasta": 8.14
     },
     {
      "t": "La villa dei Ferrante era piena di gente vestita di nero.",
-     "desde": 7.11,
-     "hasta": 10.86
+     "desde": 8.14,
+     "hasta": 12.28
     },
     {
      "t": "Vittorio Ferrante era morto giovedì notte.",
-     "desde": 10.86,
-     "hasta": 14.32
+     "desde": 12.28,
+     "hasta": 16.0
     },
     {
      "t": "Aveva ottantatré anni e trecento ettari di vigna.",
-     "desde": 14.32,
-     "hasta": 18.7
+     "desde": 16.0,
+     "hasta": 20.64
     },
     {
      "t": "Il notaio è arrivato alle cinque.",
-     "desde": 18.7,
-     "hasta": 21.26
+     "desde": 20.64,
+     "hasta": 23.58
     },
     {
      "t": "Aveva una borsa di pelle e la faccia di chi sa qualcosa.",
-     "desde": 21.26,
-     "hasta": 25.46
+     "desde": 23.58,
+     "hasta": 28.5
     },
     {
      "t": "Riccardo, il figlio maggiore, guardava l'orologio.",
-     "desde": 25.46,
-     "hasta": 28.68
+     "desde": 28.5,
+     "hasta": 32.99
     },
     {
      "t": "«Cominciamo,» ha detto. «Ho una riunione a Firenze.»",
-     "desde": 28.68,
-     "hasta": 33.8
+     "desde": 32.99,
+     "hasta": 38.12
     },
     {
      "t": "Stefano, il fratello minore, non ha detto niente.",
-     "desde": 33.8,
-     "hasta": 37.87
+     "desde": 38.12,
+     "hasta": 42.32
     },
     {
      "t": "Beveva il terzo bicchiere di vino del padre.",
-     "desde": 37.87,
-     "hasta": 41.07
+     "desde": 42.32,
+     "hasta": 45.36
     },
     {
      "t": "In fondo alla sala, Rosa serviva il caffè.",
-     "desde": 41.07,
-     "hasta": 44.94
+     "desde": 45.36,
+     "hasta": 48.94
     },
     {
      "t": "Era entrata in quella casa a diciannove anni.",
-     "desde": 44.94,
-     "hasta": 48.39
+     "desde": 48.94,
+     "hasta": 53.32
     },
     {
      "t": "Adesso ne aveva sessantotto.",
-     "desde": 48.39,
-     "hasta": 50.78
+     "desde": 53.32,
+     "hasta": 55.71
     },
     {
      "t": "Il notaio ha aperto la busta.",
-     "desde": 50.78,
-     "hasta": 53.68
+     "desde": 55.71,
+     "hasta": 59.52
     },
     {
      "t": "«Io, Vittorio Ferrante, sano di mente...»",
-     "desde": 53.68,
-     "hasta": 58.42
+     "desde": 59.52,
+     "hasta": 63.34
     },
     {
      "t": "«Salti,» ha detto Riccardo. «Vada alla vigna.»",
-     "desde": 58.42,
-     "hasta": 62.34
+     "desde": 63.34,
+     "hasta": 68.14
     },
     {
      "t": "Il notaio ha alzato gli occhi.",
-     "desde": 62.34,
-     "hasta": 64.98
+     "desde": 68.14,
+     "hasta": 70.66
     },
     {
      "t": "«La vigna, la villa e la cantina...»",
-     "desde": 64.98,
-     "hasta": 68.73
+     "desde": 70.66,
+     "hasta": 74.72
     },
     {
      "t": "Ha fatto una pausa troppo lunga.",
-     "desde": 68.73,
-     "hasta": 71.36
+     "desde": 74.72,
+     "hasta": 77.41
     },
     {
      "t": "«...vanno a Elena Ricci.»",
-     "desde": 71.36,
-     "hasta": 73.79
+     "desde": 77.41,
+     "hasta": 79.58
     },
     {
      "t": "Nessuno ha capito.",
-     "desde": 73.79,
-     "hasta": 75.68
+     "desde": 79.58,
+     "hasta": 81.4
     },
     {
      "t": "«Chi?» ha detto Stefano.",
-     "desde": 75.68,
-     "hasta": 78.84
+     "desde": 81.4,
+     "hasta": 84.52
     },
     {
      "t": "«Elena Ricci,» ha ripetuto il notaio.",
-     "desde": 78.84,
-     "hasta": 82.7
+     "desde": 84.52,
+     "hasta": 90.0
     },
     {
      "t": "«E chi sarebbe questa Elena Ricci?» ha gridato Riccardo.",
-     "desde": 82.7,
-     "hasta": 87.34
+     "desde": 90.0,
+     "hasta": 94.94
     },
     {
      "t": "«Non lo so. Io leggo quello che c'è scritto.»",
-     "desde": 87.34,
-     "hasta": 91.5
+     "desde": 94.94,
+     "hasta": 99.82
     },
     {
      "t": "Riccardo si è alzato e ha battuto la mano sul tavolo.",
-     "desde": 91.5,
-     "hasta": 96.11
+     "desde": 99.82,
+     "hasta": 104.04
     },
     {
      "t": "Un bicchiere è caduto sul pavimento.",
-     "desde": 96.11,
-     "hasta": 99.17
+     "desde": 104.04,
+     "hasta": 106.8
     },
     {
      "t": "«Questa è una follia. Mio padre era malato.»",
-     "desde": 99.17,
-     "hasta": 103.6
+     "desde": 106.8,
+     "hasta": 110.64
     },
     {
      "t": "«Suo padre ha firmato tre mesi fa,» ha detto il notaio.",
-     "desde": 103.6,
-     "hasta": 109.0
+     "desde": 110.64,
+     "hasta": 115.81
     },
     {
      "t": "«Davanti a due testimoni.»",
-     "desde": 109.0,
-     "hasta": 111.33
+     "desde": 115.81,
+     "hasta": 118.34
     },
     {
      "t": "«E a noi?» ha chiesto Stefano piano. «A noi cosa resta?»",
-     "desde": 111.33,
-     "hasta": 116.98
+     "desde": 118.34,
+     "hasta": 124.34
     },
     {
      "t": "«La casa di Firenze. E i soldi in banca.»",
-     "desde": 116.98,
-     "hasta": 121.48
+     "desde": 124.34,
+     "hasta": 128.99
     },
     {
      "t": "«I soldi in banca,» ha ripetuto Riccardo. «Ottantamila euro.»",
-     "desde": 121.48,
-     "hasta": 127.24
+     "desde": 128.99,
+     "hasta": 135.32
     },
     {
      "t": "«Ottantamila euro e trecento ettari a una sconosciuta.»",
-     "desde": 127.24,
-     "hasta": 131.38
+     "desde": 135.32,
+     "hasta": 140.74
     },
     {
      "t": "Nel silenzio si sentiva solo la pioggia.",
-     "desde": 131.38,
-     "hasta": 134.31
+     "desde": 140.74,
+     "hasta": 143.73
     },
     {
      "t": "Poi si è sentito un altro rumore.",
-     "desde": 134.31,
-     "hasta": 137.58
+     "desde": 143.73,
+     "hasta": 147.02
     },
     {
      "t": "In fondo alla sala, Rosa aveva lasciato cadere il vassoio.",
-     "desde": 137.58,
-     "hasta": 142.43
+     "desde": 147.02,
+     "hasta": 151.61
     },
     {
      "t": "Le tazze erano rotte per terra.",
-     "desde": 142.43,
-     "hasta": 145.09
+     "desde": 151.61,
+     "hasta": 154.59
     },
     {
      "t": "Rosa guardava il pavimento e non si muoveva.",
-     "desde": 145.09,
-     "hasta": 149.04
+     "desde": 154.59,
+     "hasta": 158.4
     },
     {
      "t": "Aveva le mani che tremavano.",
-     "desde": 149.04,
-     "hasta": 151.77
+     "desde": 158.4,
+     "hasta": 162.19
     },
     {
      "t": "«Rosa,» ha detto Stefano. «Tutto bene?»",
-     "desde": 151.77,
-     "hasta": 155.61
+     "desde": 162.19,
+     "hasta": 167.67
     },
     {
      "t": "Rosa ha alzato la testa lentamente.",
-     "desde": 155.61,
-     "hasta": 158.23
+     "desde": 167.67,
+     "hasta": 170.77
     },
     {
      "t": "«Sì,» ha detto. «Mi scusi.»",
-     "desde": 158.23,
-     "hasta": 161.7
+     "desde": 170.77,
+     "hasta": 174.82
     },
     {
      "t": "Ma non guardava lui.",
-     "desde": 161.7,
-     "hasta": 163.53
+     "desde": 174.82,
+     "hasta": 177.87
     },
     {
      "t": "Guardava la finestra, e fuori pioveva sempre più forte.",
-     "desde": 163.53,
-     "hasta": 168.46
+     "desde": 177.87,
+     "hasta": 183.25
     }
    ]
   },
@@ -245,245 +245,245 @@
    "id": "ferrante_02",
    "titulo": "2. L'arrivo",
    "archivo": "ferrante-02.mp3",
-   "segundos": 152,
-   "bytes": 2427968,
+   "segundos": 171,
+   "bytes": 2743946,
    "tituloDesde": 0.0,
-   "tituloHasta": 4.14,
+   "tituloHasta": 4.86,
    "renglones": [
     {
      "t": "Elena Ricci è arrivata il martedì mattina.",
-     "desde": 4.14,
-     "hasta": 7.9
+     "desde": 4.86,
+     "hasta": 9.95
     },
     {
      "t": "Non aveva una macchina.",
-     "desde": 7.9,
-     "hasta": 9.55
+     "desde": 9.95,
+     "hasta": 12.05
     },
     {
      "t": "È arrivata a piedi dalla strada, con una valigia piccola.",
-     "desde": 9.55,
-     "hasta": 13.92
+     "desde": 12.05,
+     "hasta": 16.88
     },
     {
      "t": "Riccardo la guardava dalla finestra del primo piano.",
-     "desde": 13.92,
-     "hasta": 17.86
+     "desde": 16.88,
+     "hasta": 21.68
     },
     {
      "t": "«Non sembra una ladra,» ha detto Stefano.",
-     "desde": 17.86,
-     "hasta": 21.78
+     "desde": 21.68,
+     "hasta": 25.3
     },
     {
      "t": "«Le ladre non sembrano mai ladre,» ha risposto Riccardo.",
-     "desde": 21.78,
-     "hasta": 26.14
+     "desde": 25.3,
+     "hasta": 30.86
     },
     {
      "t": "Elena si è fermata davanti al cancello.",
-     "desde": 26.14,
-     "hasta": 28.66
+     "desde": 30.86,
+     "hasta": 33.73
     },
     {
      "t": "È rimasta lì un minuto, senza suonare.",
-     "desde": 28.66,
-     "hasta": 32.04
+     "desde": 33.73,
+     "hasta": 37.56
     },
     {
      "t": "Guardava la villa come si guarda una fotografia vecchia.",
-     "desde": 32.04,
-     "hasta": 36.43
+     "desde": 37.56,
+     "hasta": 42.33
     },
     {
      "t": "Poi ha suonato.",
-     "desde": 36.43,
-     "hasta": 38.42
+     "desde": 42.33,
+     "hasta": 44.13
     },
     {
      "t": "Rosa è andata ad aprire.",
-     "desde": 38.42,
-     "hasta": 40.61
+     "desde": 44.13,
+     "hasta": 46.36
     },
     {
      "t": "Le due donne si sono guardate.",
-     "desde": 40.61,
-     "hasta": 43.26
+     "desde": 46.36,
+     "hasta": 49.34
     },
     {
      "t": "Rosa è diventata bianca.",
-     "desde": 43.26,
-     "hasta": 45.73
+     "desde": 49.34,
+     "hasta": 52.83
     },
     {
      "t": "«Buongiorno,» ha detto Elena. «Sono Elena Ricci.»",
-     "desde": 45.73,
-     "hasta": 50.42
+     "desde": 52.83,
+     "hasta": 58.63
     },
     {
      "t": "«Lo so chi è,» ha detto Rosa.",
-     "desde": 50.42,
-     "hasta": 53.6
+     "desde": 58.63,
+     "hasta": 62.08
     },
     {
      "t": "E si è girata subito verso la cucina.",
-     "desde": 53.6,
-     "hasta": 56.51
+     "desde": 62.08,
+     "hasta": 65.65
     },
     {
      "t": "Nel salotto, Riccardo non le ha dato la mano.",
-     "desde": 56.51,
-     "hasta": 60.0
+     "desde": 65.65,
+     "hasta": 69.83
     },
     {
      "t": "«Lei conosceva mio padre?»",
-     "desde": 60.0,
-     "hasta": 62.13
+     "desde": 69.83,
+     "hasta": 72.41
     },
     {
      "t": "«No,» ha detto Elena.",
-     "desde": 62.13,
-     "hasta": 65.22
+     "desde": 72.41,
+     "hasta": 75.38
     },
     {
      "t": "«Non l'ha mai visto?»",
-     "desde": 65.22,
-     "hasta": 67.46
+     "desde": 75.38,
+     "hasta": 78.6
     },
     {
      "t": "«Mai.»",
-     "desde": 67.46,
-     "hasta": 68.21
+     "desde": 78.6,
+     "hasta": 80.01
     },
     {
      "t": "«E allora perché le ha lasciato trecento ettari?»",
-     "desde": 68.21,
-     "hasta": 71.18
+     "desde": 80.01,
+     "hasta": 83.46
     },
     {
      "t": "«Non lo so.»",
-     "desde": 71.18,
-     "hasta": 72.28
+     "desde": 83.46,
+     "hasta": 85.21
     },
     {
      "t": "«Non lo sa,» ha ripetuto Riccardo.",
-     "desde": 72.28,
-     "hasta": 75.56
+     "desde": 85.21,
+     "hasta": 88.52
     },
     {
      "t": "«Non lo so,» ha detto Elena un'altra volta.",
-     "desde": 75.56,
-     "hasta": 79.26
+     "desde": 88.52,
+     "hasta": 93.54
     },
     {
      "t": "Aveva una voce calma che faceva rabbia.",
-     "desde": 79.26,
-     "hasta": 82.04
+     "desde": 93.54,
+     "hasta": 96.75
     },
     {
      "t": "Stefano le ha portato un bicchiere d'acqua.",
-     "desde": 82.04,
-     "hasta": 85.5
+     "desde": 96.75,
+     "hasta": 100.14
     },
     {
      "t": "«Ha fatto molta strada?»",
-     "desde": 85.5,
-     "hasta": 87.92
+     "desde": 100.14,
+     "hasta": 102.94
     },
     {
      "t": "«Sono partita da Napoli stamattina.»",
-     "desde": 87.92,
-     "hasta": 90.68
+     "desde": 102.94,
+     "hasta": 106.02
     },
     {
      "t": "«Napoli,» ha detto Riccardo. «Interessante.»",
-     "desde": 90.68,
-     "hasta": 95.54
+     "desde": 106.02,
+     "hasta": 110.37
     },
     {
      "t": "«Riccardo,» ha detto Stefano.",
-     "desde": 95.54,
-     "hasta": 98.8
+     "desde": 110.37,
+     "hasta": 113.92
     },
     {
      "t": "«Cosa? Sto facendo domande normali.»",
-     "desde": 98.8,
-     "hasta": 103.03
+     "desde": 113.92,
+     "hasta": 119.17
     },
     {
      "t": "Elena ha bevuto l'acqua e ha posato il bicchiere.",
-     "desde": 103.03,
-     "hasta": 106.65
+     "desde": 119.17,
+     "hasta": 123.01
     },
     {
      "t": "«Non voglio la vigna,» ha detto.",
-     "desde": 106.65,
-     "hasta": 110.1
+     "desde": 123.01,
+     "hasta": 126.9
     },
     {
      "t": "I due fratelli si sono guardati.",
-     "desde": 110.1,
-     "hasta": 113.1
+     "desde": 126.9,
+     "hasta": 130.09
     },
     {
      "t": "«Come, scusi?» ha detto Riccardo.",
-     "desde": 113.1,
-     "hasta": 116.19
+     "desde": 130.09,
+     "hasta": 133.42
     },
     {
      "t": "«Ho detto che non la voglio.»",
-     "desde": 116.19,
-     "hasta": 118.04
+     "desde": 133.42,
+     "hasta": 135.57
     },
     {
      "t": "«E allora perché è venuta?»",
-     "desde": 118.04,
-     "hasta": 120.6
+     "desde": 135.57,
+     "hasta": 137.88
     },
     {
      "t": "Elena ha guardato fuori, verso i filari.",
-     "desde": 120.6,
-     "hasta": 124.87
+     "desde": 137.88,
+     "hasta": 142.01
     },
     {
      "t": "«Perché voglio sapere perché me l'ha lasciata.»",
-     "desde": 124.87,
-     "hasta": 128.11
+     "desde": 142.01,
+     "hasta": 145.48
     },
     {
      "t": "Quella notte Stefano non è riuscito a dormire.",
-     "desde": 128.11,
-     "hasta": 131.98
+     "desde": 145.48,
+     "hasta": 149.42
     },
     {
      "t": "Alle due si è alzato per bere.",
-     "desde": 131.98,
-     "hasta": 134.9
+     "desde": 149.42,
+     "hasta": 153.29
     },
     {
      "t": "Dalla finestra della cucina ha visto una luce nella cantina.",
-     "desde": 134.9,
-     "hasta": 138.85
+     "desde": 153.29,
+     "hasta": 157.33
     },
     {
      "t": "È sceso.",
-     "desde": 138.85,
-     "hasta": 140.8
+     "desde": 157.33,
+     "hasta": 159.04
     },
     {
      "t": "Elena era lì, in mezzo alle botti, con una torcia in mano.",
-     "desde": 140.8,
-     "hasta": 145.84
+     "desde": 159.04,
+     "hasta": 165.59
     },
     {
      "t": "Non stava rubando niente.",
-     "desde": 145.84,
-     "hasta": 148.01
+     "desde": 165.59,
+     "hasta": 168.05
     },
     {
      "t": "Stava leggendo le date scritte sul legno.",
-     "desde": 148.01,
-     "hasta": 151.72
+     "desde": 168.05,
+     "hasta": 171.47
     }
    ]
   },
@@ -491,245 +491,245 @@
    "id": "ferrante_03",
    "titulo": "3. La donna in cucina",
    "archivo": "ferrante-03.mp3",
-   "segundos": 145,
-   "bytes": 2321389,
+   "segundos": 153,
+   "bytes": 2444269,
    "tituloDesde": 0.0,
-   "tituloHasta": 4.86,
+   "tituloHasta": 5.98,
    "renglones": [
     {
      "t": "Rosa non dormiva più bene da una settimana.",
-     "desde": 4.86,
-     "hasta": 8.99
+     "desde": 5.98,
+     "hasta": 9.93
     },
     {
      "t": "Ogni notte si svegliava alle quattro.",
-     "desde": 8.99,
-     "hasta": 11.51
+     "desde": 9.93,
+     "hasta": 13.19
     },
     {
      "t": "Poi restava seduta sul letto, al buio.",
-     "desde": 11.51,
-     "hasta": 15.52
+     "desde": 13.19,
+     "hasta": 17.6
     },
     {
      "t": "La mattina dopo, Elena è entrata in cucina presto.",
-     "desde": 15.52,
-     "hasta": 20.07
+     "desde": 17.6,
+     "hasta": 23.03
     },
     {
      "t": "«Buongiorno.»",
-     "desde": 20.07,
-     "hasta": 21.91
+     "desde": 23.03,
+     "hasta": 24.8
     },
     {
      "t": "«Buongiorno, signorina.»",
-     "desde": 21.91,
-     "hasta": 23.77
+     "desde": 24.8,
+     "hasta": 26.9
     },
     {
      "t": "«Mi chiami Elena, per favore.»",
-     "desde": 23.77,
-     "hasta": 27.14
+     "desde": 26.9,
+     "hasta": 30.02
     },
     {
      "t": "Rosa ha continuato a tagliare il pane.",
-     "desde": 27.14,
-     "hasta": 30.34
+     "desde": 30.02,
+     "hasta": 34.46
     },
     {
      "t": "«Rosa, posso chiederle una cosa?»",
-     "desde": 30.34,
-     "hasta": 32.81
+     "desde": 34.46,
+     "hasta": 37.53
     },
     {
      "t": "«Dica.»",
-     "desde": 32.81,
-     "hasta": 34.01
+     "desde": 37.53,
+     "hasta": 39.0
     },
     {
      "t": "«Ieri, quando mi ha aperto la porta.»",
-     "desde": 34.01,
-     "hasta": 36.37
+     "desde": 39.0,
+     "hasta": 41.32
     },
     {
      "t": "«Sì?»",
-     "desde": 36.37,
-     "hasta": 37.72
+     "desde": 41.32,
+     "hasta": 42.76
     },
     {
      "t": "«Lei ha detto: lo so chi è.»",
-     "desde": 37.72,
-     "hasta": 41.29
+     "desde": 42.76,
+     "hasta": 46.73
     },
     {
      "t": "Il coltello si è fermato.",
-     "desde": 41.29,
-     "hasta": 43.84
+     "desde": 46.73,
+     "hasta": 49.24
     },
     {
      "t": "«Ho detto così perché il notaio aveva fatto il suo nome.»",
-     "desde": 43.84,
-     "hasta": 48.14
+     "desde": 49.24,
+     "hasta": 53.5
     },
     {
      "t": "«Ah,» ha detto Elena. «Certo.»",
-     "desde": 48.14,
-     "hasta": 51.35
+     "desde": 53.5,
+     "hasta": 56.89
     },
     {
      "t": "Ma Rosa non l'aveva guardata negli occhi.",
-     "desde": 51.35,
-     "hasta": 55.27
+     "desde": 56.89,
+     "hasta": 61.15
     },
     {
      "t": "Quel pomeriggio Elena è andata in paese.",
-     "desde": 55.27,
-     "hasta": 58.01
+     "desde": 61.15,
+     "hasta": 64.29
     },
     {
      "t": "Voleva vedere il cimitero.",
-     "desde": 58.01,
-     "hasta": 60.56
+     "desde": 64.29,
+     "hasta": 66.96
     },
     {
      "t": "Ha trovato la tomba dei Ferrante subito: era la più grande.",
-     "desde": 60.56,
-     "hasta": 65.46
+     "desde": 66.96,
+     "hasta": 72.31
     },
     {
      "t": "Vittorio Ferrante, 1941-2024.",
-     "desde": 65.46,
-     "hasta": 71.46
+     "desde": 72.31,
+     "hasta": 78.98
     },
     {
      "t": "Accanto, sua moglie Costanza.",
-     "desde": 71.46,
-     "hasta": 74.76
+     "desde": 78.98,
+     "hasta": 82.08
     },
     {
      "t": "Elena è rimasta lì mezz'ora.",
-     "desde": 74.76,
-     "hasta": 77.49
+     "desde": 82.08,
+     "hasta": 84.53
     },
     {
      "t": "Non piangeva. Non conosceva quell'uomo.",
-     "desde": 77.49,
-     "hasta": 81.8
+     "desde": 84.53,
+     "hasta": 88.6
     },
     {
      "t": "Quando è tornata, Riccardo l'aspettava nel salotto.",
-     "desde": 81.8,
-     "hasta": 86.11
+     "desde": 88.6,
+     "hasta": 93.12
     },
     {
      "t": "Aveva una cartellina in mano.",
-     "desde": 86.11,
-     "hasta": 88.65
+     "desde": 93.12,
+     "hasta": 96.16
     },
     {
      "t": "«Ho parlato con il mio avvocato.»",
-     "desde": 88.65,
-     "hasta": 90.82
+     "desde": 96.16,
+     "hasta": 98.48
     },
     {
      "t": "«Bene.»",
-     "desde": 90.82,
-     "hasta": 92.22
+     "desde": 98.48,
+     "hasta": 99.98
     },
     {
      "t": "«Dice che possiamo fare causa.»",
-     "desde": 92.22,
-     "hasta": 95.25
+     "desde": 99.98,
+     "hasta": 103.34
     },
     {
      "t": "«Fatela.»",
-     "desde": 95.25,
-     "hasta": 96.44
+     "desde": 103.34,
+     "hasta": 104.9
     },
     {
      "t": "Riccardo si è fermato.",
-     "desde": 96.44,
-     "hasta": 98.78
+     "desde": 104.9,
+     "hasta": 107.03
     },
     {
      "t": "Aveva preparato altre tre frasi e adesso non servivano più.",
-     "desde": 98.78,
-     "hasta": 103.28
+     "desde": 107.03,
+     "hasta": 111.52
     },
     {
      "t": "«Lei è strana,» ha detto.",
-     "desde": 103.28,
-     "hasta": 106.06
+     "desde": 111.52,
+     "hasta": 114.97
     },
     {
      "t": "«Me l'hanno detto altre volte.»",
-     "desde": 106.06,
-     "hasta": 108.58
+     "desde": 114.97,
+     "hasta": 117.55
     },
     {
      "t": "Quella sera Stefano l'ha invitata a camminare tra i filari.",
-     "desde": 108.58,
-     "hasta": 112.82
+     "desde": 117.55,
+     "hasta": 121.78
     },
     {
      "t": "Il sole stava andando giù dietro la collina.",
-     "desde": 112.82,
-     "hasta": 116.58
+     "desde": 121.78,
+     "hasta": 125.22
     },
     {
      "t": "«Mio padre veniva qui ogni sera,» ha detto Stefano.",
-     "desde": 116.58,
-     "hasta": 120.56
+     "desde": 125.22,
+     "hasta": 129.03
     },
     {
      "t": "«Da solo?»",
-     "desde": 120.56,
-     "hasta": 121.75
+     "desde": 129.03,
+     "hasta": 130.26
     },
     {
      "t": "«Sempre da solo.»",
-     "desde": 121.75,
-     "hasta": 123.96
+     "desde": 130.26,
+     "hasta": 132.92
     },
     {
      "t": "«Che uomo era?»",
-     "desde": 123.96,
-     "hasta": 126.65
+     "desde": 132.92,
+     "hasta": 135.07
     },
     {
      "t": "Stefano ci ha pensato.",
-     "desde": 126.65,
-     "hasta": 128.69
+     "desde": 135.07,
+     "hasta": 136.76
     },
     {
      "t": "«Duro. Con tutti.»",
-     "desde": 128.69,
-     "hasta": 132.04
+     "desde": 136.76,
+     "hasta": 139.66
     },
     {
      "t": "«E con lei?»",
-     "desde": 132.04,
-     "hasta": 133.58
+     "desde": 139.66,
+     "hasta": 141.35
     },
     {
      "t": "«Con me di più.»",
-     "desde": 133.58,
-     "hasta": 135.3
+     "desde": 141.35,
+     "hasta": 142.96
     },
     {
      "t": "Hanno camminato in silenzio fino al buio.",
-     "desde": 135.3,
-     "hasta": 139.02
+     "desde": 142.96,
+     "hasta": 146.38
     },
     {
      "t": "Dalla finestra della cucina, Rosa li guardava.",
-     "desde": 139.02,
-     "hasta": 143.07
+     "desde": 146.38,
+     "hasta": 151.03
     },
     {
      "t": "E piangeva.",
-     "desde": 143.07,
-     "hasta": 145.06
+     "desde": 151.03,
+     "hasta": 152.74
     }
    ]
   },
@@ -737,235 +737,235 @@
    "id": "ferrante_04",
    "titulo": "4. L'uomo di Firenze",
    "archivo": "ferrante-04.mp3",
-   "segundos": 139,
-   "bytes": 2225258,
+   "segundos": 154,
+   "bytes": 2457226,
    "tituloDesde": 0.0,
-   "tituloHasta": 5.74,
+   "tituloHasta": 6.54,
    "renglones": [
     {
      "t": "L'investigatore si chiamava Bruni.",
-     "desde": 5.74,
-     "hasta": 7.91
+     "desde": 6.54,
+     "hasta": 9.22
     },
     {
      "t": "Riccardo lo ha incontrato in un bar di Firenze.",
-     "desde": 7.91,
-     "hasta": 11.48
+     "desde": 9.22,
+     "hasta": 12.15
     },
     {
      "t": "«Voglio sapere tutto di questa donna.»",
-     "desde": 11.48,
-     "hasta": 14.8
+     "desde": 12.15,
+     "hasta": 15.28
     },
     {
      "t": "«Tutto costa,» ha detto Bruni.",
-     "desde": 14.8,
-     "hasta": 18.12
+     "desde": 15.28,
+     "hasta": 20.41
     },
     {
      "t": "«Quanto?»",
-     "desde": 18.12,
-     "hasta": 19.53
+     "desde": 20.41,
+     "hasta": 21.7
     },
     {
      "t": "«Tremila.»",
-     "desde": 19.53,
-     "hasta": 20.98
+     "desde": 21.7,
+     "hasta": 23.48
     },
     {
      "t": "«Duemila.»",
-     "desde": 20.98,
-     "hasta": 22.81
+     "desde": 23.48,
+     "hasta": 25.23
     },
     {
      "t": "«Tremila,» ha ripetuto Bruni, e ha bevuto il caffè.",
-     "desde": 22.81,
-     "hasta": 25.95
+     "desde": 25.23,
+     "hasta": 28.42
     },
     {
      "t": "Riccardo ha pagato.",
-     "desde": 25.95,
-     "hasta": 28.5
+     "desde": 28.42,
+     "hasta": 31.14
     },
     {
      "t": "Bruni ha telefonato dopo nove giorni.",
-     "desde": 28.5,
-     "hasta": 31.92
+     "desde": 31.14,
+     "hasta": 35.4
     },
     {
      "t": "«Elena Ricci, trentaquattro anni, nata a Napoli.»",
-     "desde": 31.92,
-     "hasta": 35.82
+     "desde": 35.4,
+     "hasta": 39.63
     },
     {
      "t": "«Avanti.»",
-     "desde": 35.82,
-     "hasta": 37.48
+     "desde": 39.63,
+     "hasta": 41.16
     },
     {
      "t": "«Madre: Teresa Ricci, morta nel duemilanove.»",
-     "desde": 37.48,
-     "hasta": 42.31
+     "desde": 41.16,
+     "hasta": 46.13
     },
     {
      "t": "«Padre?»",
-     "desde": 42.31,
-     "hasta": 43.68
+     "desde": 46.13,
+     "hasta": 47.49
     },
     {
      "t": "«Sul certificato non c'è.»",
-     "desde": 43.68,
-     "hasta": 45.91
+     "desde": 47.49,
+     "hasta": 49.66
     },
     {
      "t": "Riccardo ha stretto il telefono.",
-     "desde": 45.91,
-     "hasta": 48.16
+     "desde": 49.66,
+     "hasta": 51.42
     },
     {
      "t": "«Non c'è?»",
-     "desde": 48.16,
-     "hasta": 49.74
+     "desde": 51.42,
+     "hasta": 52.86
     },
     {
      "t": "«Padre ignoto. Succede.»",
-     "desde": 49.74,
-     "hasta": 53.4
+     "desde": 52.86,
+     "hasta": 55.97
     },
     {
      "t": "«Altro?»",
-     "desde": 53.4,
-     "hasta": 54.44
+     "desde": 55.97,
+     "hasta": 57.19
     },
     {
      "t": "«Ha lavorato dodici anni in una libreria. Non ha debiti.»",
-     "desde": 54.44,
-     "hasta": 58.85
+     "desde": 57.19,
+     "hasta": 61.79
     },
     {
      "t": "«Non è possibile. Tutti hanno qualcosa.»",
-     "desde": 58.85,
-     "hasta": 62.48
+     "desde": 61.79,
+     "hasta": 66.08
     },
     {
      "t": "«Lei no,» ha detto Bruni. «È la persona più pulita che ho controllato.»",
-     "desde": 62.48,
-     "hasta": 68.62
+     "desde": 66.08,
+     "hasta": 73.4
     },
     {
      "t": "Riccardo ha chiuso il telefono e non si è mosso per un minuto.",
-     "desde": 68.62,
-     "hasta": 72.98
+     "desde": 73.4,
+     "hasta": 77.7
     },
     {
      "t": "Poi è andato a cercare Rosa.",
-     "desde": 72.98,
-     "hasta": 75.64
+     "desde": 77.7,
+     "hasta": 80.99
     },
     {
      "t": "L'ha trovata che stendeva le lenzuola in giardino.",
-     "desde": 75.64,
-     "hasta": 78.96
-    },
-    {
-     "t": "«Rosa, lei lavora qui da quanto?»",
-     "desde": 78.96,
-     "hasta": 81.8
-    },
-    {
-     "t": "«Da quarantanove anni.»",
-     "desde": 81.8,
+     "desde": 80.99,
      "hasta": 84.36
     },
     {
-     "t": "«Quindi c'era quando è nata Elena Ricci.»",
+     "t": "«Rosa, lei lavora qui da quanto?»",
      "desde": 84.36,
-     "hasta": 87.77
+     "hasta": 87.17
+    },
+    {
+     "t": "«Da quarantanove anni.»",
+     "desde": 87.17,
+     "hasta": 89.8
+    },
+    {
+     "t": "«Quindi c'era quando è nata Elena Ricci.»",
+     "desde": 89.8,
+     "hasta": 93.92
     },
     {
      "t": "Rosa ha continuato a stendere.",
-     "desde": 87.77,
-     "hasta": 90.1
+     "desde": 93.92,
+     "hasta": 96.33
     },
     {
      "t": "«Non conosco nessuna Elena Ricci.»",
-     "desde": 90.1,
-     "hasta": 93.34
+     "desde": 96.33,
+     "hasta": 99.74
     },
     {
      "t": "«Mio padre andava spesso a Napoli?»",
-     "desde": 93.34,
-     "hasta": 96.22
+     "desde": 99.74,
+     "hasta": 104.39
     },
     {
      "t": "«Suo padre andava dappertutto.»",
-     "desde": 96.22,
-     "hasta": 98.61
+     "desde": 104.39,
+     "hasta": 107.57
     },
     {
      "t": "«Rosa.»",
-     "desde": 98.61,
-     "hasta": 99.67
+     "desde": 107.57,
+     "hasta": 109.27
     },
     {
      "t": "«Signor Riccardo, io stendo le lenzuola.»",
-     "desde": 99.67,
-     "hasta": 103.12
+     "desde": 109.27,
+     "hasta": 112.64
     },
     {
      "t": "«Rosa, guardi che se lei sa qualcosa...»",
-     "desde": 103.12,
-     "hasta": 106.57
+     "desde": 112.64,
+     "hasta": 117.68
     },
     {
      "t": "«Io non so niente.»",
-     "desde": 106.57,
-     "hasta": 108.26
+     "desde": 117.68,
+     "hasta": 119.86
     },
     {
      "t": "Ha detto quelle tre parole troppo in fretta.",
-     "desde": 108.26,
-     "hasta": 111.7
+     "desde": 119.86,
+     "hasta": 123.38
     },
     {
      "t": "Quella sera Riccardo ha bevuto molto.",
-     "desde": 111.7,
-     "hasta": 115.35
+     "desde": 123.38,
+     "hasta": 127.41
     },
     {
      "t": "Alle undici è entrato nella stanza di Elena senza bussare.",
-     "desde": 115.35,
-     "hasta": 119.63
+     "desde": 127.41,
+     "hasta": 131.32
     },
     {
      "t": "«Chi era sua madre?»",
-     "desde": 119.63,
-     "hasta": 121.8
+     "desde": 131.32,
+     "hasta": 133.96
     },
     {
      "t": "Elena era seduta sul letto con un libro.",
-     "desde": 121.8,
-     "hasta": 125.12
+     "desde": 133.96,
+     "hasta": 137.86
     },
     {
      "t": "«Una donna che puliva le case,» ha detto. «Come Rosa.»",
-     "desde": 125.12,
-     "hasta": 129.69
+     "desde": 137.86,
+     "hasta": 143.18
     },
     {
      "t": "«E suo padre?»",
-     "desde": 129.69,
-     "hasta": 131.17
+     "desde": 143.18,
+     "hasta": 144.78
     },
     {
      "t": "Elena ha chiuso il libro.",
-     "desde": 131.17,
-     "hasta": 133.5
+     "desde": 144.78,
+     "hasta": 147.5
     },
     {
      "t": "«Non l'ho mai conosciuto. È per questo che sono qui.»",
-     "desde": 133.5,
-     "hasta": 139.05
+     "desde": 147.5,
+     "hasta": 153.55
     }
    ]
   },
@@ -973,245 +973,245 @@
    "id": "ferrante_05",
    "titulo": "5. Il temporale",
    "archivo": "ferrante-05.mp3",
-   "segundos": 132,
-   "bytes": 2116171,
+   "segundos": 147,
+   "bytes": 2351900,
    "tituloDesde": 0.0,
-   "tituloHasta": 4.14,
+   "tituloHasta": 6.94,
    "renglones": [
     {
      "t": "Il temporale è arrivato di venerdì.",
-     "desde": 4.14,
-     "hasta": 7.47
+     "desde": 6.94,
+     "hasta": 11.06
     },
     {
      "t": "Alle sette è andata via la luce in tutta la collina.",
-     "desde": 7.47,
-     "hasta": 11.02
+     "desde": 11.06,
+     "hasta": 14.76
     },
     {
      "t": "Stefano ha preso due torce e una candela.",
-     "desde": 11.02,
-     "hasta": 15.84
+     "desde": 14.76,
+     "hasta": 18.4
     },
     {
      "t": "«Le botti,» ha detto Elena. «Se manca la corrente...»",
-     "desde": 15.84,
-     "hasta": 21.64
+     "desde": 18.4,
+     "hasta": 24.71
     },
     {
      "t": "«Lo so. Vieni.»",
-     "desde": 21.64,
-     "hasta": 22.68
+     "desde": 24.71,
+     "hasta": 27.04
     },
     {
      "t": "Sono corsi giù per il prato sotto l'acqua.",
-     "desde": 22.68,
-     "hasta": 26.02
+     "desde": 27.04,
+     "hasta": 30.34
     },
     {
      "t": "Sono arrivati in cantina bagnati fino alle ossa.",
-     "desde": 26.02,
-     "hasta": 30.03
+     "desde": 30.34,
+     "hasta": 34.99
     },
     {
      "t": "Stefano ha acceso il generatore.",
-     "desde": 30.03,
-     "hasta": 32.35
+     "desde": 34.99,
+     "hasta": 37.29
     },
     {
      "t": "Il motore ha fatto rumore e poi si è fermato.",
-     "desde": 32.35,
-     "hasta": 36.28
+     "desde": 37.29,
+     "hasta": 41.0
     },
     {
      "t": "«Manca la benzina.»",
-     "desde": 36.28,
-     "hasta": 38.24
+     "desde": 41.0,
+     "hasta": 44.25
     },
     {
      "t": "«E adesso?»",
-     "desde": 38.24,
-     "hasta": 39.48
+     "desde": 44.25,
+     "hasta": 45.88
     },
     {
      "t": "«Adesso aspettiamo.»",
-     "desde": 39.48,
-     "hasta": 41.32
+     "desde": 45.88,
+     "hasta": 48.12
     },
     {
      "t": "Si sono seduti per terra, in mezzo alle botti.",
-     "desde": 41.32,
-     "hasta": 45.09
+     "desde": 48.12,
+     "hasta": 52.28
     },
     {
      "t": "Elena tremava dal freddo.",
-     "desde": 45.09,
-     "hasta": 47.82
+     "desde": 52.28,
+     "hasta": 55.02
     },
     {
      "t": "Stefano si è tolto la giacca e gliel'ha data.",
-     "desde": 47.82,
-     "hasta": 51.36
+     "desde": 55.02,
+     "hasta": 58.98
     },
     {
      "t": "«Grazie.»",
-     "desde": 51.36,
-     "hasta": 52.58
+     "desde": 58.98,
+     "hasta": 60.7
     },
     {
      "t": "Fuori il temporale non finiva.",
-     "desde": 52.58,
-     "hasta": 54.95
+     "desde": 60.7,
+     "hasta": 63.28
     },
     {
      "t": "«Posso chiederti una cosa?» ha detto Elena.",
-     "desde": 54.95,
-     "hasta": 58.18
+     "desde": 63.28,
+     "hasta": 66.38
     },
     {
      "t": "«Dimmi.»",
-     "desde": 58.18,
-     "hasta": 59.68
+     "desde": 66.38,
+     "hasta": 68.08
     },
     {
      "t": "«Perché non mi odi come tuo fratello?»",
-     "desde": 59.68,
-     "hasta": 62.92
+     "desde": 68.08,
+     "hasta": 71.4
     },
     {
      "t": "Stefano ha guardato la candela.",
-     "desde": 62.92,
-     "hasta": 65.44
+     "desde": 71.4,
+     "hasta": 74.57
     },
     {
      "t": "«Perché ti ho vista in cantina quella notte.»",
-     "desde": 65.44,
-     "hasta": 68.26
+     "desde": 74.57,
+     "hasta": 77.6
     },
     {
      "t": "«E allora?»",
-     "desde": 68.26,
-     "hasta": 69.94
+     "desde": 77.6,
+     "hasta": 79.38
     },
     {
      "t": "«Una ladra guarda i prezzi. Tu guardavi le date.»",
-     "desde": 69.94,
-     "hasta": 74.51
+     "desde": 79.38,
+     "hasta": 85.57
     },
     {
      "t": "Elena ha sorriso per la prima volta in due settimane.",
-     "desde": 74.51,
-     "hasta": 78.36
+     "desde": 85.57,
+     "hasta": 89.64
     },
     {
      "t": "«Mio padre mi diceva sempre una cosa,» ha detto Stefano.",
-     "desde": 78.36,
-     "hasta": 83.4
+     "desde": 89.64,
+     "hasta": 94.76
     },
     {
      "t": "«Cosa?»",
-     "desde": 83.4,
-     "hasta": 84.77
+     "desde": 94.76,
+     "hasta": 96.29
     },
     {
      "t": "«Che il vino non mente mai.»",
-     "desde": 84.77,
-     "hasta": 87.26
+     "desde": 96.29,
+     "hasta": 98.62
     },
     {
      "t": "«E le persone?»",
-     "desde": 87.26,
-     "hasta": 88.73
+     "desde": 98.62,
+     "hasta": 100.49
     },
     {
      "t": "«Le persone sempre.»",
-     "desde": 88.73,
-     "hasta": 91.02
+     "desde": 100.49,
+     "hasta": 103.02
     },
     {
      "t": "Sono rimasti zitti.",
-     "desde": 91.02,
-     "hasta": 93.67
+     "desde": 103.02,
+     "hasta": 105.2
     },
     {
      "t": "La candela si stava consumando.",
-     "desde": 93.67,
-     "hasta": 96.14
+     "desde": 105.2,
+     "hasta": 107.75
     },
     {
      "t": "«Elena.»",
-     "desde": 96.14,
-     "hasta": 97.17
+     "desde": 107.75,
+     "hasta": 109.08
     },
     {
      "t": "«Sì?»",
-     "desde": 97.17,
-     "hasta": 98.25
+     "desde": 109.08,
+     "hasta": 110.26
     },
     {
      "t": "Non le ha detto niente.",
-     "desde": 98.25,
-     "hasta": 99.74
+     "desde": 110.26,
+     "hasta": 112.2
     },
     {
      "t": "L'ha baciata.",
-     "desde": 99.74,
-     "hasta": 101.22
+     "desde": 112.2,
+     "hasta": 113.8
     },
     {
      "t": "Lei non si è tirata indietro.",
-     "desde": 101.22,
-     "hasta": 103.84
+     "desde": 113.8,
+     "hasta": 116.24
     },
     {
      "t": "Poi si è alzata di colpo.",
-     "desde": 103.84,
-     "hasta": 106.07
+     "desde": 116.24,
+     "hasta": 119.77
     },
     {
      "t": "«Non possiamo.»",
-     "desde": 106.07,
-     "hasta": 107.74
+     "desde": 119.77,
+     "hasta": 122.02
     },
     {
      "t": "«Perché no?»",
-     "desde": 107.74,
-     "hasta": 108.99
+     "desde": 122.02,
+     "hasta": 123.44
     },
     {
      "t": "«Perché non so chi sono,» ha detto Elena.",
-     "desde": 108.99,
-     "hasta": 112.69
+     "desde": 123.44,
+     "hasta": 126.43
     },
     {
      "t": "«Io lo so chi sei.»",
-     "desde": 112.69,
-     "hasta": 115.06
+     "desde": 126.43,
+     "hasta": 128.5
     },
     {
      "t": "«No, Stefano. Non lo sai.»",
-     "desde": 115.06,
-     "hasta": 117.14
+     "desde": 128.5,
+     "hasta": 132.87
     },
     {
      "t": "È uscita sotto la pioggia senza la giacca.",
-     "desde": 117.14,
-     "hasta": 120.87
+     "desde": 132.87,
+     "hasta": 136.06
     },
     {
      "t": "Stefano è rimasto seduto con la candela in mano.",
-     "desde": 120.87,
-     "hasta": 124.44
+     "desde": 136.06,
+     "hasta": 139.56
     },
     {
      "t": "Sopra di loro, alla finestra della villa, c'era una luce.",
-     "desde": 124.44,
-     "hasta": 129.41
+     "desde": 139.56,
+     "hasta": 144.43
     },
     {
      "t": "Rosa aveva visto tutto.",
-     "desde": 129.41,
-     "hasta": 132.23
+     "desde": 144.43,
+     "hasta": 146.96
     }
    ]
   },
@@ -1219,170 +1219,170 @@
    "id": "ferrante_06",
    "titulo": "6. La fotografia",
    "archivo": "ferrante-06.mp3",
-   "segundos": 114,
-   "bytes": 1819420,
+   "segundos": 125,
+   "bytes": 2004994,
    "tituloDesde": 0.0,
-   "tituloHasta": 4.62,
+   "tituloHasta": 4.7,
    "renglones": [
     {
      "t": "La domenica Riccardo ha svuotato lo studio del padre.",
-     "desde": 4.62,
-     "hasta": 8.48
+     "desde": 4.7,
+     "hasta": 8.68
     },
     {
      "t": "Voleva vendere i mobili prima della causa.",
-     "desde": 8.48,
-     "hasta": 11.84
+     "desde": 8.68,
+     "hasta": 12.08
     },
     {
      "t": "Nel terzo cassetto della scrivania c'era una scatola di latta.",
-     "desde": 11.84,
-     "hasta": 15.88
+     "desde": 12.08,
+     "hasta": 17.69
     },
     {
      "t": "Dentro c'erano vecchie fotografie.",
-     "desde": 15.88,
-     "hasta": 18.82
+     "desde": 17.69,
+     "hasta": 21.46
     },
     {
      "t": "Il padre da giovane. La vendemmia del 1968. Un cane.",
-     "desde": 18.82,
-     "hasta": 25.75
+     "desde": 21.46,
+     "hasta": 29.66
     },
     {
      "t": "E poi una foto diversa.",
-     "desde": 25.75,
-     "hasta": 28.6
+     "desde": 29.66,
+     "hasta": 32.68
     },
     {
      "t": "Vittorio Ferrante, giovane, in una strada di Napoli.",
-     "desde": 28.6,
-     "hasta": 33.44
+     "desde": 32.68,
+     "hasta": 38.11
     },
     {
      "t": "Accanto a lui una donna con i capelli scuri.",
-     "desde": 33.44,
-     "hasta": 36.85
+     "desde": 38.11,
+     "hasta": 41.45
     },
     {
      "t": "La donna era incinta.",
-     "desde": 36.85,
-     "hasta": 39.42
+     "desde": 41.45,
+     "hasta": 43.98
     },
     {
      "t": "Riccardo ha girato la fotografia.",
-     "desde": 39.42,
-     "hasta": 42.1
+     "desde": 43.98,
+     "hasta": 48.52
     },
     {
      "t": "Dietro c'era una data: maggio 1990.",
-     "desde": 42.1,
-     "hasta": 46.75
+     "desde": 48.52,
+     "hasta": 53.3
     },
     {
      "t": "E tre parole: «Non dirlo mai.»",
-     "desde": 46.75,
-     "hasta": 50.16
+     "desde": 53.3,
+     "hasta": 56.72
     },
     {
      "t": "Riccardo è rimasto seduto sul pavimento dello studio per un'ora.",
-     "desde": 50.16,
-     "hasta": 54.9
+     "desde": 56.72,
+     "hasta": 61.94
     },
     {
      "t": "Elena era nata nel 1990.",
-     "desde": 54.9,
-     "hasta": 58.58
+     "desde": 61.94,
+     "hasta": 65.7
     },
     {
      "t": "Alle otto è sceso in cucina con la foto in mano.",
-     "desde": 58.58,
-     "hasta": 62.17
+     "desde": 65.7,
+     "hasta": 69.75
     },
     {
      "t": "Rosa stava lavando i piatti.",
-     "desde": 62.17,
-     "hasta": 64.33
+     "desde": 69.75,
+     "hasta": 72.43
     },
     {
      "t": "Le ha messo la fotografia sul tavolo.",
-     "desde": 64.33,
-     "hasta": 67.72
+     "desde": 72.43,
+     "hasta": 75.56
     },
     {
      "t": "Rosa ha guardato la foto e ha chiuso il rubinetto.",
-     "desde": 67.72,
-     "hasta": 71.86
+     "desde": 75.56,
+     "hasta": 80.54
     },
     {
      "t": "«Chi è questa donna, Rosa?»",
-     "desde": 71.86,
-     "hasta": 73.78
+     "desde": 80.54,
+     "hasta": 82.59
     },
     {
      "t": "«Non lo so.»",
-     "desde": 73.78,
-     "hasta": 75.38
+     "desde": 82.59,
+     "hasta": 84.32
     },
     {
      "t": "«Rosa.»",
-     "desde": 75.38,
-     "hasta": 76.72
+     "desde": 84.32,
+     "hasta": 85.92
     },
     {
      "t": "«Le ho detto che non lo so.»",
-     "desde": 76.72,
-     "hasta": 79.1
+     "desde": 85.92,
+     "hasta": 88.3
     },
     {
      "t": "«Mia madre era viva nel 1990.»",
-     "desde": 79.1,
-     "hasta": 83.53
+     "desde": 88.3,
+     "hasta": 92.81
     },
     {
      "t": "Rosa non ha risposto.",
-     "desde": 83.53,
-     "hasta": 85.75
+     "desde": 92.81,
+     "hasta": 94.92
     },
     {
      "t": "«Mia madre è morta credendo che quell'uomo fosse un santo.»",
-     "desde": 85.75,
-     "hasta": 90.0
+     "desde": 94.92,
+     "hasta": 99.52
     },
     {
      "t": "«Suo padre non era un santo.»",
-     "desde": 90.0,
-     "hasta": 92.94
+     "desde": 99.52,
+     "hasta": 103.14
     },
     {
      "t": "«Allora lei sa qualcosa.»",
-     "desde": 92.94,
-     "hasta": 95.39
+     "desde": 103.14,
+     "hasta": 106.03
     },
     {
      "t": "Rosa si è asciugata le mani nel grembiule.",
-     "desde": 95.39,
-     "hasta": 99.06
+     "desde": 106.03,
+     "hasta": 109.46
     },
     {
      "t": "Poi si è seduta, e sembrava improvvisamente vecchissima.",
-     "desde": 99.06,
-     "hasta": 103.83
+     "desde": 109.46,
+     "hasta": 115.06
     },
     {
      "t": "«Chiami suo fratello,» ha detto. «E chiami la ragazza.»",
-     "desde": 103.83,
-     "hasta": 108.7
+     "desde": 115.06,
+     "hasta": 119.46
     },
     {
      "t": "«Perché?»",
-     "desde": 108.7,
-     "hasta": 110.28
+     "desde": 119.46,
+     "hasta": 121.16
     },
     {
      "t": "«Perché lo devo dire una volta sola.»",
-     "desde": 110.28,
-     "hasta": 113.68
+     "desde": 121.16,
+     "hasta": 125.28
     }
    ]
   },
@@ -1390,195 +1390,195 @@
    "id": "ferrante_07",
    "titulo": "7. La confessione",
    "archivo": "ferrante-07.mp3",
-   "segundos": 125,
-   "bytes": 2004994,
+   "segundos": 134,
+   "bytes": 2140413,
    "tituloDesde": 0.0,
-   "tituloHasta": 5.18,
+   "tituloHasta": 4.7,
    "renglones": [
     {
      "t": "Si sono seduti tutti e quattro nella sala grande.",
-     "desde": 5.18,
-     "hasta": 8.86
+     "desde": 4.7,
+     "hasta": 9.18
     },
     {
      "t": "La stessa sala del testamento.",
-     "desde": 8.86,
-     "hasta": 11.39
+     "desde": 9.18,
+     "hasta": 11.9
     },
     {
      "t": "Rosa non voleva sedersi. È rimasta in piedi.",
-     "desde": 11.39,
-     "hasta": 15.68
+     "desde": 11.9,
+     "hasta": 16.64
     },
     {
      "t": "«Nel 1989 suo padre è andato a Napoli per lavoro.»",
-     "desde": 15.68,
-     "hasta": 20.68
+     "desde": 16.64,
+     "hasta": 22.1
     },
     {
      "t": "«Andava sempre a Napoli,» ha detto Riccardo.",
-     "desde": 20.68,
-     "hasta": 24.34
+     "desde": 22.1,
+     "hasta": 26.1
     },
     {
      "t": "«Sì. Ma quell'anno ci è rimasto sette mesi.»",
-     "desde": 24.34,
-     "hasta": 28.48
+     "desde": 26.1,
+     "hasta": 31.34
     },
     {
      "t": "Rosa parlava piano e guardava il pavimento.",
-     "desde": 28.48,
-     "hasta": 31.8
+     "desde": 31.34,
+     "hasta": 35.59
     },
     {
      "t": "«Là ha conosciuto una donna. Si chiamava Teresa.»",
-     "desde": 31.8,
-     "hasta": 35.8
+     "desde": 35.59,
+     "hasta": 40.2
     },
     {
      "t": "Elena si è alzata in piedi.",
-     "desde": 35.8,
-     "hasta": 38.36
+     "desde": 40.2,
+     "hasta": 44.01
     },
     {
      "t": "«Si sieda, signorina. Per favore.»",
-     "desde": 38.36,
-     "hasta": 41.4
+     "desde": 44.01,
+     "hasta": 47.82
     },
     {
      "t": "Elena si è seduta.",
-     "desde": 41.4,
-     "hasta": 42.97
+     "desde": 47.82,
+     "hasta": 49.89
     },
     {
      "t": "«Teresa lavorava in un albergo. Aveva ventidue anni.»",
-     "desde": 42.97,
-     "hasta": 48.14
+     "desde": 49.89,
+     "hasta": 54.46
     },
     {
      "t": "«Vada avanti,» ha detto Riccardo.",
-     "desde": 48.14,
-     "hasta": 50.81
+     "desde": 54.46,
+     "hasta": 58.44
     },
     {
      "t": "«Nel 1990 Teresa ha scritto una lettera a questa casa.»",
-     "desde": 50.81,
-     "hasta": 55.45
+     "desde": 58.44,
+     "hasta": 63.29
     },
     {
      "t": "«Che diceva?»",
-     "desde": 55.45,
-     "hasta": 57.36
+     "desde": 63.29,
+     "hasta": 64.96
     },
     {
      "t": "«Che aspettava una bambina.»",
-     "desde": 57.36,
-     "hasta": 61.22
+     "desde": 64.96,
+     "hasta": 68.56
     },
     {
      "t": "Nella sala non si sentiva niente.",
-     "desde": 61.22,
-     "hasta": 63.71
+     "desde": 68.56,
+     "hasta": 71.34
     },
     {
      "t": "«La lettera l'ho presa io,» ha detto Rosa.",
-     "desde": 63.71,
-     "hasta": 67.68
+     "desde": 71.34,
+     "hasta": 75.25
     },
     {
      "t": "«Come, l'ha presa lei?»",
-     "desde": 67.68,
-     "hasta": 70.5
+     "desde": 75.25,
+     "hasta": 77.62
     },
     {
      "t": "«L'ho letta e non gliel'ho data.»",
-     "desde": 70.5,
-     "hasta": 73.97
+     "desde": 77.62,
+     "hasta": 81.33
     },
     {
      "t": "«Lei ha nascosto una lettera per trentaquattro anni?»",
-     "desde": 73.97,
-     "hasta": 77.39
+     "desde": 81.33,
+     "hasta": 84.71
     },
     {
      "t": "«Sì.»",
-     "desde": 77.39,
-     "hasta": 78.32
+     "desde": 84.71,
+     "hasta": 85.83
     },
     {
      "t": "Riccardo si è alzato.",
-     "desde": 78.32,
-     "hasta": 80.18
+     "desde": 85.83,
+     "hasta": 87.8
     },
     {
      "t": "«Perché?»",
-     "desde": 80.18,
-     "hasta": 81.72
+     "desde": 87.8,
+     "hasta": 89.64
     },
     {
      "t": "«Perché la signora Costanza era malata di cuore,» ha detto Rosa.",
-     "desde": 81.72,
-     "hasta": 86.67
+     "desde": 89.64,
+     "hasta": 95.15
     },
     {
      "t": "«E quella lettera l'avrebbe ammazzata.»",
-     "desde": 86.67,
-     "hasta": 90.14
+     "desde": 95.15,
+     "hasta": 98.3
     },
     {
      "t": "Stefano si è preso la testa tra le mani.",
-     "desde": 90.14,
-     "hasta": 93.68
+     "desde": 98.3,
+     "hasta": 102.6
     },
     {
      "t": "«Quindi Elena è...»",
-     "desde": 93.68,
-     "hasta": 95.57
+     "desde": 102.6,
+     "hasta": 104.26
     },
     {
      "t": "Rosa non ha risposto.",
-     "desde": 95.57,
-     "hasta": 97.77
+     "desde": 104.26,
+     "hasta": 106.25
     },
     {
      "t": "«Rosa. Dica la parola.»",
-     "desde": 97.77,
-     "hasta": 100.96
+     "desde": 106.25,
+     "hasta": 109.36
     },
     {
      "t": "«Elena è figlia di Vittorio Ferrante,» ha detto Rosa.",
-     "desde": 100.96,
-     "hasta": 105.91
+     "desde": 109.36,
+     "hasta": 114.21
     },
     {
      "t": "«È vostra sorella.»",
-     "desde": 105.91,
-     "hasta": 107.86
+     "desde": 114.21,
+     "hasta": 116.02
     },
     {
      "t": "Elena si è alzata e ha camminato verso la porta.",
-     "desde": 107.86,
-     "hasta": 111.94
+     "desde": 116.02,
+     "hasta": 119.62
     },
     {
      "t": "Nessuno l'ha fermata.",
-     "desde": 111.94,
-     "hasta": 114.18
+     "desde": 119.62,
+     "hasta": 122.64
     },
     {
      "t": "Stefano guardava il pavimento.",
-     "desde": 114.18,
-     "hasta": 116.95
+     "desde": 122.64,
+     "hasta": 125.13
     },
     {
      "t": "Non riusciva a guardare né lei né suo fratello.",
-     "desde": 116.95,
-     "hasta": 121.0
+     "desde": 125.13,
+     "hasta": 129.48
     },
     {
      "t": "Quella notte è partito per Firenze senza salutare.",
-     "desde": 121.0,
-     "hasta": 125.28
+     "desde": 129.48,
+     "hasta": 133.75
     }
    ]
   },
@@ -1586,220 +1586,220 @@
    "id": "ferrante_08",
    "titulo": "8. Il matrimonio",
    "archivo": "ferrante-08.mp3",
-   "segundos": 131,
-   "bytes": 2092347,
+   "segundos": 142,
+   "bytes": 2280429,
    "tituloDesde": 0.0,
-   "tituloHasta": 4.78,
+   "tituloHasta": 5.42,
    "renglones": [
     {
      "t": "Riccardo si è sposato tre settimane dopo.",
-     "desde": 4.78,
-     "hasta": 7.78
+     "desde": 5.42,
+     "hasta": 9.22
     },
     {
      "t": "Il matrimonio era fissato da un anno.",
-     "desde": 7.78,
-     "hasta": 10.21
+     "desde": 9.22,
+     "hasta": 11.98
     },
     {
      "t": "La sposa si chiamava Giulia.",
-     "desde": 10.21,
-     "hasta": 12.96
+     "desde": 11.98,
+     "hasta": 14.56
     },
     {
      "t": "Non capiva niente di quello che stava succedendo.",
-     "desde": 12.96,
-     "hasta": 16.85
+     "desde": 14.56,
+     "hasta": 18.72
     },
     {
      "t": "«Perché tuo fratello non c'è?» ha chiesto in chiesa.",
-     "desde": 16.85,
-     "hasta": 20.83
+     "desde": 18.72,
+     "hasta": 22.89
     },
     {
      "t": "«Perché è un vigliacco.»",
-     "desde": 20.83,
-     "hasta": 22.98
+     "desde": 22.89,
+     "hasta": 25.38
     },
     {
      "t": "«Riccardo, ti sposi. Sorridi.»",
-     "desde": 22.98,
-     "hasta": 26.84
+     "desde": 25.38,
+     "hasta": 30.15
     },
     {
      "t": "Elena non è andata al matrimonio.",
-     "desde": 26.84,
-     "hasta": 29.36
+     "desde": 30.15,
+     "hasta": 32.5
     },
     {
      "t": "È rimasta nella villa vuota, con Rosa.",
-     "desde": 29.36,
-     "hasta": 33.56
+     "desde": 32.5,
+     "hasta": 36.52
     },
     {
      "t": "Le due donne hanno mangiato in cucina, in silenzio.",
-     "desde": 33.56,
-     "hasta": 38.3
+     "desde": 36.52,
+     "hasta": 41.97
     },
     {
      "t": "«Perché non mi odia?» ha detto Rosa a un certo punto.",
-     "desde": 38.3,
-     "hasta": 42.53
+     "desde": 41.97,
+     "hasta": 46.36
     },
     {
      "t": "«Non lo so.»",
-     "desde": 42.53,
-     "hasta": 44.14
+     "desde": 46.36,
+     "hasta": 48.14
     },
     {
      "t": "«Io le ho rubato un padre.»",
-     "desde": 44.14,
-     "hasta": 46.84
+     "desde": 48.14,
+     "hasta": 51.51
     },
     {
      "t": "«Lei ha salvato una donna malata.»",
-     "desde": 46.84,
-     "hasta": 49.44
+     "desde": 51.51,
+     "hasta": 54.6
     },
     {
      "t": "Rosa ha appoggiato la forchetta.",
-     "desde": 49.44,
-     "hasta": 51.85
+     "desde": 54.6,
+     "hasta": 57.87
     },
     {
      "t": "«Signorina...»",
-     "desde": 51.85,
-     "hasta": 53.28
+     "desde": 57.87,
+     "hasta": 59.58
     },
     {
      "t": "«Elena.»",
-     "desde": 53.28,
-     "hasta": 54.96
+     "desde": 59.58,
+     "hasta": 61.28
     },
     {
      "t": "«Elena. C'è una cosa che...»",
-     "desde": 54.96,
-     "hasta": 57.57
+     "desde": 61.28,
+     "hasta": 66.2
     },
     {
      "t": "In quel momento è entrato Stefano.",
-     "desde": 57.57,
-     "hasta": 60.16
+     "desde": 66.2,
+     "hasta": 69.15
     },
     {
      "t": "Era tornato da Firenze e aveva la barba di dieci giorni.",
-     "desde": 60.16,
-     "hasta": 64.9
+     "desde": 69.15,
+     "hasta": 73.86
     },
     {
      "t": "«Sei tornato,» ha detto Elena.",
-     "desde": 64.9,
-     "hasta": 68.23
+     "desde": 73.86,
+     "hasta": 77.17
     },
     {
      "t": "«Non riesco a stare via.»",
-     "desde": 68.23,
-     "hasta": 70.74
+     "desde": 77.17,
+     "hasta": 79.58
     },
     {
      "t": "«Stefano, siamo fratelli.»",
-     "desde": 70.74,
-     "hasta": 73.42
+     "desde": 79.58,
+     "hasta": 82.31
     },
     {
      "t": "«Lo so.»",
-     "desde": 73.42,
-     "hasta": 74.36
+     "desde": 82.31,
+     "hasta": 83.65
     },
     {
      "t": "«Allora vattene.»",
-     "desde": 74.36,
-     "hasta": 76.36
+     "desde": 83.65,
+     "hasta": 85.72
     },
     {
      "t": "Alle sei sono arrivati gli sposi con cinquanta invitati.",
-     "desde": 76.36,
-     "hasta": 81.44
+     "desde": 85.72,
+     "hasta": 91.92
     },
     {
      "t": "Riccardo ha visto suo fratello vicino alla porta.",
-     "desde": 81.44,
-     "hasta": 85.5
+     "desde": 91.92,
+     "hasta": 96.38
     },
     {
      "t": "Ha attraversato il salotto e gli ha dato uno schiaffo davanti a tutti.",
-     "desde": 85.5,
-     "hasta": 90.85
+     "desde": 96.38,
+     "hasta": 101.75
     },
     {
      "t": "Il rumore ha fermato la musica.",
-     "desde": 90.85,
-     "hasta": 93.92
+     "desde": 101.75,
+     "hasta": 104.72
     },
     {
      "t": "«Ti sei innamorato di nostra sorella,» ha detto Riccardo.",
-     "desde": 93.92,
-     "hasta": 98.56
+     "desde": 104.72,
+     "hasta": 109.58
     },
     {
      "t": "«Sta' zitto.»",
-     "desde": 98.56,
-     "hasta": 100.58
+     "desde": 109.58,
+     "hasta": 111.15
     },
     {
      "t": "«Lo sanno tutti. Lo sa anche il giardiniere.»",
-     "desde": 100.58,
-     "hasta": 104.5
+     "desde": 111.15,
+     "hasta": 115.3
     },
     {
      "t": "Giulia si è messa a piangere e se n'è andata.",
-     "desde": 104.5,
-     "hasta": 107.97
+     "desde": 115.3,
+     "hasta": 118.62
     },
     {
      "t": "Gli invitati guardavano il pavimento.",
-     "desde": 107.97,
-     "hasta": 111.25
+     "desde": 118.62,
+     "hasta": 121.54
     },
     {
      "t": "Elena è uscita in giardino.",
-     "desde": 111.25,
-     "hasta": 113.5
+     "desde": 121.54,
+     "hasta": 123.53
     },
     {
      "t": "Rosa l'ha seguita.",
-     "desde": 113.5,
-     "hasta": 115.8
+     "desde": 123.53,
+     "hasta": 125.64
     },
     {
      "t": "«Elena, aspetti.»",
-     "desde": 115.8,
-     "hasta": 117.96
+     "desde": 125.64,
+     "hasta": 128.56
     },
     {
      "t": "«Rosa, la lasci stare.»",
-     "desde": 117.96,
-     "hasta": 120.57
+     "desde": 128.56,
+     "hasta": 131.31
     },
     {
      "t": "«Ma io devo dirle una cosa.»",
-     "desde": 120.57,
-     "hasta": 123.01
+     "desde": 131.31,
+     "hasta": 133.93
     },
     {
      "t": "«Domani.»",
-     "desde": 123.01,
-     "hasta": 124.25
+     "desde": 133.93,
+     "hasta": 135.28
     },
     {
      "t": "«Non c'è un domani per tutto,» ha detto Rosa.",
-     "desde": 124.25,
-     "hasta": 127.9
+     "desde": 135.28,
+     "hasta": 138.86
     },
     {
      "t": "Ma Elena era già dentro.",
-     "desde": 127.9,
-     "hasta": 130.74
+     "desde": 138.86,
+     "hasta": 142.5
     }
    ]
   },
@@ -1807,225 +1807,225 @@
    "id": "ferrante_09",
    "titulo": "9. La valigia",
    "archivo": "ferrante-09.mp3",
-   "segundos": 122,
-   "bytes": 1951495,
+   "segundos": 128,
+   "bytes": 2043028,
    "tituloDesde": 0.0,
-   "tituloHasta": 5.96,
+   "tituloHasta": 5.18,
    "renglones": [
     {
      "t": "Elena ha preparato la valigia il lunedì mattina.",
-     "desde": 5.96,
-     "hasta": 9.81
+     "desde": 5.18,
+     "hasta": 9.97
     },
     {
      "t": "Non era grande.",
-     "desde": 9.81,
-     "hasta": 11.32
+     "desde": 9.97,
+     "hasta": 11.55
     },
     {
      "t": "Era arrivata con poco e se ne andava con poco.",
-     "desde": 11.32,
-     "hasta": 14.94
+     "desde": 11.55,
+     "hasta": 15.28
     },
     {
      "t": "Ha lasciato una lettera sul tavolo della cucina.",
-     "desde": 14.94,
-     "hasta": 18.49
+     "desde": 15.28,
+     "hasta": 19.34
     },
     {
      "t": "Diceva tre cose.",
-     "desde": 18.49,
-     "hasta": 20.13
+     "desde": 19.34,
+     "hasta": 21.23
     },
     {
      "t": "Che rinunciava alla vigna.",
-     "desde": 20.13,
-     "hasta": 22.09
+     "desde": 21.23,
+     "hasta": 23.35
     },
     {
      "t": "Che la lasciava ai due fratelli.",
-     "desde": 22.09,
-     "hasta": 24.72
+     "desde": 23.35,
+     "hasta": 26.34
     },
     {
      "t": "Che non sarebbe più tornata.",
-     "desde": 24.72,
-     "hasta": 27.44
+     "desde": 26.34,
+     "hasta": 29.37
     },
     {
      "t": "Poi è scesa in cantina un'ultima volta.",
-     "desde": 27.44,
-     "hasta": 30.33
+     "desde": 29.37,
+     "hasta": 32.59
     },
     {
      "t": "Voleva vedere le date sul legno.",
-     "desde": 30.33,
-     "hasta": 33.38
+     "desde": 32.59,
+     "hasta": 35.4
     },
     {
      "t": "Le date erano gli anni delle vendemmie.",
-     "desde": 33.38,
-     "hasta": 36.78
+     "desde": 35.4,
+     "hasta": 39.01
     },
     {
      "t": "Una botte diceva: 1990.",
-     "desde": 36.78,
-     "hasta": 40.36
+     "desde": 39.01,
+     "hasta": 43.14
     },
     {
      "t": "Sotto, con la stessa mano, c'era scritta una parola.",
-     "desde": 40.36,
-     "hasta": 44.44
+     "desde": 43.14,
+     "hasta": 47.82
     },
     {
      "t": "«Elena.»",
-     "desde": 44.44,
-     "hasta": 46.11
+     "desde": 47.82,
+     "hasta": 49.95
     },
     {
      "t": "Elena è rimasta a guardare quella parola molto tempo.",
-     "desde": 46.11,
-     "hasta": 49.75
+     "desde": 49.95,
+     "hasta": 54.05
     },
     {
      "t": "Quando è salita, Rosa era in piedi davanti alla porta.",
-     "desde": 49.75,
-     "hasta": 54.14
+     "desde": 54.05,
+     "hasta": 58.88
     },
     {
      "t": "Aveva un vestito buono, quello della domenica.",
-     "desde": 54.14,
-     "hasta": 57.77
+     "desde": 58.88,
+     "hasta": 62.73
     },
     {
      "t": "«Se ne va.»",
-     "desde": 57.77,
-     "hasta": 58.9
+     "desde": 62.73,
+     "hasta": 64.34
     },
     {
      "t": "«Sì.»",
-     "desde": 58.9,
-     "hasta": 59.8
+     "desde": 64.34,
+     "hasta": 65.48
     },
     {
      "t": "«Non può.»",
-     "desde": 59.8,
-     "hasta": 61.24
+     "desde": 65.48,
+     "hasta": 66.83
     },
     {
      "t": "«Rosa, mi lasci passare.»",
-     "desde": 61.24,
-     "hasta": 63.27
+     "desde": 66.83,
+     "hasta": 69.03
     },
     {
      "t": "«No.»",
-     "desde": 63.27,
-     "hasta": 64.32
+     "desde": 69.03,
+     "hasta": 70.09
     },
     {
      "t": "Elena ha posato la valigia.",
-     "desde": 64.32,
-     "hasta": 66.72
+     "desde": 70.09,
+     "hasta": 72.74
     },
     {
      "t": "«Cosa vuole da me?»",
-     "desde": 66.72,
-     "hasta": 69.04
+     "desde": 72.74,
+     "hasta": 75.31
     },
     {
      "t": "Rosa ha tirato fuori dalla tasca una busta gialla.",
-     "desde": 69.04,
-     "hasta": 72.77
+     "desde": 75.31,
+     "hasta": 79.32
     },
     {
      "t": "Era vecchia e aveva un francobollo del 1990.",
-     "desde": 72.77,
-     "hasta": 77.62
+     "desde": 79.32,
+     "hasta": 83.72
     },
     {
      "t": "«Questa è la lettera di sua madre.»",
-     "desde": 77.62,
-     "hasta": 80.9
+     "desde": 83.72,
+     "hasta": 87.03
     },
     {
      "t": "«Quella che ha nascosto.»",
-     "desde": 80.9,
-     "hasta": 83.22
+     "desde": 87.03,
+     "hasta": 89.06
     },
     {
      "t": "«Sì.»",
-     "desde": 83.22,
-     "hasta": 84.02
+     "desde": 89.06,
+     "hasta": 90.49
     },
     {
      "t": "«E perché me la dà adesso?»",
-     "desde": 84.02,
-     "hasta": 86.5
+     "desde": 90.49,
+     "hasta": 92.6
     },
     {
      "t": "«Perché la legga.»",
-     "desde": 86.5,
-     "hasta": 88.25
+     "desde": 92.6,
+     "hasta": 94.43
     },
     {
      "t": "Elena ha aperto la busta.",
-     "desde": 88.25,
-     "hasta": 91.32
+     "desde": 94.43,
+     "hasta": 97.1
     },
     {
      "t": "Dentro c'erano due fogli.",
-     "desde": 91.32,
-     "hasta": 93.65
+     "desde": 97.1,
+     "hasta": 100.69
     },
     {
      "t": "Ha letto il primo e non ha capito.",
-     "desde": 93.65,
-     "hasta": 96.3
+     "desde": 100.69,
+     "hasta": 103.9
     },
     {
      "t": "Ha letto il secondo e si è seduta sui gradini.",
-     "desde": 96.3,
-     "hasta": 100.06
+     "desde": 103.9,
+     "hasta": 107.84
     },
     {
      "t": "«Rosa,» ha detto. «Questa lettera non parla di una bambina.»",
-     "desde": 100.06,
-     "hasta": 105.89
+     "desde": 107.84,
+     "hasta": 113.12
     },
     {
      "t": "«No.»",
-     "desde": 105.89,
-     "hasta": 107.52
+     "desde": 113.12,
+     "hasta": 114.29
     },
     {
      "t": "«Questa lettera parla di soldi.»",
-     "desde": 107.52,
-     "hasta": 109.76
+     "desde": 114.29,
+     "hasta": 116.68
     },
     {
      "t": "«Sì.»",
-     "desde": 109.76,
-     "hasta": 111.36
+     "desde": 116.68,
+     "hasta": 118.18
     },
     {
      "t": "«Mia madre non gli ha mai scritto che era incinta.»",
-     "desde": 111.36,
-     "hasta": 115.28
+     "desde": 118.18,
+     "hasta": 122.48
     },
     {
      "t": "«No.»",
-     "desde": 115.28,
-     "hasta": 116.48
+     "desde": 122.48,
+     "hasta": 123.23
     },
     {
      "t": "Elena ha alzato gli occhi.",
-     "desde": 116.48,
-     "hasta": 118.8
+     "desde": 123.23,
+     "hasta": 125.22
     },
     {
      "t": "«Rosa, che cosa ha fatto lei?»",
-     "desde": 118.8,
-     "hasta": 121.94
+     "desde": 125.22,
+     "hasta": 127.66
     }
    ]
   },
@@ -2033,280 +2033,280 @@
    "id": "ferrante_10",
    "titulo": "10. La verità",
    "archivo": "ferrante-10.mp3",
-   "segundos": 178,
-   "bytes": 2848435,
+   "segundos": 185,
+   "bytes": 2962538,
    "tituloDesde": 0.0,
-   "tituloHasta": 4.06,
+   "tituloHasta": 4.94,
    "renglones": [
     {
      "t": "Sono andate a sedersi in cucina, come due donne qualsiasi.",
-     "desde": 4.06,
-     "hasta": 9.33
+     "desde": 4.94,
+     "hasta": 11.02
     },
     {
      "t": "Rosa ha fatto il caffè.",
-     "desde": 9.33,
-     "hasta": 10.97
+     "desde": 11.02,
+     "hasta": 13.23
     },
     {
      "t": "Non sapeva fare altro nei momenti difficili.",
-     "desde": 10.97,
-     "hasta": 15.04
+     "desde": 13.23,
+     "hasta": 16.88
     },
     {
      "t": "«Sua madre non era l'amante di Vittorio,» ha detto.",
-     "desde": 15.04,
-     "hasta": 19.04
+     "desde": 16.88,
+     "hasta": 21.42
     },
     {
      "t": "«E allora chi era?»",
-     "desde": 19.04,
-     "hasta": 20.71
+     "desde": 21.42,
+     "hasta": 23.74
     },
     {
      "t": "«Era la figlia di Antonio Ricci.»",
-     "desde": 20.71,
-     "hasta": 22.88
+     "desde": 23.74,
+     "hasta": 26.29
     },
     {
      "t": "«Mio nonno.»",
-     "desde": 22.88,
-     "hasta": 24.98
+     "desde": 26.29,
+     "hasta": 28.02
     },
     {
      "t": "«Sì. E Antonio Ricci aveva una vigna qui vicino.»",
-     "desde": 24.98,
-     "hasta": 29.88
+     "desde": 28.02,
+     "hasta": 33.72
     },
     {
      "t": "Elena non ha detto niente.",
-     "desde": 29.88,
-     "hasta": 32.41
+     "desde": 33.72,
+     "hasta": 35.97
     },
     {
      "t": "«Nel 1987 suo nonno ha perso tutto.»",
-     "desde": 32.41,
-     "hasta": 36.84
+     "desde": 35.97,
+     "hasta": 40.2
     },
     {
      "t": "«Come?»",
-     "desde": 36.84,
-     "hasta": 38.57
+     "desde": 40.2,
+     "hasta": 42.1
     },
     {
      "t": "«Ha firmato dei documenti che non aveva letto.»",
-     "desde": 38.57,
-     "hasta": 42.45
+     "desde": 42.1,
+     "hasta": 45.54
     },
     {
      "t": "«Chi glieli ha fatti firmare?»",
-     "desde": 42.45,
-     "hasta": 45.19
+     "desde": 45.54,
+     "hasta": 48.37
     },
     {
      "t": "Rosa ha guardato la tazza.",
-     "desde": 45.19,
-     "hasta": 47.65
+     "desde": 48.37,
+     "hasta": 50.74
     },
     {
      "t": "«Vittorio.»",
-     "desde": 47.65,
-     "hasta": 49.42
+     "desde": 50.74,
+     "hasta": 52.38
     },
     {
      "t": "«Vittorio Ferrante gli ha rubato la vigna.»",
-     "desde": 49.42,
-     "hasta": 53.05
+     "desde": 52.38,
+     "hasta": 56.46
     },
     {
      "t": "«Legalmente. Ma sì.»",
-     "desde": 53.05,
-     "hasta": 55.69
+     "desde": 56.46,
+     "hasta": 58.68
     },
     {
      "t": "«E dopo?»",
-     "desde": 55.69,
-     "hasta": 56.96
+     "desde": 58.68,
+     "hasta": 59.88
     },
     {
      "t": "«Antonio Ricci è morto due anni dopo.»",
-     "desde": 56.96,
-     "hasta": 60.48
+     "desde": 59.88,
+     "hasta": 62.88
     },
     {
      "t": "«Teresa è andata a Napoli.»",
-     "desde": 60.48,
-     "hasta": 63.02
+     "desde": 62.88,
+     "hasta": 66.57
     },
     {
      "t": "«E la lettera?»",
-     "desde": 63.02,
-     "hasta": 64.86
+     "desde": 66.57,
+     "hasta": 68.56
     },
     {
      "t": "«Teresa chiedeva indietro quello che era suo. Niente di più.»",
-     "desde": 64.86,
-     "hasta": 69.7
+     "desde": 68.56,
+     "hasta": 73.54
     },
     {
      "t": "Elena ha guardato i due fogli sul tavolo.",
-     "desde": 69.7,
-     "hasta": 73.27
+     "desde": 73.54,
+     "hasta": 77.66
     },
     {
      "t": "«E lei l'ha nascosta lo stesso.»",
-     "desde": 73.27,
-     "hasta": 76.19
+     "desde": 77.66,
+     "hasta": 80.46
     },
     {
      "t": "«Sì.»",
-     "desde": 76.19,
-     "hasta": 77.54
+     "desde": 80.46,
+     "hasta": 81.72
     },
     {
      "t": "«Perché?»",
-     "desde": 77.54,
-     "hasta": 79.03
+     "desde": 81.72,
+     "hasta": 83.4
     },
     {
      "t": "Rosa ha messo le mani intorno alla tazza.",
-     "desde": 79.03,
-     "hasta": 82.44
+     "desde": 83.4,
+     "hasta": 86.92
     },
     {
      "t": "«Perché in quegli anni Vittorio Ferrante non era un uomo buono.»",
-     "desde": 82.44,
-     "hasta": 87.64
+     "desde": 86.92,
+     "hasta": 91.27
     },
     {
      "t": "«Cosa vuol dire?»",
-     "desde": 87.64,
-     "hasta": 89.34
+     "desde": 91.27,
+     "hasta": 93.9
     },
     {
      "t": "«Vuol dire che a chi lo disturbava succedevano delle cose.»",
-     "desde": 89.34,
-     "hasta": 93.75
+     "desde": 93.9,
+     "hasta": 99.0
     },
     {
      "t": "Elena ha capito piano.",
-     "desde": 93.75,
-     "hasta": 95.88
+     "desde": 99.0,
+     "hasta": 101.45
     },
     {
      "t": "«Lei ha nascosto la lettera per proteggere mia madre.»",
-     "desde": 95.88,
-     "hasta": 100.24
+     "desde": 101.45,
+     "hasta": 105.52
     },
     {
      "t": "«E lei. Lei doveva ancora nascere.»",
-     "desde": 100.24,
-     "hasta": 105.35
+     "desde": 105.52,
+     "hasta": 109.89
     },
     {
      "t": "«Ma allora perché ha detto a tutti che ero sua figlia?»",
-     "desde": 105.35,
-     "hasta": 108.62
+     "desde": 109.89,
+     "hasta": 113.42
     },
     {
      "t": "Rosa ha alzato gli occhi per la prima volta.",
-     "desde": 108.62,
-     "hasta": 112.58
+     "desde": 113.42,
+     "hasta": 116.98
     },
     {
      "t": "«Perché una figlia non si tocca,» ha detto.",
-     "desde": 112.58,
-     "hasta": 116.94
+     "desde": 116.98,
+     "hasta": 121.37
     },
     {
      "t": "«Se lei era una sconosciuta, Riccardo l'avrebbe distrutta in tribunale.»",
-     "desde": 116.94,
-     "hasta": 122.36
+     "desde": 121.37,
+     "hasta": 127.0
     },
     {
      "t": "«Ma se era una Ferrante, nessun giudice le toglieva niente.»",
-     "desde": 122.36,
-     "hasta": 127.93
+     "desde": 127.0,
+     "hasta": 132.98
     },
     {
      "t": "Elena ha appoggiato la testa alle mani.",
-     "desde": 127.93,
-     "hasta": 130.76
+     "desde": 132.98,
+     "hasta": 135.99
     },
     {
      "t": "«Rosa, lei ha mentito davanti a tutti.»",
-     "desde": 130.76,
-     "hasta": 134.94
+     "desde": 135.99,
+     "hasta": 139.9
     },
     {
      "t": "«Ho mentito due volte in cinquant'anni.»",
-     "desde": 134.94,
-     "hasta": 138.12
+     "desde": 139.9,
+     "hasta": 143.82
     },
     {
      "t": "«Tutte e due per proteggere qualcuno.»",
-     "desde": 138.12,
-     "hasta": 141.17
+     "desde": 143.82,
+     "hasta": 147.25
     },
     {
      "t": "«E Vittorio? Perché mi ha lasciato la vigna?»",
-     "desde": 141.17,
-     "hasta": 145.52
+     "desde": 147.25,
+     "hasta": 150.88
     },
     {
      "t": "«Perché prima di morire ha capito una cosa.»",
-     "desde": 145.52,
-     "hasta": 149.43
+     "desde": 150.88,
+     "hasta": 154.74
     },
     {
      "t": "«Cosa?»",
-     "desde": 149.43,
-     "hasta": 150.42
+     "desde": 154.74,
+     "hasta": 156.25
     },
     {
      "t": "«Che quella terra non era mai stata sua.»",
-     "desde": 150.42,
-     "hasta": 153.97
+     "desde": 156.25,
+     "hasta": 159.22
     },
     {
      "t": "Elena ha guardato fuori dalla finestra.",
-     "desde": 153.97,
-     "hasta": 157.3
+     "desde": 159.22,
+     "hasta": 162.58
     },
     {
      "t": "I filari erano gli stessi che aveva visto suo nonno.",
-     "desde": 157.3,
-     "hasta": 161.35
+     "desde": 162.58,
+     "hasta": 167.35
     },
     {
      "t": "«Rosa.»",
-     "desde": 161.35,
-     "hasta": 162.66
+     "desde": 167.35,
+     "hasta": 168.91
     },
     {
      "t": "«Sì?»",
-     "desde": 162.66,
-     "hasta": 163.72
+     "desde": 168.91,
+     "hasta": 170.15
     },
     {
      "t": "«Stefano non è mio fratello.»",
-     "desde": 163.72,
-     "hasta": 166.36
+     "desde": 170.15,
+     "hasta": 172.92
     },
     {
      "t": "Rosa ha sorriso per la prima volta da un mese.",
-     "desde": 166.36,
-     "hasta": 170.25
+     "desde": 172.92,
+     "hasta": 176.78
     },
     {
      "t": "«No,» ha detto. «Non lo è.»",
-     "desde": 170.25,
-     "hasta": 173.58
+     "desde": 176.78,
+     "hasta": 181.0
     },
     {
      "t": "Elena si è alzata e ha lasciato la valigia in cucina.",
-     "desde": 173.58,
-     "hasta": 178.0
+     "desde": 181.0,
+     "hasta": 185.13
     }
    ]
   }
