@@ -162,6 +162,18 @@ letras porque «1990» el modelo lo lee mal; dos asserts comprueban que no se
 pierda ni un renglón ni una palabra. Se verificó contra el cuaderno hecho a
 mano que grabó la primera tanda: reproduce los 141 fragmentos idénticos.
 
+**Para rehacer un capítulo solo** está `scripts/un_capitulo_colab.ipynb`, que
+lo escribe `scripts/armar_cuaderno_capitulo.py`. Se le sube el `.txt` de un
+capítulo y devuelve su mp3 y su json de tiempos. El `.txt` sale de
+
+```bash
+python3 scripts/armar_cuaderno_novela.py ferrante --txt CARPETA
+```
+
+—un renglón por frase, el primero es el título— así que es el mismo texto que
+usa el cuaderno grande. Trocea igual que aquél: comprobado contra los 141
+fragmentos de los diez capítulos.
+
 **Cuidado con la primera palabra de un fragmento**: en la primera tanda de voces,
 el modelo se comió «Riccardo» en cuatro de los seis fragmentos que empezaban con
 esa palabra, y la dijo bien en todos los lugares donde iba en medio de la frase.

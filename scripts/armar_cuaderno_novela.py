@@ -300,7 +300,29 @@ def armar(cual):
           f"{sum(len(l) for c in caps for f in c['frags'] for l in [f['texto']])} caracteres")
 
 
+def escribir_txt(cual, donde):
+    """Un .txt por capítulo, para el cuaderno que graba de a uno.
+
+    Un renglón por frase, y el primero es el título que se lee en voz alta.
+    Es el mismo texto que va en el cuaderno grande, con los años en palabras:
+    sale de racconti.json igual que aquél, no se copia de ningún lado.
+    """
+    quien, caps = novela(cual)
+    cuentos = {c['id']: c for c in
+               json.loads((ASSETS / 'racconti.json').read_text())['racconti']}
+    donde = Path(donde)
+    donde.mkdir(parents=True, exist_ok=True)
+    for c in caps:
+        frases = [años_en_palabras(l['it']) for l in cuentos[c['id']]['lineas']]
+        archivo = donde / f"{c['id']}.txt"
+        archivo.write_text('\n'.join([c['frags'][0]['texto']] + frases) + '\n')
+        print(f'{archivo}: {len(frases)} frases')
+
+
 if __name__ == '__main__':
-    if len(sys.argv) != 2 or sys.argv[1] not in NOVELAS:
+    if len(sys.argv) < 2 or sys.argv[1] not in NOVELAS:
         raise SystemExit(f'novelas: {", ".join(NOVELAS)}')
-    armar(sys.argv[1])
+    if len(sys.argv) > 2 and sys.argv[2] == '--txt':
+        escribir_txt(sys.argv[1], sys.argv[3] if len(sys.argv) > 3 else 'txt')
+    else:
+        armar(sys.argv[1])
