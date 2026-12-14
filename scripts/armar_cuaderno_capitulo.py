@@ -38,7 +38,7 @@ from google.colab import drive, files
 import json, os, shutil, subprocess
 drive.mount("/content/drive")
 
-VELOCIDAD = 0.90   # 1.0 = como sale. Más bajo = más lento
+VELOCIDAD = 1.0    # 1.0 = como sale. Más bajo = más lento
 TOPE = 140         # cuántos caracteres entran en un fragmento
 
 DIR = "/content/drive/MyDrive/audiolibro/un_capitulo"
@@ -131,6 +131,7 @@ GRABAR = '''\
 import numpy as np
 
 REHACER = []      # números de fragmento a volver a grabar, p.ej. [0, 7]
+LOTE = 4          # cuántos graba de una. Si no entran en memoria, baja solo
 INTENTOS = 5      # cuántas veces reintentar uno que salió trabado
 PAUSA, PAUSA_TITULO = 0.9, 1.5
 
@@ -140,12 +141,27 @@ modelo = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base",
 voz = modelo.create_voice_clone_prompt(ref_audio=VOZ_WAV,
                                        ref_text=json.load(open(VOZ_TXT))["texto"])
 
-def grabar(texto):
-    tope = int(len(texto) / 4 * 12.5) + 50
+def grabar(textos):
+    """Graba varios fragmentos de una. 12,5 tokens = 1 segundo: el tope evita
+    que uno trabado llene la memoria."""
+    tope = int(max(map(len, textos)) / 4 * 12.5) + 50
     with torch.no_grad():
-        w, sr = modelo.generate_voice_clone(text=[texto], language=["Italian"],
+        w, sr = modelo.generate_voice_clone(text=textos, language=["Italian"] * len(textos),
                                             voice_clone_prompt=voz, max_new_tokens=tope)
-    return np.asarray(w[0], dtype=np.float32), sr
+    return [np.asarray(x, dtype=np.float32) for x in w], sr
+
+
+def grabar_seguro(textos):
+    """Si el lote no entra en la GPU, lo parte al medio y sigue más chico."""
+    global LOTE
+    try: return grabar(textos)
+    except torch.cuda.OutOfMemoryError:
+        if len(textos) == 1: raise
+    gc.collect(); torch.cuda.empty_cache()
+    m = len(textos) // 2; LOTE = max(1, min(LOTE, m))
+    print("Memoria llena: sigo con lotes de", LOTE)
+    a, sr = grabar_seguro(textos[:m]); b, _ = grabar_seguro(textos[m:])
+    return a + b, sr
 
 def trabado(texto, w, sr):
     """Caracteres por segundo fuera de lo normal = se comió palabras o entró
@@ -166,20 +182,29 @@ ruta = lambda i: f"{DIR}/partes/{ID}_{i:03d}.wav"
 for i in REHACER:
     if os.path.exists(ruta(i)): os.remove(ruta(i))
 
-dudosos = []
-for i, f in enumerate(FRAGS):
-    if os.path.exists(ruta(i)): continue
-    for intento in range(1, INTENTOS + 1):
-        w, sr = grabar(f["texto"])
-        mal, cps = trabado(f["texto"], w, sr)
-        if not mal: break
-        print(f"  fragmento {i}: {cps} car/s en el intento {intento}, lo repito")
-    if mal:
-        dudosos.append((i, cps))
-        print(f"  fragmento {i}: quedó en {cps} car/s después de {INTENTOS} intentos")
-    silencio = np.zeros(int((PAUSA_TITULO if i == 0 else PAUSA) * sr), np.float32)
-    sf.write(ruta(i), np.concatenate([w, silencio]), sr, format="WAV", subtype="PCM_16")
-    print(f"  {i:2}/{len(FRAGS) - 1}  {len(w) / sr:5.1f}s  {cps:5.1f} car/s")
+pendientes = [i for i in range(len(FRAGS)) if not os.path.exists(ruta(i))]
+dudosos, hechos = [], 0
+while hechos < len(pendientes):
+    ids = pendientes[hechos:hechos + LOTE]
+    ws, sr = grabar_seguro([FRAGS[i]["texto"] for i in ids])
+    for i, w in zip(ids, ws):
+        texto = FRAGS[i]["texto"]
+        mal, cps = trabado(texto, w, sr)
+        # Los reintentos van de a uno: no tiene sentido volver a grabar los
+        # del lote que ya salieron bien.
+        intento = 1
+        while mal and intento < INTENTOS:
+            intento += 1
+            print(f"  fragmento {i}: {cps} car/s, lo repito ({intento} de {INTENTOS})")
+            w = grabar_seguro([texto])[0][0]
+            mal, cps = trabado(texto, w, sr)
+        if mal:
+            dudosos.append((i, cps))
+            print(f"  fragmento {i}: quedó en {cps} car/s después de {INTENTOS} intentos")
+        silencio = np.zeros(int((PAUSA_TITULO if i == 0 else PAUSA) * sr), np.float32)
+        sf.write(ruta(i), np.concatenate([w, silencio]), sr, format="WAV", subtype="PCM_16")
+        print(f"  {i:2}/{len(FRAGS) - 1}  {len(w) / sr:5.1f}s  {cps:5.1f} car/s")
+    hechos += len(ids)
 
 # Pegar todo y dejar el mp3 y los tiempos
 with open("/content/lista.txt", "w") as f:
