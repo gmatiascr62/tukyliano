@@ -170,42 +170,16 @@ void main() {
       expect(find.byIcon(Icons.stop), findsOne);
     });
 
-    testWidgets('no le pregunta al balanceador si la de siempre anda',
-        (tester) async {
-      // El balanceador reparte entre decenas de nodos y el que toca puede
-      // estar lejos o cargado. La dirección del catálogo es la que se
-      // escuchó y se sabe que llega bien, así que no se cambia por una
-      // sorteada mientras funcione. Estuvo al revés un rato y se oía
-      // entrecortado.
-      var preguntaron = false;
+    testWidgets('le pregunta al balanceador antes de tocar', (tester) async {
+      // Primero el balanceador y la del catálogo de respaldo, no al revés.
+      //
+      // El orden estuvo al revés y hubo que darlo vuelta: el nodo clavado
+      // empezó a aceptar la conexión y a mandar tramas AAC mal etiquetadas
+      // —22050 Hz declarados, contenido de 44100—, así que `setUrl` no
+      // fallaba, el respaldo no se disparaba, la pantalla decía «sonando en
+      // vivo» y no salía un sonido. Un nodo clavado puede morirse en
+      // silencio; el balanceador es lo único que sabe cuál sigue sirviendo.
       final reproductor = ReproductorFalso();
-      await _abrir(
-        tester,
-        reproductor: reproductor,
-        dondeSuena: DondeSuenaLaRadio(cliente: MockClient((_) async {
-          preguntaron = true;
-          return http.Response('', 302);
-        })),
-      );
-
-      await tester.tap(find.byIcon(Icons.play_arrow));
-      await tester.pumpAndSettle();
-
-      expect(
-        reproductor.laUrl,
-        'https://24293.live.streamtheworld.com/SAM01AAC222_SC',
-      );
-      expect(preguntaron, isFalse);
-      expect(find.text('Sonando en vivo'), findsOne);
-    });
-
-    testWidgets('si la de siempre no abre, prueba con el balanceador',
-        (tester) async {
-      // El día que ese nodo deje de servir, el balanceador es lo único que
-      // sabe cuál lo reemplazó.
-      final reproductor = _ReproductorQueFallaCon(
-        'https://24293.live.streamtheworld.com/SAM01AAC222_SC',
-      );
       await _abrir(
         tester,
         reproductor: reproductor,
@@ -229,6 +203,38 @@ void main() {
       expect(
         reproductor.laUrl,
         'https://15113.live.streamtheworld.com/SAM01AAC222_SC',
+      );
+      expect(find.text('Sonando en vivo'), findsOne);
+    });
+
+    testWidgets('si el nodo del balanceador no abre, usa la del catálogo',
+        (tester) async {
+      // El balanceador también puede mandar a un nodo que no levante. Ahí
+      // queda la del catálogo, que es la que la app viene usando.
+      final reproductor = _ReproductorQueFallaCon(
+        'https://15113.live.streamtheworld.com/SAM01AAC222_SC',
+      );
+      await _abrir(
+        tester,
+        reproductor: reproductor,
+        dondeSuena: DondeSuenaLaRadio(
+          cliente: MockClient.streaming((_, _) async => http.StreamedResponse(
+                const Stream<List<int>>.empty(),
+                302,
+                headers: {
+                  'location':
+                      'http://15113.live.streamtheworld.com/SAM01AAC222_SC',
+                },
+              )),
+        ),
+      );
+
+      await tester.tap(find.byIcon(Icons.play_arrow));
+      await tester.pumpAndSettle();
+
+      expect(
+        reproductor.laUrl,
+        'https://24293.live.streamtheworld.com/SAM01AAC222_SC',
       );
       expect(find.text('Sonando en vivo'), findsOne);
     });

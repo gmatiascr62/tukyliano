@@ -132,37 +132,47 @@ class _PantallaRadioState extends State<PantallaRadio> {
       _porQueFallo = null;
     });
 
-    // Primero la dirección del catálogo, y recién si falla se le pregunta al
-    // balanceador de la emisora.
+    // Primero el balanceador de la emisora, y la dirección del catálogo
+    // queda de respaldo.
     //
-    // Estuvo al revés un rato y fue peor: el balanceador reparte entre
-    // decenas de nodos y el que te toca puede estar lejos o cargado. La
-    // dirección del catálogo no es una cualquiera —es la que se escuchó y se
-    // sabe que llega bien desde acá—, así que sortear un nodo nuevo en cada
-    // play es cambiar algo bueno conocido por algo desconocido. Se oyó
-    // entrecortado y se volvió atrás.
+    // Estuvo al revés y hubo que darlo vuelta. El razonamiento de entonces
+    // era que la dirección del catálogo es *la* probada y que sortear un
+    // nodo nuevo en cada play cambia algo bueno conocido por algo
+    // desconocido; se había oído entrecortado. Pero se apoyaba en que un
+    // nodo, o anda, o falla de forma visible.
     //
-    // Pero el balanceador no sobra: el día que ese nodo deje de servir, es
-    // lo único que sabe cuál lo reemplazó. Ahí sí vale preguntarle, porque
-    // la alternativa es que la radio no suene.
+    // No es así. El nodo que teníamos clavado, 24293, empezó a aceptar la
+    // conexión y a mandar bytes a buen ritmo —tramas AAC bien formadas— con
+    // el contenido inservible: declaran 22050 Hz y traen material de 44100,
+    // así que el decodificador no saca nada. Medido: de 295 KB bajados
+    // salieron 0,1 segundos de audio y 2137 errores. El nodo que da el
+    // balanceador, con la misma medición, dio 4,1 segundos de 32 KB y un
+    // error.
+    //
+    // Para la app eso es lo peor que puede pasar: `setUrl` no falla, así
+    // que el respaldo nunca se dispara, la pantalla dice «sonando en vivo»
+    // y no sale un sonido. Un nodo clavado puede morirse en silencio; el
+    // balanceador es lo único que sabe cuál sigue sirviendo. Si entrecorta,
+    // se escucha y se puede volver a mirar; si enmudece, no se entera nadie.
+    final donde = radio.balanceador.isEmpty
+        ? radio.stream
+        : await _dondeSuena.de(radio);
+    if (!mounted) return;
+
     var abrio = await _reproductor.cargarDesdeInternet(
-      radio.stream,
+      donde,
       titulo: radio.nombre,
       deQuien: radio.quien,
     );
     if (!mounted) return;
 
-    if (!abrio && radio.balanceador.isNotEmpty) {
-      final otro = await _dondeSuena.de(radio);
+    if (!abrio && donde != radio.stream) {
+      abrio = await _reproductor.cargarDesdeInternet(
+        radio.stream,
+        titulo: radio.nombre,
+        deQuien: radio.quien,
+      );
       if (!mounted) return;
-      if (otro != radio.stream) {
-        abrio = await _reproductor.cargarDesdeInternet(
-          otro,
-          titulo: radio.nombre,
-          deQuien: radio.quien,
-        );
-        if (!mounted) return;
-      }
     }
 
     if (!abrio) {
