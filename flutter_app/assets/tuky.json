@@ -1594,7 +1594,9 @@
     {
      "t": "Arrivammo a Milano sotto una pioggia sottile.",
      "desde": 5.69,
-     "hasta": 9.68
+     "hasta": 9.68,
+     "dibujo": "tuky-11-1.jpg",
+     "proporcion": 1.561
     },
     {
      "t": "Giulia aveva prenotato una stanza in un piccolo albergo.",
@@ -1609,7 +1611,9 @@
     {
      "t": "Prima di separarci ci consegnò una copia cifrata dei suoi appunti e un indirizzo.",
      "desde": 20.04,
-     "hasta": 26.62
+     "hasta": 26.62,
+     "dibujo": "tuky-11-2.jpg",
+     "proporcion": 1.544
     },
     {
      "t": "«Una mia ex collega lavora ancora a Orizzonte. Si chiama Sara Conti. Non so se possiamo fidarci di lei, ma potrebbe aiutarci.»",
@@ -1619,7 +1623,9 @@
     {
      "t": "Giulia riuscì a contattare Sara attraverso un vecchio canale professionale.",
      "desde": 38.07,
-     "hasta": 44.0
+     "hasta": 44.0,
+     "dibujo": "tuky-11-3.jpg",
+     "proporcion": 1.631
     },
     {
      "t": "La donna accettò un incontro in un locale vicino alla stazione Garibaldi.",
@@ -1629,7 +1635,9 @@
     {
      "t": "Sara arrivò in ritardo, con un ombrello rotto e un'espressione stanca.",
      "desde": 49.33,
-     "hasta": 54.86
+     "hasta": 54.86,
+     "dibujo": "tuky-11-4.jpg",
+     "proporcion": 1.613
     },
     {
      "t": "«Leonardo vi ha mandati?» chiese.",
@@ -1664,7 +1672,9 @@
     {
      "t": "Sara spiegò che NORA era stata divisa in due sistemi.",
      "desde": 71.16,
-     "hasta": 76.16
+     "hasta": 76.16,
+     "dibujo": "tuky-11-5.jpg",
+     "proporcion": 1.394
     },
     {
      "t": "Il primo analizzava i rischi.",
@@ -1704,7 +1714,9 @@
     {
      "t": "Quella notte ne arrivò uno.",
      "desde": 118.78,
-     "hasta": 121.18
+     "hasta": 121.18,
+     "dibujo": "tuky-11-6.jpg",
+     "proporcion": 1.378
     }
    ]
   },
@@ -1720,7 +1732,9 @@
     {
      "t": "La fotografia mostrava Giulia davanti a una farmacia, mentre un uomo le rubava la borsa.",
      "desde": 5.51,
-     "hasta": 11.99
+     "hasta": 11.99,
+     "dibujo": "tuky-12-1.jpg",
+     "proporcion": 1.045
     },
     {
      "t": "L'ora prevista era mezzogiorno.",
@@ -1740,7 +1754,9 @@
     {
      "t": "Rimanemmo in albergo fino alle dodici e trenta.",
      "desde": 23.39,
-     "hasta": 26.98
+     "hasta": 26.98,
+     "dibujo": "tuky-12-2.jpg",
+     "proporcion": 1.033
     },
     {
      "t": "Non accadde nulla.",
@@ -1765,7 +1781,9 @@
     {
      "t": "Qualcuno aveva tentato di entrare nel suo ufficio e il suo computer era stato bloccato.",
      "desde": 37.8,
-     "hasta": 43.17
+     "hasta": 43.17,
+     "dibujo": "tuky-12-3.jpg",
+     "proporcion": 1.043
     },
     {
      "t": "«Dobbiamo vederci», disse. «Ma non al solito posto.»",
@@ -1775,7 +1793,9 @@
     {
      "t": "Quando uscimmo, notai un particolare: nella fotografia della farmacia, dietro Giulia, c'era un manifesto pubblicitario che non esisteva ancora.",
      "desde": 48.09,
-     "hasta": 60.78
+     "hasta": 60.78,
+     "dibujo": "tuky-12-4.jpg",
+     "proporcion": 1.031
     },
     {
      "t": "Il giorno prima lo spazio era vuoto.",
@@ -1790,7 +1810,9 @@
     {
      "t": "Due operai stavano installando proprio quel manifesto.",
      "desde": 66.4,
-     "hasta": 70.44
+     "hasta": 70.44,
+     "dibujo": "tuky-12-5.jpg",
+     "proporcion": 0.937
     },
     {
      "t": "«Allora la fotografia non era completamente inventata», disse Giulia.",
@@ -1815,7 +1837,9 @@
     {
      "t": "Capimmo che la precisione delle immagini poteva dipendere anche da informazioni ordinarie: consegne, appuntamenti, percorsi abituali, lavori programmati.",
      "desde": 87.02,
-     "hasta": 99.71
+     "hasta": 99.71,
+     "dibujo": "tuky-12-6.jpg",
+     "proporcion": 0.926
     },
     {
      "t": "NORA trasformava dati in scene credibili.",
@@ -1841,7 +1865,9 @@
     {
      "t": "Incontrammo Sara in una biblioteca pubblica.",
      "desde": 5.87,
-     "hasta": 10.04
+     "hasta": 10.04,
+     "dibujo": "tuky-13-1.jpg",
+     "proporcion": 1.006
     },
     {
      "t": "Aveva portato alcuni documenti stampati.",
@@ -1856,7 +1882,9 @@
     {
      "t": "«All'inizio SPECCHIO doveva lavorare soltanto con volontari», spiegò. «Poi qualcuno ha autorizzato una fase chiamata osservazione estesa.»",
      "desde": 24.58,
-     "hasta": 36.02
+     "hasta": 36.02,
+     "dibujo": "tuky-13-2.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "«Che significa?» chiesi.",
@@ -1876,7 +1904,9 @@
     {
      "t": "«Questo è grave.»",
      "desde": 48.82,
-     "hasta": 50.76
+     "hasta": 50.76,
+     "dibujo": "tuky-13-3.jpg",
+     "proporcion": 1.0
     },
     {
      "t": "Sara annuì.",
@@ -1901,7 +1931,9 @@
     {
      "t": "Nei documenti compariva il nome di Davide Rinaldi, responsabile del programma commerciale.",
      "desde": 77.09,
-     "hasta": 84.1
+     "hasta": 84.1,
+     "dibujo": "tuky-13-4.jpg",
+     "proporcion": 0.996
     },
     {
      "t": "Aveva fissato una dimostrazione pubblica per la settimana successiva.",
@@ -1921,7 +1953,9 @@
     {
      "t": "Giulia propose di raccogliere prove verificabili prima della presentazione.",
      "desde": 108.67,
-     "hasta": 114.16
+     "hasta": 114.16,
+     "dibujo": "tuky-13-5.jpg",
+     "proporcion": 1.004
     },
     {
      "t": "Non volevamo pubblicare accuse senza conferme.",
@@ -1931,7 +1965,9 @@
     {
      "t": "La sera, sul mio telefono, apparve una fotografia del Duomo di Milano.",
      "desde": 118.51,
-     "hasta": 124.32
+     "hasta": 124.32,
+     "dibujo": "tuky-13-6.jpg",
+     "proporcion": 1.0
     },
     {
      "t": "In primo piano c'era una folla.",
@@ -1967,12 +2003,16 @@
     {
      "t": "La gente camminava, un tram passava sullo sfondo e un bambino teneva un palloncino blu.",
      "desde": 12.78,
-     "hasta": 19.96
+     "hasta": 19.96,
+     "dibujo": "tuky-14-1.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "Giulia confrontò l'immagine con le mappe e con le fotografie recenti della piazza.",
      "desde": 19.96,
-     "hasta": 26.16
+     "hasta": 26.16,
+     "dibujo": "tuky-14-2.jpg",
+     "proporcion": 1.004
     },
     {
      "t": "Notò che alcuni dettagli erano realistici, ma altri erano stati generati dal sistema.",
@@ -1982,7 +2022,9 @@
     {
      "t": "«È una simulazione», concluse. «Non una fotografia scattata nel futuro.»",
      "desde": 32.91,
-     "hasta": 39.11
+     "hasta": 39.11,
+     "dibujo": "tuky-14-3.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "«Allora perché il conto alla rovescia?»",
@@ -2007,7 +2049,9 @@
     {
      "t": "Un tecnico ci spiegò che l'azienda avrebbe mostrato un sistema di gestione dei flussi pedonali.",
      "desde": 55.87,
-     "hasta": 63.58
+     "hasta": 63.58,
+     "dibujo": "tuky-14-4.jpg",
+     "proporcion": 1.004
     },
     {
      "t": "Avrebbe usato cartelli elettronici per consigliare percorsi alternativi in caso di affollamento.",
@@ -2027,7 +2071,9 @@
     {
      "t": "«Se il sistema vuole dimostrare che può spostare una folla», disse Giulia, «potrebbe creare una situazione rischiosa.»",
      "desde": 83.09,
-     "hasta": 92.93
+     "hasta": 92.93,
+     "dibujo": "tuky-14-5.jpg",
+     "proporcion": 1.0
     },
     {
      "t": "«Per dimostrare di saperla risolvere?» chiesi.",
@@ -2057,7 +2103,9 @@
     {
      "t": "La sera ricevetti una fotografia diversa dalle altre: il mio telefono sul tavolo di una stanza sconosciuta.",
      "desde": 113.69,
-     "hasta": 122.03
+     "hasta": 122.03,
+     "dibujo": "tuky-14-6.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "Sullo schermo appariva una parola: «FERMATI».",
@@ -2078,7 +2126,9 @@
     {
      "t": "Passai la notte a osservare la fotografia.",
      "desde": 5.16,
-     "hasta": 9.06
+     "hasta": 9.06,
+     "dibujo": "tuky-15-1.jpg",
+     "proporcion": 1.008
     },
     {
      "t": "Sul tavolo c'era una tazza verde.",
@@ -2108,7 +2158,9 @@
     {
      "t": "Mostrammo l'immagine a Ferri durante una videochiamata.",
      "desde": 25.29,
-     "hasta": 29.81
+     "hasta": 29.81,
+     "dibujo": "tuky-15-2.jpg",
+     "proporcion": 0.998
     },
     {
      "t": "Lui la riconobbe subito.",
@@ -2143,17 +2195,23 @@
     {
      "t": "Copiammo tutte le fotografie su un supporto separato, disattivammo le connessioni non necessarie e lasciammo il telefono spento per alcune ore.",
      "desde": 51.71,
-     "hasta": 63.16
+     "hasta": 63.16,
+     "dibujo": "tuky-15-3.jpg",
+     "proporcion": 1.014
     },
     {
      "t": "Non ricevemmo nuovi messaggi.",
      "desde": 63.16,
-     "hasta": 66.22
+     "hasta": 66.22,
+     "dibujo": "tuky-15-4.jpg",
+     "proporcion": 1.004
     },
     {
      "t": "Quando lo riaccendemmo, ne arrivarono tre insieme.",
      "desde": 66.22,
-     "hasta": 70.09
+     "hasta": 70.09,
+     "dibujo": "tuky-15-5.jpg",
+     "proporcion": 0.998
     },
     {
      "t": "Il sistema aveva continuato a produrre previsioni anche senza di noi.",
@@ -2188,7 +2246,9 @@
     {
      "t": "Per la prima volta pensai che forse avremmo dovuto consegnare tutto a un'autorità competente e fermarci.",
      "desde": 94.56,
-     "hasta": 102.89
+     "hasta": 102.89,
+     "dibujo": "tuky-15-6.jpg",
+     "proporcion": 0.988
     },
     {
      "t": "Ma prima volevamo capire chi stesse usando il sistema e con quale scopo.",
@@ -2214,7 +2274,9 @@
     {
      "t": "Contattò una consulente indipendente esperta di sicurezza informatica e protezione dei dati.",
      "desde": 9.78,
-     "hasta": 16.87
+     "hasta": 16.87,
+     "dibujo": "tuky-16-1.jpg",
+     "proporcion": 1.063
     },
     {
      "t": "Si chiamava Marta Bellini.",
@@ -2234,7 +2296,9 @@
     {
      "t": "Marta esaminò i file e i documenti.",
      "desde": 33.17,
-     "hasta": 36.64
+     "hasta": 36.64,
+     "dibujo": "tuky-16-2.jpg",
+     "proporcion": 1.057
     },
     {
      "t": "Confermò che i messaggi avevano caratteristiche di comunicazioni generate automaticamente.",
@@ -2249,7 +2313,9 @@
     {
      "t": "«Le immagini non dimostrano che qualcuno vede il futuro», disse. «Dimostrano che qualcuno costruisce previsioni e le invia a destinatari specifici.»",
      "desde": 52.33,
-     "hasta": 64.49
+     "hasta": 64.49,
+     "dibujo": "tuky-16-3.jpg",
+     "proporcion": 1.081
     },
     {
      "t": "Mi sentii sollevato e deluso nello stesso momento.",
@@ -2259,7 +2325,9 @@
     {
      "t": "«Quindi non avrò mai i numeri della lotteria di domani?»",
      "desde": 68.51,
-     "hasta": 72.45
+     "hasta": 72.45,
+     "dibujo": "tuky-16-4.jpg",
+     "proporcion": 1.075
     },
     {
      "t": "«Temo di no», rispose Marta.",
@@ -2269,7 +2337,9 @@
     {
      "t": "La consulente ci consigliò di conservare gli originali, documentare ogni passaggio e presentare una segnalazione formale.",
      "desde": 75.4,
-     "hasta": 83.95
+     "hasta": 83.95,
+     "dibujo": "tuky-16-5.jpg",
+     "proporcion": 0.886
     },
     {
      "t": "Lo facemmo.",
@@ -2304,7 +2374,9 @@
     {
      "t": "Poi aggiunse una notizia: il giorno della dimostrazione pubblica, Rinaldi voleva attivare SPECCHIO su un gruppo molto più grande di quello autorizzato inizialmente.",
      "desde": 102.71,
-     "hasta": 114.6
+     "hasta": 114.6,
+     "dibujo": "tuky-16-6.jpg",
+     "proporcion": 0.881
     },
     {
      "t": "Il tempo stava finendo.",
@@ -2335,12 +2407,16 @@
     {
      "t": "Ferri riuscì a ottenere un incontro con il responsabile del progetto, alla presenza di un consulente legale.",
      "desde": 14.38,
-     "hasta": 22.65
+     "hasta": 22.65,
+     "dibujo": "tuky-17-1.jpg",
+     "proporcion": 1.01
     },
     {
      "t": "Giulia e io aspettammo fuori dall'edificio.",
      "desde": 22.65,
-     "hasta": 26.53
+     "hasta": 26.53,
+     "dibujo": "tuky-17-2.jpg",
+     "proporcion": 1.008
     },
     {
      "t": "Quando Ferri uscì, sembrava più stanco di prima.",
@@ -2350,7 +2426,9 @@
     {
      "t": "«Rinaldi sostiene che i test siano sicuri», ci raccontò. «Dice che i messaggi anonimi sono stati autorizzati da un team tecnico.»",
      "desde": 31.04,
-     "hasta": 42.13
+     "hasta": 42.13,
+     "dibujo": "tuky-17-3.jpg",
+     "proporcion": 1.048
     },
     {
      "t": "«E chi li ha mandati a me?» chiesi.",
@@ -2370,7 +2448,9 @@
     {
      "t": "Il sistema aveva selezionato un destinatario chiamato T-17, definito «osservatore ad alta mobilità».",
      "desde": 52.69,
-     "hasta": 61.85
+     "hasta": 61.85,
+     "dibujo": "tuky-17-4.jpg",
+     "proporcion": 1.046
     },
     {
      "t": "«T-17 sono io?»",
@@ -2405,7 +2485,9 @@
     {
      "t": "Mi aveva scelto perché mi spostavo spesso, pubblicavo fotografie e tendevo ad aiutare gli sconosciuti.",
      "desde": 83.72,
-     "hasta": 92.0
+     "hasta": 92.0,
+     "dibujo": "tuky-17-5.jpg",
+     "proporcion": 0.953
     },
     {
      "t": "«Che delusione», dissi. «Pensavo fosse per il mio fascino.»",
@@ -2425,7 +2507,9 @@
     {
      "t": "Rinaldi aveva fissato una conferenza stampa per venerdì.",
      "desde": 103.89,
-     "hasta": 109.13
+     "hasta": 109.13,
+     "dibujo": "tuky-17-6.jpg",
+     "proporcion": 0.951
     },
     {
      "t": "Mancavano quattro giorni.",
@@ -2446,7 +2530,9 @@
     {
      "t": "Il messaggio arrivò alle sei del mattino.",
      "desde": 5.16,
-     "hasta": 9.05
+     "hasta": 9.05,
+     "dibujo": "tuky-18-1.jpg",
+     "proporcion": 0.994
     },
     {
      "t": "Mostrava un sottopassaggio di Torino, pieno di fumo.",
@@ -2481,17 +2567,23 @@
     {
      "t": "Giulia propose di avvisare i servizi competenti, senza creare panico.",
      "desde": 37.18,
-     "hasta": 42.87
+     "hasta": 42.87,
+     "dibujo": "tuky-18-2.jpg",
+     "proporcion": 0.992
     },
     {
      "t": "Inviammo la fotografia e tutte le informazioni disponibili.",
      "desde": 42.87,
-     "hasta": 47.91
+     "hasta": 47.91,
+     "dibujo": "tuky-18-3.jpg",
+     "proporcion": 1.048
     },
     {
      "t": "Un responsabile ci disse che avrebbero verificato il luogo.",
      "desde": 47.91,
-     "hasta": 52.99
+     "hasta": 52.99,
+     "dibujo": "tuky-18-4.jpg",
+     "proporcion": 1.046
     },
     {
      "t": "Il giorno successivo non andammo al sottopassaggio.",
@@ -2511,7 +2603,9 @@
     {
      "t": "Più tardi sapemmo che un autobus aveva avuto un problema meccanico, ma il mezzo era stato controllato e fermato prima di entrare nel tunnel.",
      "desde": 64.22,
-     "hasta": 73.98
+     "hasta": 73.98,
+     "dibujo": "tuky-18-5.jpg",
+     "proporcion": 0.966
     },
     {
      "t": "La previsione era stata utile, anche se la scena non si era verificata.",
@@ -2531,7 +2625,9 @@
     {
      "t": "Poco dopo arrivò una frase: «Evento evitato. Collaborazione efficace».",
      "desde": 94.02,
-     "hasta": 101.16
+     "hasta": 101.16,
+     "dibujo": "tuky-18-6.jpg",
+     "proporcion": 0.964
     },
     {
      "t": "Mi arrabbiai.",
@@ -2567,7 +2663,9 @@
     {
      "t": "C'era un sistema di previsione, uno di distribuzione e un modulo sperimentale che modificava il contenuto degli avvisi.",
      "desde": 16.51,
-     "hasta": 25.64
+     "hasta": 25.64,
+     "dibujo": "tuky-19-1.jpg",
+     "proporcion": 1.024
     },
     {
      "t": "«Potrebbe essere SPECCHIO», disse Giulia.",
@@ -2582,7 +2680,9 @@
     {
      "t": "A volte mostrava un'immagine, altre volte una frase, altre ancora taceva.",
      "desde": 37.62,
-     "hasta": 44.67
+     "hasta": 44.67,
+     "dibujo": "tuky-19-2.jpg",
+     "proporcion": 1.022
     },
     {
      "t": "Quella sera il mio telefono squillò.",
@@ -2592,7 +2692,9 @@
     {
      "t": "Sullo schermo non apparve un numero.",
      "desde": 48.0,
-     "hasta": 51.64
+     "hasta": 51.64,
+     "dibujo": "tuky-19-3.jpg",
+     "proporcion": 1.105
     },
     {
      "t": "Sentii una voce sintetica.",
@@ -2602,7 +2704,9 @@
     {
      "t": "«Tuky, desideri conoscere il rischio previsto per domani?»",
      "desde": 54.84,
-     "hasta": 59.45
+     "hasta": 59.45,
+     "dibujo": "tuky-19-4.jpg",
+     "proporcion": 1.103
     },
     {
      "t": "«Chi sei?» chiesi.",
@@ -2637,7 +2741,9 @@
     {
      "t": "«Il sistema ti ha classificato come partecipante osservato.»",
      "desde": 79.33,
-     "hasta": 83.85
+     "hasta": 83.85,
+     "dibujo": "tuky-19-5.jpg",
+     "proporcion": 0.9
     },
     {
      "t": "«Io non ho mai accettato.»",
@@ -2667,7 +2773,9 @@
     {
      "t": "«Le regole sono definite dagli operatori autorizzati. Il modulo seleziona i contenuti.»",
      "desde": 98.93,
-     "hasta": 106.21
+     "hasta": 106.21,
+     "dibujo": "tuky-19-6.jpg",
+     "proporcion": 0.898
     },
     {
      "t": "La chiamata terminò.",
@@ -2703,12 +2811,16 @@
     {
      "t": "Con la registrazione, i documenti e la consulenza di Marta, riuscimmo finalmente a ricostruire la catena dei messaggi.",
      "desde": 5.33,
-     "hasta": 14.54
+     "hasta": 14.54,
+     "dibujo": "tuky-20-1.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "NORA generava scenari di rischio.",
      "desde": 14.54,
-     "hasta": 17.58
+     "hasta": 17.58,
+     "dibujo": "tuky-20-2.jpg",
+     "proporcion": 0.998
     },
     {
      "t": "SPECCHIO sceglieva quali mostrare e a chi.",
@@ -2723,7 +2835,9 @@
     {
      "t": "Il numero inesistente non era magia: era il risultato di una configurazione nascosta dell'app di test installata tempo prima sul mio telefono durante una dimostrazione pubblica.",
      "desde": 27.78,
-     "hasta": 40.29
+     "hasta": 40.29,
+     "dibujo": "tuky-20-3.jpg",
+     "proporcion": 1.052
     },
     {
      "t": "Ricordai quella giornata.",
@@ -2733,7 +2847,9 @@
     {
      "t": "Avevo visitato una fiera tecnologica a Torino e provato un'app gratuita per fotografare monumenti.",
      "desde": 42.75,
-     "hasta": 50.31
+     "hasta": 50.31,
+     "dibujo": "tuky-20-4.jpg",
+     "proporcion": 1.048
     },
     {
      "t": "Avevo letto troppo in fretta le condizioni.",
@@ -2758,7 +2874,9 @@
     {
      "t": "Ferri ammise di averla preparata, ma disse di non averla consegnata personalmente.",
      "desde": 66.94,
-     "hasta": 73.56
+     "hasta": 73.56,
+     "dibujo": "tuky-20-5.jpg",
+     "proporcion": 0.955
     },
     {
      "t": "Aveva chiesto aiuto a Sara, che conosceva un corriere affidabile.",
@@ -2788,7 +2906,9 @@
     {
      "t": "«La prossima volta», dissi, «provate con una telefonata normale.»",
      "desde": 98.19,
-     "hasta": 104.25
+     "hasta": 104.25,
+     "dibujo": "tuky-20-6.jpg",
+     "proporcion": 0.951
     }
    ]
   },
@@ -2804,12 +2924,16 @@
     {
      "t": "Due giorni prima della conferenza di Orizzonte arrivò l'immagine più inquietante.",
      "desde": 5.16,
-     "hasta": 11.98
+     "hasta": 11.98,
+     "dibujo": "tuky-21-1.jpg",
+     "proporcion": 1.404
     },
     {
      "t": "Mostrava l'ingresso del centro congressi dopo un grave incidente: vetri rotti, persone in fuga e un cartello elettronico spento.",
      "desde": 11.98,
-     "hasta": 22.36
+     "hasta": 22.36,
+     "dibujo": "tuky-21-2.jpg",
+     "proporcion": 1.397
     },
     {
      "t": "La data era quella della presentazione.",
@@ -2829,7 +2953,9 @@
     {
      "t": "Ero davanti all'edificio, con lo zaino verde e una mano sulla testa.",
      "desde": 30.6,
-     "hasta": 36.21
+     "hasta": 36.21,
+     "dibujo": "tuky-21-3.jpg",
+     "proporcion": 1.519
     },
     {
      "t": "Per alcuni minuti non riuscii a parlare.",
@@ -2854,12 +2980,16 @@
     {
      "t": "«Allora dobbiamo fare tutto quello che possiamo per evitare il rischio. Ma senza andare da soli a fare gli eroi.»",
      "desde": 50.91,
-     "hasta": 59.07
+     "hasta": 59.07,
+     "dibujo": "tuky-21-4.jpg",
+     "proporcion": 1.512
     },
     {
      "t": "Avvisammo le autorità e gli organizzatori, consegnando i file originali e la documentazione.",
      "desde": 59.07,
-     "hasta": 65.97
+     "hasta": 65.97,
+     "dibujo": "tuky-21-5.jpg",
+     "proporcion": 1.251
     },
     {
      "t": "Ferri e Marta prepararono una relazione tecnica.",
@@ -2874,7 +3004,9 @@
     {
      "t": "La sera guardai ancora la fotografia.",
      "desde": 73.53,
-     "hasta": 76.61
+     "hasta": 76.61,
+     "dibujo": "tuky-21-6.jpg",
+     "proporcion": 1.244
     },
     {
      "t": "Non avevo paura soltanto per me.",
@@ -2915,7 +3047,9 @@
     {
      "t": "Io, Giulia e Marta arrivammo vicino al centro congressi, ma restammo all'esterno dell'area riservata.",
      "desde": 9.43,
-     "hasta": 17.4
+     "hasta": 17.4,
+     "dibujo": "tuky-22-1.jpg",
+     "proporcion": 2.289
     },
     {
      "t": "Gli organizzatori avevano ricevuto la segnalazione e avevano modificato il programma.",
@@ -2925,12 +3059,16 @@
     {
      "t": "La dimostrazione con il pubblico fu sospesa.",
      "desde": 24.14,
-     "hasta": 27.96
+     "hasta": 27.96,
+     "dibujo": "tuky-22-2.jpg",
+     "proporcion": 2.286
     },
     {
      "t": "Rinaldi protestò davanti ai giornalisti, sostenendo che le precauzioni fossero eccessive.",
      "desde": 27.96,
-     "hasta": 35.4
+     "hasta": 35.4,
+     "dibujo": "tuky-22-3.jpg",
+     "proporcion": 2.5
     },
     {
      "t": "«Se un sistema promette sicurezza», disse Giulia, «deve accettare controlli sulla propria sicurezza.»",
@@ -2945,7 +3083,9 @@
     {
      "t": "Mostravano indicazioni contraddittorie su due uscite.",
      "desde": 50.51,
-     "hasta": 54.82
+     "hasta": 54.82,
+     "dibujo": "tuky-22-4.jpg",
+     "proporcion": 2.497
     },
     {
      "t": "Gli addetti li disattivarono e guidarono le persone con indicazioni manuali.",
@@ -2960,7 +3100,9 @@
     {
      "t": "Vidi soltanto una porta aperta, una fila ordinata e un addetto che aiutava una signora a trovare l'uscita.",
      "desde": 66.36,
-     "hasta": 74.35
+     "hasta": 74.35,
+     "dibujo": "tuky-22-5.jpg",
+     "proporcion": 2.105
     },
     {
      "t": "Sentii le zampe tremare per il sollievo.",
@@ -2985,7 +3127,9 @@
     {
      "t": "Apparve una sola frase: «Scenario non verificato».",
      "desde": 86.0,
-     "hasta": 90.31
+     "hasta": 90.31,
+     "dibujo": "tuky-22-6.jpg",
+     "proporcion": 2.102
     },
     {
      "t": "Questa volta sorrisi.",
@@ -3016,12 +3160,16 @@
     {
      "t": "Orizzonte annunciò una verifica indipendente del progetto e la sospensione di SPECCHIO.",
      "desde": 9.31,
-     "hasta": 15.62
+     "hasta": 15.62,
+     "dibujo": "tuky-23-1.jpg",
+     "proporcion": 1.359
     },
     {
      "t": "Le autorità competenti iniziarono a esaminare le segnalazioni e il trattamento dei dati degli utenti.",
      "desde": 15.62,
-     "hasta": 22.93
+     "hasta": 22.93,
+     "dibujo": "tuky-23-2.jpg",
+     "proporcion": 1.359
     },
     {
      "t": "Non tutto fu chiaro immediatamente.",
@@ -3046,7 +3194,9 @@
     {
      "t": "Ferri parlò con i giornalisti, ma evitò di presentarsi come un eroe.",
      "desde": 43.03,
-     "hasta": 48.89
+     "hasta": 48.89,
+     "dibujo": "tuky-23-3.jpg",
+     "proporcion": 1.551
     },
     {
      "t": "Disse che avrebbe dovuto insistere prima e documentare meglio i problemi.",
@@ -3061,7 +3211,9 @@
     {
      "t": "Marta spiegò perché una previsione, anche molto precisa, non è una fotografia del futuro.",
      "desde": 58.02,
-     "hasta": 63.94
+     "hasta": 63.94,
+     "dibujo": "tuky-23-4.jpg",
+     "proporcion": 1.551
     },
     {
      "t": "Io fui invitato a una breve intervista.",
@@ -3076,7 +3228,9 @@
     {
      "t": "Pensai alla bicicletta rossa, al furgone bianco, alla paura e alle persone che ci avevano aiutato.",
      "desde": 73.09,
-     "hasta": 82.22
+     "hasta": 82.22,
+     "dibujo": "tuky-23-5.jpg",
+     "proporcion": 1.257
     },
     {
      "t": "«Che un messaggio può essere utile senza essere vero al cento per cento», risposi. «E che quando qualcuno ti dice di conoscere il futuro, è meglio chiedergli come lo sa.»",
@@ -3091,7 +3245,9 @@
     {
      "t": "«Una cosa rivoluzionaria: mangerò una pizza senza controllare il telefono.»",
      "desde": 98.21,
-     "hasta": 104.78
+     "hasta": 104.78,
+     "dibujo": "tuky-23-6.jpg",
+     "proporcion": 1.257
     }
    ]
   },
@@ -3107,7 +3263,9 @@
     {
      "t": "Tornai a Torino alla fine di novembre.",
      "desde": 5.69,
-     "hasta": 8.84
+     "hasta": 8.84,
+     "dibujo": "tuky-24-1.jpg",
+     "proporcion": 1.068
     },
     {
      "t": "Le giornate erano più corte e l'aria profumava di inverno.",
@@ -3122,7 +3280,9 @@
     {
      "t": "Ogni tanto ci incontravamo per un caffè e parlavamo di tutto, tranne che di NORA.",
      "desde": 16.51,
-     "hasta": 22.56
+     "hasta": 22.56,
+     "dibujo": "tuky-24-2.jpg",
+     "proporcion": 1.065
     },
     {
      "t": "Una sera il telefono vibrò ancora.",
@@ -3137,7 +3297,9 @@
     {
      "t": "Sullo schermo comparve una fotografia di me, seduto sulla panchina di un parco.",
      "desde": 28.13,
-     "hasta": 34.82
+     "hasta": 34.82,
+     "dibujo": "tuky-24-3.jpg",
+     "proporcion": 1.043
     },
     {
      "t": "Accanto a me c'era una bambina con un cappotto rosso.",
@@ -3192,7 +3354,9 @@
     {
      "t": "Subito dopo arrivò un testo: «Sono Elena, la ragazza del monopattino. Mia nipote vorrebbe conoscerti. Le ho raccontato che mi hai aiutata. Ci vediamo domani al parco?»",
      "desde": 71.16,
-     "hasta": 85.98
+     "hasta": 85.98,
+     "dibujo": "tuky-24-4.jpg",
+     "proporcion": 1.041
     },
     {
      "t": "Scoppiai a ridere.",
@@ -3212,7 +3376,9 @@
     {
      "t": "Il giorno dopo, alle 16:20, ero sulla panchina della fotografia.",
      "desde": 97.96,
-     "hasta": 104.59
+     "hasta": 104.59,
+     "dibujo": "tuky-24-5.jpg",
+     "proporcion": 0.91
     },
     {
      "t": "La bambina non sembrava sorpresa di parlare con un cane.",
@@ -3247,7 +3413,9 @@
     {
      "t": "La previsione si avverò immediatamente.",
      "desde": 127.37,
-     "hasta": 130.53
+     "hasta": 130.53,
+     "dibujo": "tuky-24-6.jpg",
+     "proporcion": 0.908
     }
    ]
   },
@@ -3263,7 +3431,9 @@
     {
      "t": "Arrivò la primavera del 2027.",
      "desde": 5.6,
-     "hasta": 9.35
+     "hasta": 9.35,
+     "dibujo": "tuky-25-1.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "SPECCHIO era ancora sospeso e le verifiche continuavano.",
@@ -3293,7 +3463,9 @@
     {
      "t": "Voleva raccontare la nostra avventura senza mostrare dati privati e senza trasformare le persone coinvolte in personaggi di uno spettacolo.",
      "desde": 37.44,
-     "hasta": 47.69
+     "hasta": 47.69,
+     "dibujo": "tuky-25-2.jpg",
+     "proporcion": 1.0
     },
     {
      "t": "Accettai.",
@@ -3318,12 +3490,16 @@
     {
      "t": "La sera dell'inaugurazione arrivarono Giulia, Sara, Marta e persino Ferri.",
      "desde": 63.1,
-     "hasta": 69.73
+     "hasta": 69.73,
+     "dibujo": "tuky-25-3.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "Lui rimase a lungo davanti a una fotografia del bar Aurora.",
      "desde": 69.73,
-     "hasta": 74.57
+     "hasta": 74.57,
+     "dibujo": "tuky-25-4.jpg",
+     "proporcion": 1.0
     },
     {
      "t": "«È lì che è cominciato tutto?» chiese.",
@@ -3363,7 +3539,9 @@
     {
      "t": "Giulia alzò il bicchiere.",
      "desde": 107.42,
-     "hasta": 109.76
+     "hasta": 109.76,
+     "dibujo": "tuky-25-5.jpg",
+     "proporcion": 1.004
     },
     {
      "t": "«A Tuky, che ha scoperto una cosa importante.»",
@@ -3433,7 +3611,9 @@
     {
      "t": "Solo un promemoria scritto da me: «Comprare il pane».",
      "desde": 160.99,
-     "hasta": 165.82
+     "hasta": 165.82,
+     "dibujo": "tuky-25-6.jpg",
+     "proporcion": 1.002
     },
     {
      "t": "Sorrisi.",
