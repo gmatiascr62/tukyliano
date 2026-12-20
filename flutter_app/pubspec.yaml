@@ -170,8 +170,9 @@ flutter_launcher_icons:
   image_path: assets/icon.png
   min_sdk_android: 21
 
-# Pantalla de carga, también con la imagen de la versión Kivy. El color de
-# fondo es el mismo que Window.clearcolor. Se regenera con:
+# Pantalla de carga. La imagen lleva el mismo fondo que `color`, a propósito:
+# el plugin centra el dibujo sobre ese color, así que si no coinciden se ve
+# la costura. Se regenera con:
 # dart run flutter_native_splash:create
 flutter_native_splash:
   color: "#F5F7F2"
