@@ -16,9 +16,11 @@
     <cloud-backup>
         <include domain="root" path="app_flutter/progreso.json"/>
         <include domain="root" path="app_flutter/invitacion.txt"/>
+        <include domain="root" path="app_flutter/preferencias.json"/>
     </cloud-backup>
     <device-transfer>
         <include domain="root" path="app_flutter/progreso.json"/>
         <include domain="root" path="app_flutter/invitacion.txt"/>
+        <include domain="root" path="app_flutter/preferencias.json"/>
     </device-transfer>
 </data-extraction-rules>

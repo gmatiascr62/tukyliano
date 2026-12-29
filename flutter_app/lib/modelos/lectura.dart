@@ -6,6 +6,7 @@
 class RenglonDeLectura {
   const RenglonDeLectura({
     required this.texto,
+    this.traduccion = '',
     this.desde,
     this.hasta,
     this.dibujo = '',
@@ -13,6 +14,16 @@ class RenglonDeLectura {
   });
 
   final String texto;
+
+  /// Qué quiere decir, en castellano. Vacío donde todavía no está traducido:
+  /// las novelas sí lo tienen —el texto sale de racconti.json, que viene
+  /// traducido renglón por renglón— y Pinocchio y las fábulas no, que son
+  /// tres mil quinientos renglones.
+  ///
+  /// Va pegada al renglón y no en una lista aparte para que no haya forma de
+  /// que se corran: el renglón trece y su traducción son el mismo objeto.
+  final String traduccion;
+
   final Duration? desde;
   final Duration? hasta;
 
@@ -29,6 +40,8 @@ class RenglonDeLectura {
   final double proporcion;
 
   bool get tieneDibujo => dibujo.isNotEmpty;
+
+  bool get tieneTraduccion => traduccion.isNotEmpty;
 
   bool get tieneTiempo => desde != null;
 
@@ -50,6 +63,7 @@ class RenglonDeLectura {
     final mapa = datos! as Map<String, dynamic>;
     return RenglonDeLectura(
       texto: mapa['t'] as String? ?? '',
+      traduccion: mapa['es'] as String? ?? '',
       desde: _comoDuracion(mapa['desde']),
       hasta: _comoDuracion(mapa['hasta']),
       dibujo: mapa['dibujo'] as String? ?? '',
@@ -150,6 +164,11 @@ class Lectura {
   bool get tieneTexto => renglones.isNotEmpty;
 
   bool get tieneDibujos => renglones.any((r) => r.tieneDibujo);
+
+  /// Si hay castellano para mostrar. Donde no lo hay, el interruptor de la
+  /// traducción no aparece: un interruptor que no cambia nada es peor que
+  /// no tenerlo.
+  bool get tieneTraduccion => renglones.any((r) => r.tieneTraduccion);
 
   /// Si se sabe en qué momento se dice cada renglón.
   bool get sigueElAudio => renglones.any((r) => r.tieneTiempo);

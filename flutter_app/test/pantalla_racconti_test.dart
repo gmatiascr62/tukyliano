@@ -1,7 +1,11 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:tukyliano/datos/preferencias.dart';
 import 'package:tukyliano/datos/repositorio_racconti.dart';
 import 'package:tukyliano/datos/voz.dart';
 import 'package:tukyliano/pantallas/pantalla_racconti.dart';
@@ -106,7 +110,22 @@ RepositorioRacconti _repo(String json) => RepositorioRacconti(
       carpeta: () async => null,
     );
 
-Future<void> _abrir(WidgetTester tester, String json, {Voz? voz}) async {
+/// Unas preferencias de mentira, en una carpeta temporal, con la traducción
+/// puesta o sacada de antemano.
+Preferencias _preferencias({bool traduccion = true}) {
+  final carpeta = Directory.systemTemp.createTempSync('preferencias');
+  addTearDown(() => carpeta.deleteSync(recursive: true));
+  File('${carpeta.path}/$archivoPreferencias')
+      .writeAsStringSync(jsonEncode({'traduccion': traduccion}));
+  return Preferencias(carpeta: () async => carpeta);
+}
+
+Future<void> _abrir(
+  WidgetTester tester,
+  String json, {
+  Voz? voz,
+  Preferencias? preferencias,
+}) async {
   usarPantallaDeCelular(tester);
   await tester.pumpWidget(MaterialApp(
     theme: Tema.datos,
@@ -114,6 +133,7 @@ Future<void> _abrir(WidgetTester tester, String json, {Voz? voz}) async {
       body: PantallaRacconti(
         repositorio: _repo(json),
         voz: voz ?? VozFalsa(),
+        preferencias: preferencias ?? _preferencias(),
       ),
     ),
   ));
@@ -354,47 +374,77 @@ void main() {
   });
 
   group('el cuento abierto', () {
-    testWidgets('muestra los renglones en italiano, sin traducción',
-        (tester) async {
+    testWidgets('cada renglón abre con su traducción debajo', (tester) async {
+      // Antes arrancaba tapado y había que tocar renglón por renglón. Matías
+      // pidió lo contrario: «prefiero que esté siempre la traducción abajo».
       await _abrir(tester, _dos);
       await _tocar(tester, 'La colazione');
 
       expect(find.text('Marco è in cucina.'), findsOneWidget);
-      expect(find.text('Marco está en la cocina.'), findsNothing);
+      expect(find.text('Marco está en la cocina.'), findsOneWidget);
+      expect(find.text('Marco tiene hambre.'), findsOneWidget);
       // El otro cuento ya no está.
       expect(find.text('Il lavoro'), findsNothing);
     });
 
-    testWidgets('tocar un renglón revela su traducción', (tester) async {
-      await _abrir(tester, _dos);
+    testWidgets('con la traducción sacada abre en italiano solo',
+        (tester) async {
+      await _abrir(tester, _dos,
+          preferencias: _preferencias(traduccion: false));
       await _tocar(tester, 'La colazione');
-      await _tocar(tester, 'Marco è in cucina.');
 
-      expect(find.text('Marco está en la cocina.'), findsOneWidget);
-      // Solo la del renglón tocado.
-      expect(find.text('Marco tiene hambre.'), findsNothing);
-    });
-
-    testWidgets('tocarlo de nuevo la esconde', (tester) async {
-      await _abrir(tester, _dos);
-      await _tocar(tester, 'La colazione');
-      await _tocar(tester, 'Marco è in cucina.');
-      await _tocar(tester, 'Marco è in cucina.');
-
+      expect(find.text('Marco è in cucina.'), findsOneWidget);
       expect(find.text('Marco está en la cocina.'), findsNothing);
     });
 
-    testWidgets('Mostrar todo revela todos y después los esconde',
+    testWidgets('tocar un renglón le tapa la traducción', (tester) async {
+      await _abrir(tester, _dos);
+      await _tocar(tester, 'La colazione');
+      await _tocar(tester, 'Marco è in cucina.');
+
+      expect(find.text('Marco está en la cocina.'), findsNothing);
+      // Sólo la del renglón tocado: los demás siguen con la suya.
+      expect(find.text('Marco tiene hambre.'), findsOneWidget);
+    });
+
+    testWidgets('tocarlo de nuevo la vuelve a mostrar', (tester) async {
+      await _abrir(tester, _dos);
+      await _tocar(tester, 'La colazione');
+      await _tocar(tester, 'Marco è in cucina.');
+      await _tocar(tester, 'Marco è in cucina.');
+
+      expect(find.text('Marco está en la cocina.'), findsOneWidget);
+    });
+
+    testWidgets('Ocultar todo las esconde a todas y Mostrar todo las trae',
         (tester) async {
       await _abrir(tester, _dos);
       await _tocar(tester, 'La colazione');
 
-      await _tocar(tester, 'Mostrar todo');
-      expect(find.text('Marco está en la cocina.'), findsOneWidget);
-      expect(find.text('Marco tiene hambre.'), findsOneWidget);
-
       await _tocar(tester, 'Ocultar todo');
       expect(find.text('Marco está en la cocina.'), findsNothing);
+      expect(find.text('Marco tiene hambre.'), findsNothing);
+
+      await _tocar(tester, 'Mostrar todo');
+      expect(find.text('Marco está en la cocina.'), findsOneWidget);
+    });
+
+    testWidgets('Ocultar todo se acuerda para el cuento siguiente',
+        (tester) async {
+      // El botón es el interruptor de esta pantalla: si no guardara nada, el
+      // cuento siguiente volvería a abrirse con la traducción puesta.
+      final preferencias = _preferencias();
+      await _abrir(tester, _dos, preferencias: preferencias);
+      await _tocar(tester, 'La colazione');
+      await _tocar(tester, 'Ocultar todo');
+
+      expect(await preferencias.mostrarTraduccion(), isFalse);
+
+      await tester.tap(find.byIcon(Icons.arrow_back));
+      await tester.pumpAndSettle();
+      await _tocar(tester, 'Il lavoro');
+
+      expect(find.text('Marco trabaja.'), findsNothing);
     });
 
     testWidgets('el vocabulario arranca plegado y se abre al tocarlo',
@@ -429,28 +479,36 @@ void main() {
       expect(find.text('Marco è in cucina.'), findsNothing);
     });
 
-    testWidgets('al reabrirlo los renglones vuelven a estar tapados',
+    testWidgets('al reabrirlo los renglones tapados a mano vuelven',
         (tester) async {
+      // Tapar un renglón suelto es para ese rato, no una elección que la app
+      // tenga que recordar: al volver a entrar el cuento está como siempre.
       await _abrir(tester, _dos);
       await _tocar(tester, 'La colazione');
       await _tocar(tester, 'Marco è in cucina.');
+      expect(find.text('Marco está en la cocina.'), findsNothing);
 
       await tester.tap(find.byIcon(Icons.arrow_back));
       await tester.pumpAndSettle();
       await _tocar(tester, 'La colazione');
 
-      expect(find.text('Marco está en la cocina.'), findsNothing);
+      expect(find.text('Marco está en la cocina.'), findsOneWidget);
     });
   });
 
   group('el audio', () {
-    testWidgets('tocar un renglón lo pronuncia en italiano', (tester) async {
+    testWidgets('destapar un renglón lo pronuncia en italiano',
+        (tester) async {
+      // Con la traducción puesta, tocar tapa y calla; el que habla es el
+      // segundo toque, el que la devuelve.
       final voz = VozFalsa();
       await _abrir(tester, _dos, voz: voz);
       await _tocar(tester, 'La colazione');
 
       await _tocar(tester, 'Marco è in cucina.');
+      expect(voz.dicho, isEmpty);
 
+      await _tocar(tester, 'Marco è in cucina.');
       expect(voz.dicho, ['Marco è in cucina.']);
     });
 
@@ -460,6 +518,7 @@ void main() {
       await _abrir(tester, _dos, voz: voz);
       await _tocar(tester, 'La colazione');
 
+      await _tocar(tester, 'Marco è in cucina.');
       await _tocar(tester, 'Marco è in cucina.');
 
       expect(voz.dicho.single, isNot(contains('cocina')));
@@ -474,9 +533,8 @@ void main() {
       await _tocar(tester, 'La colazione');
 
       await _tocar(tester, 'Marco è in cucina.');
-      await _tocar(tester, 'Marco è in cucina.');
 
-      expect(voz.dicho.length, 1);
+      expect(voz.dicho, isEmpty);
       expect(voz.callados, greaterThan(0));
     });
 
@@ -484,25 +542,26 @@ void main() {
       final voz = VozFalsa();
       await _abrir(tester, _dos, voz: voz);
       await _tocar(tester, 'La colazione');
-      await _tocar(tester, 'Marco è in cucina.');
 
-      await tester.tap(find.byIcon(Icons.volume_up_outlined));
+      await tester.tap(find.byIcon(Icons.volume_up_outlined).first);
       await tester.pumpAndSettle();
 
-      expect(voz.dicho, ['Marco è in cucina.', 'Marco è in cucina.']);
-      // Y sigue revelado.
+      expect(voz.dicho, ['Marco è in cucina.']);
+      // Y la traducción sigue a la vista.
       expect(find.text('Marco está en la cocina.'), findsOneWidget);
     });
 
-    testWidgets('el altavoz aparece solo en los renglones revelados',
+    testWidgets('el altavoz aparece solo en los renglones destapados',
         (tester) async {
       await _abrir(tester, _dos);
       await _tocar(tester, 'La colazione');
 
-      expect(find.byIcon(Icons.volume_up_outlined), findsNothing);
+      // Los tres renglones del cuento abren destapados, así que los tres
+      // tienen su altavoz.
+      expect(find.byIcon(Icons.volume_up_outlined), findsNWidgets(3));
 
       await _tocar(tester, 'Marco è in cucina.');
-      expect(find.byIcon(Icons.volume_up_outlined), findsOneWidget);
+      expect(find.byIcon(Icons.volume_up_outlined), findsNWidgets(2));
     });
 
     testWidgets('el botón de lento cambia la velocidad y vuelve',
@@ -585,9 +644,10 @@ void main() {
       await _tocar(tester, 'La colazione');
 
       await _tocar(tester, 'Marco è in cucina.');
+      await _tocar(tester, 'Marco è in cucina.');
 
       expect(voz.dicho, isEmpty);
-      // Pero la traducción se revela igual: leer sigue funcionando.
+      // Pero taparla y destaparla funciona igual: leer sigue andando.
       expect(find.text('Marco está en la cocina.'), findsOneWidget);
     });
 

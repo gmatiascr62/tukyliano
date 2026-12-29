@@ -9,7 +9,6 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:tukyliano/datos/repositorio_diccionario.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
 import 'package:tukyliano/modelos/lectura.dart';
 import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
@@ -155,9 +154,6 @@ void _elCatalogoDePinocchio() {
             ),
             descargas: DescargasFalsas(),
             reproductor: ReproductorFalso(),
-            diccionario: RepositorioDiccionario(
-              leerAsset: (_) async => '{"version":1,"it":{},"es":{}}',
-            ),
           ),
         ),
       ));

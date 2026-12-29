@@ -1,12 +1,9 @@
 import 'dart:async';
 
-import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 
-import '../datos/buscador_de_palabras.dart';
 import '../datos/reproductor.dart';
-import '../modelos/diccionario.dart';
 import '../modelos/lectura.dart';
 import '../tema.dart';
 
@@ -22,19 +19,27 @@ import '../tema.dart';
 /// segundo arranca cada verso. Las que todavía no están marcadas muestran el
 /// texto quieto, que ya sirve para seguirlo con la vista.
 ///
-/// El texto está en verso, porque la traducción que leen es la de Emilio de
-/// Marchi y es poesía rimada. Por eso las palabras que se tocan importan
-/// tanto: sin eso, un verso del siglo XIX es una pared.
+/// **El castellano va debajo de cada renglón, más chico.** Antes se podía
+/// tocar una palabra y el diccionario decía qué quería decir; Matías lo sacó
+/// —«ya no la quiero»— porque lo que quería era esto: la traducción siempre a
+/// la vista, sin tener que pedirla palabra por palabra. Arriba queda el
+/// interruptor para sacarla, y la elección se guarda.
+///
+/// Sólo está donde el catálogo la trae. Las dos novelas sí —el texto sale de
+/// racconti.json, que viene traducido renglón por renglón— y Pinocchio y las
+/// fábulas todavía no.
+///
+/// El diccionario sigue en la app: lo usa el chat.
 class PantallaUnaLectura extends StatefulWidget {
   const PantallaUnaLectura({
     super.key,
     required this.lectura,
     required this.ruta,
     required this.reproductor,
-    required this.diccionario,
     required this.alVolver,
     this.deQuien = '',
-    this.buscador,
+    this.mostrarTraduccion = true,
+    this.alCambiarTraduccion,
   });
 
   final Lectura lectura;
@@ -43,23 +48,27 @@ class PantallaUnaLectura extends StatefulWidget {
   final String ruta;
 
   final Reproductor reproductor;
-  final Diccionario diccionario;
   final VoidCallback alVolver;
 
   /// Quién firma lo que suena. Lo pone la pantalla bloqueada.
   final String deQuien;
 
-  /// Quién busca las palabras que el diccionario no tiene. Se puede pasar
-  /// uno de mentira para probar sin salir a internet.
-  final BuscadorDePalabras? buscador;
+  /// Si se ve el castellano debajo de cada renglón.
+  ///
+  /// Lo manda la lista y no se guarda acá porque la elección es de la app
+  /// entera: si se sale de un capítulo y se entra a otro, tiene que seguir
+  /// como estaba.
+  final bool mostrarTraduccion;
+
+  /// Avisa que se tocó el interruptor, para que la lista lo guarde. Null
+  /// deja el interruptor igual pero sin guardar nada.
+  final void Function(bool mostrar)? alCambiarTraduccion;
 
   @override
   State<PantallaUnaLectura> createState() => _PantallaUnaLecturaState();
 }
 
 class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
-  late final BuscadorDePalabras _buscador =
-      widget.buscador ?? BuscadorDePalabras();
 
   bool _sonando = false;
   bool _lenta = false;
@@ -169,9 +178,33 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
     // En un capítulo con dibujos, mientras el renglón se vea entero no se
     // mueve nada: si no, el dibujo se iba para arriba con la frase siguiente,
     // a los dos segundos de haber aparecido.
-    if (widget.lectura.tieneDibujos &&
-        !widget.lectura.renglones[i].tieneDibujo &&
-        _seVeEntero(donde)) {
+    if (widget.lectura.renglones[i].tieneDibujo) {
+      // El dibujo y su frase son un ítem solo, y con la traducción debajo ese
+      // ítem llega a ser más alto que la pantalla. Centrarlo entonces deja el
+      // dibujo cortado arriba —que es justo lo que se vino a ver—, así que se
+      // arrima desde arriba: primero la escena y debajo la frase, como en un
+      // cuento ilustrado.
+      Scrollable.ensureVisible(
+        donde,
+        duration: const Duration(milliseconds: 300),
+        curve: Curves.easeOut,
+      );
+      return;
+    }
+    if (widget.lectura.tieneDibujos) {
+      if (_seVeEntero(donde)) return;
+      // Y cuando sí hay que moverse, se mueve lo mínimo para que la frase
+      // entre, en vez de centrarla: centrarla empuja el dibujo fuera de la
+      // pantalla. Con la traducción debajo de cada renglón los bloques son
+      // más altos y eso pasaba seguido —el dibujo del capítulo 3 se iba a
+      // la frase siguiente, dos segundos después de aparecer—, así que acá
+      // conviene que lo nuevo entre por abajo y lo de arriba se quede.
+      Scrollable.ensureVisible(
+        donde,
+        alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
+        duration: const Duration(milliseconds: 300),
+        curve: Curves.easeOut,
+      );
       return;
     }
     Scrollable.ensureVisible(
@@ -213,61 +246,15 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
     }
   }
 
+  void _cambiarTraduccion() {
+    widget.alCambiarTraduccion?.call(!widget.mostrarTraduccion);
+  }
+
   Future<void> _cambiarVelocidad() async {
     final lenta = !_lenta;
     await widget.reproductor.usarVelocidadLenta(lenta);
     if (!mounted) return;
     setState(() => _lenta = lenta);
-  }
-
-  /// Qué quiere decir una palabra.
-  ///
-  /// Casi siempre la sabe el diccionario que viaja en la app: sin internet y
-  /// sin gastar nada. Cuando no, se la pregunta al servidor, que la guarda
-  /// para que el próximo que la toque no tenga que preguntarla de nuevo.
-  ///
-  /// En un texto en verso del siglo XIX esto es lo que separa leerlo de
-  /// mirarlo.
-  Future<void> _queQuiereDecir(String palabra, String renglon) async {
-    // Sin signos y en minúscula: el diccionario guarda las palabras así, y
-    // en un verso la primera de cada renglón va en mayúscula.
-    // El apóstrofo curvo se conserva: es el que usan los textos de
-    // Wikisource, y si se cae acá "d’un" llega como "dun" y no hay cómo
-    // partirlo después.
-    final limpia = palabra
-        .toLowerCase()
-        .replaceAll(RegExp(r"[^\p{L}'’]", unicode: true), '');
-    if (limpia.isEmpty) return;
-
-    // Si hay que salir a internet se avisa. Si no, no se muestra nada: ese
-    // parpadeo de "buscando…" cuando la respuesta ya estaba acá se nota.
-    final alInstante = _buscador.laSabeSinInternet(widget.diccionario, limpia);
-    if (!alInstante) _mostrar('$limpia…');
-
-    final traduccion =
-        await _buscador.buscar(widget.diccionario, limpia, donde: renglon);
-    if (!mounted) return;
-
-    _mostrar(
-      traduccion == null
-          ? '$limpia no está en el diccionario'
-          // Cuando lo que se tocó era una forma conjugada, se dice de qué
-          // palabra viene: "avean → avere: haber, tener". Enseña algo que la
-          // traducción sola no enseña, y si la forma está mal resuelta se
-          // nota en vez de parecer una traducción rara.
-          : traduccion.vieneDe.isEmpty
-              ? '$limpia: ${traduccion.comoSeDice}'
-              : '$limpia → ${traduccion.vieneDe}: ${traduccion.comoSeDice}',
-    );
-  }
-
-  void _mostrar(String texto) {
-    ScaffoldMessenger.of(context)
-      ..clearSnackBars()
-      ..showSnackBar(SnackBar(
-        content: Text(texto),
-        duration: const Duration(seconds: 3),
-      ));
   }
 
   @override
@@ -277,7 +264,21 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _Cabecera(lectura: lectura, alVolver: widget.alVolver),
+        _Cabecera(
+          lectura: lectura,
+          alVolver: widget.alVolver,
+          // Arriba y no abajo con el play: es una elección de cómo se lee,
+          // no de cómo suena, y acá sobra lugar. Abajo, en un celular
+          // angosto, la fila no cerraba y el interruptor quedaba fuera de
+          // pantalla hasta que alguien la corriera de costado. Y sin audio
+          // la cabecera sigue estando, así que no se pierde.
+          traduccion: lectura.tieneTraduccion
+              ? _ChipTraduccion(
+                  puesta: widget.mostrarTraduccion,
+                  alTocar: _cambiarTraduccion,
+                )
+              : null,
+        ),
         if (_porQueNoSuena != null)
           _NoAbre(porQue: _porQueNoSuena!)
         else
@@ -296,9 +297,9 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
                   renglones: lectura.renglones,
                   enElRenglon: _enElRenglon,
                   leyendoElTitulo: _enElTitulo,
+                  conTraduccion: widget.mostrarTraduccion,
                   claves: _claves,
                   scroll: _scroll,
-                  alTocarPalabra: _queQuiereDecir,
                 )
               : const _SinTexto(),
         ),
@@ -308,10 +309,17 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
 }
 
 class _Cabecera extends StatelessWidget {
-  const _Cabecera({required this.lectura, required this.alVolver});
+  const _Cabecera({
+    required this.lectura,
+    required this.alVolver,
+    this.traduccion,
+  });
 
   final Lectura lectura;
   final VoidCallback alVolver;
+
+  /// El interruptor de la traducción, o null donde no hay traducción.
+  final Widget? traduccion;
 
   @override
   Widget build(BuildContext context) {
@@ -331,6 +339,7 @@ class _Cabecera extends StatelessWidget {
             lectura.cuantoDura,
             style: const TextStyle(fontSize: 13, color: Tema.textoTenue),
           ),
+          if (traduccion != null) ...[const Spacer(), traduccion!],
         ],
       ),
     );
@@ -383,6 +392,27 @@ class _Controles extends StatelessWidget {
   }
 }
 
+/// El interruptor que pone y saca el castellano.
+///
+/// Es un ChoiceChip y no un Switch con rótulo para que se parezca al de
+/// "Lento", que está al lado y hace lo mismo: prender o apagar una ayuda.
+class _ChipTraduccion extends StatelessWidget {
+  const _ChipTraduccion({required this.puesta, required this.alTocar});
+
+  final bool puesta;
+  final VoidCallback alTocar;
+
+  @override
+  Widget build(BuildContext context) {
+    return ChoiceChip(
+      selected: puesta,
+      onSelected: (_) => alTocar(),
+      label: const Text('Traducción'),
+      tooltip: puesta ? 'Sacar la traducción' : 'Mostrar la traducción',
+    );
+  }
+}
+
 class _NoAbre extends StatelessWidget {
   const _NoAbre({required this.porQue});
 
@@ -428,14 +458,12 @@ class _SinTexto extends StatelessWidget {
 class _ElTitulo extends StatelessWidget {
   const _ElTitulo({
     required this.titulo,
-    required this.enPalabras,
     required this.leyendolo,
   });
 
   final String titulo;
 
   /// Parte el título en palabras que se pueden tocar, igual que un renglón.
-  final List<InlineSpan> Function(String) enPalabras;
   final bool leyendolo;
 
   @override
@@ -444,8 +472,8 @@ class _ElTitulo extends StatelessWidget {
       color: leyendolo ? Tema.verdeSuave : null,
       padding: const EdgeInsets.symmetric(vertical: 3, horizontal: 6),
       margin: const EdgeInsets.only(bottom: 14),
-      child: Text.rich(
-        TextSpan(children: enPalabras(titulo)),
+      child: Text(
+        titulo,
         style: const TextStyle(
           fontSize: 19,
           height: 1.3,
@@ -497,9 +525,9 @@ class _ElTexto extends StatefulWidget {
     required this.renglones,
     required this.enElRenglon,
     required this.leyendoElTitulo,
+    required this.conTraduccion,
     required this.claves,
     required this.scroll,
-    required this.alTocarPalabra,
   });
 
   /// Para el título, que va como primer renglón del texto.
@@ -509,63 +537,20 @@ class _ElTexto extends StatefulWidget {
 
   /// True mientras el lector lee el título en voz alta.
   final bool leyendoElTitulo;
+
+  /// Si se ve el castellano debajo de cada renglón.
+  final bool conTraduccion;
+
   final List<GlobalKey> claves;
   final ScrollController scroll;
-  /// Se le pasa la palabra y el renglón entero. El renglón es lo que
-  /// desambigua cuando hay que preguntarle al servidor: "lumicino" solo es
-  /// "lucecita", y en "ridotto al lumicino" es "en las últimas".
-  final void Function(String, String) alTocarPalabra;
 
   @override
   State<_ElTexto> createState() => _ElTextoState();
 }
 
 class _ElTextoState extends State<_ElTexto> {
-  /// Un reconocedor por palabra.
-  ///
-  /// Se guardan y se liberan a mano: uno creado en cada dibujado queda
-  /// colgado, y esta pantalla se redibuja cada vez que se toca play.
-  final List<TapGestureRecognizer> _gestos = [];
-
-  /// Cuál del montón toca repartir. Se reinicia en cada dibujado.
-  int _cual = 0;
-
-  /// El texto partido en palabras que se pueden tocar.
-  ///
-  /// Lo usan los renglones y también el título: el título es la primera
-  /// línea del capítulo, así que tocar una palabra ahí tiene que funcionar
-  /// igual que en el resto. Quedó sin esto un rato —el título era texto
-  /// plano— y Matías lo encontró enseguida: "no me deja traducir el título
-  /// del primer capítulo, quiero traducir bambino y no aparece".
-  List<InlineSpan> _enPalabrasQueSeTocan(String texto) {
-    final partes = <InlineSpan>[];
-    // Se parte dejando los espacios adentro, así el renglón se vuelve a
-    // armar exactamente como estaba.
-    for (final pedazo in texto.split(RegExp(r'(?<= )'))) {
-      if (pedazo.trim().isEmpty) {
-        partes.add(TextSpan(text: pedazo));
-        continue;
-      }
-      if (_cual >= _gestos.length) _gestos.add(TapGestureRecognizer());
-      final gesto = _gestos[_cual++];
-      gesto.onTap = () => widget.alTocarPalabra(pedazo, texto);
-      partes.add(TextSpan(text: pedazo, recognizer: gesto));
-    }
-    return partes;
-  }
-
-  @override
-  void dispose() {
-    for (final gesto in _gestos) {
-      gesto.dispose();
-    }
-    super.dispose();
-  }
-
   @override
   Widget build(BuildContext context) {
-    _cual = 0;
-
     return ListView.builder(
       controller: widget.scroll,
       padding: const EdgeInsets.fromLTRB(22, 14, 22, 28),
@@ -580,25 +565,20 @@ class _ElTextoState extends State<_ElTexto> {
         if (puesto == 0) {
           return _ElTitulo(
             titulo: widget.lectura.titulo,
-            enPalabras: _enPalabrasQueSeTocan,
             leyendolo: widget.leyendoElTitulo,
           );
         }
 
         final i = puesto - 1;
         if (i == widget.renglones.length) {
-          return const Padding(
-            padding: EdgeInsets.only(top: 20),
-            child: Text(
-              'Tocá una palabra para ver qué quiere decir.',
-              style: TextStyle(fontSize: 12, color: Tema.textoTenue),
-            ),
-          );
+          return const SizedBox(height: 20);
         }
 
         final suena = i == widget.enElRenglon;
         final renglon = widget.renglones[i];
-        final partes = _enPalabrasQueSeTocan(renglon.texto);
+
+        final muestraElCastellano =
+            widget.conTraduccion && renglon.tieneTraduccion;
 
         final elRenglon = Container(
           // El que suena se pinta entero, de borde a borde: en un texto en
@@ -606,15 +586,35 @@ class _ElTextoState extends State<_ElTexto> {
           // palabras se pierde de vista.
           color: suena ? Tema.verdeSuave : null,
           padding: const EdgeInsets.symmetric(vertical: 3, horizontal: 6),
-          margin: const EdgeInsets.only(bottom: 4),
-          child: Text.rich(
-            TextSpan(children: partes),
-            style: TextStyle(
-              fontSize: 17,
-              height: 1.4,
-              fontWeight: suena ? FontWeight.w600 : FontWeight.w400,
-              color: Tema.texto,
-            ),
+          // Con traducción hace falta más aire entre renglones: si no, el
+          // castellano de uno queda tan cerca del italiano del que sigue
+          // como del suyo, y no se sabe de cuál es.
+          margin: EdgeInsets.only(bottom: muestraElCastellano ? 10 : 4),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                renglon.texto,
+                style: TextStyle(
+                  fontSize: 17,
+                  height: 1.4,
+                  fontWeight: suena ? FontWeight.w600 : FontWeight.w400,
+                  color: Tema.texto,
+                ),
+              ),
+              // Más chica y en verde, igual que en los racconti: así se lee
+              // primero el italiano y el castellano queda de apoyo, que es
+              // para lo que está. Del mismo tamaño competiría.
+              if (muestraElCastellano)
+                Text(
+                  renglon.traduccion,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    height: 1.35,
+                    color: Tema.verdeOscuro,
+                  ),
+                ),
+            ],
           ),
         );
 

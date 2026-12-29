@@ -1,11 +1,9 @@
 import 'package:flutter/material.dart';
 
-import '../datos/buscador_de_palabras.dart';
 import '../datos/descargas.dart';
+import '../datos/preferencias.dart';
 import '../datos/reproductor.dart';
-import '../datos/repositorio_diccionario.dart';
 import '../datos/repositorio_lecturas.dart';
-import '../modelos/diccionario.dart';
 import '../modelos/lectura.dart';
 import '../tema.dart';
 import 'pantalla_una_lectura.dart';
@@ -28,18 +26,13 @@ class PantallaLecturas extends StatefulWidget {
     this.repositorio,
     this.descargas,
     this.reproductor,
-    this.diccionario,
-    this.buscador,
+    this.preferencias,
   });
 
   final RepositorioLecturas? repositorio;
   final Descargas? descargas;
   final Reproductor? reproductor;
-  final RepositorioDiccionario? diccionario;
-
-  /// Quién busca las palabras que el diccionario no tiene. Se le pasa a la
-  /// pantalla de la fábula, que es donde se tocan.
-  final BuscadorDePalabras? buscador;
+  final Preferencias? preferencias;
 
   @override
   State<PantallaLecturas> createState() => _PantallaLecturasState();
@@ -51,12 +44,14 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
   late final Descargas _descargas = widget.descargas ?? DescargasEnElCelular();
   late final Reproductor _reproductor =
       widget.reproductor ?? ReproductorDeVerdad();
-  late final RepositorioDiccionario _diccionario =
-      widget.diccionario ?? RepositorioDiccionario();
+  late final Preferencias _preferencias =
+      widget.preferencias ?? Preferencias();
 
-  /// El diccionario se carga aparte y sin frenar nada: son 770 KB y para ver
-  /// la lista no hace falta.
-  Diccionario _elDiccionario = const Diccionario();
+  /// Si se muestra el castellano debajo de cada renglón.
+  ///
+  /// Vive acá y no adentro del capítulo porque es de la app entera: se sale
+  /// de un capítulo, se entra a otro y tiene que seguir como estaba.
+  bool _conTraduccion = Preferencias.traduccionPorOmision;
 
   /// Cuál está abierta, con su texto. Null cuando se ve la lista.
   Lectura? _abierta;
@@ -81,13 +76,7 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
   void initState() {
     super.initState();
     _arrancar();
-    _prepararDiccionario();
-  }
-
-  Future<void> _prepararDiccionario() async {
-    final diccionario = await _diccionario.cargar();
-    if (!mounted) return;
-    setState(() => _elDiccionario = diccionario);
+    _mirarLaTraduccion();
   }
 
   @override
@@ -107,6 +96,24 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
       _guardadas = guardadas;
       _cargando = false;
     });
+  }
+
+  /// La preferencia se lee aparte del catálogo y no en la misma cadena de
+  /// awaits a propósito: si el archivo de preferencias tardara o no
+  /// contestara, la lista no tiene por qué quedarse cargando por eso. Como
+  /// el valor de arranque ya es el de siempre, lo único que hace esto es
+  /// corregirlo cuando el guardado dice otra cosa.
+  Future<void> _mirarLaTraduccion() async {
+    final conTraduccion = await _preferencias.mostrarTraduccion();
+    if (!mounted || conTraduccion == _conTraduccion) return;
+    setState(() => _conTraduccion = conTraduccion);
+  }
+
+  void _cambiarTraduccion(bool mostrar) {
+    setState(() => _conTraduccion = mostrar);
+    // Se guarda sin esperar: la pantalla ya cambió y si el guardado falla,
+    // la elección vale igual para esta sesión.
+    _preferencias.usarTraduccion(mostrar);
   }
 
   /// Un toque hace lo que corresponda: si no está la baja, y después abre la
@@ -193,9 +200,9 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
         lectura: abierta,
         ruta: _rutaAbierta,
         reproductor: _reproductor,
-        diccionario: _elDiccionario,
         deQuien: _catalogo.deQuien,
-        buscador: widget.buscador,
+        mostrarTraduccion: _conTraduccion,
+        alCambiarTraduccion: _cambiarTraduccion,
         alVolver: () => _cerrarLaFavola(abierta),
       );
     }

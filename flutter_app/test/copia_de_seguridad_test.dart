@@ -26,7 +26,14 @@ const _extraccion = 'android/app/src/main/res/xml/reglas_de_extraccion.xml';
 const _carpeta = 'app_flutter/';
 
 /// Lo que tiene que viajar: lo único que el alumno no puede recuperar.
-const _debenViajar = {'progreso.json', 'invitacion.txt'};
+const _debenViajar = {
+  'progreso.json',
+  'invitacion.txt',
+  // Cómo prefiere leer. No es irrecuperable como el progreso —se vuelve a
+  // elegir con un toque— pero tampoco es contenido bajado, así que
+  // restaurarla no puede tapar nada nuevo, y pesa cincuenta bytes.
+  'preferencias.json',
+};
 
 /// Lo que NO tiene que viajar, y la razón de cada uno. Si mañana aparece un
 /// archivo nuevo que no está en ninguna de las dos listas, el último test

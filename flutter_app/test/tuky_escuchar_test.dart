@@ -6,7 +6,6 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
-import 'package:tukyliano/modelos/diccionario.dart';
 import 'package:tukyliano/modelos/lectura.dart';
 import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
 import 'package:tukyliano/pantallas/pantalla_una_lectura.dart';
@@ -105,7 +104,6 @@ void main() {
               lectura: capitulo,
               ruta: '/no/importa/tuky-01.mp3',
               reproductor: reproductor,
-              diccionario: const Diccionario(),
               alVolver: () {},
             ),
           ),

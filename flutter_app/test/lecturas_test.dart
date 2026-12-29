@@ -5,13 +5,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:tukyliano/datos/buscador_de_palabras.dart';
 import 'package:tukyliano/datos/descargas.dart';
-import 'package:tukyliano/datos/repositorio_diccionario.dart';
-import 'package:tukyliano/datos/invitacion.dart';
-import 'package:tukyliano/datos/quien_soy.dart';
+import 'package:tukyliano/datos/preferencias.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
-import 'package:tukyliano/ia/servidor.dart';
 import 'package:tukyliano/modelos/lectura.dart';
 import 'package:tukyliano/pantallas/pantalla_lecturas.dart';
 import 'package:tukyliano/tema.dart';
@@ -51,12 +47,22 @@ DescargasEnElCelular _descargas({
   );
 }
 
+/// Unas preferencias de mentira, en una carpeta temporal, con la traducción
+/// puesta o sacada de antemano.
+Preferencias _preferencias({bool traduccion = true}) {
+  final carpeta = _carpeta();
+  File('${carpeta.path}/$archivoPreferencias')
+      .writeAsStringSync(jsonEncode({'traduccion': traduccion}));
+  return Preferencias(carpeta: () async => carpeta);
+}
+
 Future<void> _abrir(
   WidgetTester tester, {
   required DescargasFalsas descargas,
   required ReproductorFalso reproductor,
   String? catalogo,
-  BuscadorDePalabras? buscador,
+  String clave = 'favole',
+  Preferencias? preferencias,
 }) async {
   usarPantallaDeCelular(tester);
   await tester.pumpWidget(
@@ -66,13 +72,11 @@ Future<void> _abrir(
         body: PantallaLecturas(
           repositorio: RepositorioLecturas(
             leerAsset: (_) async => catalogo ?? _json,
+            clave: clave,
           ),
           descargas: descargas,
           reproductor: reproductor,
-          diccionario: RepositorioDiccionario(
-            leerAsset: (_) async => _diccionarioDePrueba,
-          ),
-          buscador: buscador,
+          preferencias: preferencias ?? _preferencias(),
         ),
       ),
     ),
@@ -80,14 +84,25 @@ Future<void> _abrir(
   await tester.pumpAndSettle();
 }
 
-/// Un diccionario chico: los tests no tienen por qué depender de las catorce
-/// mil palabras del de verdad.
-const String _diccionarioDePrueba = '''
-{
-  "version": 1,
-  "it": {"cicala": ["cigarra"], "formica": ["hormiga"]},
-  "es": {"cigarra": ["cicala"], "hormiga": ["formica"]}
-}
+/// Un capítulo con traducción, como los de las dos novelas.
+const _conTraduccion = '''
+  {
+    "version": 1,
+    "base": "https://ejemplo/audios",
+    "deQuien": "Tuky",
+    "capitulos": [
+      {
+        "id": "tuky_01", "titulo": "1. Il messaggio",
+        "archivo": "tuky-01.mp3", "segundos": 120, "bytes": 960000,
+        "renglones": [
+          {"t": "Tuky è un cane.", "es": "Tuky es un perro.",
+           "desde": 1.0, "hasta": 3.0},
+          {"t": "Vive a Olbia.", "es": "Vive en Olbia.",
+           "desde": 3.0, "hasta": 5.0}
+        ]
+      }
+    ]
+  }
 ''';
 
 void main() {
@@ -331,93 +346,6 @@ void main() {
       expect(reproductor.andando, isTrue);
     });
 
-    testWidgets('tocar una palabra dice qué quiere decir', (tester) async {
-      // En un texto en verso del siglo XIX, esto es lo que separa leerlo de
-      // mirarlo.
-      await _abrir(
-        tester,
-        descargas: DescargasFalsas(),
-        reproductor: ReproductorFalso(),
-      );
-
-      await tester.tap(find.text('La Cicala e la Formica'));
-      await tester.pumpAndSettle();
-      // Sobre la palabra y no sobre el renglón: cada palabra es su propio
-      // pedacito tocable.
-      await tester.tapOnText(find.textRange.ofSubstring('Cicala che'));
-      await tester.pumpAndSettle();
-
-      expect(find.textContaining('cigarra'), findsOne);
-    });
-
-    testWidgets('una palabra que no está se le pregunta al servidor', (
-      tester,
-    ) async {
-      // Es el caso de Matías: apretó "lumicino" en Il Lupo e il Cane y no
-      // estaba. Ahora el servidor la busca, la guarda, y el próximo que la
-      // toque la recibe de la base sin gastar nada.
-      final pedidos = <String>[];
-      await _abrir(
-        tester,
-        descargas: DescargasFalsas(),
-        reproductor: ReproductorFalso(),
-        buscador: BuscadorDePalabras(
-          quienSoy: QuienSoy(carpeta: () async => null),
-          invitacion: Invitacion(carpeta: () async => null),
-          servidor: Servidor(
-            url: 'https://servidor-de-mentira',
-            cliente: MockClient((pedido) async {
-              pedidos.add(pedido.body);
-              return http.Response(
-                jsonEncode({
-                  'es': ['en las últimas'],
-                  'base': '',
-                }),
-                200,
-                headers: {'content-type': 'application/json; charset=utf-8'},
-              );
-            }),
-          ),
-        ),
-      );
-
-      await tester.tap(find.text('La Cicala e la Formica'));
-      await tester.pumpAndSettle();
-      // "imprudente" no está en el diccionario chico de este test.
-      await tester.tapOnText(find.textRange.ofSubstring('imprudente'));
-      await tester.pumpAndSettle();
-
-      expect(find.textContaining('en las últimas'), findsOne);
-      // Y se le mandó el renglón, que es lo que desambigua.
-      expect(pedidos.single, contains('imprudente'));
-      expect(pedidos.single, contains('La Cicala che imprudente'));
-    });
-
-    testWidgets('si el servidor tampoco la sabe, lo dice y no se rompe', (
-      tester,
-    ) async {
-      await _abrir(
-        tester,
-        descargas: DescargasFalsas(),
-        reproductor: ReproductorFalso(),
-        buscador: BuscadorDePalabras(
-          quienSoy: QuienSoy(carpeta: () async => null),
-          invitacion: Invitacion(carpeta: () async => null),
-          servidor: Servidor(
-            url: 'https://servidor-de-mentira',
-            cliente: MockClient((_) async => throw const SocketException('')),
-          ),
-        ),
-      );
-
-      await tester.tap(find.text('La Cicala e la Formica'));
-      await tester.pumpAndSettle();
-      await tester.tapOnText(find.textRange.ofSubstring('imprudente'));
-      await tester.pumpAndSettle();
-
-      expect(find.textContaining('no está en el diccionario'), findsOne);
-    });
-
     testWidgets('si no se pudo bajar lo dice y deja reintentar', (
       tester,
     ) async {
@@ -476,6 +404,93 @@ void main() {
       );
 
       expect(find.textContaining('Todavía no hay fábulas'), findsOne);
+    });
+  });
+
+  group('la traducción', () {
+    /// Abre el capítulo con traducción y entra a leerlo.
+    Future<void> entrar(
+      WidgetTester tester, {
+      Preferencias? preferencias,
+    }) async {
+      await _abrir(
+        tester,
+        descargas: DescargasFalsas(),
+        reproductor: ReproductorFalso(),
+        catalogo: _conTraduccion,
+        clave: 'capitulos',
+        preferencias: preferencias,
+      );
+      await tester.tap(find.text('1. Il messaggio'));
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('va debajo de cada renglón, sin tener que pedirla',
+        (tester) async {
+      await entrar(tester);
+
+      expect(find.text('Tuky è un cane.'), findsOne);
+      expect(find.text('Tuky es un perro.'), findsOne);
+      expect(find.text('Vive en Olbia.'), findsOne);
+    });
+
+    testWidgets('más chica que el italiano, para que no compita',
+        (tester) async {
+      await entrar(tester);
+
+      final italiano = tester.widget<Text>(find.text('Tuky è un cane.'));
+      final castellano = tester.widget<Text>(find.text('Tuky es un perro.'));
+      expect(
+        castellano.style!.fontSize,
+        lessThan(italiano.style!.fontSize!),
+      );
+    });
+
+    testWidgets('el interruptor la saca y la vuelve a poner', (tester) async {
+      await entrar(tester);
+
+      await tester.tap(find.text('Traducción'));
+      await tester.pumpAndSettle();
+      expect(find.text('Tuky es un perro.'), findsNothing);
+      // El italiano queda, que es lo que se vino a leer.
+      expect(find.text('Tuky è un cane.'), findsOne);
+
+      await tester.tap(find.text('Traducción'));
+      await tester.pumpAndSettle();
+      expect(find.text('Tuky es un perro.'), findsOne);
+    });
+
+    testWidgets('sacarla queda guardada', (tester) async {
+      final preferencias = _preferencias();
+      await entrar(tester, preferencias: preferencias);
+
+      await tester.tap(find.text('Traducción'));
+      await tester.pumpAndSettle();
+
+      expect(await preferencias.mostrarTraduccion(), isFalse);
+    });
+
+    testWidgets('arranca sacada si así quedó la última vez', (tester) async {
+      await entrar(tester, preferencias: _preferencias(traduccion: false));
+
+      expect(find.text('Tuky es un perro.'), findsNothing);
+      expect(find.text('Tuky è un cane.'), findsOne);
+    });
+
+    testWidgets('donde el catálogo no la trae, no hay interruptor',
+        (tester) async {
+      // Las fábulas y Pinocchio todavía no están traducidas: un interruptor
+      // que no cambia nada es peor que no tenerlo.
+      await _abrir(
+        tester,
+        descargas: DescargasFalsas(),
+        reproductor: ReproductorFalso(),
+      );
+      await tester.tap(find.text('La Cicala e la Formica'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('La Cicala che imprudente'), findsOne);
+      expect(find.text('Traducción'), findsNothing);
     });
   });
 
