@@ -1,7 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../datos/preferencias.dart';
+import '../datos/repositorio_audio_racconti.dart';
 import '../datos/repositorio_racconti.dart';
+import '../datos/reproductor.dart';
 import '../datos/voz.dart';
 import '../modelos/racconto.dart';
 import '../tema.dart';
@@ -20,6 +24,8 @@ class PantallaRacconti extends StatefulWidget {
     super.key,
     this.repositorio,
     this.voz,
+    this.reproductor,
+    this.audios,
     this.preferencias,
     this.bloqueados = const {},
     this.soloEstos,
@@ -50,6 +56,12 @@ class PantallaRacconti extends StatefulWidget {
   /// Inyectables para los tests.
   final RepositorioRacconti? repositorio;
   final Voz? voz;
+
+  /// Para los cuentos que tienen voz grabada. Los que no, los sigue
+  /// leyendo el motor del celular.
+  final Reproductor? reproductor;
+  final RepositorioAudioRacconti? audios;
+
   final Preferencias? preferencias;
 
   @override
@@ -60,6 +72,8 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
   late final RepositorioRacconti _repositorio =
       widget.repositorio ?? RepositorioRacconti();
   late final Voz _voz = widget.voz ?? VozDelSistema();
+  late final RepositorioAudioRacconti _audios =
+      widget.audios ?? RepositorioAudioRacconti();
   late final Preferencias _preferencias =
       widget.preferencias ?? Preferencias();
 
@@ -90,6 +104,7 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
   void initState() {
     super.initState();
     _cargar();
+    _mirarLosAudios();
     _mirarLaTraduccion();
   }
 
@@ -123,6 +138,18 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
       _puedeHablar = puedeHablar;
       _cargando = false;
     });
+  }
+
+  /// Qué cuentos tienen voz grabada, leído aparte de la lista.
+  ///
+  /// Aparte y no en la misma cadena de awaits por lo mismo que la
+  /// preferencia: si el archivo tardara o no contestara, la lista de
+  /// cuentos no tiene por qué quedarse cargando. Sin él los cuentos se
+  /// leen con el motor de voz, que es como estaban antes.
+  Future<void> _mirarLosAudios() async {
+    await _audios.cargar();
+    if (!mounted || _audios.cuentos.isEmpty) return;
+    setState(() {});
   }
 
   /// Igual que en Escuchar: la preferencia se lee aparte para que la lista
@@ -182,6 +209,8 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
         key: ValueKey(abierto.id),
         racconto: abierto,
         voz: _voz,
+        reproductor: widget.reproductor,
+        grabado: _audios.deCuento(abierto.id),
         puedeHablar: _puedeHablar,
         empezarRevelado: _conTraduccion,
         alCambiarTraduccion: _cambiarTraduccion,
@@ -542,13 +571,24 @@ class _VistaRacconto extends StatefulWidget {
     required this.voz,
     required this.puedeHablar,
     required this.alVolver,
+    this.reproductor,
+    this.grabado,
     this.empezarRevelado = true,
     this.alCambiarTraduccion,
   });
 
   final Racconto racconto;
   final Voz voz;
+
+  /// La voz grabada de este cuento, si la tiene, y con qué reproducirla.
+  /// Sin ellas se lee con el motor del celular, como antes.
+  final Reproductor? reproductor;
+  final CuentoGrabado? grabado;
+
+  /// Si el celular tiene instalada la voz italiana. No alcanza por sí
+  /// sola: un cuento grabado se escucha igual sin ella.
   final bool puedeHablar;
+
   final VoidCallback alVolver;
 
   /// Si el cuento se abre con la traducción de todos los renglones a la
@@ -571,6 +611,34 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
   bool _vocabularioAbierto = false;
   bool _lenta = false;
 
+  /// Si el mp3 del cuento ya se abrió. Se abre una sola vez, al primer
+  /// renglón que se toca: cargarlo al entrar haría esperar al que vino
+  /// sólo a leer.
+  bool _audioListo = false;
+
+  /// Hasta qué segundo tiene que sonar. Es lo que corta el renglón: el
+  /// mp3 es el cuento entero, así que si nadie lo para sigue de largo con
+  /// la frase siguiente.
+  Duration? _hasta;
+
+  StreamSubscription<Duration>? _siguiendo;
+
+  /// Si este cuento tiene voz grabada y con qué reproducirla.
+  bool get _hayGrabacion =>
+      widget.grabado != null && widget.reproductor != null;
+
+  /// Si hay alguna forma de oírlo. La grabación alcanza sola: un cuento
+  /// grabado se escucha aunque el celular no tenga la voz italiana.
+  bool get _sePuedeOir => _hayGrabacion || widget.puedeHablar;
+
+  @override
+  void dispose() {
+    _siguiendo?.cancel();
+    // Pausar y no soltar: el reproductor es uno solo para toda la app.
+    widget.reproductor?.pausar();
+    super.dispose();
+  }
+
   /// Tocar un renglón lo revela y lo pronuncia. Volver a tocarlo lo esconde,
   /// esta vez callado: si hablara al esconderlo no habría forma de tapar la
   /// traducción sin escuchar la frase de nuevo.
@@ -583,17 +651,66 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
         _reveladas.remove(i);
       }
     });
-    if (!widget.puedeHablar) return;
+    if (!_sePuedeOir) return;
     if (revelando) {
-      widget.voz.decir(widget.racconto.lineas[i].italiano);
+      _decir(i);
     } else {
-      widget.voz.callar();
+      _callar();
     }
+  }
+
+  /// Dice el renglón: con la voz grabada si la hay, y si no con la del
+  /// celular.
+  Future<void> _decir(int i) async {
+    final linea = widget.racconto.lineas[i].italiano;
+    final donde = widget.grabado?.donde(i);
+    final reproductor = widget.reproductor;
+
+    if (donde == null || reproductor == null) {
+      if (widget.puedeHablar) widget.voz.decir(linea);
+      return;
+    }
+
+    if (!_audioListo) {
+      _audioListo = await reproductor.cargar(
+        widget.grabado!.archivo,
+        titulo: widget.racconto.titulo,
+        deQuien: 'Racconti',
+      );
+      if (!mounted) return;
+    }
+    if (!_audioListo) {
+      // El mp3 no abrió. Se cae al motor de voz, que siempre está, en vez
+      // de dejar el renglón mudo sin decir por qué.
+      if (widget.puedeHablar) widget.voz.decir(linea);
+      return;
+    }
+
+    _siguiendo ??= reproductor.porDonde.listen(_vaPor);
+    _hasta = donde.$2;
+    await reproductor.irA(donde.$1);
+    await reproductor.reproducir();
+  }
+
+  /// Corta el renglón cuando llega su final. Sin esto el mp3 sigue con la
+  /// frase siguiente, que es el cuento entero y no lo que se pidió.
+  void _vaPor(Duration donde) {
+    final hasta = _hasta;
+    if (hasta == null || donde < hasta) return;
+    _hasta = null;
+    widget.reproductor?.pausar();
+  }
+
+  void _callar() {
+    _hasta = null;
+    widget.reproductor?.pausar();
+    widget.voz.callar();
   }
 
   Future<void> _cambiarVelocidad() async {
     final lenta = !_lenta;
     await widget.voz.usarVelocidadLenta(lenta);
+    await widget.reproductor?.usarVelocidadLenta(lenta);
     if (!mounted) return;
     setState(() => _lenta = lenta);
   }
@@ -658,9 +775,7 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
                     alTocar: () => _tocarLinea(i),
                     // El altavoz solo aparece en el renglón revelado, para
                     // poder repetirlo sin tener que taparlo y destaparlo.
-                    alRepetir: widget.puedeHablar
-                        ? () => widget.voz.decir(racconto.lineas[i].italiano)
-                        : null,
+                    alRepetir: _sePuedeOir ? () => _decir(i) : null,
                   ),
                 if (racconto.vocabulario.isNotEmpty) ...[
                   const SizedBox(height: 14),
@@ -693,10 +808,14 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
     );
   }
 
-  /// La línea de abajo del título. Dice qué hacer, y si el celular no tiene
-  /// la voz italiana lo avisa en vez de dejar que la app hable mal.
+  /// La línea de abajo del título. Dice qué hacer, y si no hay con qué
+  /// hablar lo avisa en vez de dejar que la app hable mal.
+  ///
+  /// El cartel de la voz italiana sólo sale cuando de verdad hace falta:
+  /// un cuento grabado se escucha igual sin ella, y mandar a instalar
+  /// algo que no cambia nada es peor que no decir nada.
   Widget _ayuda() {
-    if (!widget.puedeHablar) {
+    if (!_sePuedeOir) {
       return const Text(
         'Tocá un renglón para taparle la traducción. Para escucharlos, '
         'instalá la voz italiana en Ajustes → Idiomas → Texto a voz.',
@@ -719,8 +838,10 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
         const SizedBox(height: 6),
         Row(
           children: [
-            // Con una sola voz instalada no hay nada que elegir.
-            if (voces.length > 1 && elegida != null) ...[
+            // Con una sola voz instalada no hay nada que elegir. Y en un
+            // cuento grabado tampoco: la voz es la del mp3 y el selector
+            // prometería cambiar algo que no cambia.
+            if (!_hayGrabacion && voces.length > 1 && elegida != null) ...[
               SelectorDeVoz(
                 voces: voces,
                 elegida: elegida,

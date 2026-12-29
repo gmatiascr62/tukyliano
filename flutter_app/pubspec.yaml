@@ -130,11 +130,23 @@ flutter:
     # Las ilustraciones de los cuentos. Van en el APK y no se bajan: son pocas
     # y chicas, y así el cuento se ve igual sin señal.
     - assets/racconti/
+    - assets/racconti_audio.json
     # Los episodios del podcast grabados con voz de verdad. Son 20 MB los tres,
     # y van adentro del APK a propósito: se escuchan sin internet y sin gastar
     # datos, que es justo cómo se escucha un podcast. Si algún día son
     # cuarenta episodios habrá que bajarlos a demanda.
     - assets/audio/
+    # Los cuentos cortos leídos. Van adentro del APK y no se bajan, al
+    # revés que las fábulas y las novelas: son 5,7 MB entre todos, y no
+    # tener que bajar nada es justamente lo que distingue a esa sección
+    # —se abre un cuento sin señal y sin gastar datos—. A 64 kbps y en
+    # mono, que es lo que usa LibriVox para voz: a 128 pesaban 12 MB y
+    # hablando no se oye la diferencia.
+    #
+    # Va listado aparte de assets/audio/ porque Flutter no mete las
+    # subcarpetas: sin este renglón los mp3 no entran en el APK y la
+    # pantalla se cae al motor de voz sin decir por qué.
+    - assets/audio/racconti/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
