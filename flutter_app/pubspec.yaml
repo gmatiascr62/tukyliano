@@ -130,6 +130,14 @@ flutter:
     # Las ilustraciones de los cuentos. Van en el APK y no se bajan: son pocas
     # y chicas, y así el cuento se ve igual sin señal.
     - assets/racconti/
+    # Los catorce cuentos cortos leídos. Van adentro del APK y no se bajan,
+    # al revés que las fábulas y las novelas: son 5,7 MB entre todos, y no
+    # tener que bajar nada es justamente lo que distingue a esta sección
+    # —se entra a leer un cuento sin señal y sin gastar datos—. A 64 kbps
+    # y en mono, que es lo que usa LibriVox para voz: a 128 pesaban 12 MB
+    # y no se oye la diferencia hablando.
+    - assets/racconti_audio/
+    - assets/racconti_audio.json
     # Los episodios del podcast grabados con voz de verdad. Son 20 MB los tres,
     # y van adentro del APK a propósito: se escuchan sin internet y sin gastar
     # datos, que es justo cómo se escucha un podcast. Si algún día son

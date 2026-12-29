@@ -1,0 +1,1040 @@
+{
+  "version": 1,
+  "cuentos": {
+    "il-gatto-ha-fame": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 27.48,
+      "bytes": 220099,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 1.68
+        },
+        {
+          "desde": 2.19,
+          "hasta": 3.09
+        },
+        {
+          "desde": 3.79,
+          "hasta": 5.04
+        },
+        {
+          "desde": 5.64,
+          "hasta": 7.91
+        },
+        {
+          "desde": 8.51,
+          "hasta": 10.0
+        },
+        {
+          "desde": 10.69,
+          "hasta": 12.48
+        },
+        {
+          "desde": 13.18,
+          "hasta": 15.21
+        },
+        {
+          "desde": 15.91,
+          "hasta": 17.79
+        },
+        {
+          "desde": 18.48,
+          "hasta": 20.22
+        },
+        {
+          "desde": 20.92,
+          "hasta": 22.31
+        },
+        {
+          "desde": 22.41,
+          "hasta": 24.12
+        },
+        {
+          "desde": 24.64,
+          "hasta": 27.45
+        }
+      ]
+    },
+    "il-lavoro-di-marco": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 31.11,
+      "bytes": 249147,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 2.86
+        },
+        {
+          "desde": 3.81,
+          "hasta": 6.0
+        },
+        {
+          "desde": 6.38,
+          "hasta": 8.84
+        },
+        {
+          "desde": 9.65,
+          "hasta": 11.37
+        },
+        {
+          "desde": 11.69,
+          "hasta": 13.99
+        },
+        {
+          "desde": 14.37,
+          "hasta": 16.27
+        },
+        {
+          "desde": 16.87,
+          "hasta": 19.23
+        },
+        {
+          "desde": 19.61,
+          "hasta": 22.05
+        },
+        {
+          "desde": 23.0,
+          "hasta": 24.68
+        },
+        {
+          "desde": 24.93,
+          "hasta": 26.56
+        },
+        {
+          "desde": 27.0,
+          "hasta": 28.53
+        },
+        {
+          "desde": 29.34,
+          "hasta": 31.07
+        }
+      ]
+    },
+    "il-primo-giorno-di-lavoro": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 35.66,
+      "bytes": 285510,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 3.27
+        },
+        {
+          "desde": 3.79,
+          "hasta": 5.54
+        },
+        {
+          "desde": 6.84,
+          "hasta": 8.3
+        },
+        {
+          "desde": 8.54,
+          "hasta": 10.09
+        },
+        {
+          "desde": 10.69,
+          "hasta": 13.78
+        },
+        {
+          "desde": 14.29,
+          "hasta": 17.19
+        },
+        {
+          "desde": 17.7,
+          "hasta": 19.49
+        },
+        {
+          "desde": 20.1,
+          "hasta": 21.56
+        },
+        {
+          "desde": 22.16,
+          "hasta": 23.71
+        },
+        {
+          "desde": 24.31,
+          "hasta": 26.99
+        },
+        {
+          "desde": 27.6,
+          "hasta": 29.64
+        },
+        {
+          "desde": 30.24,
+          "hasta": 33.22
+        },
+        {
+          "desde": 34.17,
+          "hasta": 35.62
+        }
+      ]
+    },
+    "la-colazione": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 34.35,
+      "bytes": 275061,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 1.9
+        },
+        {
+          "desde": 2.29,
+          "hasta": 3.42
+        },
+        {
+          "desde": 3.94,
+          "hasta": 5.97
+        },
+        {
+          "desde": 6.66,
+          "hasta": 8.9
+        },
+        {
+          "desde": 9.6,
+          "hasta": 11.18
+        },
+        {
+          "desde": 11.88,
+          "hasta": 13.77
+        },
+        {
+          "desde": 14.47,
+          "hasta": 16.02
+        },
+        {
+          "desde": 16.63,
+          "hasta": 18.8
+        },
+        {
+          "desde": 19.61,
+          "hasta": 22.61
+        },
+        {
+          "desde": 23.12,
+          "hasta": 25.33
+        },
+        {
+          "desde": 26.03,
+          "hasta": 28.14
+        },
+        {
+          "desde": 28.75,
+          "hasta": 30.66
+        },
+        {
+          "desde": 31.27,
+          "hasta": 34.32
+        }
+      ]
+    },
+    "la-pizza-a-napoli": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 32.42,
+      "bytes": 259596,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 2.19
+        },
+        {
+          "desde": 3.01,
+          "hasta": 5.74
+        },
+        {
+          "desde": 6.12,
+          "hasta": 7.62
+        },
+        {
+          "desde": 8.92,
+          "hasta": 10.99
+        },
+        {
+          "desde": 11.6,
+          "hasta": 14.07
+        },
+        {
+          "desde": 14.68,
+          "hasta": 16.92
+        },
+        {
+          "desde": 17.36,
+          "hasta": 20.38
+        },
+        {
+          "desde": 20.98,
+          "hasta": 23.0
+        },
+        {
+          "desde": 23.21,
+          "hasta": 24.54
+        },
+        {
+          "desde": 25.36,
+          "hasta": 28.11
+        },
+        {
+          "desde": 28.43,
+          "hasta": 30.14
+        },
+        {
+          "desde": 30.46,
+          "hasta": 32.37
+        }
+      ]
+    },
+    "un-giorno-a-firenze": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 43.23,
+      "bytes": 346114,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 1.92
+        },
+        {
+          "desde": 2.61,
+          "hasta": 4.57
+        },
+        {
+          "desde": 5.39,
+          "hasta": 7.92
+        },
+        {
+          "desde": 8.73,
+          "hasta": 12.56
+        },
+        {
+          "desde": 13.51,
+          "hasta": 15.94
+        },
+        {
+          "desde": 16.64,
+          "hasta": 18.96
+        },
+        {
+          "desde": 19.4,
+          "hasta": 22.08
+        },
+        {
+          "desde": 22.78,
+          "hasta": 25.4
+        },
+        {
+          "desde": 26.01,
+          "hasta": 28.58
+        },
+        {
+          "desde": 29.28,
+          "hasta": 32.04
+        },
+        {
+          "desde": 32.48,
+          "hasta": 35.62
+        },
+        {
+          "desde": 36.32,
+          "hasta": 39.13
+        },
+        {
+          "desde": 39.94,
+          "hasta": 43.19
+        }
+      ]
+    },
+    "un-giorno-a-milano": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 47.65,
+      "bytes": 381431,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 2.03
+        },
+        {
+          "desde": 3.15,
+          "hasta": 5.43
+        },
+        {
+          "desde": 5.94,
+          "hasta": 9.96
+        },
+        {
+          "desde": 10.21,
+          "hasta": 12.62
+        },
+        {
+          "desde": 13.43,
+          "hasta": 16.25
+        },
+        {
+          "desde": 16.86,
+          "hasta": 19.45
+        },
+        {
+          "desde": 20.26,
+          "hasta": 22.88
+        },
+        {
+          "desde": 23.58,
+          "hasta": 28.06
+        },
+        {
+          "desde": 28.76,
+          "hasta": 31.58
+        },
+        {
+          "desde": 32.53,
+          "hasta": 35.1
+        },
+        {
+          "desde": 35.79,
+          "hasta": 38.55
+        },
+        {
+          "desde": 39.36,
+          "hasta": 42.4
+        },
+        {
+          "desde": 43.21,
+          "hasta": 47.6
+        }
+      ]
+    },
+    "un-giorno-a-olbia": {
+      "voz": "mxbgw5PwaQHOrln90mhH",
+      "segundos": 30.51,
+      "bytes": 244341,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 2.43
+        },
+        {
+          "desde": 2.75,
+          "hasta": 4.82
+        },
+        {
+          "desde": 5.26,
+          "hasta": 7.0
+        },
+        {
+          "desde": 7.38,
+          "hasta": 9.54
+        },
+        {
+          "desde": 9.79,
+          "hasta": 11.91
+        },
+        {
+          "desde": 12.29,
+          "hasta": 14.12
+        },
+        {
+          "desde": 14.44,
+          "hasta": 16.46
+        },
+        {
+          "desde": 16.85,
+          "hasta": 18.19
+        },
+        {
+          "desde": 18.52,
+          "hasta": 21.36
+        },
+        {
+          "desde": 21.75,
+          "hasta": 24.11
+        },
+        {
+          "desde": 24.32,
+          "hasta": 25.54
+        },
+        {
+          "desde": 26.05,
+          "hasta": 28.03
+        },
+        {
+          "desde": 28.23,
+          "hasta": 30.46
+        }
+      ]
+    },
+    "un-giorno-a-roma": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 31.35,
+      "bytes": 251028,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 1.58
+        },
+        {
+          "desde": 2.09,
+          "hasta": 3.94
+        },
+        {
+          "desde": 4.75,
+          "hasta": 6.19
+        },
+        {
+          "desde": 6.3,
+          "hasta": 8.34
+        },
+        {
+          "desde": 9.03,
+          "hasta": 11.68
+        },
+        {
+          "desde": 12.38,
+          "hasta": 14.76
+        },
+        {
+          "desde": 15.36,
+          "hasta": 17.82
+        },
+        {
+          "desde": 18.43,
+          "hasta": 19.66
+        },
+        {
+          "desde": 20.1,
+          "hasta": 21.55
+        },
+        {
+          "desde": 21.99,
+          "hasta": 23.74
+        },
+        {
+          "desde": 24.35,
+          "hasta": 26.45
+        },
+        {
+          "desde": 27.14,
+          "hasta": 29.34
+        },
+        {
+          "desde": 30.04,
+          "hasta": 31.3
+        }
+      ]
+    },
+    "un-sabato-a-cagliari": {
+      "voz": "mxbgw5PwaQHOrln90mhH",
+      "segundos": 40.02,
+      "bytes": 320409,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 2.01
+        },
+        {
+          "desde": 2.33,
+          "hasta": 5.46
+        },
+        {
+          "desde": 6.27,
+          "hasta": 8.92
+        },
+        {
+          "desde": 9.24,
+          "hasta": 10.82
+        },
+        {
+          "desde": 10.97,
+          "hasta": 13.8
+        },
+        {
+          "desde": 14.05,
+          "hasta": 17.55
+        },
+        {
+          "desde": 17.73,
+          "hasta": 20.9
+        },
+        {
+          "desde": 21.22,
+          "hasta": 23.94
+        },
+        {
+          "desde": 24.18,
+          "hasta": 27.16
+        },
+        {
+          "desde": 27.48,
+          "hasta": 29.47
+        },
+        {
+          "desde": 29.79,
+          "hasta": 33.68
+        },
+        {
+          "desde": 34.12,
+          "hasta": 37.14
+        },
+        {
+          "desde": 37.26,
+          "hasta": 39.98
+        }
+      ]
+    },
+    "una-settimana-a-palermo": {
+      "voz": "mxbgw5PwaQHOrln90mhH",
+      "segundos": 34.09,
+      "bytes": 272971,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 2.24
+        },
+        {
+          "desde": 2.57,
+          "hasta": 4.0
+        },
+        {
+          "desde": 4.21,
+          "hasta": 6.88
+        },
+        {
+          "desde": 7.16,
+          "hasta": 9.39
+        },
+        {
+          "desde": 9.83,
+          "hasta": 12.88
+        },
+        {
+          "desde": 13.2,
+          "hasta": 15.19
+        },
+        {
+          "desde": 15.51,
+          "hasta": 17.68
+        },
+        {
+          "desde": 17.96,
+          "hasta": 20.97
+        },
+        {
+          "desde": 21.35,
+          "hasta": 23.35
+        },
+        {
+          "desde": 23.46,
+          "hasta": 25.43
+        },
+        {
+          "desde": 25.94,
+          "hasta": 28.76
+        },
+        {
+          "desde": 29.2,
+          "hasta": 30.6
+        },
+        {
+          "desde": 31.11,
+          "hasta": 34.04
+        }
+      ]
+    },
+    "una-settimana-in-costiera": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 136.99,
+      "bytes": 1096141,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 2.35
+        },
+        {
+          "desde": 2.73,
+          "hasta": 5.68
+        },
+        {
+          "desde": 6.37,
+          "hasta": 9.09
+        },
+        {
+          "desde": 9.79,
+          "hasta": 11.96
+        },
+        {
+          "desde": 12.65,
+          "hasta": 15.07
+        },
+        {
+          "desde": 15.51,
+          "hasta": 18.47
+        },
+        {
+          "desde": 19.29,
+          "hasta": 21.35
+        },
+        {
+          "desde": 21.95,
+          "hasta": 24.15
+        },
+        {
+          "desde": 25.1,
+          "hasta": 26.75
+        },
+        {
+          "desde": 27.45,
+          "hasta": 30.12
+        },
+        {
+          "desde": 30.81,
+          "hasta": 33.51
+        },
+        {
+          "desde": 34.11,
+          "hasta": 36.39
+        },
+        {
+          "desde": 36.9,
+          "hasta": 39.61
+        },
+        {
+          "desde": 40.22,
+          "hasta": 42.68
+        },
+        {
+          "desde": 43.12,
+          "hasta": 45.29
+        },
+        {
+          "desde": 45.99,
+          "hasta": 48.87
+        },
+        {
+          "desde": 49.82,
+          "hasta": 52.49
+        },
+        {
+          "desde": 53.3,
+          "hasta": 55.33
+        },
+        {
+          "desde": 56.03,
+          "hasta": 58.02
+        },
+        {
+          "desde": 58.83,
+          "hasta": 61.09
+        },
+        {
+          "desde": 61.48,
+          "hasta": 63.51
+        },
+        {
+          "desde": 64.11,
+          "hasta": 65.84
+        },
+        {
+          "desde": 66.65,
+          "hasta": 68.85
+        },
+        {
+          "desde": 69.45,
+          "hasta": 71.38
+        },
+        {
+          "desde": 71.55,
+          "hasta": 73.04
+        },
+        {
+          "desde": 73.55,
+          "hasta": 75.73
+        },
+        {
+          "desde": 76.34,
+          "hasta": 78.03
+        },
+        {
+          "desde": 78.84,
+          "hasta": 82.26
+        },
+        {
+          "desde": 82.95,
+          "hasta": 85.03
+        },
+        {
+          "desde": 85.64,
+          "hasta": 88.24
+        },
+        {
+          "desde": 89.05,
+          "hasta": 91.31
+        },
+        {
+          "desde": 92.01,
+          "hasta": 95.08
+        },
+        {
+          "desde": 96.19,
+          "hasta": 100.02
+        },
+        {
+          "desde": 100.83,
+          "hasta": 103.42
+        },
+        {
+          "desde": 104.12,
+          "hasta": 106.43
+        },
+        {
+          "desde": 106.81,
+          "hasta": 108.96
+        },
+        {
+          "desde": 109.56,
+          "hasta": 112.0
+        },
+        {
+          "desde": 112.81,
+          "hasta": 115.9
+        },
+        {
+          "desde": 116.72,
+          "hasta": 119.57
+        },
+        {
+          "desde": 120.27,
+          "hasta": 122.39
+        },
+        {
+          "desde": 122.72,
+          "hasta": 125.09
+        },
+        {
+          "desde": 125.69,
+          "hasta": 127.76
+        },
+        {
+          "desde": 128.2,
+          "hasta": 130.21
+        },
+        {
+          "desde": 131.16,
+          "hasta": 132.87
+        },
+        {
+          "desde": 133.31,
+          "hasta": 134.99
+        },
+        {
+          "desde": 135.69,
+          "hasta": 136.95
+        }
+      ]
+    },
+    "vado-al-supermercato": {
+      "voz": "wOXFTxgu7FQDBb1dsL7I",
+      "segundos": 213.66,
+      "bytes": 1709497,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 1.86
+        },
+        {
+          "desde": 2.37,
+          "hasta": 5.1
+        },
+        {
+          "desde": 5.91,
+          "hasta": 9.51
+        },
+        {
+          "desde": 10.11,
+          "hasta": 14.0
+        },
+        {
+          "desde": 14.81,
+          "hasta": 19.35
+        },
+        {
+          "desde": 20.3,
+          "hasta": 22.23
+        },
+        {
+          "desde": 22.74,
+          "hasta": 25.91
+        },
+        {
+          "desde": 26.73,
+          "hasta": 29.95
+        },
+        {
+          "desde": 30.91,
+          "hasta": 35.22
+        },
+        {
+          "desde": 36.18,
+          "hasta": 38.41
+        },
+        {
+          "desde": 39.22,
+          "hasta": 41.96
+        },
+        {
+          "desde": 42.47,
+          "hasta": 44.45
+        },
+        {
+          "desde": 45.41,
+          "hasta": 48.85
+        },
+        {
+          "desde": 49.67,
+          "hasta": 52.85
+        },
+        {
+          "desde": 53.96,
+          "hasta": 57.76
+        },
+        {
+          "desde": 58.36,
+          "hasta": 63.34
+        },
+        {
+          "desde": 63.78,
+          "hasta": 68.1
+        },
+        {
+          "desde": 68.92,
+          "hasta": 71.85
+        },
+        {
+          "desde": 72.46,
+          "hasta": 74.76
+        },
+        {
+          "desde": 75.2,
+          "hasta": 78.04
+        },
+        {
+          "desde": 78.55,
+          "hasta": 82.23
+        },
+        {
+          "desde": 83.35,
+          "hasta": 87.71
+        },
+        {
+          "desde": 88.32,
+          "hasta": 90.24
+        },
+        {
+          "desde": 90.69,
+          "hasta": 95.19
+        },
+        {
+          "desde": 96.14,
+          "hasta": 100.79
+        },
+        {
+          "desde": 101.74,
+          "hasta": 105.67
+        },
+        {
+          "desde": 106.37,
+          "hasta": 110.21
+        },
+        {
+          "desde": 110.91,
+          "hasta": 116.37
+        },
+        {
+          "desde": 117.67,
+          "hasta": 123.86
+        },
+        {
+          "desde": 124.97,
+          "hasta": 128.23
+        },
+        {
+          "desde": 129.35,
+          "hasta": 133.89
+        },
+        {
+          "desde": 134.49,
+          "hasta": 137.95
+        },
+        {
+          "desde": 138.65,
+          "hasta": 143.73
+        },
+        {
+          "desde": 144.43,
+          "hasta": 148.14
+        },
+        {
+          "desde": 148.75,
+          "hasta": 151.08
+        },
+        {
+          "desde": 151.68,
+          "hasta": 153.84
+        },
+        {
+          "desde": 154.96,
+          "hasta": 156.78
+        },
+        {
+          "desde": 157.73,
+          "hasta": 160.91
+        },
+        {
+          "desde": 161.43,
+          "hasta": 165.77
+        },
+        {
+          "desde": 166.72,
+          "hasta": 170.09
+        },
+        {
+          "desde": 171.04,
+          "hasta": 174.3
+        },
+        {
+          "desde": 174.74,
+          "hasta": 177.86
+        },
+        {
+          "desde": 178.68,
+          "hasta": 184.02
+        },
+        {
+          "desde": 184.71,
+          "hasta": 187.02
+        },
+        {
+          "desde": 187.41,
+          "hasta": 191.82
+        },
+        {
+          "desde": 192.42,
+          "hasta": 194.6
+        },
+        {
+          "desde": 195.91,
+          "hasta": 199.7
+        },
+        {
+          "desde": 200.65,
+          "hasta": 203.89
+        },
+        {
+          "desde": 204.4,
+          "hasta": 208.71
+        },
+        {
+          "desde": 209.66,
+          "hasta": 213.62
+        }
+      ]
+    }
+  }
+}
