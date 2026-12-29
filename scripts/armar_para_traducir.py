@@ -1,9 +1,8 @@
 """Arma los archivos que se le pasan a ChatGPT para traducir.
 
-Pinocchio y las fábulas son las dos únicas colecciones de Escuchar sin
-castellano: tres mil quinientos renglones. Las novelas lo tienen porque
-el texto sale de racconti.json, que vino traducido de entrada; estas dos
-salieron de Wikisource, en italiano y nada más.
+Se usó para Pinocchio y las fábulas, que salieron de Wikisource en
+italiano y nada más: 3.544 renglones, ya traducidos y puestos en sus
+catálogos. Queda para la próxima colección que entre sin castellano.
 
 Se parte en un archivo por capítulo (o por fábula) y con los renglones
 numerados a propósito. Numerados porque lo que de verdad importa no es
@@ -12,6 +11,9 @@ en el mismo orden: el castellano se muestra **debajo** del italiano
 mientras suena, así que un renglón de menos corre todos los que siguen y
 el texto queda diciendo una cosa mientras la voz dice otra. Con los
 números eso se puede verificar en vez de confiar.
+
+El castellano vuelve a su lugar con poner_traduccion.py, que es la otra
+mitad y la que revisa que todo encaje.
 
     python3 scripts/armar_para_traducir.py
 """

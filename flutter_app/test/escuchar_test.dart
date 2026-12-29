@@ -120,31 +120,20 @@ void _elCatalogoDePinocchio() {
       }
     });
 
-    test('ningún capítulo quedó traducido a medias', () {
-      // Pinocchio se traduce de a tandas, así que que falten capítulos es
-      // lo esperado. Lo que no puede pasar es que falten renglones adentro
-      // de uno: el castellano va debajo del italiano mientras suena, y un
-      // hueco en el medio no se ve como un hueco, corre todo lo que sigue
-      // y el texto queda diciendo una cosa mientras la voz dice otra.
+    test('los 2.882 renglones tienen su traducción', () {
+      // Pinocchio se tradujo de a tandas y mientras tanto esto medía algo
+      // más flojo —que ningún capítulo quedara a medias—, porque que
+      // faltaran capítulos era lo esperado. Ya no falta ninguno, así que
+      // ahora se mide lo que de verdad importa.
       //
-      // scripts/poner_traduccion.py compara número por número antes de
-      // escribir y por eso no debería pasar nunca. Esto lo verifica en el
-      // archivo, que es donde importa.
+      // Un renglón sin traducir no deja un hueco: el castellano va debajo
+      // del italiano mientras suena, así que corre todos los que siguen y
+      // el texto queda diciendo una cosa mientras la voz dice otra. Eso no
+      // da ningún error y sólo se nota escuchando el capítulo entero.
       for (final capitulo in catalogo.lecturas) {
-        final conTraduccion =
-            capitulo.renglones.where((r) => r.tieneTraduccion).length;
-        expect(
-          conTraduccion == 0 || conTraduccion == capitulo.renglones.length,
-          isTrue,
-          reason: '${capitulo.titulo}: $conTraduccion de '
-              '${capitulo.renglones.length} renglones traducidos',
-        );
-      }
-    });
-
-    test('ninguna traducción es el italiano repetido', () {
-      for (final capitulo in catalogo.lecturas) {
-        for (final r in capitulo.renglones.where((r) => r.tieneTraduccion)) {
+        for (final r in capitulo.renglones) {
+          expect(r.tieneTraduccion, isTrue,
+              reason: '${capitulo.titulo}: «${r.texto}»');
           expect(r.traduccion, isNot(r.texto), reason: capitulo.titulo);
         }
       }
