@@ -120,6 +120,36 @@ void _elCatalogoDePinocchio() {
       }
     });
 
+    test('ningún capítulo quedó traducido a medias', () {
+      // Pinocchio se traduce de a tandas, así que que falten capítulos es
+      // lo esperado. Lo que no puede pasar es que falten renglones adentro
+      // de uno: el castellano va debajo del italiano mientras suena, y un
+      // hueco en el medio no se ve como un hueco, corre todo lo que sigue
+      // y el texto queda diciendo una cosa mientras la voz dice otra.
+      //
+      // scripts/poner_traduccion.py compara número por número antes de
+      // escribir y por eso no debería pasar nunca. Esto lo verifica en el
+      // archivo, que es donde importa.
+      for (final capitulo in catalogo.lecturas) {
+        final conTraduccion =
+            capitulo.renglones.where((r) => r.tieneTraduccion).length;
+        expect(
+          conTraduccion == 0 || conTraduccion == capitulo.renglones.length,
+          isTrue,
+          reason: '${capitulo.titulo}: $conTraduccion de '
+              '${capitulo.renglones.length} renglones traducidos',
+        );
+      }
+    });
+
+    test('ninguna traducción es el italiano repetido', () {
+      for (final capitulo in catalogo.lecturas) {
+        for (final r in capitulo.renglones.where((r) => r.tieneTraduccion)) {
+          expect(r.traduccion, isNot(r.texto), reason: capitulo.titulo);
+        }
+      }
+    });
+
     test('los títulos dicen de qué va el capítulo, no el número romano', () {
       // Salían "II.", "III." cuando el título se sacaba del primer párrafo
       // de la página. Ahora salen del índice del libro.
