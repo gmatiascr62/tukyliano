@@ -120,7 +120,7 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    await entrarA(tester, Destino.racconti);
+    await entrarA(tester, Destino.biblioteca);
 
     expect(find.text('Un giorno a Olbia'), findsOneWidget);
     expect(

@@ -34,7 +34,6 @@ import 'pantallas/pantalla_escuchar.dart';
 import 'pantallas/pantalla_radio.dart';
 import 'pantallas/pantalla_pronunciacion.dart';
 import 'pantallas/pantalla_quiz.dart';
-import 'pantallas/pantalla_racconti.dart';
 import 'pantallas/pantalla_seleccion.dart';
 import 'pantallas/pantalla_particella.dart';
 import 'pantallas/pantalla_via.dart';
@@ -412,14 +411,12 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
 
   void _irAlDestino(Destino destino) {
     switch (destino) {
-      case Destino.racconti:
-        _irA(Seccion.racconti);
+      case Destino.biblioteca:
+        _irA(Seccion.biblioteca);
       case Destino.hablar:
         _irA(Seccion.hablar);
       case Destino.chat:
         _irA(Seccion.chat);
-      case Destino.podcast:
-        _irA(Seccion.podcast);
       case Destino.radio:
         _irA(Seccion.radio);
       case Destino.gramatica:
@@ -433,12 +430,12 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
   /// Empezar un escalón del camino.
   ///
   /// La lección que manda a leer un cuento no abre una pantalla propia:
-  /// lleva a Racconti, que es donde está el cuento, con su audio y su
-  /// diccionario. Duplicar eso adentro de la lección sería tener dos
-  /// lectores distintos del mismo cuento.
+  /// lleva a la Biblioteca, que abre justo en Racconti, donde está el
+  /// cuento con su voz y su traducción. Duplicar eso adentro de la lección
+  /// sería tener dos lectores distintos del mismo cuento.
   void _empezarLeccion(Leccion leccion) {
     if (leccion.esLectura) {
-      _irA(Seccion.racconti);
+      _irA(Seccion.biblioteca);
       return;
     }
     setState(() => _leccion = leccion);
@@ -674,8 +671,13 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
     }
 
     switch (seccion) {
-      case Seccion.podcast:
-        return PantallaEscuchar(reproductor: _reproductor);
+      case Seccion.biblioteca:
+        return PantallaEscuchar(
+          reproductor: _reproductor,
+          repositorioRacconti: _racconti,
+          voz: _voz,
+          bloqueados: _cuentosCerrados(),
+        );
       case Seccion.radio:
         return PantallaRadio(reproductor: _reproductor);
       case Seccion.articoli:
@@ -712,12 +714,6 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
           ayuda: ayudaDelNe,
           etiquetaEscribir: 'Escribí en italiano, con el ne',
           progreso: _progreso,
-        );
-      case Seccion.racconti:
-        return PantallaRacconti(
-          repositorio: _racconti,
-          voz: _voz,
-          bloqueados: _cuentosCerrados(),
         );
       case Seccion.chat:
         // Sin key ni nada que guarde el estado: al cambiar de sección esta

@@ -2,11 +2,18 @@ import 'package:flutter/material.dart';
 
 import '../datos/reproductor.dart';
 import '../datos/repositorio_lecturas.dart';
+import '../datos/repositorio_racconti.dart';
+import '../datos/voz.dart';
 import '../widgets/pastilla.dart';
 import 'pantalla_lecturas.dart';
 import 'pantalla_podcast.dart';
+import 'pantalla_racconti.dart';
 
-/// Las cuatro cosas que se escuchan, una al lado de la otra.
+/// Todo lo que hay para leer y escuchar, una pastilla al lado de la otra.
+///
+/// **Racconti**: los cuentos cortos, para leer. Son los únicos sin audio
+/// grabado —los lee el motor de voz del celular, renglón por renglón— y
+/// por eso también los únicos que no hay que bajar.
 ///
 /// **Podcast**: episodios escritos y grabados para la app, en italiano fácil
 /// y pensados para quien recién empieza.
@@ -24,11 +31,19 @@ import 'pantalla_podcast.dart';
 /// **Tuky**: la novela del perrito, contada por él. Es la misma que se lee en
 /// Racconti, con los dibujos de cada escena adentro del texto.
 ///
-/// Van juntas y no en cuatro secciones del inicio porque son la misma cosa
-/// —escuchar italiano— con escalones distintos. Y porque el inicio ya
-/// tiene cuatro botones y dos barras: una tercera lo convertiría en una
-/// lista.
+/// Van juntas y no en varias secciones del inicio porque son la misma cosa
+/// —italiano para leer y escuchar— con escalones distintos. Y porque el
+/// inicio ya tiene sus botones y sus barras: una lista más lo convertiría
+/// en un menú, que es de lo que el camino lo saca.
+///
+/// Racconti estaba afuera, con botón propio en el mapa, hasta que Matías
+/// marcó los dos en rojo y pidió unirlos. La división era "tiene audio
+/// grabado o no", que al alumno no le dice nada, y encima no se sostenía:
+/// las dos novelas estaban de los dos lados. Siguen estando, y eso no es
+/// repetir por repetir —en Racconti se leen sin bajar nada, en su pastilla
+/// se escuchan— pero ahora al menos están en la misma pantalla.
 enum QueSeEscucha {
+  racconti('Racconti'),
   podcast('Podcast'),
   favole('Favole', archivo: 'assets/favole.json', clave: 'favole'),
   pinocchio('Pinocchio',
@@ -46,8 +61,8 @@ enum QueSeEscucha {
   /// Lo que dice la pastilla.
   final String nombre;
 
-  /// De qué catálogo sale, para las que son lecturas. El podcast no usa
-  /// ninguno: sus episodios vienen de otro lado.
+  /// De qué catálogo sale, para las que son lecturas. El podcast y los
+  /// racconti no usan ninguno: salen de otro lado.
   final String archivo;
   final String clave;
 
@@ -58,12 +73,26 @@ class PantallaEscuchar extends StatefulWidget {
   const PantallaEscuchar({
     super.key,
     this.reproductor,
-    this.empezarEn = QueSeEscucha.podcast,
+    this.voz,
+    this.repositorioRacconti,
+    this.bloqueados = const {},
+    this.empezarEn = QueSeEscucha.racconti,
   });
 
   final Reproductor? reproductor;
 
-  /// Para los tests, y para cuando haya que entrar derecho a una.
+  /// Lo que necesitan los racconti, que no tienen audio grabado: los lee el
+  /// motor de voz del celular.
+  final Voz? voz;
+  final RepositorioRacconti? repositorioRacconti;
+
+  /// Los cuentos todavía cerrados, del id al motivo. Viene de afuera porque
+  /// quien sabe qué prueba se aprobó es el camino.
+  final Map<String, String> bloqueados;
+
+  /// Con cuál se abre. Racconti por omisión: son los más cortos y los
+  /// únicos que no hay que bajar, así que es por donde empieza el que
+  /// recién llega.
   final QueSeEscucha empezarEn;
 
   @override
@@ -79,8 +108,8 @@ class _PantallaEscucharState extends State<PantallaEscuchar> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         const SizedBox(height: 6),
-        // Las cuatro no entran en todos los celulares, así que la fila se
-        // deja correr de costado en vez de apretarlas.
+        // No entran todas en un celular, así que la fila se deja correr de
+        // costado en vez de apretarlas.
         SingleChildScrollView(
           scrollDirection: Axis.horizontal,
           child: Row(
@@ -101,19 +130,26 @@ class _PantallaEscucharState extends State<PantallaEscuchar> {
         Expanded(
           // Con key para que al cambiar de pastilla cada pantalla se arme de
           // nuevo en vez de quedarse con el estado de la otra.
-          child: _cual.esLectura
-              ? PantallaLecturas(
-                  key: ValueKey(_cual.name),
-                  repositorio: RepositorioLecturas(
-                    archivo: _cual.archivo,
-                    clave: _cual.clave,
-                  ),
-                  reproductor: widget.reproductor,
-                )
-              : PantallaPodcast(
-                  key: const ValueKey('podcast'),
-                  reproductor: widget.reproductor,
+          child: switch (_cual) {
+            QueSeEscucha.racconti => PantallaRacconti(
+                key: const ValueKey('racconti'),
+                repositorio: widget.repositorioRacconti,
+                voz: widget.voz,
+                bloqueados: widget.bloqueados,
+              ),
+            QueSeEscucha.podcast => PantallaPodcast(
+                key: const ValueKey('podcast'),
+                reproductor: widget.reproductor,
+              ),
+            _ => PantallaLecturas(
+                key: ValueKey(_cual.name),
+                repositorio: RepositorioLecturas(
+                  archivo: _cual.archivo,
+                  clave: _cual.clave,
                 ),
+                reproductor: widget.reproductor,
+              ),
+          },
         ),
       ],
     );

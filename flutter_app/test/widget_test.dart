@@ -14,6 +14,8 @@ import 'package:tukyliano/modelos/seccion.dart';
 import 'package:tukyliano/pantallas/pantalla_gramatica.dart';
 import 'package:tukyliano/widgets/boton_opcion.dart';
 import 'package:tukyliano/modelos/destino.dart';
+import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
+import 'package:tukyliano/widgets/pastilla.dart';
 
 import 'escucha_falsa.dart';
 import 'util_pantalla.dart';
@@ -88,15 +90,15 @@ void main() {
   // En los tests no hay plugins de plataforma, así que la carga de verbos
   // (path_provider) falla y la sección Verbi queda sin datos. Acá se verifica
   // la navegación; el parseo se prueba en modelo_verbo_test.dart.
-  testWidgets('en el mapa están las cuatro herramientas, y solo esas cuatro', (
+  testWidgets('en el mapa están las tres herramientas, y solo esas tres', (
     WidgetTester tester,
   ) async {
     await _abrir(tester);
 
-    // Son cuatro, no seis: gramática y hablar están adentro de la ciudad.
+    // Son tres, no cinco: gramática y hablar están adentro de la ciudad.
     // Esto lo marcó Matías mirando el APK, así que el test mira las dos
     // cosas —las que tienen que estar y las que no— y no solo las primeras:
-    // si solo mirara las cuatro, volver a poner las seis pasaría en verde.
+    // si solo mirara las tres, volver a poner las cinco pasaría en verde.
     for (final destino in herramientasDelMapa) {
       expect(
         find.byTooltip(destino.etiqueta),
@@ -224,11 +226,47 @@ void main() {
   ) async {
     await _abrir(tester);
 
-    await entrarA(tester, Destino.racconti);
+    await entrarA(tester, Destino.biblioteca);
     expect(find.text('Racconti'), findsWidgets);
 
     await _volver(tester);
     expect(find.text('Palermo'), findsOneWidget);
+  });
+
+  testWidgets('la Biblioteca junta en una pantalla lo que eran dos botones', (
+    WidgetTester tester,
+  ) async {
+    // Eran Racconti y Escuchar, dos puertas al costado del mapa. Matías las
+    // marcó en rojo: eran la misma cosa partida por si el texto tenía audio
+    // grabado o no, que al alumno no le dice nada. Ahora es una sola, y cada
+    // colección es una pastilla adentro.
+    await _abrir(tester);
+    await entrarA(tester, Destino.biblioteca);
+
+    for (final cual in QueSeEscucha.values) {
+      // De costado para alcanzar las últimas: la fila no entra en un
+      // celular y por eso se desliza.
+      final pastilla = find.text(cual.nombre);
+      await tester.scrollUntilVisible(
+        pastilla,
+        120,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(pastilla, findsWidgets, reason: cual.name);
+    }
+  });
+
+  testWidgets('la Biblioteca abre en Racconti', (WidgetTester tester) async {
+    // Son los más cortos y los únicos que no hay que bajar, así que es por
+    // donde empieza el que recién llega.
+    await _abrir(tester);
+    await entrarA(tester, Destino.biblioteca);
+
+    final encendidas = tester
+        .widgetList<Pastilla>(find.byType(Pastilla))
+        .where((p) => p.activa)
+        .map((p) => p.texto);
+    expect(encendidas, ['Racconti']);
   });
 
   testWidgets('gramática abre los siete temas', (WidgetTester tester) async {
