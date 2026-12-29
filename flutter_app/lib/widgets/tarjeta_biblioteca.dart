@@ -13,6 +13,9 @@ import 'portada_racconto.dart';
 /// portadas dibujadas a mano que usan los cuentos. No es un hueco gris:
 /// una colección sin tapa se ve distinta, no se ve rota.
 class TarjetaBiblioteca extends StatelessWidget {
+  static const double _tamanoTitulo = 14.5;
+  static const double _interlineado = 1.2;
+
   const TarjetaBiblioteca({
     super.key,
     required this.titulo,
@@ -94,15 +97,22 @@ class TarjetaBiblioteca extends StatelessWidget {
               // Dos renglones siempre, aunque el título entre en uno: si no,
               // las tarjetas de una fila quedan de alturas distintas y el
               // renglón de abajo baila de una a otra.
+              //
+              // El alto se calcula con la escala de letra del celular y no
+              // en píxeles fijos. Estaba fijo en 36 y en el teléfono de
+              // Matías —que tiene la letra más grande que la de fábrica—
+              // los títulos de dos renglones salían cortados por la mitad.
               SizedBox(
-                height: 36,
+                height: MediaQuery.textScalerOf(context).scale(_tamanoTitulo) *
+                    _interlineado *
+                    2,
                 child: Text(
                   titulo,
                   maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    fontSize: 14.5,
-                    height: 1.2,
+                    fontSize: _tamanoTitulo,
+                    height: _interlineado,
                     fontWeight: FontWeight.w700,
                     color: Tema.titulo,
                   ),

@@ -9,6 +9,10 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:tukyliano/datos/repositorio_podcast.dart';
+import 'package:tukyliano/datos/repositorio_racconti.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
 import 'package:tukyliano/modelos/lectura.dart';
 import 'package:tukyliano/modelos/novela.dart';
@@ -19,6 +23,7 @@ import 'package:tukyliano/tema.dart';
 import 'descargas_falsas.dart';
 import 'reproductor_falso.dart';
 import 'util_pantalla.dart';
+import 'voz_falsa.dart';
 
 Future<void> _abrir(WidgetTester tester, {EnLaBiblioteca? empezarEn}) async {
   usarPantallaDeCelular(tester);
@@ -27,6 +32,23 @@ Future<void> _abrir(WidgetTester tester, {EnLaBiblioteca? empezarEn}) async {
     home: Scaffold(
       body: PantallaBiblioteca(
         reproductor: ReproductorFalso(),
+        voz: VozFalsa(),
+        // Los catálogos se leen del disco y no del bundle: con rootBundle,
+        // en un archivo que además tiene tests de widget, la espera no se
+        // resuelve nunca y la portada se queda en «Cargando».
+        repositorioRacconti: RepositorioRacconti(
+          leerAsset: (cual) async => File(cual).readAsStringSync(),
+          cliente: MockClient((_) async => http.Response('', 404)),
+          carpeta: () async => null,
+        ),
+        repositorioPodcast: RepositorioPodcast(
+          leerAsset: (cual) async => File(cual).readAsStringSync(),
+        ),
+        repositorioFavole: RepositorioLecturas(
+          leerAsset: (cual) async => File(cual).readAsStringSync(),
+          archivo: 'assets/favole.json',
+          clave: 'favole',
+        ),
         empezarEn: empezarEn ?? EnLaBiblioteca.podcast,
       ),
     ),
@@ -35,12 +57,37 @@ Future<void> _abrir(WidgetTester tester, {EnLaBiblioteca? empezarEn}) async {
 }
 
 void main() {
-  testWidgets('están los cinco estantes y se ven', (tester) async {
-    await _abrir(tester);
+  testWidgets('se entra viendo los estantes, con su «Ver todos»',
+      (tester) async {
+    // Sin fila de pastillas arriba: Matías la sacó porque decía lo mismo
+    // que los títulos de los estantes, tres centímetros más abajo.
+    await _abrir(tester, empezarEn: EnLaBiblioteca.todo);
+    await tester.pumpAndSettle();
 
-    for (final cual in EnLaBiblioteca.values) {
+    for (final cual in EnLaBiblioteca.values.where(
+      (c) => c != EnLaBiblioteca.todo,
+    )) {
       expect(find.text(cual.nombre), findsWidgets, reason: cual.nombre);
     }
+    expect(find.textContaining('Ver tod'), findsWidgets);
+  });
+
+  testWidgets('«Ver todos» abre el estante y la flecha vuelve',
+      (tester) async {
+    await _abrir(tester, empezarEn: EnLaBiblioteca.todo);
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Ver todas').first);
+    await tester.pumpAndSettle();
+
+    // El estante de novelas, con su cabecera para salir.
+    expect(find.text(Novela.tuky.titulo), findsWidgets);
+    expect(find.byTooltip('Volver a la biblioteca'), findsOneWidget);
+
+    await tester.tap(find.byTooltip('Volver a la biblioteca'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Racconti'), findsWidgets);
   });
 
   test('cada novela sabe de qué catálogo sale', () {
@@ -62,23 +109,29 @@ void main() {
     expect(find.byKey(const ValueKey('favole')), findsOneWidget);
   });
 
-  testWidgets('cambiar de pastilla arma la pantalla de nuevo', (tester) async {
+  testWidgets('cambiar de estante arma la pantalla de nuevo', (tester) async {
     // Con la misma key, Flutter reusaría el estado y el podcast arrancaría
     // mostrando lo que quedó de las fábulas.
     await _abrir(tester, empezarEn: EnLaBiblioteca.favole);
     await tester.pump();
     expect(find.byKey(const ValueKey('favole')), findsOneWidget);
 
-    // Podcast es la última pastilla y en un celular no entra: hay que
-    // correr la fila antes de tocarla, o el toque no llega a ningún lado y
-    // el test pasaría sin haber cambiado nada.
-    final pastilla = find.text('Podcast');
-    await tester.scrollUntilVisible(
-      pastilla,
-      120,
-      scrollable: find.byType(Scrollable).first,
+    await tester.tap(find.byTooltip('Volver a la biblioteca'));
+    await tester.pumpAndSettle();
+    // El estante del podcast está al final: hay que bajar hasta su
+    // «Ver todos», que es el único de la pantalla que lleva ahí.
+    final verElPodcast = find.descendant(
+      of: find.ancestor(
+        of: find.text('Podcast'),
+        matching: find.byType(Column),
+      ).first,
+      matching: find.text('Ver todos'),
     );
-    await tester.tap(pastilla);
+    await tester.scrollUntilVisible(verElPodcast, 200,
+        scrollable: find.byType(Scrollable).first);
+    await tester.tap(verElPodcast);
+    // pump y no pumpAndSettle: la pantalla del podcast arranca con su
+    // ruedita y con el reloj falso esa espera no termina nunca.
     await tester.pump();
 
     expect(find.byKey(const ValueKey('podcast')), findsOneWidget);
