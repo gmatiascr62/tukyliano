@@ -39,6 +39,7 @@ import 'package:tukyliano/pantallas/pantalla_frases.dart';
 import 'package:tukyliano/logica/leccion.dart';
 import 'package:tukyliano/modelos/percorso.dart';
 import 'package:tukyliano/pantallas/pantalla_leccion.dart';
+import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
 import 'package:tukyliano/pantallas/pantalla_lecturas.dart';
 import 'package:tukyliano/datos/repositorio_racconti.dart';
 import 'package:tukyliano/pantallas/pantalla_racconti.dart';
@@ -530,6 +531,26 @@ void main() {
       // La lista de cuentos: con el de Olbia cerrado, y el mismo cuento
       // abierto con sus cuadros. Es lo que hay que mirar de los racconti
       // del camino, que son el premio de la ciudad.
+      // La Biblioteca entera, con su fila de pastillas: es lo que reemplazó
+      // a los dos botones del mapa, así que lo que hay que mirar es que las
+      // seis entren y que abra en Racconti.
+      case 'biblioteca':
+        await dibujar(
+          tester,
+          cual,
+          comoEnLaApp(
+            PantallaEscuchar(
+              reproductor: ReproductorFalso(),
+              voz: VozFalsa(),
+              repositorioRacconti: RepositorioRacconti(
+                leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+                cliente: MockClient((_) async => http.Response('', 404)),
+                carpeta: () async => null,
+              ),
+            ),
+          ),
+        );
+
       case 'racconti':
       case 'racconti-abierto':
         // Con CUENTO se abre el de otra ciudad; por defecto, el de Olbia.
@@ -735,6 +756,10 @@ void main() {
               ciudades: mapa.camino.ciudades,
               progreso: Progreso(carpeta: () async => null),
               alElegir: (_) {},
+              // Con alIrA para que salgan las herramientas del costado: sin
+              // él no se dibujan, y entonces la foto del mapa no mostraba
+              // justo lo que más cambia.
+              alIrA: (_) {},
             ),
           ),
         );

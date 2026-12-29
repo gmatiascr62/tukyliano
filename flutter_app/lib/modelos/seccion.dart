@@ -4,7 +4,7 @@
 /// se llega a ellas desde el inicio, y las de gramática desde su propia
 /// pantalla. El enum queda porque sigue siendo la forma de nombrar a cada una.
 enum Seccion {
-  racconti,
+  biblioteca,
   hablar,
   frases,
   verbos,
@@ -14,7 +14,6 @@ enum Seccion {
   ci,
   ne,
   chat,
-  podcast,
   radio,
 }
 
@@ -29,10 +28,9 @@ extension EtiquetaSeccion on Seccion {
     Seccion.via => 'Via',
     Seccion.ci => 'Ci',
     Seccion.ne => 'Ne',
-    Seccion.racconti => 'Racconti',
+    Seccion.biblioteca => 'Biblioteca',
     Seccion.hablar => 'Parlare',
     Seccion.chat => 'Chat',
-    Seccion.podcast => 'Escuchar',
     Seccion.radio => 'Radio',
   };
 }

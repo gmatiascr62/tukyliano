@@ -572,7 +572,7 @@ class _LasEstrellas extends StatelessWidget {
 /// lleva su dibujo de arcilla, los mismos que las ciudades, así que el
 /// mapa entero se ve de una sola mano.
 ///
-/// Son las cuatro de `herramientasDelMapa`, no las seis: gramática y
+/// Son las tres de `herramientasDelMapa`, no las cinco: gramática y
 /// hablar están adentro de la ciudad. El porqué está en destino.dart.
 class _Herramientas extends StatelessWidget {
   const _Herramientas({required this.alIrA});
