@@ -42,19 +42,24 @@ import 'pantalla_racconti.dart';
 /// las dos novelas estaban de los dos lados. Siguen estando, y eso no es
 /// repetir por repetir —en Racconti se leen sin bajar nada, en su pastilla
 /// se escuchan— pero ahora al menos están en la misma pantalla.
+/// El orden de las pastillas es el orden de este enum, y no es alfabético
+/// ni el que fueron entrando. Primero lo de Matías —los cuentos y sus dos
+/// novelas—, después lo prestado. Estaban al final, y como la fila no entra
+/// en un celular, sus propias novelas eran lo único que había que deslizar
+/// para encontrar.
 enum QueSeEscucha {
   racconti('Racconti'),
-  podcast('Podcast'),
-  favole('Favole', archivo: 'assets/favole.json', clave: 'favole'),
-  pinocchio('Pinocchio',
-      archivo: 'assets/pinocchio.json', clave: 'capitulos'),
   tuky('Tuky', archivo: 'assets/tuky.json', clave: 'capitulos'),
   // La otra novela de Matías, leída. El texto vive en racconti.json —ahí
   // se lee, con la traducción al lado— y este catálogo lo arma un script
   // a partir de aquél, para no escribirlo dos veces. Un test comprueba
   // que los dos digan lo mismo.
   ferrante('Ferrante',
-      archivo: 'assets/ferrante.json', clave: 'capitulos');
+      archivo: 'assets/ferrante.json', clave: 'capitulos'),
+  favole('Favole', archivo: 'assets/favole.json', clave: 'favole'),
+  pinocchio('Pinocchio',
+      archivo: 'assets/pinocchio.json', clave: 'capitulos'),
+  podcast('Podcast');
 
   const QueSeEscucha(this.nombre, {this.archivo = '', this.clave = ''});
 

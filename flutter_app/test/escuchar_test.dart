@@ -74,7 +74,16 @@ void main() {
     await tester.pump();
     expect(find.byKey(const ValueKey('favole')), findsOneWidget);
 
-    await tester.tap(find.text('Pinocchio'));
+    // Pinocchio es la quinta pastilla y en un celular no entra: hay que
+    // correr la fila antes de tocarla, o el toque no llega a ningún lado y
+    // el test pasaría sin haber cambiado nada.
+    final pastilla = find.text('Pinocchio');
+    await tester.scrollUntilVisible(
+      pastilla,
+      120,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.tap(pastilla);
     await tester.pump();
 
     expect(find.byKey(const ValueKey('pinocchio')), findsOneWidget);
