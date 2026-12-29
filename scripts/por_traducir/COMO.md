@@ -5,8 +5,8 @@ Las dos novelas lo tienen porque el texto salió de `racconti.json`, que vino
 traducido de entrada; estas dos salieron de Wikisource, en italiano y nada
 más.
 
-**Las 22 fábulas ya están.** Las tradujo ChatGPT renglón por renglón y están
-en `favole.json`. Lo que queda es Pinocchio: 36 capítulos, 2.882 renglones.
+**Las 22 fábulas ya están**, y los primeros 20 capítulos de Pinocchio: 1.795
+renglones puestos. Quedan los capítulos **21 al 36**, 1.749 renglones.
 
 ## Dónde están
 
@@ -18,12 +18,12 @@ https://github.com/gmatiascr62/tukyliano/tree/main/scripts/por_traducir
 
 Es un capítulo por archivo, con los renglones numerados:
 
-- `pinocchio-01.txt` … `pinocchio-36.txt` — 2.882 renglones
+- `pinocchio-21.txt` … `pinocchio-36.txt` — 1.749 renglones
 
-El número del archivo es el del capítulo: `pinocchio-07.txt` es el capítulo 7.
-Lo que ya está traducido no queda acá: los archivos de las fábulas se
-borraron al meterlas en el catálogo, así que lo que se ve en esta carpeta es
-exactamente lo que falta.
+El número del archivo es el del capítulo: `pinocchio-27.txt` es el capítulo
+27. Lo que ya está traducido no queda acá: cada archivo se borra al meterlo
+en el catálogo, así que lo que se ve en esta carpeta es exactamente lo que
+falta.
 
 Se pueden hacer de a uno y en cualquier orden. No hace falta terminarlos todos
 para que sirvan: cada capítulo traducido se puede poner solo.
