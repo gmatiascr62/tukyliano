@@ -23,6 +23,17 @@ class CuentoGrabado {
 
   String get archivo => 'racconti/$id.mp3';
 
+  /// Cuál se está diciendo en este momento. -1 si ninguno: entre dos
+  /// renglones hay un silencio corto y ahí no hay nada marcado, que es
+  /// mejor que dejar iluminado el anterior como si siguiera hablando.
+  int cualSuena(Duration donde) {
+    for (var i = 0; i < renglones.length; i++) {
+      final (desde, hasta) = renglones[i];
+      if (donde >= desde && donde < hasta) return i;
+    }
+    return -1;
+  }
+
   /// Null si ese renglón no existe. Pasa cuando alguien corrigió el texto
   /// y agregó una frase sin volver a grabar: ahí ese renglón se lee con
   /// el motor de voz y los demás siguen sonando.
