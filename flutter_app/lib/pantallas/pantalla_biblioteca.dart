@@ -15,6 +15,15 @@ import 'pantalla_lecturas.dart';
 import 'pantalla_podcast.dart';
 import 'pantalla_racconti.dart';
 
+/// Las tapas de las dos colecciones que no son novelas.
+///
+/// Son constantes y no literales sueltos porque hay un test que recorre
+/// assets/racconti/ buscando fotos que no use nadie: un archivo que sobra
+/// pesa en el APK para nada. Para que ese test las cuente como usadas
+/// tiene que poder nombrarlas.
+const String tapaDeLasFavole = 'favole-tapa';
+const String tapaDelPodcast = 'podcast-tapa';
+
 /// Todo lo que hay para leer y escuchar, en un solo lugar.
 ///
 /// Eran dos puertas en el mapa —Racconti y Escuchar— hasta que Matías las
@@ -383,20 +392,26 @@ class _Portada extends StatelessWidget {
               ),
           ],
         ),
-        _Estante(
-          titulo: 'Favole',
-          verTodos: 'Ver todas',
-          alVerTodos: () => alVerTodo(EnLaBiblioteca.favole),
-          tarjetas: [
-            for (final fabula in fabulas.take(_enLaVidriera))
+        // Una tarjeta para las veintidós y no una por fábula. Hay una sola
+        // tapa —veintidós dibujos para veintidós poemas de un minuto serían
+        // seis megas adentro del APK—, y repetir la misma ocho veces en una
+        // fila se ve peor que no tenerla. La lista entera está a un toque.
+        if (fabulas.isNotEmpty)
+          _Estante(
+            titulo: 'Favole',
+            verTodos: 'Ver todas',
+            alVerTodos: () => alVerTodo(EnLaBiblioteca.favole),
+            tarjetas: [
               TarjetaBiblioteca(
-                titulo: fabula.titulo,
-                detalle: '${fabula.cuantoDura} · ${fabula.cuantoPesa}',
+                titulo: 'Favole di La Fontaine',
+                detalle: '${fabulas.length} fábulas en verso',
+                foto: tapaDeLasFavole,
                 seEscucha: true,
+                ancho: 260,
                 alTocar: () => alVerTodo(EnLaBiblioteca.favole),
               ),
-          ],
-        ),
+            ],
+          ),
         if (episodios > 0)
           _Estante(
             titulo: 'Podcast',
@@ -406,7 +421,9 @@ class _Portada extends StatelessWidget {
               TarjetaBiblioteca(
                 titulo: 'Episodios de DueParole',
                 detalle: '$episodios episodios',
+                foto: tapaDelPodcast,
                 seEscucha: true,
+                ancho: 260,
                 alTocar: () => alVerTodo(EnLaBiblioteca.podcast),
               ),
             ],

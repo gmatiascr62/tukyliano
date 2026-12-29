@@ -31,13 +31,11 @@ enum Novela {
     capitulos: 10,
     nivel: 6,
   ),
-  // Sin tapa: es la única de las tres sin dibujo propio, así que le toca
-  // el de respaldo hasta que haya uno. El libro con marcador.
   pinocchio(
     titulo: 'Le avventure di Pinocchio',
     enEspanol: 'Las aventuras de Pinocho · Carlo Collodi',
     archivo: 'assets/pinocchio.json',
-    tapa: '',
+    tapa: 'pinocchio-tapa',
     dibujo: '',
     capitulos: 36,
     nivel: 7,
