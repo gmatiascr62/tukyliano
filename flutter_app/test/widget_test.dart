@@ -15,7 +15,6 @@ import 'package:tukyliano/pantallas/pantalla_gramatica.dart';
 import 'package:tukyliano/widgets/boton_opcion.dart';
 import 'package:tukyliano/modelos/destino.dart';
 import 'package:tukyliano/pantallas/pantalla_biblioteca.dart';
-import 'package:tukyliano/widgets/pastilla.dart';
 
 import 'escucha_falsa.dart';
 import 'util_pantalla.dart';
@@ -60,7 +59,14 @@ Future<void> _abrir(WidgetTester tester, {Widget? app}) async {
   usarPantallaDeCelular(tester);
   await tester.pumpWidget(
     app ??
-        TukylianoApp(progreso: _progresoDePrueba(), camino: caminoDePrueba()),
+        TukylianoApp(
+          progreso: _progresoDePrueba(),
+          camino: caminoDePrueba(),
+          // Con los cuentos leídos del disco: si no, la Biblioteca los
+          // pide por rootBundle, que bajo el reloj falso no contesta
+          // nunca, y su estante no se dibuja.
+          racconti: raccontiDePrueba(),
+        ),
   );
   await tester.pumpAndSettle();
 }
@@ -243,30 +249,34 @@ void main() {
     await _abrir(tester);
     await entrarA(tester, Destino.biblioteca);
 
-    for (final cual in EnLaBiblioteca.values) {
-      // De costado para alcanzar las últimas: la fila no entra en un
-      // celular y por eso se desliza.
-      final pastilla = find.text(cual.nombre);
+    // Racconti y Novelas, que son los dos que antes eran botones
+    // distintos del mapa. Favole y Podcast salen de catálogos que en este
+    // test no se pueden leer —rootBundle no contesta con el reloj falso—
+    // y su estante no se dibuja; los cubre biblioteca_test.dart, que sí
+    // se los pasa.
+    for (final cual in [EnLaBiblioteca.racconti, EnLaBiblioteca.novelas]) {
+      final estante = find.text(cual.nombre);
+      // Con el scrollable dicho a mano: en esta pantalla hay varios —el
+      // de la lista y el de cada fila que se corre de costado— y sin
+      // elegir uno, scrollUntilVisible no sabe cuál mover.
       await tester.scrollUntilVisible(
-        pastilla,
-        120,
+        estante,
+        200,
         scrollable: find.byType(Scrollable).first,
       );
-      expect(pastilla, findsWidgets, reason: cual.name);
+      expect(estante, findsWidgets, reason: cual.name);
     }
   });
 
   testWidgets('la Biblioteca abre mostrando todo', (WidgetTester tester) async {
     // La portada con un estante por tipo de cosa, que es lo que pidió
-    // Matías: entrar y ver qué hay, no tener que elegir primero.
+    // Matías: entrar y ver qué hay, no tener que elegir primero. Y sin
+    // fila de pastillas arriba, que es lo que pidió después.
     await _abrir(tester);
     await entrarA(tester, Destino.biblioteca);
 
-    final encendidas = tester
-        .widgetList<Pastilla>(find.byType(Pastilla))
-        .where((p) => p.activa)
-        .map((p) => p.texto);
-    expect(encendidas, ['Todo']);
+    expect(find.textContaining('Ver tod'), findsWidgets);
+    expect(find.byTooltip('Volver a la biblioteca'), findsNothing);
   });
 
   testWidgets('gramática abre los siete temas', (WidgetTester tester) async {

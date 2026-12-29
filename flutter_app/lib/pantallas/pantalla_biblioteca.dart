@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../datos/reproductor.dart';
@@ -9,7 +11,6 @@ import '../modelos/lectura.dart';
 import '../modelos/novela.dart';
 import '../modelos/racconto.dart';
 import '../tema.dart';
-import '../widgets/pastilla.dart';
 import '../widgets/tarjeta_biblioteca.dart';
 import 'pantalla_lecturas.dart';
 import 'pantalla_podcast.dart';
@@ -46,8 +47,8 @@ const String tapaDelPodcast = 'podcast-tapa';
 ///
 /// **Podcast**: episodios escritos y grabados para la app.
 ///
-/// «Todo» los muestra a los cuatro, cada uno en una fila que se corre de
-/// costado; cada pastilla abre uno solo, entero.
+/// Se entra viendo los cuatro, cada uno en una fila que se corre de
+/// costado, y el «Ver todos» de cada estante lo abre entero.
 enum EnLaBiblioteca {
   todo('Todo'),
   racconti('Racconti'),
@@ -57,7 +58,8 @@ enum EnLaBiblioteca {
 
   const EnLaBiblioteca(this.nombre);
 
-  /// Lo que dice la pastilla.
+  /// Cómo se llama el estante: el título de su fila y, cuando se entra, el
+  /// de la cabecera.
   final String nombre;
 }
 
@@ -112,7 +114,6 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
   List<Obra> _cuentos = const [];
   List<Lectura> _fabulas = const [];
   int _episodios = 0;
-  bool _cargando = true;
 
   @override
   void initState() {
@@ -124,20 +125,27 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
   ///
   /// Pinocchio no está: pesa casi un mega y de él sólo hacía falta un
   /// número, así que ese número vive en Novela y un test lo verifica.
+  ///
+  /// Cada uno se carga por su cuenta y su estante aparece cuando llega.
+  /// Esperarlos a los tres para dibujar algo convertía la pantalla en un
+  /// cartel de «Cargando» que tardaba lo que tardara el más lento, y el
+  /// estante de novelas no necesita ningún archivo: está listo siempre.
   Future<void> _cargar() async {
-    await _racconti.cargar();
-    final fabulas = await _favole.cargar();
-    final podcast = await _podcast.cargar();
-    if (!mounted) return;
-    setState(() {
-      _cuentos = [
-        for (final obra in _racconti.datos.obras)
-          if (!obra.tieneCapitulos) obra,
-      ];
-      _fabulas = fabulas.lecturas;
-      _episodios = podcast.episodios.length;
-      _cargando = false;
-    });
+    unawaited(_racconti.cargar().then((_) {
+      if (!mounted) return;
+      setState(() => _cuentos = [
+            for (final obra in _racconti.datos.obras)
+              if (!obra.tieneCapitulos) obra,
+          ]);
+    }));
+    unawaited(_favole.cargar().then((catalogo) {
+      if (!mounted) return;
+      setState(() => _fabulas = catalogo.lecturas);
+    }));
+    unawaited(_podcast.cargar().then((podcast) {
+      if (!mounted) return;
+      setState(() => _episodios = podcast.episodios.length);
+    }));
   }
 
   void _irA(EnLaBiblioteca cual) => setState(() {
@@ -147,29 +155,19 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
 
   @override
   Widget build(BuildContext context) {
+    // Sin fila de pastillas arriba: la sacó Matías —«esa barra ya no la
+    // necesitamos»— y tenía razón. Decían lo mismo que los títulos de los
+    // estantes, que están tres centímetros más abajo y con su «Ver todos»
+    // al lado. Dos formas de entrar al mismo lugar, una encima de la otra,
+    // comiéndose el primer renglón de la pantalla.
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const SizedBox(height: 6),
-        // No entran todas en un celular, así que la fila se deja correr de
-        // costado en vez de apretarlas.
-        SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          child: Row(
-            children: [
-              for (final cual in EnLaBiblioteca.values) ...[
-                Pastilla(
-                  texto: cual.nombre,
-                  activa: _cual == cual,
-                  alTocar: () => _irA(cual),
-                ),
-                if (cual != EnLaBiblioteca.values.last)
-                  const SizedBox(width: 8),
-              ],
-            ],
+        if (_cual != EnLaBiblioteca.todo)
+          _CabeceraDelEstante(
+            titulo: _cual.nombre,
+            alVolver: () => _irA(EnLaBiblioteca.todo),
           ),
-        ),
-        const SizedBox(height: 6),
         Expanded(child: _adentro()),
       ],
     );
@@ -188,17 +186,15 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
     }
 
     return switch (_cual) {
-      EnLaBiblioteca.todo => _cargando
-          ? const _Cargando()
-          : _Portada(
-              cuentos: _cuentos,
-              bloqueados: widget.bloqueados,
-              fabulas: _fabulas,
-              episodios: _episodios,
-              alVerTodo: _irA,
-              alAbrirCuento: (_) => _irA(EnLaBiblioteca.racconti),
-              alAbrirNovela: (cual) => setState(() => _novela = cual),
-            ),
+      EnLaBiblioteca.todo => _Portada(
+          cuentos: _cuentos,
+          bloqueados: widget.bloqueados,
+          fabulas: _fabulas,
+          episodios: _episodios,
+          alVerTodo: _irA,
+          alAbrirCuento: (_) => _irA(EnLaBiblioteca.racconti),
+          alAbrirNovela: (cual) => setState(() => _novela = cual),
+        ),
       EnLaBiblioteca.racconti => PantallaRacconti(
           key: const ValueKey('racconti'),
           repositorio: _racconti,
@@ -222,16 +218,40 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
   }
 }
 
-class _Cargando extends StatelessWidget {
-  const _Cargando();
+/// La cabecera de un estante abierto: de dónde salir y dónde se está.
+class _CabeceraDelEstante extends StatelessWidget {
+  const _CabeceraDelEstante({required this.titulo, required this.alVolver});
+
+  final String titulo;
+  final VoidCallback alVolver;
 
   @override
-  Widget build(BuildContext context) => const Center(
-        child: Text(
-          'Cargando la biblioteca...',
-          style: TextStyle(fontSize: 16, color: Tema.textoTenue),
-        ),
-      );
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(4, 0, 16, 2),
+      child: Row(
+        children: [
+          IconButton(
+            onPressed: alVolver,
+            icon: const Icon(Icons.arrow_back),
+            tooltip: 'Volver a la biblioteca',
+          ),
+          Expanded(
+            child: Text(
+              titulo,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                fontSize: 18,
+                fontWeight: FontWeight.w800,
+                color: Tema.titulo,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 /// Los capítulos de una novela, que son una lectura como cualquier otra.
