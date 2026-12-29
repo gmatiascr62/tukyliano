@@ -19,116 +19,139 @@
       "renglones": [
         {
           "t": "La Cicala che imprudente",
+          "es": "La Cigarra, que imprudentemente",
           "desde": 30.06,
           "hasta": 33.12
         },
         {
           "t": "tutto estate al sol cantò,",
+          "es": "cantó todo el verano al sol,",
           "desde": 33.12,
           "hasta": 35.87
         },
         {
           "t": "provveduta di niente",
+          "es": "sin haber guardado nada",
           "desde": 35.87,
           "hasta": 37.13
         },
         {
           "t": "nell’inverno si trovò,",
+          "es": "se encontró al llegar el invierno,",
           "desde": 37.13,
           "hasta": 39.19
         },
         {
           "t": "senza più un granello e senza",
+          "es": "sin un solo grano y sin",
           "desde": 39.19,
           "hasta": 40.73
         },
         {
           "t": "una mosca in la credenza.",
+          "es": "una mosca en la despensa.",
           "desde": 40.73,
           "hasta": 42.06
         },
         {
           "t": "Affamata e piagnolosa",
+          "es": "Hambrienta y llorosa",
           "desde": 42.06,
           "hasta": 42.94
         },
         {
           "t": "va a cercar della Formica",
+          "es": "va en busca de la Hormiga",
           "desde": 44.03,
           "hasta": 46.1
         },
         {
           "t": "e le chiede qualche cosa,",
+          "es": "y le pide alguna cosa,",
           "desde": 46.37,
           "hasta": 48.51
         },
         {
           "t": "qualche cosa in cortesia,",
+          "es": "alguna cosa por favor,",
           "desde": 48.51,
           "hasta": 50.97
         },
         {
           "t": "per poter fino alla prossima",
+          "es": "para poder sobrevivir hasta la próxima",
           "desde": 50.97,
           "hasta": 52.53
         },
         {
           "t": "primavera tirar via:",
+          "es": "primavera:",
           "desde": 52.53,
           "hasta": 54.87
         },
         {
           "t": "promettendo per l’agosto,",
+          "es": "prometiendo para agosto,",
           "desde": 54.87,
           "hasta": 57.43
         },
         {
           "t": "in coscienza d’animale,",
+          "es": "por su honor de animal,",
           "desde": 57.43,
           "hasta": 59.25
         },
         {
           "t": "interessi e capitale.",
+          "es": "pagar el préstamo y los intereses.",
           "desde": 59.25,
           "hasta": 60.91
         },
         {
           "t": "La Formica che ha il difetto",
+          "es": "La Hormiga, que tiene el defecto",
           "desde": 60.91,
           "hasta": 63.11
         },
         {
           "t": "di prestar malvolentieri,",
+          "es": "de prestar de mala gana,",
           "desde": 63.11,
           "hasta": 63.31
         },
         {
           "t": "le dimanda chiaro e netto:",
+          "es": "le pregunta sin rodeos:",
           "desde": 65.59,
           "hasta": 68.18
         },
         {
           "t": "- Che hai tu fatto fino a ieri?",
+          "es": "—¿Qué hiciste hasta ayer?",
           "desde": 68.18,
           "hasta": 69.91
         },
         {
           "t": "- Cara amica, a dire il giusto",
+          "es": "—Querida amiga, a decir verdad,",
           "desde": 71.04,
           "hasta": 72.26
         },
         {
           "t": "non ho fatto che cantare",
+          "es": "no hice más que cantar",
           "desde": 72.26,
           "hasta": 73.79
         },
         {
           "t": "tutto il tempo. - Brava ho gusto;",
+          "es": "todo el tiempo. —¡Bravo, me alegro!",
           "desde": 73.79,
           "hasta": 75.78
         },
         {
           "t": "balla adesso, se ti pare.",
+          "es": "Ahora baila, si te parece.",
           "desde": 76.85,
           "hasta": 79.57
         }
@@ -145,101 +168,121 @@
       "renglones": [
         {
           "t": "Sen stava messer Corvo sopra un albero",
+          "es": "Estaba el señor Cuervo sobre un árbol",
           "desde": 19.07,
           "hasta": 21.37
         },
         {
           "t": "con un bel pezzo di formaggio in becco,",
+          "es": "con un buen trozo de queso en el pico,",
           "desde": 21.37,
           "hasta": 23.39
         },
         {
           "t": "quando la Volpe tratta al dolce lecco",
+          "es": "cuando la Zorra, tentada por el sabor",
           "desde": 24.0,
           "hasta": 26.55
         },
         {
           "t": "di quel boccon a dirgli cominciò:",
+          "es": "de aquel bocado, empezó a decirle:",
           "desde": 26.55,
           "hasta": 29.0
         },
         {
           "t": "- Salve, messer del Corvo, io non conosco",
+          "es": "—Saludos, señor Cuervo, no conozco",
           "desde": 29.02,
           "hasta": 32.12
         },
         {
           "t": "uccel di voi più vago in tutto il bosco.",
+          "es": "ave más hermosa que usted en todo el bosque.",
           "desde": 32.79,
           "hasta": 36.16
         },
         {
           "t": "Se è ver quel che si dice",
+          "es": "Si es cierto lo que dicen,",
           "desde": 36.16,
           "hasta": 37.58
         },
         {
           "t": "che il vostro canto è bel come son belle",
+          "es": "que su canto es tan hermoso como lo son",
           "desde": 37.58,
           "hasta": 40.32
         },
         {
           "t": "queste penne, voi siete una Fenice -.",
+          "es": "esas plumas, usted es un fénix.",
           "desde": 40.32,
           "hasta": 43.0
         },
         {
           "t": "A questo dir non sta più nella pelle",
+          "es": "Al oír esto, no cabe en sí de alegría",
           "desde": 43.0,
           "hasta": 45.71
         },
         {
           "t": "il Corvo vanitoso:",
+          "es": "el vanidoso Cuervo:",
           "desde": 45.71,
           "hasta": 47.3
         },
         {
           "t": "e volendo alla Volpe dare un saggio",
+          "es": "y queriendo darle a la Zorra una muestra",
           "desde": 47.3,
           "hasta": 50.21
         },
         {
           "t": "del suo canto famoso,",
+          "es": "de su famoso canto,",
           "desde": 50.21,
           "hasta": 51.73
         },
         {
           "t": "spalanca il becco e uscir lascia il formaggio.",
+          "es": "abre el pico de par en par y deja caer el queso.",
           "desde": 52.67,
           "hasta": 56.0
         },
         {
           "t": "La Volpe il piglia e dice: - Ecco, mio caro,",
+          "es": "La Zorra lo toma y dice: —Aquí tienes, amigo mío,",
           "desde": 56.02,
           "hasta": 59.89
         },
         {
           "t": "chi dell’adulator paga le spese.",
+          "es": "quién paga los gastos del adulador.",
           "desde": 59.89,
           "hasta": 62.38
         },
         {
           "t": "Fanne tuo pro’ che forse",
+          "es": "Aprovecha la experiencia, que quizá",
           "desde": 63.23,
           "hasta": 65.0
         },
         {
           "t": "la mia lezione vale il tuo formaggio -.",
+          "es": "mi lección valga lo mismo que tu queso.",
           "desde": 65.0,
           "hasta": 68.0
         },
         {
           "t": "Il Corvo sciocco intese",
+          "es": "El tonto Cuervo entendió",
           "desde": 68.0,
           "hasta": 70.45
         },
         {
           "t": "e (un po’ tardi) giurò d’esser più saggio.",
+          "es": "y (un poco tarde) juró ser más sensato.",
           "desde": 70.45,
           "hasta": 75.0
         }
@@ -256,61 +299,73 @@
       "renglones": [
         {
           "t": "Grande non più d’un ovo di gallina",
+          "es": "Sin ser más grande que un huevo de gallina,",
           "desde": 15.0,
           "hasta": 18.0
         },
         {
           "t": "vedendo il Bove e bello e grasso e grosso,",
+          "es": "al ver al Buey, tan hermoso, gordo y grande,",
           "desde": 18.0,
           "hasta": 22.0
         },
         {
           "t": "una Rana si gonfia a più non posso",
+          "es": "una Rana se infla todo lo que puede",
           "desde": 22.0,
           "hasta": 24.95
         },
         {
           "t": "per non esser del Bove più piccina.",
+          "es": "para no ser más pequeña que el Buey.",
           "desde": 24.95,
           "hasta": 27.42
         },
         {
           "t": "- Guardami adesso, - esclama in aria tronfia, -",
+          "es": "—Mírame ahora —exclama con aire orgulloso—,",
           "desde": 27.42,
           "hasta": 31.08
         },
         {
           "t": "son ben grossa? - Non basta, o vecchia amica -.",
+          "es": "¿ya soy lo bastante grande? —No alcanza, vieja amiga.",
           "desde": 31.08,
           "hasta": 35.12
         },
         {
           "t": "E la rana si gonfia e gonfia e gonfia",
+          "es": "Y la Rana se infla y se infla y se infla",
           "desde": 35.12,
           "hasta": 38.3
         },
         {
           "t": "infin che scoppia come una vescica.",
+          "es": "hasta que estalla como una vejiga.",
           "desde": 38.99,
           "hasta": 41.62
         },
         {
           "t": "Borghesi, ch’è più il fumo che l’arrosto,",
+          "es": "Burgueses que aparentan más de lo que tienen,",
           "desde": 42.51,
           "hasta": 44.46
         },
         {
           "t": "signori ambiziosi e senza testa,",
+          "es": "señores ambiciosos y sin juicio,",
           "desde": 44.46,
           "hasta": 47.3
         },
         {
           "t": "o gente a cui ripugna stare a posto,",
+          "es": "o gente que no soporta quedarse en su lugar,",
           "desde": 47.3,
           "hasta": 49.98
         },
         {
           "t": "quante sono le rane come questa!",
+          "es": "¡cuántas ranas como esta existen!",
           "desde": 49.98,
           "hasta": 53.18
         }
@@ -327,106 +382,127 @@
       "renglones": [
         {
           "t": "Un Mulo che portava sulla schiena",
+          "es": "Un Mulo que llevaba sobre el lomo",
           "desde": 15.0,
           "hasta": 18.0
         },
         {
           "t": "dei sacchi d’or per conto dello Stato,",
+          "es": "sacos de oro por cuenta del Estado,",
           "desde": 18.0,
           "hasta": 21.24
         },
         {
           "t": "tutto superbo camminava a lato",
+          "es": "caminaba muy orgulloso al lado",
           "desde": 21.24,
           "hasta": 24.0
         },
         {
           "t": "d’un altro Mulo carico d’avena.",
+          "es": "de otro Mulo cargado de avena.",
           "desde": 24.0,
           "hasta": 25.99
         },
         {
           "t": "Agitando la criniera",
+          "es": "Sacudiendo la crin",
           "desde": 26.59,
           "hasta": 28.58
         },
         {
           "t": "colla bella sonagliera",
+          "es": "con sus hermosos cascabeles,",
           "desde": 29.22,
           "hasta": 31.53
         },
         {
           "t": "del nemico ei fu cagione",
+          "es": "hizo que el enemigo",
           "desde": 31.53,
           "hasta": 33.61
         },
         {
           "t": "che attirasse sull’oro l’attenzione.",
+          "es": "se fijara en el oro.",
           "desde": 33.61,
           "hasta": 37.57
         },
         {
           "t": "Tratta dal buon bottin ecco una banda",
+          "es": "Atraída por el buen botín, una banda",
           "desde": 37.57,
           "hasta": 41.45
         },
         {
           "t": "piomba sul regio Mulo, e una tempesta",
+          "es": "cae sobre el Mulo real, y una tormenta",
           "desde": 41.45,
           "hasta": 45.02
         },
         {
           "t": "di colpi piove a lui sopra la testa",
+          "es": "de golpes le llueve sobre la cabeza",
           "desde": 45.02,
           "hasta": 46.57
         },
         {
           "t": "che invan sospira e ragli al cielo manda.",
+          "es": "mientras en vano suspira y lanza rebuznos al cielo.",
           "desde": 46.57,
           "hasta": 50.57
         },
         {
           "t": "- Poveretto, - esclama, - a morte",
+          "es": "—¡Pobre de mí! —exclama—. ¡A la muerte",
           "desde": 50.59,
           "hasta": 54.12
         },
         {
           "t": "mi conduce l’alta sorte!",
+          "es": "me conduce mi elevada posición!",
           "desde": 54.12,
           "hasta": 55.91
         },
         {
           "t": "Te felice che d’avena,",
+          "es": "¡Qué suerte tienes tú, que de avena,",
           "desde": 55.91,
           "hasta": 57.22
         },
         {
           "t": "non di tesor hai carica la schiena!",
+          "es": "y no de tesoros, llevas cargado el lomo!",
           "desde": 57.95,
           "hasta": 61.59
         },
         {
           "t": "- Buon amico, è questo il guaio,",
+          "es": "—Amigo mío, ese es el problema",
           "desde": 61.59,
           "hasta": 63.68
         },
         {
           "t": "degl’impieghi illustri ed alti, -",
+          "es": "de los cargos ilustres y elevados —",
           "desde": 64.94,
           "hasta": 67.68
         },
         {
           "t": "gli rispose il camerata:",
+          "es": "le respondió su compañero—:",
           "desde": 67.68,
           "hasta": 68.63
         },
         {
           "t": "- meglio il mulo d’un mugnaio",
+          "es": "mejor ser el mulo de un molinero",
           "desde": 69.35,
           "hasta": 71.58
         },
         {
           "t": "che il dover far certi salti -.",
+          "es": "que tener que pasar por esos sobresaltos.",
           "desde": 71.58,
           "hasta": 74.07
         }
@@ -443,221 +519,265 @@
       "renglones": [
         {
           "t": "Un Lupo già ridotto al lumicino",
+          "es": "Un Lobo que ya estaba en los huesos,",
           "desde": 16.0,
           "hasta": 17.44
         },
         {
           "t": "grazie ai cani che stavan sempre all’erta,",
+          "es": "por culpa de los perros que siempre estaban alerta,",
           "desde": 18.44,
           "hasta": 22.24
         },
         {
           "t": "andando un dì per una via deserta",
+          "es": "iba un día por un camino desierto",
           "desde": 22.24,
           "hasta": 24.69
         },
         {
           "t": "incontrava un magnifico mastino,",
+          "es": "cuando se encontró con un magnífico mastín,",
           "desde": 24.69,
           "hasta": 27.0
         },
         {
           "t": "tanto grasso, tondo e bello,",
+          "es": "tan gordo, redondo y hermoso,",
           "desde": 27.02,
           "hasta": 29.55
         },
         {
           "t": "che pensò di dargli morte",
+          "es": "que pensó en matarlo",
           "desde": 29.55,
           "hasta": 31.63
         },
         {
           "t": "provocandolo in duello.",
+          "es": "desafiándolo a un duelo.",
           "desde": 31.63,
           "hasta": 34.0
         },
         {
           "t": "Ma vedendolo un po’ forte,",
+          "es": "Pero al verlo bastante fuerte,",
           "desde": 34.0,
           "hasta": 36.45
         },
         {
           "t": "pensò invece con ragione",
+          "es": "pensó entonces, con buen juicio,",
           "desde": 36.45,
           "hasta": 38.52
         },
         {
           "t": "di pigliarlo colle buone.",
+          "es": "en acercarse por las buenas.",
           "desde": 38.52,
           "hasta": 41.0
         },
         {
           "t": "Comincia in prima a rallegrarsi tanto",
+          "es": "Primero empieza a felicitarlo mucho",
           "desde": 41.0,
           "hasta": 43.96
         },
         {
           "t": "di vedere il buon pro’ che gli fa il pane.",
+          "es": "por lo bien que lo alimentan.",
           "desde": 43.96,
           "hasta": 47.0
         },
         {
           "t": "- E chi vi toglie, - rispondeva il Cane, -",
+          "es": "—¿Y qué le impide a usted —respondía el Perro—",
           "desde": 47.12,
           "hasta": 50.73
         },
         {
           "t": "di fare, se vi accomoda, altrettanto?",
+          "es": "hacer lo mismo, si le conviene?",
           "desde": 50.73,
           "hasta": 53.63
         },
         {
           "t": "Quella vita che voi fate",
+          "es": "Esa vida que usted lleva",
           "desde": 53.63,
           "hasta": 55.6
         },
         {
           "t": "dentro ai boschi è vita infame",
+          "es": "en el bosque es una vida miserable,",
           "desde": 55.6,
           "hasta": 57.45
         },
         {
           "t": "sempre in guerra e sempre in scrupolo",
+          "es": "siempre peleando y siempre con el temor",
           "desde": 58.25,
           "hasta": 60.66
         },
         {
           "t": "di dover morir di fame:",
+          "es": "de tener que morir de hambre:",
           "desde": 61.13,
           "hasta": 63.0
         },
         {
           "t": "vita stracciata e senza conclusione",
+          "es": "una vida desdichada y sin futuro,",
           "desde": 63.0,
           "hasta": 66.03
         },
         {
           "t": "che non può mai contar sopra il boccone.",
+          "es": "en la que nunca puede contar con un bocado.",
           "desde": 66.03,
           "hasta": 69.0
         },
         {
           "t": "Venite dietro a me, mio buon compare,",
+          "es": "Venga conmigo, mi buen amigo,",
           "desde": 69.1,
           "hasta": 72.61
         },
         {
           "t": "che imparerete l’arte di star bene.",
+          "es": "y aprenderá el arte de vivir bien.",
           "desde": 72.61,
           "hasta": 76.01
         },
         {
           "t": "Vi prometto pochissimo da fare;",
+          "es": "Le prometo que tendrá muy poco que hacer:",
           "desde": 76.01,
           "hasta": 78.99
         },
         {
           "t": "star di guardia, guardar chi va, chi viene,",
+          "es": "hacer guardia, vigilar a quien va y viene,",
           "desde": 78.99,
           "hasta": 81.0
         },
         {
           "t": "abbaiare ai pitocchi ed alla luna",
+          "es": "ladrarles a los mendigos y a la luna,",
           "desde": 81.0,
           "hasta": 83.31
         },
         {
           "t": "e sbasoffiare poi certi bocconi",
+          "es": "y después devorar unos buenos bocados",
           "desde": 83.31,
           "hasta": 85.85
         },
         {
           "t": "di carne e d’ossa, d’anitre e capponi,",
+          "es": "de carne y huesos, de patos y capones,",
           "desde": 85.85,
           "hasta": 89.0
         },
         {
           "t": "senza contar la broda",
+          "es": "sin contar el caldo",
           "desde": 89.0,
           "hasta": 90.92
         },
         {
           "t": "in pagamento del menar la coda -.",
+          "es": "que recibirá a cambio de mover la cola.",
           "desde": 90.92,
           "hasta": 94.0
         },
         {
           "t": "Udendo questo, della sua fortuna",
+          "es": "Al oír esto, por su buena suerte",
           "desde": 94.02,
           "hasta": 96.49
         },
         {
           "t": "il Lupo si rallegra fino al pianto.",
+          "es": "el Lobo se alegra hasta las lágrimas.",
           "desde": 96.49,
           "hasta": 99.0
         },
         {
           "t": "Ma camminando dell’amico accanto",
+          "es": "Pero mientras caminaba junto a su amigo,",
           "desde": 99.0,
           "hasta": 101.24
         },
         {
           "t": "gli venne visto spelacchiato e frollo",
+          "es": "notó que estaba pelado y lastimado",
           "desde": 101.24,
           "hasta": 103.99
         },
         {
           "t": "del buon mastino il collo.",
+          "es": "el cuello del buen mastín.",
           "desde": 103.99,
           "hasta": 107.0
         },
         {
           "t": "- Che roba è questa? - È nulla. - È nulla un corno!",
+          "es": "—¿Qué es eso? —No es nada. —¡Cómo que no es nada!",
           "desde": 107.11,
           "hasta": 112.0
         },
         {
           "t": "- Suvvia non darti pena,",
+          "es": "—Vamos, no te preocupes,",
           "desde": 112.25,
           "hasta": 113.0
         },
         {
           "t": "forse il segno sarà della catena",
+          "es": "quizá sea la marca de la cadena",
           "desde": 113.0,
           "hasta": 115.05
         },
         {
           "t": "alla quale mi legano di giorno.",
+          "es": "con la que me atan durante el día.",
           "desde": 115.05,
           "hasta": 117.0
         },
         {
           "t": "- Ti legano? - esclamò cangiando tono. -",
+          "es": "—¿Te atan? —exclamó, cambiando de tono—.",
           "desde": 117.11,
           "hasta": 120.63
         },
         {
           "t": "Né correre tu puoi dove ti piace?",
+          "es": "¿Y no puedes correr por donde te gusta?",
           "desde": 120.87,
           "hasta": 124.01
         },
         {
           "t": "- Che importa? - Importa a me, colla tua pace;",
+          "es": "—¿Qué importa? —A mí me importa, con tu permiso;",
           "desde": 124.07,
           "hasta": 128.0
         },
         {
           "t": "fossero d’oro, i piatti tuoi ti dono,",
+          "es": "aunque fueran de oro, te regalo tus platos,",
           "desde": 128.0,
           "hasta": 130.0
         },
         {
           "t": "non è una vita, no, che m’innamora -.",
+          "es": "no es una vida, no, que me guste.",
           "desde": 130.11,
           "hasta": 133.36
         },
         {
           "t": "E presa la rincorsa, corre ancora.",
+          "es": "Y tomando impulso, sigue corriendo hasta hoy.",
           "desde": 133.36,
           "hasta": 137.0
         }
@@ -674,86 +794,103 @@
       "renglones": [
         {
           "t": "Si narra che una volta stringesser comunella",
+          "es": "Se cuenta que una vez formaron una sociedad",
           "desde": 19.02,
           "hasta": 23.15
         },
         {
           "t": "la Pecora, la Mucca, la Capra lor sorella,",
+          "es": "la Oveja, la Vaca y su hermana, la Cabra,",
           "desde": 23.15,
           "hasta": 25.6
         },
         {
           "t": "col gran signor del luogo che detto era Leone,",
+          "es": "con el gran señor del lugar, llamado León,",
           "desde": 27.78,
           "hasta": 30.62
         },
         {
           "t": "a questa condizione:",
+          "es": "con esta condición:",
           "desde": 30.62,
           "hasta": 33.14
         },
         {
           "t": "che ognun insieme i danni e gli utili mettesse.",
+          "es": "que todos compartieran las pérdidas y las ganancias.",
           "desde": 33.14,
           "hasta": 37.09
         },
         {
           "t": "Ben stabiliti i patti avvenne che cadesse",
+          "es": "Una vez bien establecido el acuerdo, sucedió que cayó",
           "desde": 37.09,
           "hasta": 39.82
         },
         {
           "t": "un cervo nella fossa un dì della capretta,",
+          "es": "un ciervo, un día, en la trampa de la cabrita,",
           "desde": 39.82,
           "hasta": 42.66
         },
         {
           "t": "che onesta manda a chiedere i suoi compagni in fretta.",
+          "es": "que, honesta, manda llamar enseguida a sus compañeros.",
           "desde": 42.66,
           "hasta": 46.82
         },
         {
           "t": "Giunto il Leone, esclama: - Faremo quattro parti -.",
+          "es": "Al llegar el León, exclama: —Haremos cuatro partes.",
           "desde": 46.84,
           "hasta": 51.38
         },
         {
           "t": "E subito coll’unghie straccia la bestia in quarti.",
+          "es": "Y enseguida, con las garras, despedaza al animal en cuatro.",
           "desde": 51.38,
           "hasta": 55.1
         },
         {
           "t": "La prima se la piglia e ciò per la ragione",
+          "es": "La primera se la queda por la razón",
           "desde": 55.1,
           "hasta": 58.33
         },
         {
           "t": "ch’egli è Messer Leone.",
+          "es": "de que él es el señor León.",
           "desde": 58.84,
           "hasta": 61.1
         },
         {
           "t": "- Un’altra parte - aggiunge, - ancor spettami in sorte",
+          "es": "—Otra parte —añade— también me corresponde",
           "desde": 61.1,
           "hasta": 63.27
         },
         {
           "t": "perché sono il più forte.",
+          "es": "porque soy el más fuerte.",
           "desde": 65.16,
           "hasta": 67.1
         },
         {
           "t": "La terza me la piglio perché sono il Leone,",
+          "es": "La tercera me la quedo porque soy el León,",
           "desde": 67.1,
           "hasta": 70.56
         },
         {
           "t": "e se la quarta qualcuno osasse contrastarmi",
+          "es": "y si alguien se atreve a disputarme la cuarta,",
           "desde": 70.56,
           "hasta": 74.09
         },
         {
           "t": "lo mangio in un boccone -.",
+          "es": "me lo como de un bocado.",
           "desde": 74.09,
           "hasta": 75.54
         }
@@ -770,261 +907,313 @@
       "renglones": [
         {
           "t": "Barba Giove disse un giorno:",
+          "es": "El tío Giove dijo un día:",
           "desde": 16.02,
           "hasta": 20.53
         },
         {
           "t": "- Vengan quanti al mondo sono",
+          "es": "—Que vengan cuantos haya en el mundo",
           "desde": 20.53,
           "hasta": 23.21
         },
         {
           "t": "animali malcontenti",
+          "es": "de animales descontentos",
           "desde": 23.21,
           "hasta": 24.66
         },
         {
           "t": "e ciascun di lor mi parli",
+          "es": "y que cada uno de ellos me hable",
           "desde": 24.66,
           "hasta": 27.44
         },
         {
           "t": "senza fare complimenti,",
+          "es": "sin andarse con cumplidos,",
           "desde": 27.44,
           "hasta": 29.16
         },
         {
           "t": "ch’io vedrò dal mio gran trono",
+          "es": "que desde mi gran trono veré",
           "desde": 29.8,
           "hasta": 30.24
         },
         {
           "t": "se si possa contentarli -.",
+          "es": "si es posible dejarlos satisfechos.",
           "desde": 30.92,
           "hasta": 33.84
         },
         {
           "t": "Il babbione per suo conto",
+          "es": "El babuino, por su parte,",
           "desde": 33.84,
           "hasta": 35.71
         },
         {
           "t": "si dichiara arcicontento",
+          "es": "se declara más que satisfecho,",
           "desde": 35.71,
           "hasta": 35.83
         },
         {
           "t": "senza tema di confronto.",
+          "es": "sin miedo a las comparaciones.",
           "desde": 37.24,
           "hasta": 39.8
         },
         {
           "t": "Una bestia, figurarsi!",
+          "es": "¡Una bestia, imagínense!,",
           "desde": 39.8,
           "hasta": 41.88
         },
         {
           "t": "che cammina a quattro mani,",
+          "es": "que camina a cuatro manos,",
           "desde": 41.88,
           "hasta": 43.52
         },
         {
           "t": "così bella e di talento,",
+          "es": "tan hermosa y talentosa,",
           "desde": 43.52,
           "hasta": 45.2
         },
         {
           "t": "non sarebbe un’ingiustizia",
+          "es": "¿no sería una injusticia",
           "desde": 45.2,
           "hasta": 47.62
         },
         {
           "t": "se volesse lamentarsi?",
+          "es": "que quisiera quejarse?",
           "desde": 47.62,
           "hasta": 49.6
         },
         {
           "t": "Ma una grande compassione",
+          "es": "Pero una gran compasión",
           "desde": 49.6,
           "hasta": 51.18
         },
         {
           "t": "egli sente in cor per l’orso,",
+          "es": "siente en su corazón por el oso,",
           "desde": 51.4,
           "hasta": 53.69
         },
         {
           "t": "che gli sembra un così stupido",
+          "es": "que le parece un animal tan estúpido,",
           "desde": 53.69,
           "hasta": 55.65
         },
         {
           "t": "materiale bestïone,",
+          "es": "tan torpe y enorme,",
           "desde": 55.65,
           "hasta": 56.98
         },
         {
           "t": "così rozzo e disadatto,",
+          "es": "tan tosco y desgarbado,",
           "desde": 56.98,
           "hasta": 58.66
         },
         {
           "t": "che i pittori si rifiutano",
+          "es": "que los pintores se niegan",
           "desde": 58.66,
           "hasta": 60.34
         },
         {
           "t": "fin di pingerne il ritratto.",
+          "es": "hasta a pintarle un retrato.",
           "desde": 60.34,
           "hasta": 62.58
         },
         {
           "t": "L’orso subito protesta",
+          "es": "El oso protesta enseguida",
           "desde": 62.58,
           "hasta": 64.53
         },
         {
           "t": "contro questa insinuazione.",
+          "es": "contra esa insinuación.",
           "desde": 64.53,
           "hasta": 67.15
         },
         {
           "t": "Quel che a lui sembra mal fatto,",
+          "es": "El que a él le parece mal hecho,",
           "desde": 67.15,
           "hasta": 69.79
         },
         {
           "t": "corto in coda e grosso in testa,",
+          "es": "corto de cola y grande de cabeza,",
           "desde": 69.79,
           "hasta": 72.58
         },
         {
           "t": "una macchina pesante",
+          "es": "una máquina pesada",
           "desde": 72.58,
           "hasta": 74.2
         },
         {
           "t": "senza garbo e proporzione,",
+          "es": "sin gracia ni proporción,",
           "desde": 74.2,
           "hasta": 76.39
         },
         {
           "t": "è piuttosto l’elefante.",
+          "es": "es más bien el elefante.",
           "desde": 76.39,
           "hasta": 78.58
         },
         {
           "t": "A sua volta anche costui,",
+          "es": "A su vez, este también,",
           "desde": 78.6,
           "hasta": 80.46
         },
         {
           "t": "ch’è un buonissimo pedante,",
+          "es": "que es todo un pedante,",
           "desde": 80.65,
           "hasta": 82.42
         },
         {
           "t": "dice mal della balena",
+          "es": "habla mal de la ballena:",
           "desde": 82.53,
           "hasta": 84.13
         },
         {
           "t": "tutta schiena, tutta schiena.",
+          "es": "puro lomo, puro lomo.",
           "desde": 84.13,
           "hasta": 86.64
         },
         {
           "t": "Ogni mal è del vicino,",
+          "es": "Todos los males son del vecino,",
           "desde": 86.64,
           "hasta": 88.63
         },
         {
           "t": "e per essere discreti",
+          "es": "y, para no quedarse atrás,",
           "desde": 88.63,
           "hasta": 90.75
         },
         {
           "t": "fa l’istesso panegirico",
+          "es": "hace el mismo elogio",
           "desde": 90.75,
           "hasta": 91.09
         },
         {
           "t": "la formica al moscherino.",
+          "es": "la hormiga del mosquito.",
           "desde": 92.94,
           "hasta": 95.2
         },
         {
           "t": "Barba Giove soddisfatto",
+          "es": "El tío Giove, satisfecho,",
           "desde": 96.02,
           "hasta": 97.16
         },
         {
           "t": "li rimanda in santa pace.",
+          "es": "los despide en santa paz.",
           "desde": 97.16,
           "hasta": 98.63
         },
         {
           "t": "Per venire adesso al fatto",
+          "es": "Ahora, para ir al punto,",
           "desde": 98.63,
           "hasta": 100.47
         },
         {
           "t": "non vi sembra che a un dipresso",
+          "es": "¿no les parece que más o menos",
           "desde": 100.47,
           "hasta": 101.91
         },
         {
           "t": "anche noi facciam lo stesso?",
+          "es": "también nosotros hacemos lo mismo?",
           "desde": 102.75,
           "hasta": 104.72
         },
         {
           "t": "Linci a scorgere del prossimo",
+          "es": "Con ojos de lince para ver del prójimo",
           "desde": 105.26,
           "hasta": 107.47
         },
         {
           "t": "i difetti, siamo poi",
+          "es": "los defectos, somos en cambio",
           "desde": 107.47,
           "hasta": 109.03
         },
         {
           "t": "talpe cieche sol per noi.",
+          "es": "topos ciegos para ver los nuestros.",
           "desde": 109.03,
           "hasta": 111.33
         },
         {
           "t": "Quando viene in questa valle",
+          "es": "Cuando viene a este mundo,",
           "desde": 111.33,
           "hasta": 113.56
         },
         {
           "t": "porta ognuno sulle spalle",
+          "es": "cada uno lleva sobre los hombros",
           "desde": 113.97,
           "hasta": 115.36
         },
         {
           "t": "una duplice bisaccia.",
+          "es": "una alforja doble.",
           "desde": 115.36,
           "hasta": 116.94
         },
         {
           "t": "Dentro a quella che sta innanzi",
+          "es": "En la bolsa que lleva delante,",
           "desde": 116.94,
           "hasta": 119.1
         },
         {
           "t": "volentieri ognun di noi",
+          "es": "con mucho gusto cada uno de nosotros",
           "desde": 119.74,
           "hasta": 121.25
         },
         {
           "t": "i difetti altrui vi caccia,",
+          "es": "mete los defectos ajenos,",
           "desde": 121.25,
           "hasta": 122.84
         },
         {
           "t": "e nell’altra mette i suoi.",
+          "es": "y en la otra guarda los propios.",
           "desde": 122.84,
           "hasta": 126.92
         }
@@ -1041,266 +1230,319 @@
       "renglones": [
         {
           "t": "Molte cose una Rondine vedute",
+          "es": "Muchas cosas había visto una Golondrina",
           "desde": 14.72,
           "hasta": 16.93
         },
         {
           "t": "ne’ suoi viaggi avea di là del mare.",
+          "es": "en sus viajes al otro lado del mar.",
           "desde": 17.3,
           "hasta": 19.6
         },
         {
           "t": "Viaggiando c’è sempre da imparare",
+          "es": "Viajando siempre hay algo que aprender,",
           "desde": 19.6,
           "hasta": 22.08
         },
         {
           "t": "e tanto ben la nostra rondinella",
+          "es": "y tan bien nuestra golondrinita",
           "desde": 22.08,
           "hasta": 24.12
         },
         {
           "t": "apprese a strologare il cielo e i venti,",
+          "es": "aprendió a interpretar el cielo y los vientos,",
           "desde": 24.68,
           "hasta": 27.12
         },
         {
           "t": "che ai naviganti indizio",
+          "es": "que para los navegantes era señal",
           "desde": 27.12,
           "hasta": 28.28
         },
         {
           "t": "era di tempo bello o di procella.",
+          "es": "de buen tiempo o de tormenta.",
           "desde": 28.28,
           "hasta": 30.4
         },
         {
           "t": "Venne il tempo che getta le sementi",
+          "es": "Llegó la época en que siembra las semillas",
           "desde": 30.5,
           "hasta": 33.56
         },
         {
           "t": "della canape in terra il contadino.",
+          "es": "de cáñamo en la tierra el campesino.",
           "desde": 33.56,
           "hasta": 35.84
         },
         {
           "t": "Vedendo questo disse: - State attenti,",
+          "es": "Al ver esto, dijo: —Presten atención,",
           "desde": 35.84,
           "hasta": 38.22
         },
         {
           "t": "uccelli, non mi va questa faccenda;",
+          "es": "pájaros, no me gusta nada este asunto;",
           "desde": 38.22,
           "hasta": 40.98
         },
         {
           "t": "per voi semina insidie quella mano.",
+          "es": "esa mano siembra trampas para ustedes.",
           "desde": 40.98,
           "hasta": 43.51
         },
         {
           "t": "Per me, se c’è pericolo,",
+          "es": "En cuanto a mí, si hay peligro,",
           "desde": 43.51,
           "hasta": 45.04
         },
         {
           "t": "saprò bene volarmene lontano.",
+          "es": "bien sabré volar lejos.",
           "desde": 45.04,
           "hasta": 47.6
         },
         {
           "t": "Da quei solchi vedrete uscir gl’inganni,",
+          "es": "De esos surcos verán salir los engaños,",
           "desde": 47.6,
           "hasta": 50.39
         },
         {
           "t": "trappole e reti e panie ed altri affanni",
+          "es": "trampas, redes, ligas y otras desgracias,",
           "desde": 50.39,
           "hasta": 53.27
         },
         {
           "t": "come dire la morte o la prigione.",
+          "es": "es decir, la muerte o la prisión.",
           "desde": 53.27,
           "hasta": 55.35
         },
         {
           "t": "Dunque, - aggiunse la Rondine prudente, -",
+          "es": "Por eso —añadió la prudente Golondrina—,",
           "desde": 55.35,
           "hasta": 58.39
         },
         {
           "t": "codesti grani subito mangiate -.",
+          "es": "cómanse enseguida esos granos.",
           "desde": 58.39,
           "hasta": 60.55
         },
         {
           "t": "Ma gli Uccelli risposero a fischiate.",
+          "es": "Pero los Pájaros respondieron con silbidos.",
           "desde": 60.55,
           "hasta": 62.03
         },
         {
           "t": "Essi risero poi della balorda,",
+          "es": "Después se burlaron de aquella tonta,",
           "desde": 63.6,
           "hasta": 65.13
         },
         {
           "t": "che mentre era sì ricca la stagione",
+          "es": "que, cuando era tan abundante la temporada",
           "desde": 65.13,
           "hasta": 67.36
         },
         {
           "t": "e pieno il campo d’ogni altra pastura,",
+          "es": "y el campo estaba lleno de otros alimentos,",
           "desde": 67.36,
           "hasta": 70.39
         },
         {
           "t": "volesse, profetessa di sventura,",
+          "es": "pretendía, como profetisa de desgracias,",
           "desde": 70.39,
           "hasta": 70.98
         },
         {
           "t": "costringerli a mangiar roba indigesta",
+          "es": "obligarlos a comer algo indigesto",
           "desde": 72.75,
           "hasta": 75.61
         },
         {
           "t": "e cruda come questa.",
+          "es": "y crudo como eso.",
           "desde": 75.61,
           "hasta": 77.39
         },
         {
           "t": "Fossero stati mezzo milione,",
+          "es": "Aunque hubieran sido medio millón,",
           "desde": 77.39,
           "hasta": 79.21
         },
         {
           "t": "non bastavano ancora a ripulire",
+          "es": "ni siquiera alcanzaban para limpiar",
           "desde": 79.21,
           "hasta": 81.07
         },
         {
           "t": "una provincia di quell’erba dura.",
+          "es": "una provincia de aquella hierba dura.",
           "desde": 81.07,
           "hasta": 83.39
         },
         {
           "t": "- Uccelli, non mi va questa faccenda, -",
+          "es": "—Pájaros, no me gusta nada este asunto —",
           "desde": 83.52,
           "hasta": 86.14
         },
         {
           "t": "la rondinella ritornava a dire, -",
+          "es": "volvía a decir la golondrinita—,",
           "desde": 86.14,
           "hasta": 88.3
         },
         {
           "t": "mal’erba cresce presto e non vi attenda",
+          "es": "la mala hierba crece pronto, y ojalá no les llegue",
           "desde": 88.5,
           "hasta": 90.94
         },
         {
           "t": "di non aver creduto il pentimento.",
+          "es": "el arrepentimiento de no haberme creído.",
           "desde": 90.94,
           "hasta": 92.78
         },
         {
           "t": "Quando la neve coprirà la terra,",
+          "es": "Cuando la nieve cubra la tierra,",
           "desde": 92.78,
           "hasta": 94.79
         },
         {
           "t": "sarà divertimento",
+          "es": "será una diversión",
           "desde": 94.79,
           "hasta": 96.01
         },
         {
           "t": "di tanta gente in ozio agli uccellini",
+          "es": "para mucha gente ociosa hacerles a los pajaritos",
           "desde": 96.01,
           "hasta": 98.32
         },
         {
           "t": "il far con lacci e trappole la guerra.",
+          "es": "la guerra con lazos y trampas.",
           "desde": 98.32,
           "hasta": 100.46
         },
         {
           "t": "Voi non potete come è dato a noi,",
+          "es": "Ustedes no pueden, como podemos nosotras,",
           "desde": 100.48,
           "hasta": 104.03
         },
         {
           "t": "e come fan le gru, fan gli stornelli,",
+          "es": "y como hacen las grullas y los estorninos,",
           "desde": 104.03,
           "hasta": 106.44
         },
         {
           "t": "passar del mar, dei monti oltre i confini.",
+          "es": "cruzar las fronteras del mar y de los montes.",
           "desde": 107.03,
           "hasta": 109.55
         },
         {
           "t": "Altro dunque per voi",
+          "es": "Así que a ustedes",
           "desde": 109.55,
           "hasta": 111.07
         },
         {
           "t": "non rimane che starvene al sicuro",
+          "es": "no les queda más que ponerse a salvo",
           "desde": 111.07,
           "hasta": 113.12
         },
         {
           "t": "dentro i crepacci d’un cadente muro -.",
+          "es": "entre las grietas de un muro en ruinas.",
           "desde": 113.12,
           "hasta": 115.49
         },
         {
           "t": "Seccati di sentirla predicare,",
+          "es": "Hartándose de oírla predicar,",
           "desde": 115.49,
           "hasta": 117.57
         },
         {
           "t": "a far rumor cominciano gli Uccelli,",
+          "es": "los Pájaros empiezan a hacer ruido,",
           "desde": 117.57,
           "hasta": 119.91
         },
         {
           "t": "come i Troiani usavano di fare",
+          "es": "como solían hacer los troyanos",
           "desde": 119.91,
           "hasta": 121.6
         },
         {
           "t": "se la bocca Cassandra appena apria.",
+          "es": "apenas abría la boca Cassandra.",
           "desde": 121.6,
           "hasta": 124.43
         },
         {
           "t": "Così per questi come accadde a quelli,",
+          "es": "Y a estos les sucedió igual que a aquellos:",
           "desde": 124.43,
           "hasta": 127.31
         },
         {
           "t": "quando rimaser presi",
+          "es": "cuando quedaron atrapados,",
           "desde": 127.31,
           "hasta": 127.35
         },
         {
           "t": "pur troppo s’avverò la profezia.",
+          "es": "por desgracia se cumplió la profecía.",
           "desde": 128.8,
           "hasta": 129.5
         },
         {
           "t": "Anche fra noi succede tal e quale,",
+          "es": "Entre nosotros también pasa exactamente lo mismo:",
           "desde": 130.44,
           "hasta": 133.5
         },
         {
           "t": "che non sentiam che il sentimento nostro.",
+          "es": "no escuchamos más que nuestra propia opinión.",
           "desde": 133.5,
           "hasta": 136.33
         },
         {
           "t": "Se non è sopra, non si crede al male.",
+          "es": "Hasta que nos toca sufrirlo, no creemos en el mal.",
           "desde": 136.33,
           "hasta": 138.86
         }
@@ -1317,141 +1559,169 @@
       "renglones": [
         {
           "t": "Un Topo campagnol venne invitato",
+          "es": "Un Ratón de campo fue invitado",
           "desde": 17.0,
           "hasta": 19.87
         },
         {
           "t": "con molta civiltà",
+          "es": "con mucha cortesía",
           "desde": 19.87,
           "hasta": 21.47
         },
         {
           "t": "a un pranzo di beccacce allo stufato",
+          "es": "a un almuerzo de becadas guisadas",
           "desde": 21.47,
           "hasta": 24.17
         },
         {
           "t": "da un Topo di città.",
+          "es": "por un Ratón de ciudad.",
           "desde": 24.17,
           "hasta": 26.13
         },
         {
           "t": "Seduti su un tappeto di Turchia",
+          "es": "Sentados sobre una alfombra turca,",
           "desde": 26.13,
           "hasta": 28.37
         },
         {
           "t": "coi piatti avanti a sé,",
+          "es": "con los platos delante de ellos,",
           "desde": 28.37,
           "hasta": 30.12
         },
         {
           "t": "mangiavan quella grassa leccornia",
+          "es": "comían aquel suculento manjar,",
           "desde": 31.22,
           "hasta": 32.84
         },
         {
           "t": "felici come re.",
+          "es": "felices como reyes.",
           "desde": 32.84,
           "hasta": 34.35
         },
         {
           "t": "Se il trattamento e il piatto",
+          "es": "Si el trato y el plato",
           "desde": 34.35,
           "hasta": 36.38
         },
         {
           "t": "fu cortese e squisito io non dirò.",
+          "es": "fueron amables y exquisitos, no hace falta que lo diga.",
           "desde": 36.38,
           "hasta": 38.87
         },
         {
           "t": "Ma solo avvenne un fatto",
+          "es": "Pero sucedió algo",
           "desde": 38.87,
           "hasta": 40.92
         },
         {
           "t": "che sul più bello il pranzo disturbò.",
+          "es": "que interrumpió el almuerzo en su mejor momento.",
           "desde": 40.92,
           "hasta": 43.51
         },
         {
           "t": "Voglio dir che alla porta",
+          "es": "Quiero decir que en la puerta",
           "desde": 43.51,
           "hasta": 45.67
         },
         {
           "t": "s’intese tutto a un tratto un gran rumor,",
+          "es": "se oyó de pronto un gran ruido,",
           "desde": 46.75,
           "hasta": 48.7
         },
         {
           "t": "l’un scappa che il diavolo lo porta",
+          "es": "uno sale corriendo como alma que lleva el diablo",
           "desde": 48.7,
           "hasta": 50.57
         },
         {
           "t": "e scappa l’altro ancor.",
+          "es": "y el otro sale corriendo también.",
           "desde": 51.1,
           "hasta": 52.24
         },
         {
           "t": "Passato quel rumor torna al suo posto",
+          "es": "Pasado aquel ruido, vuelve a su lugar",
           "desde": 52.84,
           "hasta": 55.82
         },
         {
           "t": "il Topo cittadin,",
+          "es": "el Ratón de ciudad,",
           "desde": 55.82,
           "hasta": 56.25
         },
         {
           "t": "e vuole che del pranzo ad ogni costo",
+          "es": "y quiere que el almuerzo, a toda costa,",
           "desde": 57.12,
           "hasta": 59.04
         },
         {
           "t": "si vada fino in fin.",
+          "es": "se termine hasta el final.",
           "desde": 59.04,
           "hasta": 60.94
         },
         {
           "t": "- No, basta, - disse il Topo di campagna, -",
+          "es": "—No, basta —dijo el Ratón de campo—,",
           "desde": 60.94,
           "hasta": 64.36
         },
         {
           "t": "vieni diman da me.",
+          "es": "ven mañana a mi casa.",
           "desde": 64.36,
           "hasta": 65.92
         },
         {
           "t": "Non si mangia seduti in pompa magna",
+          "es": "No se come sentado con gran lujo",
           "desde": 65.92,
           "hasta": 68.22
         },
         {
           "t": "ghiottonerie da re,",
+          "es": "manjares dignos de reyes,",
           "desde": 68.22,
           "hasta": 69.66
         },
         {
           "t": "ma si mangia e nessuno t’avvelena",
+          "es": "pero se come y nadie te amarga",
           "desde": 69.66,
           "hasta": 71.72
         },
         {
           "t": "il pane ed il bicchier.",
+          "es": "el pan ni la bebida.",
           "desde": 71.72,
           "hasta": 73.13
         },
         {
           "t": "Senza la pace anche una pancia piena",
+          "es": "Sin tranquilidad, ni siquiera una panza llena",
           "desde": 73.13,
           "hasta": 76.19
         },
         {
           "t": "non gusta il suo piacer -.",
+          "es": "disfruta de su placer.",
           "desde": 76.19,
           "hasta": 77.33
         }
@@ -1468,151 +1738,181 @@
       "renglones": [
         {
           "t": "La favola che segue è una lezione",
+          "es": "La fábula que sigue nos enseña",
           "desde": 15.0,
           "hasta": 17.16
         },
         {
           "t": "che il forte ha sempre la miglior ragione.",
+          "es": "que el más fuerte siempre tiene la razón.",
           "desde": 17.16,
           "hasta": 20.0
         },
         {
           "t": "Un dì nell’acqua chiara d’un ruscello",
+          "es": "Un día, en el agua clara de un arroyo,",
           "desde": 20.02,
           "hasta": 22.55
         },
         {
           "t": "bevea cheto un Agnello,",
+          "es": "bebía tranquilamente un Cordero,",
           "desde": 22.55,
           "hasta": 24.18
         },
         {
           "t": "quand’ecco sbuca un lupo maledetto,",
+          "es": "cuando aparece un lobo maldito,",
           "desde": 24.78,
           "hasta": 26.72
         },
         {
           "t": "che non mangiava forse da tre dì,",
+          "es": "que quizá no comía desde hacía tres días,",
           "desde": 26.72,
           "hasta": 28.57
         },
         {
           "t": "che pien di rabbia grida: - E chi ti ha detto",
+          "es": "y lleno de rabia grita: —¿Y quién te ha dicho",
           "desde": 29.05,
           "hasta": 32.37
         },
         {
           "t": "d’intorbidar la fonte mia così?",
+          "es": "que enturbies así mi manantial?",
           "desde": 33.72,
           "hasta": 35.17
         },
         {
           "t": "Aspetta, temerario! - Maestà, -",
+          "es": "¡Espera, atrevido! —Majestad —",
           "desde": 35.17,
           "hasta": 37.2
         },
         {
           "t": "a lui risponde il povero innocente, -",
+          "es": "le responde el pobre inocente—,",
           "desde": 38.17,
           "hasta": 41.17
         },
         {
           "t": "s’ella guarda, di subito vedrà",
+          "es": "si usted mira, enseguida verá",
           "desde": 41.79,
           "hasta": 43.2
         },
         {
           "t": "ch’io mi bagno più sotto la sorgente",
+          "es": "que estoy bebiendo más abajo del manantial,",
           "desde": 43.31,
           "hasta": 45.35
         },
         {
           "t": "d’un tratto, e che non posso l’acque chiare",
+          "es": "a cierta distancia, y que no puedo las aguas claras",
           "desde": 45.46,
           "hasta": 48.12
         },
         {
           "t": "della regal sua fonte intorbidare.",
+          "es": "de su fuente real enturbiar.",
           "desde": 48.12,
           "hasta": 50.52
         },
         {
           "t": "- Io dico che l’intorbidi, - arrabbiato",
+          "es": "—Yo digo que las enturbias —enojado",
           "desde": 50.52,
           "hasta": 53.07
         },
         {
           "t": "risponde il Lupo digrignando i denti, -",
+          "es": "responde el Lobo, mostrando los dientes—,",
           "desde": 53.07,
           "hasta": 55.54
         },
         {
           "t": "e già l’anno passato",
+          "es": "y ya el año pasado",
           "desde": 55.54,
           "hasta": 56.47
         },
         {
           "t": "hai sparlato di me. - Non si può dire,",
+          "es": "hablaste mal de mí. —Eso no puede ser,",
           "desde": 57.16,
           "hasta": 59.32
         },
         {
           "t": "perché non era nato,",
+          "es": "porque no había nacido,",
           "desde": 59.32,
           "hasta": 60.92
         },
         {
           "t": "ancora io succhio la mammella, o Sire.",
+          "es": "todavía tomo leche de mi madre, señor.",
           "desde": 61.32,
           "hasta": 62.84
         },
         {
           "t": "- Ebbene sarà stato un tuo fratello.",
+          "es": "—Bueno, habrá sido un hermano tuyo.",
           "desde": 63.4,
           "hasta": 66.02
         },
         {
           "t": "- E come, Maestà?",
+          "es": "—¿Pero cómo, Majestad?",
           "desde": 66.02,
           "hasta": 66.64
         },
         {
           "t": "Non ho fratelli, il giuro in verità.",
+          "es": "No tengo hermanos, se lo juro de verdad.",
           "desde": 67.4,
           "hasta": 69.81
         },
         {
           "t": "- Queste son ciarle. È sempre uno di voi",
+          "es": "—No son más que excusas. Siempre es alguno de ustedes",
           "desde": 69.81,
           "hasta": 72.59
         },
         {
           "t": "che mi fa sfregio, è un pezzo che lo so.",
+          "es": "el que me ofende, hace tiempo que lo sé.",
           "desde": 72.59,
           "hasta": 75.69
         },
         {
           "t": "Di voi, dei vostri cani e dei pastori",
+          "es": "De ustedes, de sus perros y de los pastores",
           "desde": 75.69,
           "hasta": 77.85
         },
         {
           "t": "vendetta piglierò -.",
+          "es": "me vengaré.",
           "desde": 77.85,
           "hasta": 79.06
         },
         {
           "t": "Così dicendo, in mezzo alla foresta",
+          "es": "Diciendo esto, en medio del bosque,",
           "desde": 79.06,
           "hasta": 81.6
         },
         {
           "t": "portato il meschinello,",
+          "es": "se llevó al pobrecito,",
           "desde": 81.6,
           "hasta": 82.79
         },
         {
           "t": "senza processo fecegli la festa.",
+          "es": "y sin juicio alguno se lo comió.",
           "desde": 82.79,
           "hasta": 85.79
         }
@@ -1629,161 +1929,193 @@
       "renglones": [
         {
           "t": "(Al signor Duca de La Rochefoucauld)",
+          "es": "(Al señor duque de La Rochefoucauld)",
           "desde": 16.02,
           "hasta": 17.43
         },
         {
           "t": "Un uomo molto di se stesso amante",
+          "es": "Un hombre muy enamorado de sí mismo,",
           "desde": 19.2,
           "hasta": 21.83
         },
         {
           "t": "e che, senza rivali, d’un bell’uomo",
+          "es": "que, sin admitir rivales, de hombre guapo",
           "desde": 21.83,
           "hasta": 24.21
         },
         {
           "t": "si dava l’aria, in ciò fisso e beato,",
+          "es": "se daba aires, convencido y feliz de ello,",
           "desde": 24.21,
           "hasta": 26.78
         },
         {
           "t": "se la prendea di rabbia con gli specchi",
+          "es": "descargaba su rabia contra los espejos,",
           "desde": 26.78,
           "hasta": 29.18
         },
         {
           "t": "ch’ei dicea tutti falsi e accusatori.",
+          "es": "que decía que eran todos falsos y acusadores.",
           "desde": 29.71,
           "hasta": 31.33
         },
         {
           "t": "Per trarlo d’illusion fece la sorte",
+          "es": "Para sacarlo de su ilusión, hizo el destino",
           "desde": 31.33,
           "hasta": 34.0
         },
         {
           "t": "benevola che, ovunque egli girasse",
+          "es": "bondadoso que, hacia dondequiera que dirigiera",
           "desde": 34.0,
           "hasta": 36.31
         },
         {
           "t": "coll’occhio, non vedesse altro che specchi.",
+          "es": "la mirada, no viera más que espejos.",
           "desde": 36.58,
           "hasta": 39.85
         },
         {
           "t": "Specchi dentro le case e in le botteghe",
+          "es": "Espejos dentro de las casas y en las tiendas",
           "desde": 39.85,
           "hasta": 41.9
         },
         {
           "t": "de’ merciai, specchi in petto ai bellimbusti",
+          "es": "de los comerciantes, espejos en el pecho de los galanes",
           "desde": 42.14,
           "hasta": 44.15
         },
         {
           "t": "e fin sulle cinture delle belle,",
+          "es": "y hasta en los cinturones de las mujeres hermosas;",
           "desde": 45.37,
           "hasta": 47.51
         },
         {
           "t": "ovunque insomma a risanarlo il caso",
+          "es": "en fin, por todas partes, para curarlo, el azar",
           "desde": 47.51,
           "hasta": 50.31
         },
         {
           "t": "gli facea balenar davanti questo",
+          "es": "le hacía aparecer delante de él a este",
           "desde": 50.31,
           "hasta": 52.36
         },
         {
           "t": "tacito consigliere delle belle.",
+          "es": "silencioso consejero de las bellezas.",
           "desde": 52.36,
           "hasta": 54.15
         },
         {
           "t": "Al mio Narciso allor altro non resta",
+          "es": "A mi Narciso entonces no le queda más",
           "desde": 54.15,
           "hasta": 57.33
         },
         {
           "t": "che andare, per fuggir tanto tormento,",
+          "es": "que irse, para escapar de tanto tormento,",
           "desde": 57.33,
           "hasta": 60.47
         },
         {
           "t": "in paesi selvaggi e sconosciuti,",
+          "es": "a tierras salvajes y desconocidas,",
           "desde": 60.47,
           "hasta": 61.85
         },
         {
           "t": "ove di specchi non vi fosse il segno.",
+          "es": "donde no hubiera ni rastro de espejos.",
           "desde": 63.14,
           "hasta": 65.13
         },
         {
           "t": "Ma specchio ancora, o illusion, discende",
+          "es": "Pero como otro espejo, ¡oh, ilusión!, corre",
           "desde": 65.13,
           "hasta": 68.33
         },
         {
           "t": "ivi un bel fiume, che da pura fonte",
+          "es": "allí un hermoso río, que de una fuente pura",
           "desde": 69.05,
           "hasta": 71.44
         },
         {
           "t": "sgorga e l’attira di sì strano incanto",
+          "es": "brota y lo atrae con un extraño encanto,",
           "desde": 71.44,
           "hasta": 74.13
         },
         {
           "t": "ch’ei non può dal cristal torcer lo sguardo.",
+          "es": "tanto que no puede apartar la vista de sus aguas cristalinas.",
           "desde": 74.44,
           "hasta": 78.13
         },
         {
           "t": "Della favola è questa la morale,",
+          "es": "Esta es la moraleja de la fábula,",
           "desde": 78.14,
           "hasta": 80.52
         },
         {
           "t": "che non d’un solo io traggo a beneficio,",
+          "es": "que no dedico al beneficio de uno solo,",
           "desde": 80.52,
           "hasta": 83.18
         },
         {
           "t": "ma di quanti son folli in questo mondo.",
+          "es": "sino al de todos los locos que hay en este mundo.",
           "desde": 83.18,
           "hasta": 85.32
         },
         {
           "t": "L’anima umana è l’uomo vanitoso",
+          "es": "El alma humana es el hombre vanidoso,",
           "desde": 85.32,
           "hasta": 87.93
         },
         {
           "t": "troppo amante di sé: gli specchi sono",
+          "es": "demasiado enamorado de sí mismo; los espejos son",
           "desde": 87.93,
           "hasta": 90.69
         },
         {
           "t": "gli altrui difetti in cui come in ispeglio",
+          "es": "los defectos ajenos, en los que, como en un espejo,",
           "desde": 90.69,
           "hasta": 92.45
         },
         {
           "t": "ogni nostro difetto si dipinge.",
+          "es": "se refleja cada uno de nuestros defectos.",
           "desde": 92.95,
           "hasta": 94.72
         },
         {
           "t": "E il libro delle Massime, o mio Duca,",
+          "es": "Y el libro de las Máximas, mi querido duque,",
           "desde": 94.72,
           "hasta": 96.87
         },
         {
           "t": "è quel fiume che l’anima rapisce.",
+          "es": "es aquel río que cautiva al alma.",
           "desde": 97.44,
           "hasta": 99.96
         }
@@ -1800,156 +2132,187 @@
       "renglones": [
         {
           "t": "Narra la storia che fu già in Lamagna",
+          "es": "Cuenta la historia que hubo una vez en Alemania",
           "desde": 17.2,
           "hasta": 20.2
         },
         {
           "t": "del gran Sultano un certo ambasciatore,",
+          "es": "cierto embajador del gran Sultán,",
           "desde": 20.2,
           "hasta": 23.66
         },
         {
           "t": "così millantatore",
+          "es": "tan presumido",
           "desde": 23.66,
           "hasta": 25.08
         },
         {
           "t": "del suo paese, che al cospetto un zero",
+          "es": "de su país, que en comparación no valían nada",
           "desde": 25.08,
           "hasta": 27.72
         },
         {
           "t": "eran per lui le forze dell’Impero.",
+          "es": "para él las fuerzas del Imperio.",
           "desde": 28.05,
           "hasta": 29.8
         },
         {
           "t": "- Come? - un Tedesco a lui fece osservare, -",
+          "es": "—¿Cómo? —le hizo notar un alemán—,",
           "desde": 29.8,
           "hasta": 33.56
         },
         {
           "t": "noi contiam dei vassalli in questa terra",
+          "es": "tenemos vasallos en esta tierra",
           "desde": 33.56,
           "hasta": 35.6
         },
         {
           "t": "così potenti, che potrebbe armare",
+          "es": "tan poderosos que podría armar",
           "desde": 35.6,
           "hasta": 37.56
         },
         {
           "t": "un esercito ognuno in piè di guerra.",
+          "es": "cada uno un ejército listo para la guerra.",
           "desde": 37.56,
           "hasta": 40.0
         },
         {
           "t": "- Questo, - soggiunse il Turco intelligente, -",
+          "es": "—Esto —añadió el inteligente turco—",
           "desde": 40.0,
           "hasta": 43.3
         },
         {
           "t": "un certo caso mi richiama in mente",
+          "es": "me recuerda un caso",
           "desde": 43.3,
           "hasta": 46.04
         },
         {
           "t": "strano, ma ver, ch’è capitato a me.",
+          "es": "extraño, pero verdadero, que me sucedió.",
           "desde": 46.04,
           "hasta": 48.53
         },
         {
           "t": "Mi trovavo per caso in una selva,",
+          "es": "Me encontraba por casualidad en un bosque,",
           "desde": 48.53,
           "hasta": 50.63
         },
         {
           "t": "quando venne a passar dietro una siepe",
+          "es": "cuando pasó detrás de un seto",
           "desde": 50.63,
           "hasta": 52.68
         },
         {
           "t": "un’Idra a cento teste tanto orrenda,",
+          "es": "una Hidra de cien cabezas tan horrenda,",
           "desde": 53.33,
           "hasta": 55.76
         },
         {
           "t": "ch’io non vidi giammai la più tremenda.",
+          "es": "que jamás vi otra más espantosa.",
           "desde": 56.1,
           "hasta": 58.7
         },
         {
           "t": "Ma più del mal fu grande la paura,",
+          "es": "Pero el miedo fue mayor que el peligro,",
           "desde": 58.7,
           "hasta": 61.56
         },
         {
           "t": "ché il grosso corpo della brutta belva",
+          "es": "porque el grueso cuerpo de la horrible bestia",
           "desde": 61.56,
           "hasta": 64.91
         },
         {
           "t": "non poteva passar di quella siepe",
+          "es": "no podía pasar por aquel seto",
           "desde": 64.91,
           "hasta": 67.04
         },
         {
           "t": "traverso la fessura.",
+          "es": "a través de la abertura.",
           "desde": 67.43,
           "hasta": 69.13
         },
         {
           "t": "Stavo pensando a sì strana avventura",
+          "es": "Estaba pensando en tan extraña aventura",
           "desde": 69.13,
           "hasta": 71.33
         },
         {
           "t": "quando un altro Dragone",
+          "es": "cuando otro Dragón,",
           "desde": 71.33,
           "hasta": 73.55
         },
         {
           "t": "con un sol capo sopra un gran corpaccio,",
+          "es": "con una sola cabeza sobre un cuerpo enorme,",
           "desde": 73.55,
           "hasta": 76.73
         },
         {
           "t": "e non so quante code alla riserva,",
+          "es": "y no sé cuántas colas detrás,",
           "desde": 76.73,
           "hasta": 79.33
         },
         {
           "t": "dietro alla siepe a un tratto si affacciò.",
+          "es": "se asomó de pronto detrás del seto.",
           "desde": 79.33,
           "hasta": 82.11
         },
         {
           "t": "Prima col capo aprissi una finestra,",
+          "es": "Primero se abrió un hueco con la cabeza;",
           "desde": 82.11,
           "hasta": 84.02
         },
         {
           "t": "per questa il corpo e poi le cento code",
+          "es": "por él su cuerpo y luego las cien colas",
           "desde": 84.02,
           "hasta": 86.44
         },
         {
           "t": "dagli arbusti tirò",
+          "es": "sacó de entre los arbustos,",
           "desde": 86.44,
           "hasta": 87.63
         },
         {
           "t": "a poco a poco fuori dall’impaccio.",
+          "es": "poco a poco, hasta salir del apuro.",
           "desde": 87.63,
           "hasta": 90.61
         },
         {
           "t": "È questa, io credo, in ultima sentenza",
+          "es": "Esta es, creo yo, en definitiva,",
           "desde": 90.63,
           "hasta": 93.27
         },
         {
           "t": "tra il tuo signore e il mio la differenza -.",
+          "es": "la diferencia entre tu señor y el mío.",
           "desde": 93.27,
           "hasta": 96.41
         }
@@ -1966,66 +2329,79 @@
       "renglones": [
         {
           "t": "Due Ladri avean rubato un Somarello",
+          "es": "Dos Ladrones habían robado un Burrito",
           "desde": 17.0,
           "hasta": 19.4
         },
         {
           "t": "e a pugni il disputavan fra di loro:",
+          "es": "y se lo disputaban a puñetazos entre ellos,",
           "desde": 19.4,
           "hasta": 22.0
         },
         {
           "t": "quand’ecco sul più bello",
+          "es": "cuando, en el mejor momento,",
           "desde": 22.57,
           "hasta": 24.0
         },
         {
           "t": "un terzo sopraviene,",
+          "es": "aparece un tercero,",
           "desde": 24.0,
           "hasta": 24.6
         },
         {
           "t": "che piglia Orecchialunga e se lo tiene.",
+          "es": "que agarra a Orecchialunga y se lo queda.",
           "desde": 25.43,
           "hasta": 28.47
         },
         {
           "t": "Dei piccoli paesi ecco la storia,",
+          "es": "Esta es la historia de los países pequeños,",
           "desde": 28.64,
           "hasta": 30.83
         },
         {
           "t": "che sono alla balìa",
+          "es": "que están a merced",
           "desde": 30.83,
           "hasta": 31.86
         },
         {
           "t": "di questo o quel vicino prepotente.",
+          "es": "de uno u otro vecino prepotente.",
           "desde": 31.86,
           "hasta": 34.35
         },
         {
           "t": "Mentre il Turco, il Rumeno o il Transilvano",
+          "es": "Mientras el turco, el rumano o el transilvano",
           "desde": 34.35,
           "hasta": 37.41
         },
         {
           "t": "accorrono alle prese,",
+          "es": "acuden a pelear,",
           "desde": 37.41,
           "hasta": 38.91
         },
         {
           "t": "un altro arriva, per esempio Inglese,",
+          "es": "llega otro, por ejemplo un inglés,",
           "desde": 38.91,
           "hasta": 41.74
         },
         {
           "t": "che piglia per sé l’asino",
+          "es": "que se queda con el burro",
           "desde": 41.74,
           "hasta": 43.59
         },
         {
           "t": "e lascia agli altri un bel niente in mano.",
+          "es": "y deja a los demás con las manos vacías.",
           "desde": 43.59,
           "hasta": 46.39
         }
@@ -2042,366 +2418,439 @@
       "renglones": [
         {
           "t": "Malerba ha detto, ed io gli do ragione,",
+          "es": "Malerba dijo, y yo le doy la razón,",
           "desde": 16.0,
           "hasta": 19.06
         },
         {
           "t": "che la lode eccessiva mai non è",
+          "es": "que nunca es excesivo el elogio",
           "desde": 19.06,
           "hasta": 21.13
         },
         {
           "t": "per tre classi speciali di persone:",
+          "es": "para tres clases especiales de personas:",
           "desde": 21.13,
           "hasta": 24.0
         },
         {
           "t": "gli dèi, le donne e i re.",
+          "es": "los dioses, las mujeres y los reyes.",
           "desde": 24.0,
           "hasta": 27.37
         },
         {
           "t": "La lode il cor solletica alle belle,",
+          "es": "El elogio halaga el corazón de las mujeres hermosas,",
           "desde": 27.37,
           "hasta": 29.73
         },
         {
           "t": "che si mostrano grate o tardi o presto,",
+          "es": "que tarde o temprano se muestran agradecidas;",
           "desde": 29.73,
           "hasta": 32.17
         },
         {
           "t": "in quanto ai Numi si racconta questo:",
+          "es": "en cuanto a los dioses, se cuenta esto:",
           "desde": 32.17,
           "hasta": 35.21
         },
         {
           "t": "Simonide doveva",
+          "es": "Simonide debía",
           "desde": 35.21,
           "hasta": 36.21
         },
         {
           "t": "un grande elogio scriver d’un atleta",
+          "es": "escribir un gran elogio de un atleta",
           "desde": 36.21,
           "hasta": 38.6
         },
         {
           "t": "e non sapeva proprio cosa dire:",
+          "es": "y realmente no sabía qué decir:",
           "desde": 38.6,
           "hasta": 41.21
         },
         {
           "t": "l’atleta oltre la forza non aveva",
+          "es": "el atleta, aparte de su fuerza, no tenía",
           "desde": 41.21,
           "hasta": 43.17
         },
         {
           "t": "gran meriti ed i suoi, gente alla buona,",
+          "es": "grandes méritos, y los suyos, gente sencilla,",
           "desde": 43.17,
           "hasta": 46.05
         },
         {
           "t": "vivean sì sconosciuti alla carlona,",
+          "es": "vivían tan anónimos y sin destacar,",
           "desde": 46.87,
           "hasta": 48.78
         },
         {
           "t": "da fare disperar anche un poeta.",
+          "es": "que harían desesperar hasta a un poeta.",
           "desde": 48.78,
           "hasta": 50.84
         },
         {
           "t": "Or che pensa Simonide? - Accozzate",
+          "es": "Ahora bien, ¿qué hace Simonide? —Juntando",
           "desde": 51.37,
           "hasta": 53.24
         },
         {
           "t": "quattro parole intorno all’argomento,",
+          "es": "cuatro palabras sobre el tema,",
           "desde": 53.79,
           "hasta": 56.06
         },
         {
           "t": "girò la vela al vento,",
+          "es": "cambió de rumbo,",
           "desde": 56.06,
           "hasta": 57.29
         },
         {
           "t": "e sparse d’eloquenza i più bei fiori",
+          "es": "y repartió las más bellas flores de su elocuencia",
           "desde": 57.29,
           "hasta": 59.1
         },
         {
           "t": "su Castore e Polluce, che direi",
+          "es": "entre Castore y Polluce, a quienes llamaría",
           "desde": 59.66,
           "hasta": 61.82
         },
         {
           "t": "degli atleti i due santi protettori.",
+          "es": "los dos santos protectores de los atletas.",
           "desde": 61.82,
           "hasta": 64.1
         },
         {
           "t": "Lodò le imprese, le battaglie e l’arti,",
+          "es": "Elogió las hazañas, las batallas y las artes",
           "desde": 64.69,
           "hasta": 66.92
         },
         {
           "t": "onde brillano i due santi gemelli",
+          "es": "en las que brillan los dos santos gemelos,",
           "desde": 66.92,
           "hasta": 69.25
         },
         {
           "t": "con tal copia di storie e fatterelli,",
+          "es": "con tal cantidad de historias y anécdotas,",
           "desde": 69.42,
           "hasta": 71.46
         },
         {
           "t": "che il loro panegirico",
+          "es": "que su elogio",
           "desde": 71.46,
           "hasta": 72.11
         },
         {
           "t": "occupò del discorso almen tre quarti.",
+          "es": "ocupó por lo menos tres cuartas partes del discurso.",
           "desde": 72.83,
           "hasta": 75.38
         },
         {
           "t": "L’atleta udendo questo,",
+          "es": "El atleta, al oír esto,",
           "desde": 75.58,
           "hasta": 77.58
         },
         {
           "t": "assai poco contento,",
+          "es": "muy poco satisfecho,",
           "desde": 77.85,
           "hasta": 79.14
         },
         {
           "t": "pagò del panegirico una parte",
+          "es": "pagó una parte del elogio",
           "desde": 79.14,
           "hasta": 81.5
         },
         {
           "t": "e disse: - Va’ da Castore e Polluce",
+          "es": "y dijo: —Ve con Castore y Polluce,",
           "desde": 81.5,
           "hasta": 84.56
         },
         {
           "t": "che del talento pagheranno il resto:",
+          "es": "que te pagarán el resto por tu talento;",
           "desde": 84.56,
           "hasta": 86.93
         },
         {
           "t": "ma perché non ti sembri villania,",
+          "es": "pero para que no te parezca una grosería,",
           "desde": 86.93,
           "hasta": 89.14
         },
         {
           "t": "vieni oggi a desinare a casa mia",
+          "es": "ven hoy a almorzar a mi casa,",
           "desde": 89.14,
           "hasta": 91.2
         },
         {
           "t": "che un boccon mangeremo allegramente",
+          "es": "que comeremos un bocado alegremente",
           "desde": 91.2,
           "hasta": 93.59
         },
         {
           "t": "in lieta compagnia -.",
+          "es": "en buena compañía.",
           "desde": 93.59,
           "hasta": 95.56
         },
         {
           "t": "Non volendo mostrarsi scompiacente,",
+          "es": "Como no quería mostrarse descortés,",
           "desde": 95.58,
           "hasta": 98.06
         },
         {
           "t": "e per non perder forse anche quel poco,",
+          "es": "y quizá para no perder ni siquiera aquel poco dinero,",
           "desde": 98.06,
           "hasta": 100.44
         },
         {
           "t": "Simonide accettò.",
+          "es": "Simonide aceptó.",
           "desde": 100.44,
           "hasta": 101.68
         },
         {
           "t": "La brava gente fece onore al cuoco,",
+          "es": "La buena gente le hizo honor al cocinero,",
           "desde": 101.68,
           "hasta": 104.57
         },
         {
           "t": "si bevve e si mangiò,",
+          "es": "se bebió y se comió,",
           "desde": 104.57,
           "hasta": 106.32
         },
         {
           "t": "lieto ciascun del suo miglior umore.",
+          "es": "todos felices y del mejor humor.",
           "desde": 107.87,
           "hasta": 109.19
         },
         {
           "t": "A un tratto entra correndo un servitore",
+          "es": "De pronto entra corriendo un sirviente",
           "desde": 109.19,
           "hasta": 112.1
         },
         {
           "t": "a dirgli che due giovani",
+          "es": "a decirle que dos jóvenes",
           "desde": 112.1,
           "hasta": 113.34
         },
         {
           "t": "l’aspettano di fuori. Esce Simonide",
+          "es": "lo esperan afuera. Sale Simonide",
           "desde": 113.34,
           "hasta": 115.69
         },
         {
           "t": "e restan gli altri a tavola",
+          "es": "y los demás se quedan a la mesa",
           "desde": 115.69,
           "hasta": 117.41
         },
         {
           "t": "per non perdere un tempo così bello.",
+          "es": "para no desperdiciar un momento tan agradable.",
           "desde": 117.41,
           "hasta": 120.24
         },
         {
           "t": "Eran Polluce e Castore in persona,",
+          "es": "Eran Polluce y Castore en persona,",
           "desde": 121.24,
           "hasta": 122.6
         },
         {
           "t": "che dell’elogio in prima il ringraziarono,",
+          "es": "que primero le agradecieron el elogio,",
           "desde": 122.6,
           "hasta": 125.84
         },
         {
           "t": "poi - Vattene, - gli dissero, -",
+          "es": "y luego le dijeron: —Aléjate",
           "desde": 125.84,
           "hasta": 128.12
         },
         {
           "t": "da questa casa che di fesso suona -.",
+          "es": "de esta casa, que suena a madera agrietada.",
           "desde": 128.12,
           "hasta": 130.24
         },
         {
           "t": "Ed ecco a un tratto una trave si schianta,",
+          "es": "Y de pronto una viga se parte,",
           "desde": 130.24,
           "hasta": 133.63
         },
         {
           "t": "cade il solaio, ed anfore e bicchieri",
+          "es": "se derrumba el techo, y las ánforas, los vasos",
           "desde": 133.63,
           "hasta": 135.84
         },
         {
           "t": "e piatti rompe e va sopra ai coppieri.",
+          "es": "y los platos se rompen y caen sobre los coperos.",
           "desde": 135.84,
           "hasta": 138.76
         },
         {
           "t": "Inutil dir che quella gente ghiotta",
+          "es": "No hace falta decir que aquella gente glotona",
           "desde": 139.67,
           "hasta": 141.45
         },
         {
           "t": "uscì pesta e storpiata.",
+          "es": "salió golpeada y lastimada.",
           "desde": 142.43,
           "hasta": 143.5
         },
         {
           "t": "E per far la vendetta più salata,",
+          "es": "Y para hacer más costosa la venganza,",
           "desde": 143.5,
           "hasta": 145.72
         },
         {
           "t": "per conto del poeta,",
+          "es": "por el poeta,",
           "desde": 145.72,
           "hasta": 146.98
         },
         {
           "t": "ebbe l’atleta anche una gamba rotta.",
+          "es": "el atleta acabó además con una pierna rota.",
           "desde": 147.3,
           "hasta": 149.48
         },
         {
           "t": "La fama andò a sonar la sua trombetta",
+          "es": "La fama fue a tocar su trompetita",
           "desde": 149.48,
           "hasta": 152.22
         },
         {
           "t": "per dritto e per traverso,",
+          "es": "por todas partes,",
           "desde": 152.22,
           "hasta": 154.76
         },
         {
           "t": "e a un uomo tanto caro a Quei lassù",
+          "es": "y a un hombre tan querido por Los de arriba",
           "desde": 154.76,
           "hasta": 156.35
         },
         {
           "t": "si pagaron gli elogi",
+          "es": "le pagaron los elogios",
           "desde": 156.87,
           "hasta": 157.98
         },
         {
           "t": "il doppio che agli altri ed anche più.",
+          "es": "el doble que a los demás, y hasta más.",
           "desde": 158.66,
           "hasta": 161.35
         },
         {
           "t": "Ogni Bertoldo non guardava ai soldi",
+          "es": "Cualquier Bertoldo no escatimaba dinero",
           "desde": 161.35,
           "hasta": 163.83
         },
         {
           "t": "pur d’avere un elogio da Simonide",
+          "es": "con tal de conseguir un elogio de Simonide",
           "desde": 164.7,
           "hasta": 165.9
         },
         {
           "t": "in lode degli antichi suoi Bertoldi.",
+          "es": "en honor de sus antepasados Bertoldos.",
           "desde": 165.9,
           "hasta": 168.53
         },
         {
           "t": "Tornando a bomba, io dico che l’incenso",
+          "es": "Volviendo al tema, digo que el incienso",
           "desde": 168.53,
           "hasta": 171.65
         },
         {
           "t": "ai numi e ai pari lor non è mai troppo.",
+          "es": "a los dioses y a sus iguales nunca es demasiado.",
           "desde": 171.92,
           "hasta": 174.91
         },
         {
           "t": "E l’arte fa benissimo, mi pare,",
+          "es": "Y el arte hace muy bien, me parece,",
           "desde": 174.91,
           "hasta": 177.6
         },
         {
           "t": "se dal lavor ritrae qualche compenso.",
+          "es": "si obtiene alguna recompensa por su trabajo.",
           "desde": 177.6,
           "hasta": 180.55
         },
         {
           "t": "Si stima l’arte che si fa pagare.",
+          "es": "Se valora el arte que se hace pagar.",
           "desde": 180.55,
           "hasta": 183.28
         },
         {
           "t": "Il favor che il potente all’arte dona",
+          "es": "El favor que el poderoso le concede al arte",
           "desde": 183.28,
           "hasta": 185.63
         },
         {
           "t": "a gloria sua ritorna.",
+          "es": "se convierte en gloria para él mismo.",
           "desde": 185.63,
           "hasta": 187.41
         },
         {
           "t": "Già fu l’Olimpo amico all’Elicona.",
+          "es": "Ya el Olimpo fue amigo de Elicona.",
           "desde": 187.42,
           "hasta": 190.79
         }
@@ -2418,91 +2867,109 @@
       "renglones": [
         {
           "t": "In suo soccorso un Misero la Morte",
+          "es": "Un Desdichado llamaba a la Muerte en su auxilio",
           "desde": 16.02,
           "hasta": 19.45
         },
         {
           "t": "chiamava notte e dì:",
+          "es": "día y noche:",
           "desde": 19.45,
           "hasta": 20.8
         },
         {
           "t": "- O cara Morte, o fortunata sorte",
+          "es": "—¡Oh, querida Muerte, qué destino tan afortunado,",
           "desde": 21.09,
           "hasta": 23.64
         },
         {
           "t": "morire e i mali terminar così! -.",
+          "es": "morir y así terminar con los males!",
           "desde": 23.64,
           "hasta": 25.6
         },
         {
           "t": "La Morte viene all’uscio e si presenta",
+          "es": "La Muerte llega a la puerta y se presenta,",
           "desde": 25.6,
           "hasta": 28.12
         },
         {
           "t": "certissima di fargli un gran favor.",
+          "es": "segurísima de hacerle un gran favor.",
           "desde": 28.12,
           "hasta": 30.83
         },
         {
           "t": "Ma l’altro si spaventa",
+          "es": "Pero el otro se asusta",
           "desde": 30.83,
           "hasta": 31.86
         },
         {
           "t": "e si mette a gridare: - O Dio, che orror!",
+          "es": "y se pone a gritar: —¡Dios mío, qué horror!",
           "desde": 32.5,
           "hasta": 34.59
         },
         {
           "t": "O Morte, o brutta, orribile figura,",
+          "es": "¡Oh, Muerte, fea y horrible figura,",
           "desde": 35.54,
           "hasta": 38.54
         },
         {
           "t": "va’ che mi fai morire di paura -.",
+          "es": "vete, que me vas a matar del susto!",
           "desde": 38.54,
           "hasta": 40.9
         },
         {
           "t": "Mecenate, uom di talento,",
+          "es": "Mecenate, hombre de talento,",
           "desde": 40.9,
           "hasta": 42.83
         },
         {
           "t": "si racconta ch’abbia detto:",
+          "es": "se cuenta que dijo:",
           "desde": 42.83,
           "hasta": 44.94
         },
         {
           "t": "- Voi ficcatemi in un letto,",
+          "es": "—Métanme en una cama,",
           "desde": 44.94,
           "hasta": 47.12
         },
         {
           "t": "pesto, monco, senza fiato",
+          "es": "golpeado, mutilado, sin aliento",
           "desde": 47.12,
           "hasta": 49.13
         },
         {
           "t": "e dai mali assassinato,",
+          "es": "y atormentado por los males;",
           "desde": 49.13,
           "hasta": 50.83
         },
         {
           "t": "pur ch’io viva son contento.",
+          "es": "con tal de vivir, estoy contento.",
           "desde": 50.83,
           "hasta": 53.32
         },
         {
           "t": "Per qualunque cosa accada,",
+          "es": "Pase lo que pase,",
           "desde": 53.32,
           "hasta": 55.26
         },
         {
           "t": "brutta Morte, cambia strada -.",
+          "es": "fea Muerte, cambia de camino.",
           "desde": 55.26,
           "hasta": 58.17
         }
@@ -2519,101 +2986,121 @@
       "renglones": [
         {
           "t": "Sotto un fastel di legna, non men che sotto il peso",
+          "es": "Bajo un haz de leña, y no menos bajo el peso",
           "desde": 16.0,
           "hasta": 19.87
         },
         {
           "t": "degli anni, un Boscaiolo, curvo, accasciato e stanco,",
+          "es": "de los años, un Leñador, encorvado, abatido y cansado,",
           "desde": 19.87,
           "hasta": 24.13
         },
         {
           "t": "andava trascinando il doloroso fianco",
+          "es": "iba arrastrando su cuerpo dolorido",
           "desde": 24.13,
           "hasta": 26.65
         },
         {
           "t": "verso la sua capanna.",
+          "es": "hacia su cabaña.",
           "desde": 26.65,
           "hasta": 28.0
         },
         {
           "t": "Ma tanto è il male e il peso che il poverino affanna,",
+          "es": "Pero tan grandes son el dolor y el peso que afligen al pobrecito,",
           "desde": 28.02,
           "hasta": 32.47
         },
         {
           "t": "che posto in terra il carico, a dire cominciò:",
+          "es": "que deja en el suelo la carga y empieza a decir:",
           "desde": 32.47,
           "hasta": 35.77
         },
         {
           "t": "- Qual dura sorte in questo mondo sconclusionato",
+          "es": "—¡Qué duro destino en este mundo sin sentido",
           "desde": 35.77,
           "hasta": 38.17
         },
         {
           "t": "il cielo mi serbò!",
+          "es": "me reservó el cielo!",
           "desde": 39.45,
           "hasta": 40.09
         },
         {
           "t": "Sempre col pane in lite e per soprammercato",
+          "es": "Siempre luchando por el pan y, para colmo,",
           "desde": 40.81,
           "hasta": 43.9
         },
         {
           "t": "la moglie, i figli, i debiti, le tasse e l’angherie",
+          "es": "la mujer, los hijos, las deudas, los impuestos y los abusos",
           "desde": 43.9,
           "hasta": 47.52
         },
         {
           "t": "che fanno a un pover’uomo la vita irta di spine.",
+          "es": "que llenan de espinas la vida de un pobre hombre.",
           "desde": 47.52,
           "hasta": 49.89
         },
         {
           "t": "O Morte, a questi mali poni un rimedio e un fine -.",
+          "es": "Oh, Muerte, pon remedio y fin a estos males.",
           "desde": 51.06,
           "hasta": 53.96
         },
         {
           "t": "La Morte, che non usa farsi aspettar giammai,",
+          "es": "La Muerte, que nunca se hace esperar,",
           "desde": 53.97,
           "hasta": 55.97
         },
         {
           "t": "vien subito e - In che cosa, - esclama, - o buon fratello,",
+          "es": "viene enseguida y exclama: —¿En qué, buen hermano,",
           "desde": 57.81,
           "hasta": 62.13
         },
         {
           "t": "posso giovarti? - O grazie, soltanto ti chiamai,",
+          "es": "puedo ayudarte? —Oh, gracias, solo te llamé",
           "desde": 62.13,
           "hasta": 65.56
         },
         {
           "t": "perché mi aiuti a reggere un po’ questo fardello -.",
+          "es": "para que me ayudes a levantar un poco este bulto.",
           "desde": 65.56,
           "hasta": 68.7
         },
         {
           "t": "È la morte un gran rimedio",
+          "es": "La muerte es un gran remedio",
           "desde": 68.7,
           "hasta": 70.59
         },
         {
           "t": "a chi è stanco di soffrir.",
+          "es": "para quien está cansado de sufrir.",
           "desde": 70.59,
           "hasta": 72.57
         },
         {
           "t": "Sarà ver, ma piace agli uomini",
+          "es": "Será cierto, pero los hombres prefieren",
           "desde": 72.57,
           "hasta": 74.6
         },
         {
           "t": "più soffrire che morir.",
+          "es": "sufrir antes que morir.",
           "desde": 74.6,
           "hasta": 76.11
         }
@@ -2630,161 +3117,193 @@
       "renglones": [
         {
           "t": "Un Uom, già stagionato e brizzolato,",
+          "es": "Un hombre ya maduro y canoso",
           "desde": 16.0,
           "hasta": 18.68
         },
         {
           "t": "credette giunto il momento propizio",
+          "es": "creyó llegado el momento oportuno",
           "desde": 18.68,
           "hasta": 21.32
         },
         {
           "t": "di prender moglie e mettere giudizio.",
+          "es": "de casarse y sentar cabeza.",
           "desde": 21.32,
           "hasta": 23.98
         },
         {
           "t": "Erano molte quelle",
+          "es": "Eran muchas las mujeres",
           "desde": 23.98,
           "hasta": 25.35
         },
         {
           "t": "giovani ancora e belle",
+          "es": "todavía jóvenes y hermosas",
           "desde": 25.35,
           "hasta": 26.99
         },
         {
           "t": "che gli facean la corte.",
+          "es": "que lo cortejaban.",
           "desde": 26.99,
           "hasta": 29.18
         },
         {
           "t": "Ma quell’uom ch’era ricco e ancora forte,",
+          "es": "Pero aquel hombre, que era rico y aún fuerte,",
           "desde": 29.18,
           "hasta": 31.96
         },
         {
           "t": "prima volea veder, toccar con mano.",
+          "es": "quería primero mirar y comprobar las cosas por sí mismo.",
           "desde": 31.96,
           "hasta": 35.26
         },
         {
           "t": "In queste cose chi va pian va sano.",
+          "es": "En estos asuntos, quien va despacio va seguro.",
           "desde": 35.26,
           "hasta": 38.0
         },
         {
           "t": "Due vedovelle alfin preser possesso",
+          "es": "Dos viuditas finalmente se apoderaron",
           "desde": 38.0,
           "hasta": 41.53
         },
         {
           "t": "del suo cuore, di cui",
+          "es": "de su corazón; de ellas,",
           "desde": 41.53,
           "hasta": 42.98
         },
         {
           "t": "l’una forse un po’ giovane per lui,",
+          "es": "una era quizá un poco joven para él,",
           "desde": 42.98,
           "hasta": 45.76
         },
         {
           "t": "e l’altra più verso l’età canonica,",
+          "es": "y la otra de una edad bastante avanzada,",
           "desde": 45.76,
           "hasta": 47.5
         },
         {
           "t": "che si teneva in prezzo ed in figura",
+          "es": "que cuidaba su prestigio y su apariencia,",
           "desde": 48.43,
           "hasta": 50.57
         },
         {
           "t": "correggendo coll’arte la natura.",
+          "es": "corrigiendo con artificios la naturaleza.",
           "desde": 51.48,
           "hasta": 53.17
         },
         {
           "t": "Le vedove venivano assai spesso",
+          "es": "Las viudas venían con mucha frecuencia",
           "desde": 53.17,
           "hasta": 55.25
         },
         {
           "t": "in casa, e or quella, or questa,",
+          "es": "a su casa, y ya una, ya la otra,",
           "desde": 55.25,
           "hasta": 55.86
         },
         {
           "t": "per vezzo carezzandogli la testa,",
+          "es": "mientras le acariciaban cariñosamente la cabeza,",
           "desde": 58.17,
           "hasta": 60.39
         },
         {
           "t": "la vecchia gli strappava ogni momento",
+          "es": "la mayor le arrancaba a cada rato",
           "desde": 60.39,
           "hasta": 62.52
         },
         {
           "t": "qualche capello nero,",
+          "es": "algún cabello negro,",
           "desde": 62.52,
           "hasta": 63.93
         },
         {
           "t": "e l’altra gli strappava quei d’argento,",
+          "es": "y la otra le arrancaba los de plata,",
           "desde": 63.93,
           "hasta": 66.35
         },
         {
           "t": "per fare che il galante",
+          "es": "para conseguir que el galán",
           "desde": 66.35,
           "hasta": 67.98
         },
         {
           "t": "fosse a ciascuna d’esse somigliante.",
+          "es": "se pareciera a cada una de ellas.",
           "desde": 67.98,
           "hasta": 70.39
         },
         {
           "t": "e strappa e strappa, il nostro innamorato",
+          "es": "Y de tanto arrancar y arrancar, nuestro enamorado",
           "desde": 70.39,
           "hasta": 72.87
         },
         {
           "t": "si avvide, ahi troppo tardi!",
+          "es": "se dio cuenta, ¡ay, demasiado tarde!,",
           "desde": 73.59,
           "hasta": 74.53
         },
         {
           "t": "di restar fra le due tutto pelato.",
+          "es": "de que entre las dos se había quedado completamente calvo.",
           "desde": 74.53,
           "hasta": 77.49
         },
         {
           "t": "- Questo, - egli disse, - è un saggio avvertimento",
+          "es": "—Esto —dijo— es una sabia advertencia",
           "desde": 77.49,
           "hasta": 81.03
         },
         {
           "t": "di cui proprio vi son molto obbligato.",
+          "es": "que de verdad les agradezco mucho.",
           "desde": 81.03,
           "hasta": 83.89
         },
         {
           "t": "Addio, belle. Di moglie or faccio senza.",
+          "es": "Adiós, hermosas. Ahora prescindo de esposa.",
           "desde": 83.89,
           "hasta": 88.05
         },
         {
           "t": "Non mi sento d’aver tanta pazienza",
+          "es": "No me siento capaz de tener tanta paciencia",
           "desde": 88.05,
           "hasta": 90.29
         },
         {
           "t": "di far a modo suo; che s’ella è trista,",
+          "es": "para hacer todo a su manera; porque, si ella es malvada,",
           "desde": 90.29,
           "hasta": 91.87
         },
         {
           "t": "non c’è testa pelata che resista -.",
+          "es": "no hay cabeza calva que lo resista.",
           "desde": 93.08,
           "hasta": 96.21
         }
@@ -2801,161 +3320,193 @@
       "renglones": [
         {
           "t": "Monna Volpe un bel dì fece lo spicco",
+          "es": "Doña Zorra quiso lucirse un buen día",
           "desde": 16.02,
           "hasta": 19.02
         },
         {
           "t": "e invitò la Cicogna a desinare.",
+          "es": "e invitó a la Cigüeña a almorzar.",
           "desde": 19.02,
           "hasta": 21.26
         },
         {
           "t": "Il pranzo fu modesto e poco ricco,",
+          "es": "El almuerzo fue modesto y poco abundante,",
           "desde": 21.26,
           "hasta": 23.66
         },
         {
           "t": "anzi quasi non c’era da mangiare.",
+          "es": "es más, casi no había nada para comer.",
           "desde": 23.66,
           "hasta": 27.15
         },
         {
           "t": "Tutto il servizio in ultimo costrutto",
+          "es": "Toda la comida, al fin y al cabo,",
           "desde": 27.15,
           "hasta": 29.15
         },
         {
           "t": "si ridusse a una broda trasparente",
+          "es": "se redujo a un caldo transparente",
           "desde": 29.15,
           "hasta": 31.23
         },
         {
           "t": "servita in un piattello. Or capirete",
+          "es": "servido en un platito. Ahora entenderán",
           "desde": 31.83,
           "hasta": 34.27
         },
         {
           "t": "se, in grazia di quel becco che sapete,",
+          "es": "si, por culpa de ese pico que ya conocen,",
           "desde": 34.27,
           "hasta": 37.27
         },
         {
           "t": "la Cicogna poté mangiar niente.",
+          "es": "la Cigüeña pudo comer algo.",
           "desde": 37.27,
           "hasta": 39.57
         },
         {
           "t": "Ma la Volpe in un amen spazzò tutto.",
+          "es": "Pero la Zorra acabó con todo en un instante.",
           "desde": 39.57,
           "hasta": 42.83
         },
         {
           "t": "Per trar vendetta dell’inganno, anch’essa",
+          "es": "Para vengarse del engaño, también ella,",
           "desde": 42.83,
           "hasta": 45.98
         },
         {
           "t": "la Cicogna invitò la furba amica,",
+          "es": "la Cigüeña, invitó a su astuta amiga,",
           "desde": 45.98,
           "hasta": 47.6
         },
         {
           "t": "che non stette con lei sui complimenti.",
+          "es": "que no se hizo rogar.",
           "desde": 48.2,
           "hasta": 51.18
         },
         {
           "t": "La Volpe, a cui non manca l’appetito,",
+          "es": "La Zorra, a quien no le falta apetito,",
           "desde": 51.18,
           "hasta": 53.68
         },
         {
           "t": "andò pronta all’invito.",
+          "es": "aceptó enseguida la invitación.",
           "desde": 53.68,
           "hasta": 55.18
         },
         {
           "t": "Vide e lodò il pranzetto preparato,",
+          "es": "Vio y elogió el almuerzo preparado,",
           "desde": 55.18,
           "hasta": 58.2
         },
         {
           "t": "tagliato a pezzi in una salsa spessa,",
+          "es": "cortado en trozos, en una salsa espesa,",
           "desde": 58.2,
           "hasta": 60.18
         },
         {
           "t": "che mandava un odore delicato.",
+          "es": "que desprendía un aroma delicioso.",
           "desde": 60.18,
           "hasta": 63.18
         },
         {
           "t": "Ma il pranzo fu servito per dispetto",
+          "es": "Pero la comida fue servida, por despecho,",
           "desde": 63.18,
           "hasta": 65.18
         },
         {
           "t": "in fondo a un vaso a collo lungo e stretto.",
+          "es": "en el fondo de un recipiente de cuello largo y estrecho.",
           "desde": 65.18,
           "hasta": 69.18
         },
         {
           "t": "Ben vi attingea col becco la Cicogna",
+          "es": "Bien podía alcanzarla con el pico la Cigüeña,",
           "desde": 69.18,
           "hasta": 72.25
         },
         {
           "t": "per entro la fessura,",
+          "es": "a través de la abertura,",
           "desde": 72.25,
           "hasta": 74.1
         },
         {
           "t": "ma non così Madonna Gabbamondo,",
+          "es": "pero no así doña Gabbamondo,",
           "desde": 74.1,
           "hasta": 77.09
         },
         {
           "t": "per via del muso tondo e non ridotto",
+          "es": "por su hocico redondo, que no se ajustaba",
           "desde": 77.09,
           "hasta": 79.2
         },
         {
           "t": "dell’anfora alla piccola misura.",
+          "es": "al pequeño tamaño de la boca del recipiente.",
           "desde": 79.2,
           "hasta": 81.08
         },
         {
           "t": "A pancia vuota e piena di vergogna,",
+          "es": "Con la panza vacía y llena de vergüenza,",
           "desde": 81.81,
           "hasta": 83.58
         },
         {
           "t": "se ne partì quell’animale ghiotto",
+          "es": "se fue aquel animal glotón,",
           "desde": 83.58,
           "hasta": 86.08
         },
         {
           "t": "mogio mogio, la coda fra le gambe,",
+          "es": "cabizbajo, con la cola entre las patas,",
           "desde": 87.38,
           "hasta": 89.14
         },
         {
           "t": "come una vecchia volpe malandrina",
+          "es": "como una vieja zorra maliciosa",
           "desde": 89.14,
           "hasta": 89.75
         },
         {
           "t": "che si senta rapir da una gallina.",
+          "es": "que se siente robada por una gallina.",
           "desde": 90.08,
           "hasta": 93.08
         },
         {
           "t": "Vuol dimostrare questa favoletta",
+          "es": "Esta pequeña fábula quiere mostrar",
           "desde": 93.38,
           "hasta": 96.1
         },
         {
           "t": "che chi la fa l’aspetta.",
+          "es": "que el que las hace, las paga.",
           "desde": 96.1,
           "hasta": 97.56
         }
@@ -2972,141 +3523,169 @@
       "renglones": [
         {
           "t": "Racconto questa per mostrar d’un tale",
+          "es": "Cuento esta fábula para mostrar de cierta persona",
           "desde": 16.02,
           "hasta": 18.86
         },
         {
           "t": "la stupida burbanza magistrale.",
+          "es": "la estúpida arrogancia de maestro.",
           "desde": 18.86,
           "hasta": 21.28
         },
         {
           "t": "Un Ragazzo, giocando al fiume in riva,",
+          "es": "Un Muchacho, jugando a la orilla del río,",
           "desde": 21.28,
           "hasta": 24.45
         },
         {
           "t": "cadde nell’acqua e forse vi periva,",
+          "es": "cayó al agua y quizá habría muerto allí",
           "desde": 24.78,
           "hasta": 28.04
         },
         {
           "t": "se non avesse un salice afferrato",
+          "es": "si no hubiera agarrado un sauce",
           "desde": 28.04,
           "hasta": 29.72
         },
         {
           "t": "che, dopo Dio, lo tenne sollevato.",
+          "es": "que, después de Dios, lo mantuvo a flote.",
           "desde": 29.72,
           "hasta": 33.0
         },
         {
           "t": "Mentre nell’acqua ei sta fino alla gola,",
+          "es": "Mientras está en el agua hasta el cuello,",
           "desde": 33.0,
           "hasta": 35.47
         },
         {
           "t": "viene a passare un maestro di scuola.",
+          "es": "pasa por allí un maestro de escuela.",
           "desde": 35.47,
           "hasta": 37.76
         },
         {
           "t": "- Aiuto, aiuto! - grida quel che annega.",
+          "es": "—¡Ayuda, ayuda! —grita el que se está ahogando.",
           "desde": 37.76,
           "hasta": 40.64
         },
         {
           "t": "Il maestro si ferma, e a lui che prega,",
+          "es": "El maestro se detiene y al que suplica,",
           "desde": 40.64,
           "hasta": 42.96
         },
         {
           "t": "con una voce burbera e nasale,",
+          "es": "con una voz malhumorada y nasal,",
           "desde": 42.96,
           "hasta": 45.01
         },
         {
           "t": "gli somministra questa paternale:",
+          "es": "le suelta este sermón:",
           "desde": 45.01,
           "hasta": 47.23
         },
         {
           "t": "- Ah scimunito, ah sciocco, ah babbuasso!",
+          "es": "—¡Ah, tonto, necio, cabeza hueca!",
           "desde": 47.23,
           "hasta": 49.98
         },
         {
           "t": "Guarda dove si caccia il satanasso.",
+          "es": "Mira dónde se mete el muy diablillo.",
           "desde": 51.35,
           "hasta": 53.68
         },
         {
           "t": "Andate pure a prender dell’affanno",
+          "es": "¡Vayan a pasar preocupaciones",
           "desde": 54.43,
           "hasta": 54.47
         },
         {
           "t": "per questi tristi, oh sì, che vi faranno",
+          "es": "por estos malcriados, sí, que los harán",
           "desde": 55.83,
           "hasta": 58.82
         },
         {
           "t": "morir tisici! ah poveri parenti",
+          "es": "morir de angustia! ¡Ah, pobres padres",
           "desde": 58.82,
           "hasta": 61.43
         },
         {
           "t": "a cui tocca di questi malviventi!",
+          "es": "a los que les tocan estos malhechores!",
           "desde": 61.43,
           "hasta": 63.93
         },
         {
           "t": "Ah i tempi tristi, oh i figli traditori... -.",
+          "es": "¡Ah, qué tiempos tan tristes, qué hijos tan ingratos…!",
           "desde": 63.93,
           "hasta": 67.43
         },
         {
           "t": "E quando ebbe finito, il tirò fuori.",
+          "es": "Y cuando terminó, lo sacó del agua.",
           "desde": 67.43,
           "hasta": 69.51
         },
         {
           "t": "Quanti non sono al mondo altri pedanti",
+          "es": "¡Cuántos otros pedantes hay en el mundo,",
           "desde": 69.92,
           "hasta": 72.53
         },
         {
           "t": "e brontoloni e critici ignoranti,",
+          "es": "y gruñones y críticos ignorantes,",
           "desde": 72.53,
           "hasta": 75.15
         },
         {
           "t": "razza dotta più in chiacchiere che in scienze,",
+          "es": "gente instruida más en charlas que en ciencias,",
           "desde": 75.15,
           "hasta": 77.24
         },
         {
           "t": "che Dio conserva a nostra dannazione!",
+          "es": "que Dios conserva para nuestra desgracia!",
           "desde": 77.24,
           "hasta": 79.9
         },
         {
           "t": "In ogni cosa, a torto od a ragione,",
+          "es": "En todo, tengan razón o no,",
           "desde": 79.9,
           "hasta": 81.91
         },
         {
           "t": "bisogna ch’essi sputino sentenze.",
+          "es": "necesitan soltar sus sentencias.",
           "desde": 81.98,
           "hasta": 84.18
         },
         {
           "t": "Prima di pena tirami, se puoi,",
+          "es": "Primero sácame del apuro, si puedes;",
           "desde": 84.18,
           "hasta": 86.36
         },
         {
           "t": "il bel discorso lo udiremo poi.",
+          "es": "el hermoso discurso lo escucharemos después.",
           "desde": 86.65,
           "hasta": 89.26
         }
@@ -3123,81 +3702,97 @@
       "renglones": [
         {
           "t": "Razzolando, una Gallina",
+          "es": "Escarbando en la tierra, una Gallina",
           "desde": 17.38,
           "hasta": 19.03
         },
         {
           "t": "una Perla ritrovò,",
+          "es": "encontró una Perla,",
           "desde": 19.03,
           "hasta": 20.96
         },
         {
           "t": "una perla vera e fina",
+          "es": "una perla auténtica y fina",
           "desde": 20.96,
           "hasta": 22.03
         },
         {
           "t": "che all’orefice portò,",
+          "es": "que llevó al joyero,",
           "desde": 22.36,
           "hasta": 24.08
         },
         {
           "t": "giudicando con ragione",
+          "es": "pensando con razón",
           "desde": 24.14,
           "hasta": 25.76
         },
         {
           "t": "che una perla alla fin fine",
+          "es": "que una perla, al fin y al cabo,",
           "desde": 25.76,
           "hasta": 27.76
         },
         {
           "t": "non è poi quel tal boccone",
+          "es": "no es precisamente el bocado",
           "desde": 27.76,
           "hasta": 29.7
         },
         {
           "t": "che conviene alle galline.",
+          "es": "que les conviene a las gallinas.",
           "desde": 29.7,
           "hasta": 31.85
         },
         {
           "t": "Tal e qual quell’ignorante,",
+          "es": "Igual que aquel ignorante",
           "desde": 32.32,
           "hasta": 33.96
         },
         {
           "t": "che uno scritto ereditò,",
+          "es": "que heredó un escrito",
           "desde": 33.96,
           "hasta": 35.63
         },
         {
           "t": "di buon cuor con un sonante",
+          "es": "y de buena gana por un sonante",
           "desde": 35.63,
           "hasta": 37.87
         },
         {
           "t": "ducatone barattò,",
+          "es": "ducado de oro lo cambió,",
           "desde": 37.87,
           "hasta": 39.82
         },
         {
           "t": "giudicando con ragione,",
+          "es": "pensando con razón,",
           "desde": 39.82,
           "hasta": 41.6
         },
         {
           "t": "anche lui, che all’occorrenza",
+          "es": "él también, que a la hora de necesitarlo,",
           "desde": 41.6,
           "hasta": 44.12
         },
         {
           "t": "un sonante ducatone",
+          "es": "un sonante ducado de oro",
           "desde": 44.12,
           "hasta": 45.5
         },
         {
           "t": "vale tutta la sapienza.",
+          "es": "vale tanto como toda la sabiduría.",
           "desde": 45.5,
           "hasta": 47.12
         }
@@ -3214,181 +3809,217 @@
       "renglones": [
         {
           "t": "Era sorta fra l’Api e i Calabroni",
+          "es": "Había surgido entre las Abejas y los Avispones",
           "desde": 14.92,
           "hasta": 18.06
         },
         {
           "t": "per un favo di miel una gran lite,",
+          "es": "una gran disputa por un panal de miel,",
           "desde": 18.06,
           "hasta": 21.01
         },
         {
           "t": "di cui volevano essere padroni",
+          "es": "del que querían ser dueños",
           "desde": 21.01,
           "hasta": 22.75
         },
         {
           "t": "d’ambo le parti e con furore tale,",
+          "es": "ambos bandos, y con tanta furia,",
           "desde": 23.21,
           "hasta": 24.66
         },
         {
           "t": "che infine il grande affare",
+          "es": "que al final el gran asunto",
           "desde": 24.66,
           "hasta": 26.42
         },
         {
           "t": "d’una Vespa fu tratto al tribunale.",
+          "es": "fue llevado al tribunal de una Avispa.",
           "desde": 26.42,
           "hasta": 28.88
         },
         {
           "t": "La Vespa non sapea che giudicare.",
+          "es": "La Avispa no sabía qué decidir.",
           "desde": 29.34,
           "hasta": 31.74
         },
         {
           "t": "Intorno al miel alcuni testimoni",
+          "es": "Alrededor de la miel, unos testigos",
           "desde": 31.74,
           "hasta": 34.92
         },
         {
           "t": "dicean d’aver veduto bestie alate",
+          "es": "afirmaban haber visto animales alados,",
           "desde": 35.54,
           "hasta": 36.32
         },
         {
           "t": "giallo-nere, ronzanti e fusolate,",
+          "es": "amarillos y negros, zumbantes y alargados,",
           "desde": 38.9,
           "hasta": 40.94
         },
         {
           "t": "ma in queste condizioni",
+          "es": "pero con esas características",
           "desde": 40.94,
           "hasta": 42.77
         },
         {
           "t": "potevan esser api e calabroni.",
+          "es": "podían ser abejas o avispones.",
           "desde": 44.04,
           "hasta": 45.32
         },
         {
           "t": "Torna la Vespa allora a investigare,",
+          "es": "La Avispa vuelve entonces a investigar,",
           "desde": 45.34,
           "hasta": 47.66
         },
         {
           "t": "interroga un intero formicaio,",
+          "es": "interroga a todo un hormiguero,",
           "desde": 47.66,
           "hasta": 49.96
         },
         {
           "t": "ma le cose non restano più chiare.",
+          "es": "pero las cosas no quedan más claras.",
           "desde": 49.96,
           "hasta": 52.74
         },
         {
           "t": "Allor disse una Pecchia: - O non vi pare",
+          "es": "Entonces dijo una Abeja: —¿No les parece",
           "desde": 53.19,
           "hasta": 55.53
         },
         {
           "t": "che duri già da un pezzo questo guaio?",
+          "es": "que este problema ya dura demasiado?",
           "desde": 55.53,
           "hasta": 58.03
         },
         {
           "t": "Il miele va in malora e a danno nostro;",
+          "es": "La miel se echa a perder para perjuicio nuestro,",
           "desde": 58.03,
           "hasta": 61.39
         },
         {
           "t": "ché mentre noi spendiamo in bollo e in tassa,",
+          "es": "porque mientras gastamos en sellos e impuestos,",
           "desde": 61.39,
           "hasta": 63.99
         },
         {
           "t": "in carta, in procedura ed in inchiostro,",
+          "es": "en papel, trámites y tinta,",
           "desde": 63.99,
           "hasta": 64.75
         },
         {
           "t": "del nostro miel è il giudice che ingrassa.",
+          "es": "con nuestra miel es el juez quien engorda.",
           "desde": 66.42,
           "hasta": 69.23
         },
         {
           "t": "Andiam invece ed api e calabroni",
+          "es": "Vayamos en cambio, abejas y avispones,",
           "desde": 69.91,
           "hasta": 71.72
         },
         {
           "t": "a lavorar nell’orto,",
+          "es": "a trabajar en el huerto,",
           "desde": 71.72,
           "hasta": 73.24
         },
         {
           "t": "e le case ed i favi più ben fatti",
+          "es": "y las casas y panales mejor hechos",
           "desde": 73.24,
           "hasta": 75.47
         },
         {
           "t": "indicheranno la ragione e il torto -.",
+          "es": "mostrarán quién tiene razón y quién no.",
           "desde": 75.47,
           "hasta": 77.59
         },
         {
           "t": "Naturalmente dissero di no",
+          "es": "Naturalmente dijeron que no",
           "desde": 77.88,
           "hasta": 80.37
         },
         {
           "t": "i Calabroni, e il miele",
+          "es": "los Avispones, y la miel",
           "desde": 80.37,
           "hasta": 82.27
         },
         {
           "t": "alle Pecchie la Vespa giudicò.",
+          "es": "a las Abejas se la adjudicó la Avispa.",
           "desde": 82.27,
           "hasta": 84.32
         },
         {
           "t": "Magari si facesse ogni processo,",
+          "es": "¡Ojalá se hiciera cada juicio",
           "desde": 84.32,
           "hasta": 86.79
         },
         {
           "t": "come dicon che facciano in Turchia,",
+          "es": "como dicen que los hacen en Turquía,",
           "desde": 86.79,
           "hasta": 88.87
         },
         {
           "t": "senza tutta la lunga litania",
+          "es": "sin toda la larga lista",
           "desde": 89.92,
           "hasta": 91.93
         },
         {
           "t": "di spese e ciarle inutili d’adesso!",
+          "es": "de gastos y charlas inútiles de hoy!",
           "desde": 91.93,
           "hasta": 94.12
         },
         {
           "t": "Il buon senso val più di tutti quanti",
+          "es": "El sentido común vale más que todos",
           "desde": 94.12,
           "hasta": 97.02
         },
         {
           "t": "i codici, o, sofferto strazi e croci,",
+          "es": "los códigos o, después de sufrir tormentos y penas,",
           "desde": 97.02,
           "hasta": 99.92
         },
         {
           "t": "il giudice di solito ha le noci,",
+          "es": "el juez suele quedarse con las nueces,",
           "desde": 99.92,
           "hasta": 102.63
         },
         {
           "t": "e non restan che i gusci ai litiganti.",
+          "es": "y a los que pleitean solo les quedan las cáscaras.",
           "desde": 102.63,
           "hasta": 105.94
         }
@@ -3405,156 +4036,187 @@
       "renglones": [
         {
           "t": "Disse la Quercia ad una Canna un giorno:",
+          "es": "Le dijo el Roble a una Caña un día:",
           "desde": 15.0,
           "hasta": 19.12
         },
         {
           "t": "- Infelice nel mondo è il tuo destino:",
+          "es": "—Desdichado es tu destino en el mundo:",
           "desde": 19.12,
           "hasta": 21.04
         },
         {
           "t": "non ti si posa addosso un uccellino,",
+          "es": "no se posa sobre ti un pajarito,",
           "desde": 21.04,
           "hasta": 24.0
         },
         {
           "t": "né un soffio d’aria ti svolazza intorno,",
+          "es": "ni sopla a tu alrededor una brisa,",
           "desde": 24.0,
           "hasta": 26.26
         },
         {
           "t": "che tu non abbia ad abbassar la testa.",
+          "es": "sin que tengas que bajar la cabeza.",
           "desde": 26.26,
           "hasta": 28.81
         },
         {
           "t": "Guarda me, che gigante a un monte eguale,",
+          "es": "Mírame a mí, que, gigante como una montaña,",
           "desde": 28.81,
           "hasta": 31.6
         },
         {
           "t": "non solo innalzo contro il sol la cresta,",
+          "es": "no solo levanto hacia el sol mi copa,",
           "desde": 32.27,
           "hasta": 35.27
         },
         {
           "t": "ma sfido il temporale.",
+          "es": "sino que desafío la tormenta.",
           "desde": 35.27,
           "hasta": 36.89
         },
         {
           "t": "Per te sembra tempesta ogni sospiro,",
+          "es": "Para ti, cada suspiro parece una tormenta;",
           "desde": 36.89,
           "hasta": 39.4
         },
         {
           "t": "un sospiro a me sembra ogni tempesta.",
+          "es": "a mí cada tormenta me parece un suspiro.",
           "desde": 39.4,
           "hasta": 42.09
         },
         {
           "t": "Pazienza ancor, se concedesse il Cielo",
+          "es": "Al menos sería soportable si el Cielo permitiera",
           "desde": 42.09,
           "hasta": 45.31
         },
         {
           "t": "che voi nasceste all’ombra mia sicura:",
+          "es": "que ustedes nacieran bajo mi sombra segura;",
           "desde": 45.31,
           "hasta": 47.72
         },
         {
           "t": "ma vuole la natura",
+          "es": "pero la naturaleza quiere",
           "desde": 47.72,
           "hasta": 49.03
         },
         {
           "t": "farvi nascer di solito alla riva",
+          "es": "que nazcan por lo general en la orilla",
           "desde": 49.03,
           "hasta": 50.09
         },
         {
           "t": "delle paludi, in mezzo ai venti e al gelo.",
+          "es": "de los pantanos, entre los vientos y el hielo.",
           "desde": 50.72,
           "hasta": 53.33
         },
         {
           "t": "- La tua pietà capisco che deriva",
+          "es": "—Entiendo que tu compasión nace",
           "desde": 53.43,
           "hasta": 55.83
         },
         {
           "t": "da buon cuore, - rispose a lei la Canna. -",
+          "es": "de un buen corazón —le respondió la Caña—.",
           "desde": 55.83,
           "hasta": 58.47
         },
         {
           "t": "Il vento che mi affanna",
+          "es": "El viento que me castiga",
           "desde": 58.47,
           "hasta": 60.25
         },
         {
           "t": "mi può piegar, non farmi troppo male,",
+          "es": "puede doblarme, pero no hacerme mucho daño,",
           "desde": 60.25,
           "hasta": 63.3
         },
         {
           "t": "ciò che non sempre anche alle querce arriva.",
+          "es": "algo que no siempre les sucede también a los robles.",
           "desde": 63.8,
           "hasta": 65.63
         },
         {
           "t": "Tu sei forte, ma chi fino a dimani",
+          "es": "Tú eres fuerte, pero ¿quién hasta mañana",
           "desde": 65.63,
           "hasta": 67.89
         },
         {
           "t": "può garantirti il legno della schiena? -",
+          "es": "puede garantizarte la madera de tu espalda?",
           "desde": 67.89,
           "hasta": 70.87
         },
         {
           "t": "E detto questo appena,",
+          "es": "Y apenas dijo esto,",
           "desde": 70.87,
           "hasta": 72.41
         },
         {
           "t": "il più forte scoppiò degli uragani,",
+          "es": "estalló el más fuerte de los huracanes,",
           "desde": 72.41,
           "hasta": 74.91
         },
         {
           "t": "come il polo non soffia mai l’uguale.",
+          "es": "como jamás sopla otro igual desde el polo.",
           "desde": 74.91,
           "hasta": 77.7
         },
         {
           "t": "La molle Canna piegasi,",
+          "es": "La flexible Caña se dobla,",
           "desde": 77.7,
           "hasta": 79.84
         },
         {
           "t": "e resiste la Quercia anche ai più forti",
+          "es": "y el Roble resiste hasta los más fuertes",
           "desde": 79.84,
           "hasta": 82.07
         },
         {
           "t": "colpi del vento, per un po’, ma infine",
+          "es": "golpes del viento, por un rato, pero al final",
           "desde": 82.07,
           "hasta": 85.48
         },
         {
           "t": "sradica il vento il tronco,",
+          "es": "el viento arranca de raíz el tronco,",
           "desde": 85.48,
           "hasta": 87.9
         },
         {
           "t": "che mandava le foglie al ciel vicine,",
+          "es": "que llevaba sus hojas cerca del cielo",
           "desde": 87.9,
           "hasta": 90.2
         },
         {
           "t": "e le barbe nel Regno imo dei morti.",
+          "es": "y sus raíces al reino profundo de los muertos.",
           "desde": 90.2,
           "hasta": 93.68
         }

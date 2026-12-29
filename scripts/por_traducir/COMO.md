@@ -1,9 +1,12 @@
 # Cómo se traducen Pinocchio y las fábulas
 
-Son las dos únicas colecciones de Escuchar sin castellano: 3.544 renglones.
+Eran las dos únicas colecciones de Escuchar sin castellano: 3.544 renglones.
 Las dos novelas lo tienen porque el texto salió de `racconti.json`, que vino
-traducido de entrada. Pinocchio y las fábulas salieron de Wikisource, en
-italiano y nada más.
+traducido de entrada; estas dos salieron de Wikisource, en italiano y nada
+más.
+
+**Las 22 fábulas ya están.** Las tradujo ChatGPT renglón por renglón y están
+en `favole.json`. Lo que queda es Pinocchio: 36 capítulos, 2.882 renglones.
 
 ## Dónde están
 
@@ -13,12 +16,14 @@ al chat:
 
 https://github.com/gmatiascr62/tukyliano/tree/main/scripts/por_traducir
 
-Es un capítulo (o una fábula) por archivo, con los renglones numerados:
+Es un capítulo por archivo, con los renglones numerados:
 
 - `pinocchio-01.txt` … `pinocchio-36.txt` — 2.882 renglones
-- `favole-01.txt` … `favole-22.txt` — 662 renglones
 
 El número del archivo es el del capítulo: `pinocchio-07.txt` es el capítulo 7.
+Lo que ya está traducido no queda acá: los archivos de las fábulas se
+borraron al meterlas en el catálogo, así que lo que se ve en esta carpeta es
+exactamente lo que falta.
 
 Se pueden hacer de a uno y en cualquier orden. No hace falta terminarlos todos
 para que sirvan: cada capítulo traducido se puede poner solo.
@@ -57,7 +62,22 @@ El texto que conteste, tal cual, así:
 ```
 
 Se puede pegar en el chat o guardarlo como archivo. Lo que importa es que
-estén todos los números y que sean los mismos que en el archivo de entrada:
-eso se verifica antes de meterlo en el catálogo. Un renglón de menos corre
-todos los que siguen, y el texto quedaría diciendo una cosa mientras la voz
-dice otra.
+estén todos los números y que sean los mismos que en el archivo de entrada.
+Un renglón de menos corre todos los que siguen, y el texto quedaría diciendo
+una cosa mientras la voz dice otra.
+
+## Qué pasa después
+
+Los archivos que vuelven se dejan en `scripts/traducidos/`, con el mismo
+nombre que los de acá, y los mete en el catálogo:
+
+    python3 scripts/poner_traduccion.py pinocchio
+
+Compara número por número contra el catálogo antes de escribir y, si falta
+uno, sobra uno o quedó vacío, no escribe nada y dice cuál. Los capítulos que
+todavía no estén se saltean, así que se puede correr con tres hechos y volver
+a correrlo cuando haya diez.
+
+Una vez puestos, los `.txt` —el de acá y el traducido— se borran: el catálogo
+pasa a ser el único lugar donde vive esa traducción, y así no hay dos copias
+que puedan decir cosas distintas.
