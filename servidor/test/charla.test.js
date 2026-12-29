@@ -79,11 +79,17 @@ test('le da el formato de la corrección', () => {
   assert.ok(promptDeTuky.includes('Volevi dire:'));
 });
 
-test('son tres cosas y nada más', () => {
+test('no crece sin que alguien lo decida', () => {
   // Cada línea de más es una con la que el modelo se puede confundir. Este
   // test está para que no vuelvan a crecer sin que nadie lo decida.
+  //
+  // Estaba en 7 y pasó a 9: entraron dos reglas que el modelo necesitaba
+  // —escribir todo en italiano y no contestarse sus propias preguntas—,
+  // las dos con una charla de Matías como prueba de que sin ellas falla.
+  // Subirlo es una decisión, no un descuido: si hace falta subirlo otra
+  // vez, que sea con el mismo tipo de evidencia.
   const renglones = promptDeTuky.split('\n').filter((r) => r.trim() !== '');
-  assert.ok(renglones.length <= 7, `son ${renglones.length} renglones`);
+  assert.ok(renglones.length <= 9, `son ${renglones.length} renglones`);
 });
 
 test('no hay ninguna clave pegada en el código', () => {
@@ -143,6 +149,30 @@ test('la corrección va entera en italiano, en las dos escenas', () => {
   for (const prompt of [promptDelBar, promptDeTuky]) {
     assert.ok(prompt.includes('entero en italiano'));
   }
+});
+
+test('la respuesta entera va en italiano, no sólo el principio', () => {
+  // "Contestá siempre en italiano simple" no alcanzaba. Tuky contestaba
+  // "Bene, grazie. E tu, come stai? ¿Qué te gusta hacer en tu tiempo
+  // libre?": la primera frase en italiano y la pregunta del final en
+  // castellano. El contagio entra justo ahí, porque "terminá con una
+  // pregunta" está escrito en castellano y pegado a donde va la pregunta.
+  //
+  // Por eso se nombran las tres partes en vez de decirlo una vez al pasar.
+  assert.ok(promptDeTuky.includes('Todo en italiano'));
+  assert.ok(promptDeTuky.includes('la pregunta del final'));
+
+  // Y la excepción, que no se puede perder: el renglón "Hai scritto:" SÍ
+  // va en castellano, así que una prohibición a secas lo rompería.
+  assert.ok(promptDeTuky.includes('salvo el renglón'));
+  assert.ok(promptDeTuky.includes('Hai scritto'));
+});
+
+test('Tuky no se contesta sus propias preguntas', () => {
+  // Tuky preguntó "Sei mai stato in Italia?", el alumno saludó, y Tuky
+  // respondió "No, nunca he estado en Italia". El barista ya tenía "Las
+  // frases del cliente las escribe él, no vos" y acá faltaba.
+  assert.ok(promptDeTuky.includes('las contesta el alumno'));
 });
 
 test('la frase equivocada se traduce literal, aunque suene mal', () => {
