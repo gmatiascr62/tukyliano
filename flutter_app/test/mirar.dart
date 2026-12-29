@@ -24,7 +24,6 @@ import 'package:tukyliano/pantallas/pantalla_particella.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:tukyliano/datos/progreso.dart';
-import 'package:tukyliano/datos/repositorio_diccionario.dart';
 import 'package:tukyliano/datos/repositorio_frases.dart';
 import 'package:tukyliano/datos/descargas.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
@@ -295,10 +294,6 @@ RepositorioLecturas _elCatalogoDeVerdad({
 
 /// Un diccionario chiquito. El de verdad son 770 KB y para una foto no hace
 /// falta: leerlo entero acá hace que la pantalla no termine de cargar nunca.
-RepositorioDiccionario _diccionarioChico() => RepositorioDiccionario(
-  leerAsset: (_) async => '{"version":1,"it":{},"es":{}}',
-);
-
 /// Descargas de mentira para la foto: con las tres primeras ya bajadas, que
 /// es como se ve la pantalla después de usarla un rato.
 DescargasFalsas _descargasDeMentira() => DescargasFalsas(
@@ -608,7 +603,6 @@ void main() {
               repositorio: _elCatalogoDeVerdad(),
               descargas: _descargasDeMentira(),
               reproductor: reproductor,
-              diccionario: _diccionarioChico(),
             ),
           ),
           despuesDeAbrir: (t) async {
@@ -628,7 +622,6 @@ void main() {
               repositorio: _elCatalogoDeVerdad(),
               descargas: _descargasDeMentira(),
               reproductor: ReproductorFalso(),
-              diccionario: _diccionarioChico(),
             ),
           ),
         );
@@ -645,7 +638,6 @@ void main() {
               ),
               descargas: _descargasDeMentira(),
               reproductor: ReproductorFalso(),
-              diccionario: _diccionarioChico(),
             ),
           ),
         );
@@ -666,7 +658,6 @@ void main() {
               ),
               descargas: _descargasDeMentira(),
               reproductor: conTitulo,
-              diccionario: _diccionarioChico(),
             ),
           ),
           despuesDeAbrir: (t) async {

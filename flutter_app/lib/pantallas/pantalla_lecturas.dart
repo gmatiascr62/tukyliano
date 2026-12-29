@@ -1,11 +1,8 @@
 import 'package:flutter/material.dart';
 
-import '../datos/buscador_de_palabras.dart';
 import '../datos/descargas.dart';
 import '../datos/reproductor.dart';
-import '../datos/repositorio_diccionario.dart';
 import '../datos/repositorio_lecturas.dart';
-import '../modelos/diccionario.dart';
 import '../modelos/lectura.dart';
 import '../tema.dart';
 import 'pantalla_una_lectura.dart';
@@ -28,18 +25,11 @@ class PantallaLecturas extends StatefulWidget {
     this.repositorio,
     this.descargas,
     this.reproductor,
-    this.diccionario,
-    this.buscador,
   });
 
   final RepositorioLecturas? repositorio;
   final Descargas? descargas;
   final Reproductor? reproductor;
-  final RepositorioDiccionario? diccionario;
-
-  /// Quién busca las palabras que el diccionario no tiene. Se le pasa a la
-  /// pantalla de la fábula, que es donde se tocan.
-  final BuscadorDePalabras? buscador;
 
   @override
   State<PantallaLecturas> createState() => _PantallaLecturasState();
@@ -51,13 +41,6 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
   late final Descargas _descargas = widget.descargas ?? DescargasEnElCelular();
   late final Reproductor _reproductor =
       widget.reproductor ?? ReproductorDeVerdad();
-  late final RepositorioDiccionario _diccionario =
-      widget.diccionario ?? RepositorioDiccionario();
-
-  /// El diccionario se carga aparte y sin frenar nada: son 770 KB y para ver
-  /// la lista no hace falta.
-  Diccionario _elDiccionario = const Diccionario();
-
   /// Cuál está abierta, con su texto. Null cuando se ve la lista.
   Lectura? _abierta;
 
@@ -81,13 +64,6 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
   void initState() {
     super.initState();
     _arrancar();
-    _prepararDiccionario();
-  }
-
-  Future<void> _prepararDiccionario() async {
-    final diccionario = await _diccionario.cargar();
-    if (!mounted) return;
-    setState(() => _elDiccionario = diccionario);
   }
 
   @override
@@ -193,9 +169,7 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
         lectura: abierta,
         ruta: _rutaAbierta,
         reproductor: _reproductor,
-        diccionario: _elDiccionario,
         deQuien: _catalogo.deQuien,
-        buscador: widget.buscador,
         alVolver: () => _cerrarLaFavola(abierta),
       );
     }
