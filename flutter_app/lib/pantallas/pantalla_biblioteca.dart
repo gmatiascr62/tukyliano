@@ -1,0 +1,507 @@
+import 'package:flutter/material.dart';
+
+import '../datos/reproductor.dart';
+import '../datos/repositorio_lecturas.dart';
+import '../datos/repositorio_podcast.dart';
+import '../datos/repositorio_racconti.dart';
+import '../datos/voz.dart';
+import '../modelos/lectura.dart';
+import '../modelos/novela.dart';
+import '../modelos/racconto.dart';
+import '../tema.dart';
+import '../widgets/pastilla.dart';
+import '../widgets/tarjeta_biblioteca.dart';
+import 'pantalla_lecturas.dart';
+import 'pantalla_podcast.dart';
+import 'pantalla_racconti.dart';
+
+/// Las tapas de las dos colecciones que no son novelas.
+///
+/// Son constantes y no literales sueltos porque hay un test que recorre
+/// assets/racconti/ buscando fotos que no use nadie: un archivo que sobra
+/// pesa en el APK para nada. Para que ese test las cuente como usadas
+/// tiene que poder nombrarlas.
+const String tapaDeLasFavole = 'favole-tapa';
+const String tapaDelPodcast = 'podcast-tapa';
+
+/// Todo lo que hay para leer y escuchar, en un solo lugar.
+///
+/// Eran dos puertas en el mapa —Racconti y Escuchar— hasta que Matías las
+/// marcó en rojo y pidió unirlas. La división era "tiene audio grabado o
+/// no", que es una distinción del que lo armó y no del que lo usa, y
+/// encima no se sostenía: las dos novelas estaban de los dos lados.
+///
+/// Ahora hay un estante por tipo de cosa, que es como lo dibujó él:
+///
+/// **Racconti**: los catorce cuentos cortos. Trece frases, una escena,
+/// se terminan de un saque. No tienen voz grabada —los lee el motor del
+/// celular— y son los únicos que no hay que bajar.
+///
+/// **Novelas**: Tuky, Ferrante y Pinocchio. Historias largas partidas en
+/// capítulos, con audio y con el castellano debajo de cada renglón.
+///
+/// **Favole**: las de La Fontaine, leídas por voluntarios de LibriVox.
+/// Verso del siglo XIX, con la palabra cortada para que entre en el metro:
+/// suenan más difíciles que Pinocchio aunque duren un minuto.
+///
+/// **Podcast**: episodios escritos y grabados para la app.
+///
+/// «Todo» los muestra a los cuatro, cada uno en una fila que se corre de
+/// costado; cada pastilla abre uno solo, entero.
+enum EnLaBiblioteca {
+  todo('Todo'),
+  racconti('Racconti'),
+  novelas('Novelas'),
+  favole('Favole'),
+  podcast('Podcast');
+
+  const EnLaBiblioteca(this.nombre);
+
+  /// Lo que dice la pastilla.
+  final String nombre;
+}
+
+class PantallaBiblioteca extends StatefulWidget {
+  const PantallaBiblioteca({
+    super.key,
+    this.reproductor,
+    this.voz,
+    this.repositorioRacconti,
+    this.repositorioPodcast,
+    this.repositorioFavole,
+    this.bloqueados = const {},
+    this.empezarEn = EnLaBiblioteca.todo,
+  });
+
+  final Reproductor? reproductor;
+
+  /// Lo que necesitan los racconti, que no tienen audio grabado: los lee el
+  /// motor de voz del celular.
+  final Voz? voz;
+  final RepositorioRacconti? repositorioRacconti;
+
+  /// Los otros dos catálogos los lee la portada para armar sus filas, así
+  /// que se cargan acá y se pasan hechos.
+  final RepositorioPodcast? repositorioPodcast;
+  final RepositorioLecturas? repositorioFavole;
+
+  /// Los cuentos todavía cerrados, del id al motivo. Viene de afuera porque
+  /// quien sabe qué prueba se aprobó es el camino.
+  final Map<String, String> bloqueados;
+
+  final EnLaBiblioteca empezarEn;
+
+  @override
+  State<PantallaBiblioteca> createState() => _PantallaBibliotecaState();
+}
+
+class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
+  late EnLaBiblioteca _cual = widget.empezarEn;
+
+  /// La novela abierta, cuando se entró a una desde el estante. Null
+  /// mientras se ven las tapas.
+  Novela? _novela;
+
+  late final RepositorioRacconti _racconti =
+      widget.repositorioRacconti ?? RepositorioRacconti();
+  late final RepositorioPodcast _podcast =
+      widget.repositorioPodcast ?? RepositorioPodcast();
+  late final RepositorioLecturas _favole = widget.repositorioFavole ??
+      RepositorioLecturas(archivo: 'assets/favole.json', clave: 'favole');
+
+  List<Obra> _cuentos = const [];
+  List<Lectura> _fabulas = const [];
+  int _episodios = 0;
+  bool _cargando = true;
+
+  @override
+  void initState() {
+    super.initState();
+    _cargar();
+  }
+
+  /// Los tres catálogos que la portada necesita para armar sus filas.
+  ///
+  /// Pinocchio no está: pesa casi un mega y de él sólo hacía falta un
+  /// número, así que ese número vive en Novela y un test lo verifica.
+  Future<void> _cargar() async {
+    await _racconti.cargar();
+    final fabulas = await _favole.cargar();
+    final podcast = await _podcast.cargar();
+    if (!mounted) return;
+    setState(() {
+      _cuentos = [
+        for (final obra in _racconti.datos.obras)
+          if (!obra.tieneCapitulos) obra,
+      ];
+      _fabulas = fabulas.lecturas;
+      _episodios = podcast.episodios.length;
+      _cargando = false;
+    });
+  }
+
+  void _irA(EnLaBiblioteca cual) => setState(() {
+        _cual = cual;
+        _novela = null;
+      });
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const SizedBox(height: 6),
+        // No entran todas en un celular, así que la fila se deja correr de
+        // costado en vez de apretarlas.
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            children: [
+              for (final cual in EnLaBiblioteca.values) ...[
+                Pastilla(
+                  texto: cual.nombre,
+                  activa: _cual == cual,
+                  alTocar: () => _irA(cual),
+                ),
+                if (cual != EnLaBiblioteca.values.last)
+                  const SizedBox(width: 8),
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(height: 6),
+        Expanded(child: _adentro()),
+      ],
+    );
+  }
+
+  Widget _adentro() {
+    // Una novela abierta manda sobre la pastilla: se entró a sus capítulos
+    // y de ahí se sale con la flecha, no cambiando de estante.
+    final novela = _novela;
+    if (novela != null) {
+      return _LosCapitulos(
+        novela: novela,
+        reproductor: widget.reproductor,
+        alVolver: () => setState(() => _novela = null),
+      );
+    }
+
+    return switch (_cual) {
+      EnLaBiblioteca.todo => _cargando
+          ? const _Cargando()
+          : _Portada(
+              cuentos: _cuentos,
+              bloqueados: widget.bloqueados,
+              fabulas: _fabulas,
+              episodios: _episodios,
+              alVerTodo: _irA,
+              alAbrirCuento: (_) => _irA(EnLaBiblioteca.racconti),
+              alAbrirNovela: (cual) => setState(() => _novela = cual),
+            ),
+      EnLaBiblioteca.racconti => PantallaRacconti(
+          key: const ValueKey('racconti'),
+          repositorio: _racconti,
+          voz: widget.voz,
+          bloqueados: widget.bloqueados,
+          soloCuentosSueltos: true,
+        ),
+      EnLaBiblioteca.novelas => _ElEstanteDeNovelas(
+          alAbrir: (cual) => setState(() => _novela = cual),
+        ),
+      EnLaBiblioteca.favole => PantallaLecturas(
+          key: const ValueKey('favole'),
+          repositorio: _favole,
+          reproductor: widget.reproductor,
+        ),
+      EnLaBiblioteca.podcast => PantallaPodcast(
+          key: const ValueKey('podcast'),
+          reproductor: widget.reproductor,
+        ),
+    };
+  }
+}
+
+class _Cargando extends StatelessWidget {
+  const _Cargando();
+
+  @override
+  Widget build(BuildContext context) => const Center(
+        child: Text(
+          'Cargando la biblioteca...',
+          style: TextStyle(fontSize: 16, color: Tema.textoTenue),
+        ),
+      );
+}
+
+/// Los capítulos de una novela, que son una lectura como cualquier otra.
+class _LosCapitulos extends StatelessWidget {
+  const _LosCapitulos({
+    required this.novela,
+    required this.reproductor,
+    required this.alVolver,
+  });
+
+  final Novela novela;
+  final Reproductor? reproductor;
+  final VoidCallback alVolver;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(4, 0, 16, 0),
+          child: Row(
+            children: [
+              IconButton(
+                onPressed: alVolver,
+                icon: const Icon(Icons.arrow_back),
+                tooltip: 'Volver a las novelas',
+              ),
+              Expanded(
+                child: Text(
+                  novela.titulo,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                    color: Tema.titulo,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        Expanded(
+          child: PantallaLecturas(
+            key: ValueKey(novela.name),
+            repositorio: RepositorioLecturas(
+              archivo: novela.archivo,
+              clave: novela.clave,
+            ),
+            reproductor: reproductor,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Las tres tapas de las novelas, una abajo de la otra.
+class _ElEstanteDeNovelas extends StatelessWidget {
+  const _ElEstanteDeNovelas({required this.alAbrir});
+
+  final void Function(Novela) alAbrir;
+
+  @override
+  Widget build(BuildContext context) {
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(4, 8, 4, 20),
+      children: [
+        for (final novela in Novela.values)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 14),
+            child: TarjetaBiblioteca(
+              titulo: novela.titulo,
+              detalle: '${novela.enEspanol} · ${novela.capitulos} capítulos',
+              foto: novela.tapa,
+              dibujo: novela.dibujo,
+              seEscucha: true,
+              ancho: double.infinity,
+              alto: 170,
+              alTocar: () => alAbrir(novela),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+/// «Todo»: un estante por fila, cada uno corriéndose de costado.
+class _Portada extends StatelessWidget {
+  const _Portada({
+    required this.cuentos,
+    required this.bloqueados,
+    required this.fabulas,
+    required this.episodios,
+    required this.alVerTodo,
+    required this.alAbrirCuento,
+    required this.alAbrirNovela,
+  });
+
+  final List<Obra> cuentos;
+
+  /// Del id de la obra al motivo por el que todavía no se abre.
+  final Map<String, String> bloqueados;
+
+  final List<Lectura> fabulas;
+  final int episodios;
+  final void Function(EnLaBiblioteca) alVerTodo;
+  final void Function(Obra) alAbrirCuento;
+  final void Function(Novela) alAbrirNovela;
+
+  /// Cuántas tarjetas se ven antes de «Ver todos». Las demás están a un
+  /// toque: la fila es una vidriera, no la lista.
+  static const int _enLaVidriera = 8;
+
+  @override
+  Widget build(BuildContext context) {
+    return ListView(
+      padding: const EdgeInsets.only(bottom: 24),
+      children: [
+        const Padding(
+          padding: EdgeInsets.fromLTRB(4, 0, 16, 10),
+          child: Text(
+            'Aprendé italiano leyendo y escuchando.',
+            style: TextStyle(fontSize: 14, color: Tema.textoTenue),
+          ),
+        ),
+        _Estante(
+          titulo: 'Racconti',
+          verTodos: 'Ver todos',
+          alVerTodos: () => alVerTodo(EnLaBiblioteca.racconti),
+          tarjetas: [
+            for (final obra in cuentos.take(_enLaVidriera))
+              TarjetaBiblioteca(
+                titulo: obra.titulo,
+                detalle: bloqueados[obra.id] ??
+                    'Nivel ${obra.nivel} · ${obra.cuantasLineas} frasi',
+                foto: obra.fotoTapa,
+                dibujo: obra.imagen,
+                cerrado: bloqueados.containsKey(obra.id),
+                alTocar: () => alAbrirCuento(obra),
+              ),
+          ],
+        ),
+        _Estante(
+          titulo: 'Novelas',
+          verTodos: 'Ver todas',
+          alVerTodos: () => alVerTodo(EnLaBiblioteca.novelas),
+          tarjetas: [
+            for (final novela in Novela.values)
+              TarjetaBiblioteca(
+                titulo: novela.titulo,
+                detalle: '${novela.capitulos} capítulos',
+                foto: novela.tapa,
+                dibujo: novela.dibujo,
+                seEscucha: true,
+                alTocar: () => alAbrirNovela(novela),
+              ),
+          ],
+        ),
+        // Una tarjeta para las veintidós y no una por fábula. Hay una sola
+        // tapa —veintidós dibujos para veintidós poemas de un minuto serían
+        // seis megas adentro del APK—, y repetir la misma ocho veces en una
+        // fila se ve peor que no tenerla. La lista entera está a un toque.
+        if (fabulas.isNotEmpty)
+          _Estante(
+            titulo: 'Favole',
+            verTodos: 'Ver todas',
+            alVerTodos: () => alVerTodo(EnLaBiblioteca.favole),
+            tarjetas: [
+              TarjetaBiblioteca(
+                titulo: 'Favole di La Fontaine',
+                detalle: '${fabulas.length} fábulas en verso',
+                foto: tapaDeLasFavole,
+                seEscucha: true,
+                ancho: 260,
+                alTocar: () => alVerTodo(EnLaBiblioteca.favole),
+              ),
+            ],
+          ),
+        if (episodios > 0)
+          _Estante(
+            titulo: 'Podcast',
+            verTodos: 'Ver todos',
+            alVerTodos: () => alVerTodo(EnLaBiblioteca.podcast),
+            tarjetas: [
+              TarjetaBiblioteca(
+                titulo: 'Episodios de DueParole',
+                detalle: '$episodios episodios',
+                foto: tapaDelPodcast,
+                seEscucha: true,
+                ancho: 260,
+                alTocar: () => alVerTodo(EnLaBiblioteca.podcast),
+              ),
+            ],
+          ),
+      ],
+    );
+  }
+}
+
+/// Un estante: el título, «Ver todos» y la fila de tapas.
+class _Estante extends StatelessWidget {
+  const _Estante({
+    required this.titulo,
+    required this.verTodos,
+    required this.alVerTodos,
+    required this.tarjetas,
+  });
+
+  final String titulo;
+  final String verTodos;
+  final VoidCallback alVerTodos;
+  final List<Widget> tarjetas;
+
+  @override
+  Widget build(BuildContext context) {
+    if (tarjetas.isEmpty) return const SizedBox.shrink();
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(4, 4, 4, 8),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  titulo,
+                  style: const TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.w800,
+                    color: Tema.titulo,
+                  ),
+                ),
+              ),
+              TextButton(
+                onPressed: alVerTodos,
+                style: TextButton.styleFrom(
+                  foregroundColor: Tema.verdeOscuro,
+                  padding: const EdgeInsets.symmetric(horizontal: 8),
+                  minimumSize: const Size(0, 32),
+                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                ),
+                child: Text(
+                  verTodos,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsets.symmetric(horizontal: 4),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              for (final tarjeta in tarjetas) ...[
+                tarjeta,
+                if (tarjeta != tarjetas.last) const SizedBox(width: 12),
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(height: 18),
+      ],
+    );
+  }
+}

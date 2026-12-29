@@ -22,7 +22,15 @@ class PantallaRacconti extends StatefulWidget {
     this.voz,
     this.preferencias,
     this.bloqueados = const {},
+    this.soloCuentosSueltos = false,
   });
+
+  /// True deja afuera las novelas y muestra sólo los cuentos cortos.
+  ///
+  /// Las novelas tienen su propio estante en la Biblioteca, con el audio y
+  /// los capítulos. Acá quedarían dos veces, y encima la versión pobre:
+  /// sin voz grabada y sin los dibujos de cada escena.
+  final bool soloCuentosSueltos;
 
   /// Los cuentos todavía cerrados: del id al motivo, que se muestra en la
   /// tarjeta ("Se abre al pasar la prueba de Olbia").
@@ -88,7 +96,10 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
     final puedeHablar = await _voz.preparar();
     if (!mounted) return;
     setState(() {
-      _obras = _repositorio.datos.obras;
+      _obras = [
+        for (final obra in _repositorio.datos.obras)
+          if (!(widget.soloCuentosSueltos && obra.tieneCapitulos)) obra,
+      ];
       _puedeHablar = puedeHablar;
       _cargando = false;
     });

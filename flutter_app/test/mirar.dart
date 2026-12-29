@@ -39,8 +39,9 @@ import 'package:tukyliano/pantallas/pantalla_frases.dart';
 import 'package:tukyliano/logica/leccion.dart';
 import 'package:tukyliano/modelos/percorso.dart';
 import 'package:tukyliano/pantallas/pantalla_leccion.dart';
-import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
+import 'package:tukyliano/pantallas/pantalla_biblioteca.dart';
 import 'package:tukyliano/pantallas/pantalla_lecturas.dart';
+import 'package:tukyliano/datos/repositorio_podcast.dart';
 import 'package:tukyliano/datos/repositorio_racconti.dart';
 import 'package:tukyliano/pantallas/pantalla_racconti.dart';
 import 'package:tukyliano/pantallas/pantalla_radio.dart';
@@ -539,13 +540,21 @@ void main() {
           tester,
           cual,
           comoEnLaApp(
-            PantallaEscuchar(
+            PantallaBiblioteca(
               reproductor: ReproductorFalso(),
               voz: VozFalsa(),
               repositorioRacconti: RepositorioRacconti(
                 leerAsset: (ruta) async => File(ruta).readAsStringSync(),
                 cliente: MockClient((_) async => http.Response('', 404)),
                 carpeta: () async => null,
+              ),
+              repositorioPodcast: RepositorioPodcast(
+                leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+              ),
+              repositorioFavole: RepositorioLecturas(
+                leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+                archivo: 'assets/favole.json',
+                clave: 'favole',
               ),
             ),
           ),

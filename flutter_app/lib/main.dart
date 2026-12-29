@@ -30,7 +30,7 @@ import 'pantallas/pantalla_frases.dart';
 import 'pantallas/pantalla_gramatica.dart';
 import 'pantallas/pantalla_leccion.dart';
 import 'pantallas/pantalla_preposizioni.dart';
-import 'pantallas/pantalla_escuchar.dart';
+import 'pantallas/pantalla_biblioteca.dart';
 import 'pantallas/pantalla_radio.dart';
 import 'pantallas/pantalla_pronunciacion.dart';
 import 'pantallas/pantalla_quiz.dart';
@@ -672,7 +672,7 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
 
     switch (seccion) {
       case Seccion.biblioteca:
-        return PantallaEscuchar(
+        return PantallaBiblioteca(
           reproductor: _reproductor,
           repositorioRacconti: _racconti,
           voz: _voz,

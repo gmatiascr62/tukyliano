@@ -7,7 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
 import 'package:tukyliano/modelos/lectura.dart';
-import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
+import 'package:tukyliano/modelos/novela.dart';
 import 'package:tukyliano/pantallas/pantalla_una_lectura.dart';
 import 'package:tukyliano/tema.dart';
 
@@ -26,8 +26,8 @@ void main() {
   setUpAll(() async {
     catalogo = await RepositorioLecturas(
       leerAsset: (cual) async => File(cual).readAsStringSync(),
-      archivo: QueSeEscucha.tuky.archivo,
-      clave: QueSeEscucha.tuky.clave,
+      archivo: Novela.tuky.archivo,
+      clave: Novela.tuky.clave,
     ).cargar();
   });
 

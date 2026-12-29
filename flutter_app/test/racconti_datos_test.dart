@@ -7,7 +7,9 @@ import 'package:http/testing.dart';
 import 'package:tukyliano/datos/repositorio_racconti.dart';
 import 'package:tukyliano/logica/preposiciones.dart';
 import 'package:tukyliano/modelos/articulo.dart';
+import 'package:tukyliano/modelos/novela.dart';
 import 'package:tukyliano/modelos/racconto.dart';
+import 'package:tukyliano/pantallas/pantalla_biblioteca.dart';
 import 'package:tukyliano/widgets/portada_racconto.dart';
 
 final _json = File('assets/racconti.json').readAsStringSync();
@@ -413,6 +415,12 @@ void main() {
         for (final o in _datos.obras.where(
           (o) => o.fotoPortada.isNotEmpty,
         )) ...['${o.fotoTapa}.jpg', '${o.fotoPortada}.jpg'],
+        // Y las tapas que usa la Biblioteca y no salen de racconti.json:
+        // las de las novelas y las de las dos colecciones prestadas.
+        for (final n in Novela.values.where((n) => n.tapa.isNotEmpty))
+          '${n.tapa}.jpg',
+        '$tapaDeLasFavole.jpg',
+        '$tapaDelPodcast.jpg',
       };
       final enDisco = Directory('assets/racconti')
           .listSync()

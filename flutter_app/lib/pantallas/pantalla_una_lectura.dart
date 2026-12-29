@@ -40,11 +40,14 @@ class PantallaUnaLectura extends StatefulWidget {
     this.deQuien = '',
     this.mostrarTraduccion = true,
     this.alCambiarTraduccion,
+    this.alBajarElAudio,
   });
 
   final Lectura lectura;
 
-  /// Dónde quedó guardado el audio en el celular.
+  /// Dónde quedó guardado el audio en el celular. Vacío cuando todavía no
+  /// se bajó: ahí el capítulo se abre igual y se lee, y el audio se pide
+  /// recién al tocar «Escuchar».
   final String ruta;
 
   final Reproductor reproductor;
@@ -64,16 +67,31 @@ class PantallaUnaLectura extends StatefulWidget {
   /// deja el interruptor igual pero sin guardar nada.
   final void Function(bool mostrar)? alCambiarTraduccion;
 
+  /// Baja el audio y devuelve dónde quedó, o null si no se pudo.
+  ///
+  /// Existe para que leer no cueste datos. Antes había que bajar el mp3
+  /// para que el capítulo abriera, así que sin señal no se podía ni leer
+  /// una novela que viaja entera adentro del APK. Ahora el texto está
+  /// desde el primer toque y los megas se gastan cuando alguien pide oírlo.
+  final Future<String?> Function()? alBajarElAudio;
+
   @override
   State<PantallaUnaLectura> createState() => _PantallaUnaLecturaState();
 }
 
 class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
-
   bool _sonando = false;
   bool _lenta = false;
   bool _abrio = false;
+  bool _bajando = false;
   String? _porQueNoSuena;
+
+  /// Dónde está el audio. Vacío mientras no se haya bajado.
+  late String _ruta = widget.ruta;
+
+  /// Si hay forma de escuchar esto: el audio ya está, o se puede pedir.
+  bool get _sePuedeEscuchar =>
+      _ruta.isNotEmpty || widget.alBajarElAudio != null;
 
   /// Qué renglón se está diciendo. -1 es ninguno: antes del primer verso va
   /// la presentación de LibriVox, y al final el cierre.
@@ -99,7 +117,10 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
   @override
   void initState() {
     super.initState();
-    _prepararYArrancar();
+    // Con el audio ya bajado arranca sonando, como siempre: se entró desde
+    // el play de la lista y hacer tocar play otra vez sería pedir dos veces
+    // lo mismo. Sin bajar no suena nada todavía; se abre el texto y listo.
+    if (_ruta.isNotEmpty) _prepararYArrancar();
   }
 
   @override
@@ -112,11 +133,9 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
     super.dispose();
   }
 
-  /// Se entra a esta pantalla desde el play de la lista, así que arranca
-  /// sonando: hacer tocar play otra vez sería pedir dos veces lo mismo.
   Future<void> _prepararYArrancar() async {
     final abrio = await widget.reproductor.cargarGuardado(
-      widget.ruta,
+      _ruta,
       titulo: widget.lectura.titulo,
       deQuien: widget.deQuien,
     );
@@ -130,8 +149,7 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
     }
     if (widget.lectura.sigueElAudio) {
       _siguiendo = widget.reproductor.porDonde.listen(_vaPor);
-      _esperandoElFinal =
-          widget.reproductor.termino.listen((_) => _seAcabo());
+      _esperandoElFinal = widget.reproductor.termino.listen((_) => _seAcabo());
     }
 
     setState(() {
@@ -226,7 +244,10 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
   }
 
   Future<void> _playOPausa() async {
-    if (!_abrio) return;
+    if (!_abrio) {
+      await _bajarYArrancar();
+      return;
+    }
     if (_sonando) {
       await widget.reproductor.pausar();
     } else {
@@ -244,6 +265,31 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
       await widget.reproductor.reproducir();
       if (mounted) setState(() => _sonando = true);
     }
+  }
+
+  /// Baja el audio y lo pone a sonar. Es lo que hace «Escuchar» la primera
+  /// vez, cuando el capítulo se abrió para leer y el mp3 todavía no está.
+  Future<void> _bajarYArrancar() async {
+    final bajar = widget.alBajarElAudio;
+    if (bajar == null || _bajando) return;
+    setState(() {
+      _bajando = true;
+      _porQueNoSuena = null;
+    });
+    final donde = await bajar();
+    if (!mounted) return;
+    if (donde == null) {
+      setState(() {
+        _bajando = false;
+        _porQueNoSuena = 'no se pudo bajar el audio';
+      });
+      return;
+    }
+    setState(() {
+      _bajando = false;
+      _ruta = donde;
+    });
+    await _prepararYArrancar();
   }
 
   void _cambiarTraduccion() {
@@ -279,16 +325,25 @@ class _PantallaUnaLecturaState extends State<PantallaUnaLectura> {
                 )
               : null,
         ),
-        if (_porQueNoSuena != null)
-          _NoAbre(porQue: _porQueNoSuena!)
-        else
-          _Controles(
-            sonando: _sonando,
-            lenta: _lenta,
-            alPlay: _playOPausa,
-            alPrincipio: _desdeElPrincipio,
-            alCambiarVelocidad: _cambiarVelocidad,
-          ),
+        _Controles(
+          sonando: _sonando,
+          lenta: _lenta,
+          bajando: _bajando,
+          alPlay: _sePuedeEscuchar ? _playOPausa : null,
+          alPrincipio: _abrio ? _desdeElPrincipio : null,
+          alCambiarVelocidad: _abrio ? _cambiarVelocidad : null,
+          // Lo que haya que decir debajo de los botones: por qué no suena,
+          // o cuánto costaría bajarlo.
+          aviso: switch ((_porQueNoSuena, _abrio || _bajando)) {
+            (final String porQue, _) =>
+              'No se pudo escuchar: $porQue. Leer funciona igual, y el '
+                  'botón vuelve a intentarlo.',
+            (_, true) => '',
+            _ =>
+              'El audio pesa ${lectura.cuantoPesa} y todavía no está '
+                  'bajado. Leer no gasta datos.',
+          },
+        ),
         const Divider(height: 1),
         Expanded(
           child: lectura.tieneTexto
@@ -350,6 +405,8 @@ class _Controles extends StatelessWidget {
   const _Controles({
     required this.sonando,
     required this.lenta,
+    required this.bajando,
+    required this.aviso,
     required this.alPlay,
     required this.alPrincipio,
     required this.alCambiarVelocidad,
@@ -357,35 +414,79 @@ class _Controles extends StatelessWidget {
 
   final bool sonando;
   final bool lenta;
-  final VoidCallback alPlay;
-  final VoidCallback alPrincipio;
-  final VoidCallback alCambiarVelocidad;
+
+  /// True mientras se baja el audio que se acaba de pedir.
+  final bool bajando;
+
+  /// El renglón de abajo: por qué no suena, o cuánto pesa el audio que
+  /// falta bajar. Vacío cuando no hay nada que decir.
+  final String aviso;
+
+  /// Null cuando el botón no tiene nada que hacer: así queda apagado en vez
+  /// de prometer algo que no pasa.
+  final VoidCallback? alPlay;
+  final VoidCallback? alPrincipio;
+  final VoidCallback? alCambiarVelocidad;
 
   @override
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.fromLTRB(20, 2, 20, 12),
-      child: Row(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          FilledButton.icon(
-            onPressed: alPlay,
-            icon: Icon(sonando ? Icons.pause : Icons.play_arrow),
-            label: Text(sonando ? 'Pausar' : 'Escuchar'),
+          Row(
+            children: [
+              FilledButton.icon(
+                onPressed: bajando ? null : alPlay,
+                icon: bajando
+                    ? const SizedBox(
+                        width: 18,
+                        height: 18,
+                        child: CircularProgressIndicator(strokeWidth: 2),
+                      )
+                    : Icon(
+                        sonando
+                            ? Icons.pause
+                            : (aviso.isEmpty
+                                  ? Icons.play_arrow
+                                  : Icons.download),
+                      ),
+                label: Text(switch ((bajando, sonando)) {
+                  (true, _) => 'Bajando…',
+                  (_, true) => 'Pausar',
+                  _ => 'Escuchar',
+                }),
+              ),
+              const SizedBox(width: 8),
+              IconButton(
+                onPressed: alPrincipio,
+                icon: const Icon(Icons.replay),
+                tooltip: 'Desde el principio',
+              ),
+              const SizedBox(width: 4),
+              // Para quien aprende, bajar la velocidad vale más que
+              // cualquier otra cosa de esta pantalla.
+              ChoiceChip(
+                selected: lenta,
+                onSelected: alCambiarVelocidad == null
+                    ? null
+                    : (_) => alCambiarVelocidad!(),
+                label: const Text('Lento'),
+              ),
+            ],
           ),
-          const SizedBox(width: 8),
-          IconButton(
-            onPressed: alPrincipio,
-            icon: const Icon(Icons.replay),
-            tooltip: 'Desde el principio',
-          ),
-          const SizedBox(width: 4),
-          // Para quien aprende, bajar la velocidad vale más que cualquier
-          // otra cosa de esta pantalla.
-          ChoiceChip(
-            selected: lenta,
-            onSelected: (_) => alCambiarVelocidad(),
-            label: const Text('Lento'),
-          ),
+          // Abajo y no adentro del botón: ahí la frase no entraba en un
+          // celular angosto y la fila se desbordaba. Y tiene que decirse en
+          // algún lado, porque el que toca Escuchar gasta sus datos.
+          if (aviso.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Text(
+                aviso,
+                style: const TextStyle(fontSize: 12, color: Tema.textoTenue),
+              ),
+            ),
         ],
       ),
     );
@@ -409,24 +510,6 @@ class _ChipTraduccion extends StatelessWidget {
       onSelected: (_) => alTocar(),
       label: const Text('Traducción'),
       tooltip: puesta ? 'Sacar la traducción' : 'Mostrar la traducción',
-    );
-  }
-}
-
-class _NoAbre extends StatelessWidget {
-  const _NoAbre({required this.porQue});
-
-  final String porQue;
-
-  @override
-  Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
-      child: Text(
-        'No se pudo abrir el audio, así que esta fábula se puede leer pero no '
-        'escuchar. Motivo: $porQue',
-        style: const TextStyle(fontSize: 12.5, color: Tema.textoTenue),
-      ),
     );
   }
 }
@@ -456,10 +539,7 @@ class _SinTexto extends StatelessWidget {
 /// la primera línea, no un rótulo. En Pinocchio el lector dice "Capitolo
 /// primo" y después el título entero, y recién ahí empieza el cuento.
 class _ElTitulo extends StatelessWidget {
-  const _ElTitulo({
-    required this.titulo,
-    required this.leyendolo,
-  });
+  const _ElTitulo({required this.titulo, required this.leyendolo});
 
   final String titulo;
 

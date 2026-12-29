@@ -121,6 +121,10 @@ void main() {
     await tester.pumpAndSettle();
 
     await entrarA(tester, Destino.biblioteca);
+    // La Biblioteca abre en «Todo»; los cuentos con su candado y su motivo
+    // están en el estante de Racconti.
+    await tester.tap(find.text('Racconti').first);
+    await tester.pumpAndSettle();
 
     expect(find.text('Un giorno a Olbia'), findsOneWidget);
     expect(

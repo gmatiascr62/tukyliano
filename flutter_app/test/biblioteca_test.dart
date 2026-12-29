@@ -1,9 +1,9 @@
-// Las cuatro pastillas de Escuchar.
+// Los estantes de la Biblioteca.
 //
-// Lo que se prueba acá no es el contenido de cada una —eso lo prueban sus
-// propios tests— sino que la pastilla lleve a donde dice, y que cambiar de
-// una a otra arme la pantalla de nuevo en vez de quedarse con el estado de
-// la anterior.
+// Lo que se prueba acá no es el contenido de cada uno —eso lo prueban sus
+// propios tests— sino que la pastilla lleve a donde dice, que «Todo» los
+// muestre a todos, y que cambiar de uno a otro arme la pantalla de nuevo
+// en vez de quedarse con el estado del anterior.
 
 import 'dart:io';
 
@@ -11,7 +11,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:tukyliano/datos/repositorio_lecturas.dart';
 import 'package:tukyliano/modelos/lectura.dart';
-import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
+import 'package:tukyliano/modelos/novela.dart';
+import 'package:tukyliano/pantallas/pantalla_biblioteca.dart';
 import 'package:tukyliano/pantallas/pantalla_lecturas.dart';
 import 'package:tukyliano/tema.dart';
 
@@ -19,14 +20,14 @@ import 'descargas_falsas.dart';
 import 'reproductor_falso.dart';
 import 'util_pantalla.dart';
 
-Future<void> _abrir(WidgetTester tester, {QueSeEscucha? empezarEn}) async {
+Future<void> _abrir(WidgetTester tester, {EnLaBiblioteca? empezarEn}) async {
   usarPantallaDeCelular(tester);
   await tester.pumpWidget(MaterialApp(
     theme: Tema.datos,
     home: Scaffold(
-      body: PantallaEscuchar(
+      body: PantallaBiblioteca(
         reproductor: ReproductorFalso(),
-        empezarEn: empezarEn ?? QueSeEscucha.podcast,
+        empezarEn: empezarEn ?? EnLaBiblioteca.podcast,
       ),
     ),
   ));
@@ -34,50 +35,44 @@ Future<void> _abrir(WidgetTester tester, {QueSeEscucha? empezarEn}) async {
 }
 
 void main() {
-  testWidgets('están las cuatro y se ven', (tester) async {
+  testWidgets('están los cinco estantes y se ven', (tester) async {
     await _abrir(tester);
 
-    for (final cual in QueSeEscucha.values) {
-      expect(find.text(cual.nombre), findsOneWidget, reason: cual.nombre);
+    for (final cual in EnLaBiblioteca.values) {
+      expect(find.text(cual.nombre), findsWidgets, reason: cual.nombre);
     }
   });
 
-  testWidgets('cada lectura sabe de qué catálogo sale', (tester) async {
+  test('cada novela sabe de qué catálogo sale', () {
     // Es lo único que las distingue: la misma pantalla con otro archivo.
-    // Si estos dos se cruzan, Pinocchio muestra las fábulas y nadie se
-    // entera hasta abrirlo.
-    expect(QueSeEscucha.favole.archivo, 'assets/favole.json');
-    expect(QueSeEscucha.favole.clave, 'favole');
-    expect(QueSeEscucha.pinocchio.archivo, 'assets/pinocchio.json');
-    expect(QueSeEscucha.pinocchio.clave, 'capitulos');
-    expect(QueSeEscucha.tuky.archivo, 'assets/tuky.json');
-    expect(QueSeEscucha.tuky.clave, 'capitulos');
-
-    // El podcast no es una lectura: sus episodios vienen de otro lado.
-    expect(QueSeEscucha.podcast.esLectura, isFalse);
-    expect(QueSeEscucha.favole.esLectura, isTrue);
-    expect(QueSeEscucha.pinocchio.esLectura, isTrue);
+    // Si estos se cruzan, Pinocchio muestra Tuky y nadie se entera hasta
+    // abrirlo.
+    expect(Novela.tuky.archivo, 'assets/tuky.json');
+    expect(Novela.ferrante.archivo, 'assets/ferrante.json');
+    expect(Novela.pinocchio.archivo, 'assets/pinocchio.json');
+    for (final novela in Novela.values) {
+      expect(novela.clave, 'capitulos', reason: novela.name);
+    }
   });
 
-  testWidgets('se puede entrar derecho a Pinocchio', (tester) async {
-    await _abrir(tester, empezarEn: QueSeEscucha.pinocchio);
+  testWidgets('se puede entrar derecho a las fábulas', (tester) async {
+    await _abrir(tester, empezarEn: EnLaBiblioteca.favole);
     await tester.pump();
 
-    // La pantalla de lecturas se armó con el catálogo de Pinocchio.
-    expect(find.byKey(const ValueKey('pinocchio')), findsOneWidget);
+    expect(find.byKey(const ValueKey('favole')), findsOneWidget);
   });
 
   testWidgets('cambiar de pastilla arma la pantalla de nuevo', (tester) async {
-    // Con la misma key, Flutter reusaría el estado y la lista de Pinocchio
-    // arrancaría mostrando lo que quedó de las fábulas.
-    await _abrir(tester, empezarEn: QueSeEscucha.favole);
+    // Con la misma key, Flutter reusaría el estado y el podcast arrancaría
+    // mostrando lo que quedó de las fábulas.
+    await _abrir(tester, empezarEn: EnLaBiblioteca.favole);
     await tester.pump();
     expect(find.byKey(const ValueKey('favole')), findsOneWidget);
 
-    // Pinocchio es la quinta pastilla y en un celular no entra: hay que
+    // Podcast es la última pastilla y en un celular no entra: hay que
     // correr la fila antes de tocarla, o el toque no llega a ningún lado y
     // el test pasaría sin haber cambiado nada.
-    final pastilla = find.text('Pinocchio');
+    final pastilla = find.text('Podcast');
     await tester.scrollUntilVisible(
       pastilla,
       120,
@@ -86,11 +81,24 @@ void main() {
     await tester.tap(pastilla);
     await tester.pump();
 
-    expect(find.byKey(const ValueKey('pinocchio')), findsOneWidget);
+    expect(find.byKey(const ValueKey('podcast')), findsOneWidget);
     expect(find.byKey(const ValueKey('favole')), findsNothing);
   });
 
+  testWidgets('una novela se abre en sus capítulos', (tester) async {
+    await _abrir(tester, empezarEn: EnLaBiblioteca.novelas);
+    await tester.pump();
+
+    await tester.tap(find.text(Novela.tuky.titulo));
+    await tester.pump();
+
+    expect(find.byKey(const ValueKey('tuky')), findsOneWidget);
+    // Y hay por dónde volver al estante.
+    expect(find.byTooltip('Volver a las novelas'), findsOneWidget);
+  });
+
   _elCatalogoDePinocchio();
+  _lasNovelas();
 }
 
 /// El catálogo de Pinocchio, leído como lo lee la app.
@@ -110,8 +118,8 @@ void _elCatalogoDePinocchio() {
       // cuelga doce minutos hasta que lo matan.
       catalogo = await RepositorioLecturas(
         leerAsset: (cual) async => File(cual).readAsStringSync(),
-        archivo: QueSeEscucha.pinocchio.archivo,
-        clave: QueSeEscucha.pinocchio.clave,
+        archivo: Novela.pinocchio.archivo,
+        clave: Novela.pinocchio.clave,
       ).cargar();
     });
 
@@ -177,8 +185,8 @@ void _elCatalogoDePinocchio() {
           body: PantallaLecturas(
             repositorio: RepositorioLecturas(
               leerAsset: (cual) async => File(cual).readAsStringSync(),
-              archivo: QueSeEscucha.pinocchio.archivo,
-              clave: QueSeEscucha.pinocchio.clave,
+              archivo: Novela.pinocchio.archivo,
+              clave: Novela.pinocchio.clave,
             ),
             descargas: DescargasFalsas(),
             reproductor: ReproductorFalso(),
@@ -389,6 +397,45 @@ void _elCatalogoDePinocchio() {
       final segundos =
           catalogo.lecturas.fold<int>(0, (n, c) => n + c.segundos);
       expect(segundos / renglones, lessThan(12));
+    });
+  });
+}
+
+/// Que la lista de novelas diga la verdad sobre los catálogos.
+///
+/// Los capítulos están escritos en Novela y no se cuentan del catálogo
+/// porque la portada de la Biblioteca los muestra antes de abrir nada, y
+/// pinocchio.json pesa casi un mega: leerlo entero para escribir «36
+/// capítulos» sería pagar eso cada vez que alguien entra a la sección.
+/// El precio de esa decisión es que el número puede quedar viejo, y eso
+/// es lo que mide este test.
+void _lasNovelas() {
+  group('las novelas', () {
+    for (final novela in Novela.values) {
+      test('${novela.name}: el catálogo tiene los capítulos que declara',
+          () async {
+        final catalogo = await RepositorioLecturas(
+          leerAsset: (cual) async => File(cual).readAsStringSync(),
+          archivo: novela.archivo,
+          clave: novela.clave,
+        ).cargar();
+
+        expect(
+          catalogo.lecturas.length,
+          novela.capitulos,
+          reason: 'cambió ${novela.archivo}: actualizá Novela.${novela.name}',
+        );
+      });
+    }
+
+    test('las tapas que declaran existen', () {
+      for (final novela in Novela.values.where((n) => n.tapa.isNotEmpty)) {
+        expect(
+          File('assets/racconti/${novela.tapa}.jpg').existsSync(),
+          isTrue,
+          reason: '${novela.name}: falta ${novela.tapa}.jpg',
+        );
+      }
     });
   });
 }
