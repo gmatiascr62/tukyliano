@@ -294,12 +294,33 @@ void main() {
       expect(descargas.pedidas, isEmpty);
     });
 
-    testWidgets('tocar una la baja y la pone a sonar', (tester) async {
+    testWidgets('tocar una la abre para leer, sin gastar datos',
+        (tester) async {
+      // El texto viaja adentro del APK, así que leer no tiene por qué
+      // costar nada. Antes el toque bajaba el mp3 primero y recién después
+      // abría: sin señal no se podía ni leer.
       final descargas = DescargasFalsas();
       final reproductor = ReproductorFalso();
       await _abrir(tester, descargas: descargas, reproductor: reproductor);
 
       await tester.tap(find.text('La Cicala e la Formica'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('La Cicala che imprudente'), findsOne);
+      expect(descargas.pedidas, isEmpty);
+      expect(reproductor.andando, isFalse);
+      // Y se dice cuánto costaría escucharla, que es la parte que sí gasta.
+      expect(find.textContaining('todavía no está bajado'), findsOne);
+    });
+
+    testWidgets('«Escuchar» la baja y la pone a sonar', (tester) async {
+      final descargas = DescargasFalsas();
+      final reproductor = ReproductorFalso();
+      await _abrir(tester, descargas: descargas, reproductor: reproductor);
+
+      await tester.tap(find.text('La Cicala e la Formica'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Escuchar'));
       await tester.pumpAndSettle();
 
       expect(descargas.pedidas.length, 1);
@@ -317,7 +338,10 @@ void main() {
 
       await tester.tap(find.text('La Cicala e la Formica'));
       await tester.pumpAndSettle();
-      // Volver a la lista y entrar de nuevo: el audio ya está.
+      await tester.tap(find.text('Escuchar'));
+      await tester.pumpAndSettle();
+      // Volver a la lista y entrar de nuevo: el audio ya está, así que
+      // vuelve a sonar sola sin pedir nada.
       await tester.tap(find.byIcon(Icons.arrow_back));
       await tester.pumpAndSettle();
       await tester.tap(find.text('La Cicala e la Formica'));
@@ -326,26 +350,6 @@ void main() {
       // El que la bajó ya gastó sus datos una vez.
       expect(descargas.pedidas.length, 1);
       expect(reproductor.andando, isTrue);
-    });
-
-    testWidgets('tocar una abre su pantalla con el texto', (tester) async {
-      final reproductor = ReproductorFalso();
-      await _abrir(
-        tester,
-        descargas: DescargasFalsas(),
-        reproductor: reproductor,
-      );
-
-      await tester.tap(find.text('La Cicala e la Formica'));
-      await tester.pumpAndSettle();
-
-      // El primer verso de la fábula, que solo está en la pantalla de la
-      // fábula y no en la lista.
-      expect(find.text('La Cicala che imprudente'), findsOne);
-      // Se entra desde el play, así que arranca sonando: hacer tocar play
-      // otra vez sería pedir dos veces lo mismo.
-      expect(reproductor.andando, isTrue);
-      expect(find.text('Pausar'), findsOne);
     });
 
     testWidgets('desde la fábula se vuelve a la lista', (tester) async {
@@ -374,6 +378,10 @@ void main() {
 
       await tester.tap(find.text('La Cicala e la Formica'));
       await tester.pumpAndSettle();
+      await tester.tap(find.text('Escuchar'));
+      await tester.pumpAndSettle();
+      expect(reproductor.andando, isTrue);
+
       await tester.tap(find.text('Pausar'));
       await tester.pumpAndSettle();
       expect(reproductor.andando, isFalse);
@@ -386,6 +394,10 @@ void main() {
     testWidgets('si no se pudo bajar lo dice y deja reintentar', (
       tester,
     ) async {
+      // El error ahora vive donde se pidió el audio, que es adentro de la
+      // fábula: tocarla sola no baja nada, así que no hay nada que falle.
+      // Y lo que importa es que el texto quede igual —leer no dependía de
+      // internet— y que el botón siga ahí para volver a intentar.
       await _abrir(
         tester,
         descargas: DescargasFalsas(sePuedeBajar: false),
@@ -394,9 +406,12 @@ void main() {
 
       await tester.tap(find.text('La Cicala e la Formica'));
       await tester.pumpAndSettle();
+      await tester.tap(find.text('Escuchar'));
+      await tester.pumpAndSettle();
 
-      expect(find.textContaining('No se pudo bajar'), findsOne);
-      expect(find.byIcon(Icons.refresh), findsOne);
+      expect(find.textContaining('No se pudo escuchar'), findsOne);
+      expect(find.text('La Cicala che imprudente'), findsOne);
+      expect(find.text('Escuchar'), findsOne);
     });
 
     testWidgets('al salir pausa, pero no suelta el reproductor', (
@@ -717,6 +732,8 @@ void main() {
 
         await tester.tap(find.text('Il Lupo e il Cane'));
         await tester.pumpAndSettle();
+        await tester.tap(find.text('Escuchar'));
+        await tester.pumpAndSettle();
 
         expect(reproductor.donde, const Duration(seconds: 16));
       },
@@ -734,6 +751,8 @@ void main() {
       );
 
       await tester.tap(find.text('La Cicala e la Formica'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Escuchar'));
       await tester.pumpAndSettle();
 
       expect(reproductor.donde, const Duration(milliseconds: 30060));

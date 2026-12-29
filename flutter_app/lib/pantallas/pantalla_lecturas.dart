@@ -116,30 +116,40 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
     _preferencias.usarTraduccion(mostrar);
   }
 
-  /// Un toque hace lo que corresponda: si no está la baja, y después abre la
-  /// fábula con su texto y la pone a sonar.
+  /// Un toque abre la lectura. Con el audio ya bajado arranca sonando, como
+  /// siempre; sin bajar se abre el texto y el audio espera.
   ///
-  /// Un solo gesto en vez de un botón de bajar y otro de escuchar. Nadie baja
-  /// una fábula para no escucharla.
+  /// Antes el toque bajaba primero y abría después, así que sin señal —o sin
+  /// ganas de gastar datos— no se podía ni leer. Y el texto no se baja: viaja
+  /// adentro del APK. Las novelas de Matías son el caso que lo volvió
+  /// evidente, que se leen enteras sin tocar internet.
   Future<void> _tocar(Lectura lectura) async {
-    if (!_guardadas.contains(lectura.archivo)) {
-      await _bajarla(lectura);
-      if (!mounted || !_guardadas.contains(lectura.archivo)) return;
-    }
-
-    final donde = await _descargas.donde(lectura.archivo);
-    if (donde == null || !mounted) return;
+    final donde = _guardadas.contains(lectura.archivo)
+        ? await _descargas.donde(lectura.archivo)
+        : null;
+    if (!mounted) return;
 
     setState(() {
       _abierta = lectura;
-      _rutaAbierta = donde.path;
+      _rutaAbierta = donde?.path ?? '';
     });
+  }
+
+  /// Baja el audio del capítulo abierto y dice dónde quedó. Lo llama el
+  /// botón «Escuchar» cuando el mp3 todavía no está.
+  Future<String?> _bajarParaEscuchar(Lectura lectura) async {
+    await _bajarla(lectura);
+    if (!mounted || !_guardadas.contains(lectura.archivo)) return null;
+    final donde = await _descargas.donde(lectura.archivo);
+    return donde?.path;
   }
 
   /// Vuelve a la lista. Si el audio no se pudo abrir, lo borra: así el
   /// próximo toque lo baja de nuevo en vez de fallar siempre igual.
   Future<void> _cerrarLaFavola(Lectura lectura) async {
-    final anduvo = _reproductor.porQueFallo == null;
+    // Sólo se juzga el audio si de verdad se intentó abrir: el que entró a
+    // leer y se fue sin tocar Escuchar no dejó ningún audio roto.
+    final anduvo = _rutaAbierta.isEmpty || _reproductor.porQueFallo == null;
     if (!anduvo) {
       await _descargas.borrar(lectura.archivo);
       if (!mounted) return;
@@ -203,6 +213,7 @@ class _PantallaLecturasState extends State<PantallaLecturas> {
         deQuien: _catalogo.deQuien,
         mostrarTraduccion: _conTraduccion,
         alCambiarTraduccion: _cambiarTraduccion,
+        alBajarElAudio: () => _bajarParaEscuchar(abierta),
         alVolver: () => _cerrarLaFavola(abierta),
       );
     }
