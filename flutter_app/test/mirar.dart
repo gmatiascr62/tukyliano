@@ -41,6 +41,7 @@ import 'package:tukyliano/modelos/percorso.dart';
 import 'package:tukyliano/pantallas/pantalla_leccion.dart';
 import 'package:tukyliano/pantallas/pantalla_biblioteca.dart';
 import 'package:tukyliano/pantallas/pantalla_lecturas.dart';
+import 'package:tukyliano/datos/repositorio_audio_racconti.dart';
 import 'package:tukyliano/datos/repositorio_podcast.dart';
 import 'package:tukyliano/datos/repositorio_racconti.dart';
 import 'package:tukyliano/pantallas/pantalla_racconti.dart';
@@ -612,6 +613,13 @@ void main() {
                 carpeta: () async => null,
               ),
               voz: VozFalsa(),
+              // Con la grabación de verdad: es lo que hace que el cuento
+              // abra sonando y se marque el renglón que suena, y sin ella
+              // la foto mostraba la pantalla de respaldo.
+              reproductor: ReproductorFalso(),
+              audios: RepositorioAudioRacconti(
+                leerAsset: (ruta) async => File(ruta).readAsStringSync(),
+              ),
               bloqueados: cerrados,
             ),
           ),

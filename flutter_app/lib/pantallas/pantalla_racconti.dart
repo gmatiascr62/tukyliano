@@ -604,107 +604,156 @@ class _VistaRacconto extends StatefulWidget {
 }
 
 class _VistaRaccontoState extends State<_VistaRacconto> {
-  /// Los renglones que están mostrando la traducción.
-  late final Set<int> _reveladas = widget.empezarRevelado
-      ? {for (var i = 0; i < widget.racconto.lineas.length; i++) i}
-      : <int>{};
+  /// Si se ve el castellano debajo de cada renglón.
+  ///
+  /// Es un solo interruptor para el cuento entero, el mismo que tienen las
+  /// novelas y guardado en el mismo lado. Antes se destapaba renglón por
+  /// renglón; Matías pidió que funcionara igual que allá, y tiene razón:
+  /// que la misma ayuda se prenda de dos maneras distintas según en qué
+  /// pantalla estés es una diferencia que no significa nada.
+  late bool _conTraduccion = widget.empezarRevelado;
+
   bool _vocabularioAbierto = false;
   bool _lenta = false;
+  bool _sonando = false;
 
-  /// Si el mp3 del cuento ya se abrió. Se abre una sola vez, al primer
-  /// renglón que se toca: cargarlo al entrar haría esperar al que vino
-  /// sólo a leer.
+  /// Si el mp3 del cuento ya se abrió.
   bool _audioListo = false;
 
-  /// Hasta qué segundo tiene que sonar. Es lo que corta el renglón: el
-  /// mp3 es el cuento entero, así que si nadie lo para sigue de largo con
-  /// la frase siguiente.
-  Duration? _hasta;
+  /// Qué renglón se está diciendo. -1 es ninguno.
+  int _enElRenglon = -1;
 
   StreamSubscription<Duration>? _siguiendo;
+  StreamSubscription<void>? _esperandoElFinal;
+
+  final ScrollController _scroll = ScrollController();
+
+  /// Una clave por renglón, para preguntarle a cada uno dónde quedó
+  /// dibujado. Calcularlo no sirve: una frase larga ocupa dos líneas y el
+  /// error se va sumando.
+  late final List<GlobalKey> _claves = [
+    for (var i = 0; i < widget.racconto.lineas.length; i++) GlobalKey(),
+  ];
 
   /// Si este cuento tiene voz grabada y con qué reproducirla.
   bool get _hayGrabacion =>
       widget.grabado != null && widget.reproductor != null;
 
-  /// Si hay alguna forma de oírlo. La grabación alcanza sola: un cuento
-  /// grabado se escucha aunque el celular no tenga la voz italiana.
-  bool get _sePuedeOir => _hayGrabacion || widget.puedeHablar;
+  @override
+  void initState() {
+    super.initState();
+    // Se abre sonando, como las novelas. Se entró a escuchar un cuento de
+    // treinta segundos: hacer tocar play primero es un paso que no decide
+    // nada. El que vino sólo a leer pausa, y el texto está igual.
+    if (_hayGrabacion) _arrancar();
+  }
 
   @override
   void dispose() {
     _siguiendo?.cancel();
+    _esperandoElFinal?.cancel();
+    _scroll.dispose();
     // Pausar y no soltar: el reproductor es uno solo para toda la app.
     widget.reproductor?.pausar();
+    widget.voz.callar();
     super.dispose();
   }
 
-  /// Tocar un renglón lo revela y lo pronuncia. Volver a tocarlo lo esconde,
-  /// esta vez callado: si hablara al esconderlo no habría forma de tapar la
-  /// traducción sin escuchar la frase de nuevo.
-  void _tocarLinea(int i) {
-    final revelando = !_reveladas.contains(i);
+  Future<void> _arrancar() async {
+    final reproductor = widget.reproductor!;
+    _audioListo = await reproductor.cargar(
+      widget.grabado!.archivo,
+      titulo: widget.racconto.titulo,
+      deQuien: 'Racconti',
+    );
+    if (!mounted || !_audioListo) return;
+
+    _siguiendo = reproductor.porDonde.listen(_vaPor);
+    _esperandoElFinal = reproductor.termino.listen((_) => _seAcabo());
+    setState(() => _sonando = true);
+    await reproductor.reproducir();
+  }
+
+  /// Qué renglón suena en este momento, y lo deja a la vista.
+  void _vaPor(Duration donde) {
+    if (!mounted) return;
+    final cual = widget.grabado!.cualSuena(donde);
+    if (cual == _enElRenglon) return;
+    setState(() => _enElRenglon = cual);
+    if (cual >= 0 && _sonando) _acercarA(cual);
+  }
+
+  void _seAcabo() {
+    if (!mounted) return;
     setState(() {
-      if (revelando) {
-        _reveladas.add(i);
-      } else {
-        _reveladas.remove(i);
-      }
+      _sonando = false;
+      _enElRenglon = -1;
     });
-    if (!_sePuedeOir) return;
-    if (revelando) {
-      _decir(i);
+  }
+
+  /// Deja a la vista el renglón que suena, a un tercio de la pantalla
+  /// desde arriba: así se ve lo que ya se dijo y lo que viene.
+  void _acercarA(int i) {
+    final donde = _claves[i].currentContext;
+    if (donde == null) return;
+    Scrollable.ensureVisible(
+      donde,
+      alignment: 0.35,
+      duration: const Duration(milliseconds: 300),
+      curve: Curves.easeOut,
+    );
+  }
+
+  Future<void> _playOPausa() async {
+    final reproductor = widget.reproductor;
+    if (!_audioListo || reproductor == null) return;
+    if (_sonando) {
+      await reproductor.pausar();
     } else {
-      _callar();
+      await reproductor.reproducir();
+    }
+    if (mounted) setState(() => _sonando = !_sonando);
+  }
+
+  Future<void> _desdeElPrincipio() async {
+    final reproductor = widget.reproductor;
+    if (!_audioListo || reproductor == null) return;
+    await reproductor.irA(Duration.zero);
+    if (!_sonando) {
+      await reproductor.reproducir();
+      if (mounted) setState(() => _sonando = true);
     }
   }
 
-  /// Dice el renglón: con la voz grabada si la hay, y si no con la del
-  /// celular.
-  Future<void> _decir(int i) async {
-    final linea = widget.racconto.lineas[i].italiano;
-    final donde = widget.grabado?.donde(i);
+  /// Tocar un renglón manda el audio ahí y sigue desde ahí.
+  ///
+  /// Antes tapaba y destapaba su traducción, que ahora la maneja el
+  /// interruptor de arriba. Esto es más útil y es lo que uno espera de un
+  /// texto que va sonando: volver a la frase que no entendiste.
+  Future<void> _tocarLinea(int i) async {
     final reproductor = widget.reproductor;
+    final donde = widget.grabado?.donde(i);
 
-    if (donde == null || reproductor == null) {
-      if (widget.puedeHablar) widget.voz.decir(linea);
+    if (donde == null || reproductor == null || !_audioListo) {
+      // Sin grabación queda lo de siempre: lo dice el motor del celular.
+      if (widget.puedeHablar) {
+        widget.voz.decir(widget.racconto.lineas[i].italiano);
+      }
       return;
     }
 
-    if (!_audioListo) {
-      _audioListo = await reproductor.cargar(
-        widget.grabado!.archivo,
-        titulo: widget.racconto.titulo,
-        deQuien: 'Racconti',
-      );
-      if (!mounted) return;
-    }
-    if (!_audioListo) {
-      // El mp3 no abrió. Se cae al motor de voz, que siempre está, en vez
-      // de dejar el renglón mudo sin decir por qué.
-      if (widget.puedeHablar) widget.voz.decir(linea);
-      return;
-    }
-
-    _siguiendo ??= reproductor.porDonde.listen(_vaPor);
-    _hasta = donde.$2;
+    setState(() {
+      _enElRenglon = i;
+      _sonando = true;
+    });
     await reproductor.irA(donde.$1);
     await reproductor.reproducir();
   }
 
-  /// Corta el renglón cuando llega su final. Sin esto el mp3 sigue con la
-  /// frase siguiente, que es el cuento entero y no lo que se pidió.
-  void _vaPor(Duration donde) {
-    final hasta = _hasta;
-    if (hasta == null || donde < hasta) return;
-    _hasta = null;
-    widget.reproductor?.pausar();
-  }
-
-  void _callar() {
-    _hasta = null;
-    widget.reproductor?.pausar();
-    widget.voz.callar();
+  void _cambiarTraduccion() {
+    final mostrar = !_conTraduccion;
+    setState(() => _conTraduccion = mostrar);
+    widget.alCambiarTraduccion?.call(mostrar);
   }
 
   Future<void> _cambiarVelocidad() async {
@@ -722,23 +771,6 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
     await widget.voz.decir(voz.nombre);
     if (!mounted) return;
     setState(() {});
-  }
-
-  bool get _todasReveladas =>
-      _reveladas.length == widget.racconto.lineas.length;
-
-  void _mostrarTodo() {
-    final mostrando = !_todasReveladas;
-    setState(() {
-      if (mostrando) {
-        _reveladas.addAll(
-          List.generate(widget.racconto.lineas.length, (i) => i),
-        );
-      } else {
-        _reveladas.clear();
-      }
-    });
-    widget.alCambiarTraduccion?.call(mostrando);
   }
 
   @override
@@ -761,21 +793,23 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
         ),
         const SizedBox(height: 6),
         _ayuda(),
+        const SizedBox(height: 8),
+        _controles(),
         const SizedBox(height: 10),
         Expanded(
           child: SingleChildScrollView(
+            controller: _scroll,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 for (var i = 0; i < racconto.lineas.length; i++)
                   _Linea(
+                    key: _claves[i],
                     linea: racconto.lineas[i],
                     foto: racconto.fotoDeLinea(i),
-                    revelada: _reveladas.contains(i),
+                    conTraduccion: _conTraduccion,
+                    suena: i == _enElRenglon,
                     alTocar: () => _tocarLinea(i),
-                    // El altavoz solo aparece en el renglón revelado, para
-                    // poder repetirlo sin tener que taparlo y destaparlo.
-                    alRepetir: _sePuedeOir ? () => _decir(i) : null,
                   ),
                 if (racconto.vocabulario.isNotEmpty) ...[
                   const SizedBox(height: 14),
@@ -786,78 +820,94 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
             ),
           ),
         ),
-        SizedBox(
-          height: 50,
-          child: OutlinedButton(
-            onPressed: _mostrarTodo,
-            style: OutlinedButton.styleFrom(
-              foregroundColor: Tema.verdeOscuro,
-              side: const BorderSide(color: Tema.borde),
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(Tema.radio),
-              ),
-            ),
-            child: Text(
-              _todasReveladas ? 'Ocultar todo' : 'Mostrar todo',
-              style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
-            ),
-          ),
-        ),
-        const SizedBox(height: 10),
       ],
     );
   }
 
-  /// La línea de abajo del título. Dice qué hacer, y si no hay con qué
-  /// hablar lo avisa en vez de dejar que la app hable mal.
+  /// Los botones de abajo del título: los mismos que en una novela.
   ///
-  /// El cartel de la voz italiana sólo sale cuando de verdad hace falta:
-  /// un cuento grabado se escucha igual sin ella, y mandar a instalar
-  /// algo que no cambia nada es peor que no decir nada.
-  Widget _ayuda() {
-    if (!_sePuedeOir) {
-      return const Text(
-        'Tocá un renglón para taparle la traducción. Para escucharlos, '
-        'instalá la voz italiana en Ajustes → Idiomas → Texto a voz.',
-        style: TextStyle(fontSize: 12.5, height: 1.3, color: Tema.textoTenue),
-      );
-    }
-
-    final voces = widget.voz.voces;
-    final elegida =
-        widget.voz.vozElegida ?? (voces.isEmpty ? null : voces.first);
-
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+  /// Los de reproducir sólo si hay algo que reproducir. El interruptor de
+  /// la traducción va siempre: no depende del audio, y un cuento sin
+  /// grabar se lee igual y también se quiere leer sin el castellano.
+  Widget _controles() {
+    // Wrap y no Row: los cuatro no entran en un celular angosto, y menos
+    // con la letra grande. En una fila se desbordaban; así el que no
+    // entra baja al renglón de abajo y se sigue pudiendo tocar. Correrla
+    // de costado sería peor: el interruptor de la traducción quedaría
+    // escondido hasta que a alguien se le ocurra deslizar.
+    return Wrap(
+      spacing: 8,
+      runSpacing: 6,
+      crossAxisAlignment: WrapCrossAlignment.center,
       children: [
-        const Text(
-          'Tocá el altavoz para escuchar un renglón, o el renglón para '
-          'taparle la traducción',
-          style: TextStyle(fontSize: 12.5, color: Tema.textoTenue),
-        ),
-        const SizedBox(height: 6),
-        Row(
-          children: [
-            // Con una sola voz instalada no hay nada que elegir. Y en un
-            // cuento grabado tampoco: la voz es la del mp3 y el selector
-            // prometería cambiar algo que no cambia.
-            if (!_hayGrabacion && voces.length > 1 && elegida != null) ...[
-              SelectorDeVoz(
-                voces: voces,
-                elegida: elegida,
-                alElegir: _cambiarVoz,
-              ),
-              const SizedBox(width: 6),
-            ],
+        if (_hayGrabacion) ...[
+          FilledButton.icon(
+            onPressed: _audioListo ? _playOPausa : null,
+            icon: Icon(_sonando ? Icons.pause : Icons.play_arrow),
+            label: Text(_sonando ? 'Pausar' : 'Escuchar'),
+          ),
+          IconButton(
+            onPressed: _audioListo ? _desdeElPrincipio : null,
+            icon: const Icon(Icons.replay),
+            tooltip: 'Desde el principio',
+          ),
+          ChoiceChip(
+            selected: _lenta,
+            onSelected: (_) => _cambiarVelocidad(),
+            label: const Text('Lento'),
+          ),
+        ],
+        // Sin grabación manda el motor del celular: ahí sí tiene sentido
+        // elegir cuál de sus voces habla y a qué velocidad. Con grabación
+        // la voz es la del mp3 y el selector prometería cambiar algo que
+        // no cambia.
+        if (!_hayGrabacion) ...[
+          if (widget.voz.voces.length > 1)
+            SelectorDeVoz(
+              voces: widget.voz.voces,
+              elegida: widget.voz.vozElegida ?? widget.voz.voces.first,
+              alElegir: _cambiarVoz,
+            ),
+          if (widget.puedeHablar)
             Pastilla(
               texto: 'Lento',
               icono: Icons.slow_motion_video,
               activa: _lenta,
               alTocar: _cambiarVelocidad,
             ),
-          ],
+        ],
+        ChoiceChip(
+          selected: _conTraduccion,
+          onSelected: (_) => _cambiarTraduccion(),
+          label: const Text('Traducción'),
+          tooltip: _conTraduccion
+              ? 'Sacar la traducción'
+              : 'Mostrar la traducción',
         ),
       ],
+    );
+  }
+
+  /// La línea de abajo del título: qué hacer con esta pantalla.
+  ///
+  /// Cambia según haya grabación o no, porque lo que se puede hacer es
+  /// distinto. El cartel de la voz italiana sólo sale cuando de verdad
+  /// hace falta: un cuento grabado se escucha igual sin ella, y mandar a
+  /// instalar algo que no cambia nada es peor que no decir nada.
+  Widget _ayuda() {
+    final que = switch ((_hayGrabacion, widget.puedeHablar)) {
+      (true, _) => 'Tocá un renglón para volver a esa parte del audio',
+      (_, true) => 'Tocá un renglón para escucharlo',
+      _ => 'Para escuchar los renglones, instalá la voz italiana en '
+          'Ajustes → Idiomas → Texto a voz.',
+    };
+    return Text(
+      que,
+      style: const TextStyle(
+        fontSize: 12.5,
+        height: 1.3,
+        color: Tema.textoTenue,
+      ),
     );
   }
 
@@ -943,11 +993,12 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
 
 class _Linea extends StatelessWidget {
   const _Linea({
+    super.key,
     required this.linea,
     required this.foto,
-    required this.revelada,
+    required this.conTraduccion,
+    required this.suena,
     required this.alTocar,
-    this.alRepetir,
   });
 
   final LineaRacconto linea;
@@ -956,18 +1007,25 @@ class _Linea extends StatelessWidget {
   /// se ve la escena y después se lee la frase, como en un cuento ilustrado.
   final String foto;
 
-  final bool revelada;
-  final VoidCallback alTocar;
+  /// Si se ve el castellano debajo. Lo decide el interruptor de arriba,
+  /// para el cuento entero: antes era renglón por renglón.
+  final bool conTraduccion;
 
-  /// Null cuando no se puede hablar; entonces no se dibuja el altavoz.
-  final VoidCallback? alRepetir;
+  /// Si es el que se está diciendo ahora.
+  final bool suena;
+
+  /// Manda el audio a este renglón.
+  final VoidCallback alTocar;
 
   @override
   Widget build(BuildContext context) {
     return InkWell(
       onTap: alTocar,
       borderRadius: BorderRadius.circular(Tema.radioChico),
-      child: Padding(
+      child: Container(
+        // El que suena se pinta entero, igual que en las novelas: son
+        // renglones cortos y subrayar sólo las palabras se pierde.
+        color: suena ? Tema.verdeSuave : null,
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 7),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -985,40 +1043,18 @@ class _Linea extends StatelessWidget {
                 fontSize: 18,
                 height: 1.45,
                 color: Tema.texto,
-                // La revelada se marca en verde: al volver a leer de corrido
-                // se ve de un vistazo cuáles costaron.
-                fontWeight: revelada ? FontWeight.w600 : FontWeight.w400,
+                fontWeight: suena ? FontWeight.w600 : FontWeight.w400,
               ),
             ),
-            if (revelada) ...[
+            if (conTraduccion) ...[
               const SizedBox(height: 3),
-              Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Expanded(
-                    child: Text(
-                      linea.espanol,
-                      style: const TextStyle(
-                        fontSize: 14.5,
-                        height: 1.35,
-                        color: Tema.verdeOscuro,
-                      ),
-                    ),
-                  ),
-                  if (alRepetir != null)
-                    InkWell(
-                      onTap: alRepetir,
-                      borderRadius: BorderRadius.circular(20),
-                      child: const Padding(
-                        padding: EdgeInsets.all(4),
-                        child: Icon(
-                          Icons.volume_up_outlined,
-                          size: 19,
-                          color: Tema.verde,
-                        ),
-                      ),
-                    ),
-                ],
+              Text(
+                linea.espanol,
+                style: const TextStyle(
+                  fontSize: 14.5,
+                  height: 1.35,
+                  color: Tema.verdeOscuro,
+                ),
               ),
             ],
           ],
