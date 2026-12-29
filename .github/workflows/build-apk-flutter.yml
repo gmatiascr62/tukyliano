@@ -150,15 +150,31 @@ jobs:
             exit 1
           fi
 
+      # El artefacto es para los builds que NO publican Release: los de una
+      # rama, o uno firmado con la clave de debug. Ahí es la única forma de
+      # bajar el APK y probarlo.
+      #
+      # Cuando sí hay Release no se sube, y esa condición es la misma de
+      # abajo. Antes se subía siempre, y el artefacto no es gratis: el plan
+      # trae medio giga de almacenamiento de Actions y cada APK pesa noventa
+      # megas. En tres semanas se habían juntado 128 copias, 8,39 GB, todas
+      # duplicando un APK que ya estaba publicado como Release —que no ocupa
+      # cuota— y GitHub avisó por correo que estaba al 100%.
+      #
+      # Siete días y no noventa: lo que no se probó en una semana no se va a
+      # probar.
       - name: Subir APK como artefacto
+        if: >-
+          !(github.ref == 'refs/heads/main' &&
+            steps.firma.outputs.propia == 'si')
         uses: actions/upload-artifact@v4
         with:
           name: dueparole-flutter-apk
           path: flutter_app/DueParole.apk
+          retention-days: 7
 
-      # La Release es de donde la app se baja la actualización: el artefacto de
-      # arriba pide estar logueado en GitHub y se borra a los 90 días, así que
-      # no sirve para eso.
+      # La Release es de donde la app se baja la actualización: el artefacto
+      # pide estar logueado en GitHub y vence, así que no sirve para eso.
       #
       # Solo se publica si el APK va firmado con la clave propia. Uno firmado
       # con la de debug no se puede instalar encima del anterior, así que
