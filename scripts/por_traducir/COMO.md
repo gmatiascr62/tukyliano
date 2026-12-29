@@ -5,14 +5,26 @@ Las dos novelas lo tienen porque el texto salió de `racconti.json`, que vino
 traducido de entrada. Pinocchio y las fábulas salieron de Wikisource, en
 italiano y nada más.
 
-Los archivos están partidos en un capítulo (o una fábula) por archivo, con los
-renglones numerados:
+## Dónde están
+
+Acá mismo, en `scripts/por_traducir/` del repositorio, al lado de este
+archivo. En el teléfono se abren desde GitHub y se copia el contenido derecho
+al chat:
+
+https://github.com/gmatiascr62/tukyliano/tree/main/scripts/por_traducir
+
+Es un capítulo (o una fábula) por archivo, con los renglones numerados:
 
 - `pinocchio-01.txt` … `pinocchio-36.txt` — 2.882 renglones
 - `favole-01.txt` … `favole-22.txt` — 662 renglones
 
+El número del archivo es el del capítulo: `pinocchio-07.txt` es el capítulo 7.
+
 Se pueden hacer de a uno y en cualquier orden. No hace falta terminarlos todos
 para que sirvan: cada capítulo traducido se puede poner solo.
+
+Los arma `scripts/armar_para_traducir.py` a partir de los catálogos, por si
+alguno cambia y hay que rehacerlos.
 
 ## Qué pedirle a ChatGPT
 
