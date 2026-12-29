@@ -121,9 +121,18 @@ void main() {
     await tester.pumpAndSettle();
 
     await entrarA(tester, Destino.biblioteca);
-    // La Biblioteca abre mostrando los estantes; la lista entera, con el
-    // candado y su motivo, está detrás del «Ver todos» de Racconti.
-    await tester.tap(find.text('Ver todos').first);
+    // La Biblioteca abre mostrando los estantes. El cuento de Olbia cuelga
+    // de una ciudad, así que vive en «Il viaggio», no en Racconti.
+    final verElViaje = find.descendant(
+      of: find.ancestor(
+        of: find.text('Il viaggio'),
+        matching: find.byType(Column),
+      ).first,
+      matching: find.text('Ver todos'),
+    );
+    await tester.scrollUntilVisible(verElViaje, 200,
+        scrollable: find.byType(Scrollable).first);
+    await tester.tap(verElViaje);
     await tester.pumpAndSettle();
 
     expect(find.text('Un giorno a Olbia'), findsOneWidget);

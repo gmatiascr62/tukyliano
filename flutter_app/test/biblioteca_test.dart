@@ -49,6 +49,12 @@ Future<void> _abrir(WidgetTester tester, {EnLaBiblioteca? empezarEn}) async {
           archivo: 'assets/favole.json',
           clave: 'favole',
         ),
+        // Dos de los cuentos de verdad, con su ciudad: sin esto el estante
+        // del viaje queda vacío y no se dibuja.
+        delViaje: const {
+          'un-giorno-a-olbia': 'Olbia',
+          'un-sabato-a-cagliari': 'Cagliari',
+        },
         empezarEn: empezarEn ?? EnLaBiblioteca.podcast,
       ),
     ),
@@ -67,7 +73,15 @@ void main() {
     for (final cual in EnLaBiblioteca.values.where(
       (c) => c != EnLaBiblioteca.todo,
     )) {
-      expect(find.text(cual.nombre), findsWidgets, reason: cual.nombre);
+      // Hacia abajo: los cinco estantes no entran en una pantalla, y lo
+      // que no está dibujado no lo encuentra ningún finder.
+      final estante = find.text(cual.nombre);
+      await tester.scrollUntilVisible(
+        estante,
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(estante, findsWidgets, reason: cual.nombre);
     }
     expect(find.textContaining('Ver tod'), findsWidgets);
   });
@@ -118,17 +132,20 @@ void main() {
 
     await tester.tap(find.byTooltip('Volver a la biblioteca'));
     await tester.pumpAndSettle();
-    // El estante del podcast está al final: hay que bajar hasta su
-    // «Ver todos», que es el único de la pantalla que lleva ahí.
+    // El estante del podcast está al final. Primero se baja hasta su
+    // título —antes de eso no está dibujado y no hay de quién buscar el
+    // «Ver todos»— y recién después se lo pide.
+    await tester.scrollUntilVisible(
+      find.text('Podcast'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     final verElPodcast = find.descendant(
-      of: find.ancestor(
-        of: find.text('Podcast'),
-        matching: find.byType(Column),
-      ).first,
+      of: find
+          .ancestor(of: find.text('Podcast'), matching: find.byType(Column))
+          .first,
       matching: find.text('Ver todos'),
     );
-    await tester.scrollUntilVisible(verElPodcast, 200,
-        scrollable: find.byType(Scrollable).first);
     await tester.tap(verElPodcast);
     // pump y no pumpAndSettle: la pantalla del podcast arranca con su
     // ruedita y con el reloj falso esa espera no termina nunca.

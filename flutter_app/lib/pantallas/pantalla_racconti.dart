@@ -22,15 +22,23 @@ class PantallaRacconti extends StatefulWidget {
     this.voz,
     this.preferencias,
     this.bloqueados = const {},
-    this.soloCuentosSueltos = false,
+    this.soloEstos,
+    this.esteOrden = const [],
   });
 
-  /// True deja afuera las novelas y muestra sólo los cuentos cortos.
+  /// Qué obras mostrar, por id. Null las muestra todas.
   ///
-  /// Las novelas tienen su propio estante en la Biblioteca, con el audio y
-  /// los capítulos. Acá quedarían dos veces, y encima la versión pobre:
-  /// sin voz grabada y sin los dibujos de cada escena.
-  final bool soloCuentosSueltos;
+  /// La Biblioteca la usa dos veces, con dos listas: los cuentos sueltos y
+  /// los del viaje. Y deja afuera las novelas, que tienen su propio
+  /// estante con el audio y los capítulos: acá quedarían dos veces, y
+  /// encima la versión pobre, sin voz grabada y sin los dibujos de cada
+  /// escena.
+  final Set<String>? soloEstos;
+
+  /// En qué orden, por id. Vacío deja el del catálogo, que va de más fácil
+  /// a más difícil. El estante del viaje lo usa para ir en el orden de las
+  /// ciudades, que es el del mapa y no el del nivel.
+  final List<String> esteOrden;
 
   /// Los cuentos todavía cerrados: del id al motivo, que se muestra en la
   /// tarjeta ("Se abre al pasar la prueba de Olbia").
@@ -91,15 +99,27 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
     super.dispose();
   }
 
+  /// Las que pidió la Biblioteca, en el orden que pidió.
+  List<Obra> _elegidas(List<Obra> todas) {
+    final cuales = widget.soloEstos;
+    final elegidas = [
+      for (final obra in todas)
+        if (cuales == null || cuales.contains(obra.id)) obra,
+    ];
+    if (widget.esteOrden.isEmpty) return elegidas;
+    final porId = {for (final o in elegidas) o.id: o};
+    return [
+      for (final id in widget.esteOrden)
+        if (porId.containsKey(id)) porId[id]!,
+    ];
+  }
+
   Future<void> _cargar() async {
     await _repositorio.cargar();
     final puedeHablar = await _voz.preparar();
     if (!mounted) return;
     setState(() {
-      _obras = [
-        for (final obra in _repositorio.datos.obras)
-          if (!(widget.soloCuentosSueltos && obra.tieneCapitulos)) obra,
-      ];
+      _obras = _elegidas(_repositorio.datos.obras);
       _puedeHablar = puedeHablar;
       _cargando = false;
     });
