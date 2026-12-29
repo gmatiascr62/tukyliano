@@ -14,7 +14,7 @@ import 'package:tukyliano/modelos/seccion.dart';
 import 'package:tukyliano/pantallas/pantalla_gramatica.dart';
 import 'package:tukyliano/widgets/boton_opcion.dart';
 import 'package:tukyliano/modelos/destino.dart';
-import 'package:tukyliano/pantallas/pantalla_escuchar.dart';
+import 'package:tukyliano/pantallas/pantalla_biblioteca.dart';
 import 'package:tukyliano/widgets/pastilla.dart';
 
 import 'escucha_falsa.dart';
@@ -243,7 +243,7 @@ void main() {
     await _abrir(tester);
     await entrarA(tester, Destino.biblioteca);
 
-    for (final cual in QueSeEscucha.values) {
+    for (final cual in EnLaBiblioteca.values) {
       // De costado para alcanzar las últimas: la fila no entra en un
       // celular y por eso se desliza.
       final pastilla = find.text(cual.nombre);
@@ -256,9 +256,9 @@ void main() {
     }
   });
 
-  testWidgets('la Biblioteca abre en Racconti', (WidgetTester tester) async {
-    // Son los más cortos y los únicos que no hay que bajar, así que es por
-    // donde empieza el que recién llega.
+  testWidgets('la Biblioteca abre mostrando todo', (WidgetTester tester) async {
+    // La portada con un estante por tipo de cosa, que es lo que pidió
+    // Matías: entrar y ver qué hay, no tener que elegir primero.
     await _abrir(tester);
     await entrarA(tester, Destino.biblioteca);
 
@@ -266,7 +266,7 @@ void main() {
         .widgetList<Pastilla>(find.byType(Pastilla))
         .where((p) => p.activa)
         .map((p) => p.texto);
-    expect(encendidas, ['Racconti']);
+    expect(encendidas, ['Todo']);
   });
 
   testWidgets('gramática abre los siete temas', (WidgetTester tester) async {
