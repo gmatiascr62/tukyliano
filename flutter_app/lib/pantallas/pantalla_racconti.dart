@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../datos/preferencias.dart';
 import '../datos/repositorio_racconti.dart';
 import '../datos/voz.dart';
 import '../modelos/racconto.dart';
@@ -19,6 +20,7 @@ class PantallaRacconti extends StatefulWidget {
     super.key,
     this.repositorio,
     this.voz,
+    this.preferencias,
     this.bloqueados = const {},
   });
 
@@ -32,6 +34,7 @@ class PantallaRacconti extends StatefulWidget {
   /// Inyectables para los tests.
   final RepositorioRacconti? repositorio;
   final Voz? voz;
+  final Preferencias? preferencias;
 
   @override
   State<PantallaRacconti> createState() => _PantallaRaccontiState();
@@ -41,6 +44,17 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
   late final RepositorioRacconti _repositorio =
       widget.repositorio ?? RepositorioRacconti();
   late final Voz _voz = widget.voz ?? VozDelSistema();
+  late final Preferencias _preferencias =
+      widget.preferencias ?? Preferencias();
+
+  /// Si los cuentos se abren con la traducción puesta.
+  ///
+  /// Es la misma elección que la de Escuchar y se guarda en el mismo lado:
+  /// el que sacó la traducción de un capítulo de Tuky no quiere volver a
+  /// sacarla acá. Antes esto arrancaba siempre tapado y había que tocar
+  /// renglón por renglón; Matías pidió lo contrario —«prefiero que esté
+  /// siempre la traducción abajo»—, y tocar sigue sirviendo para taparla.
+  bool _conTraduccion = Preferencias.traduccionPorOmision;
 
   List<Obra> _obras = const [];
 
@@ -60,6 +74,7 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
   void initState() {
     super.initState();
     _cargar();
+    _mirarLaTraduccion();
   }
 
   @override
@@ -79,6 +94,15 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
     });
   }
 
+  /// Igual que en Escuchar: la preferencia se lee aparte para que la lista
+  /// de cuentos no dependa de que el archivo conteste. Arranca con lo de
+  /// siempre y esto sólo la corrige.
+  Future<void> _mirarLaTraduccion() async {
+    final conTraduccion = await _preferencias.mostrarTraduccion();
+    if (!mounted || conTraduccion == _conTraduccion) return;
+    setState(() => _conTraduccion = conTraduccion);
+  }
+
   /// Tocar una obra: si es un cuento suelto se abre para leer, y si tiene
   /// capítulos primero hay que elegir cuál.
   void _abrirObra(Obra obra) {
@@ -89,6 +113,15 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
         _abierto = obra.capitulos.first;
       }
     });
+  }
+
+  /// Guarda cómo quedó la traducción al usar «Mostrar todo» / «Ocultar
+  /// todo»: ese botón es el interruptor de esta pantalla, y si no guardara
+  /// nada el cuento siguiente volvería a abrirse como antes.
+  void _cambiarTraduccion(bool mostrar) {
+    if (mostrar == _conTraduccion) return;
+    setState(() => _conTraduccion = mostrar);
+    _preferencias.usarTraduccion(mostrar);
   }
 
   /// Volver desde la lectura: a los capítulos si venía de una obra, y a la
@@ -112,9 +145,15 @@ class _PantallaRaccontiState extends State<PantallaRacconti> {
     final abierto = _abierto;
     if (abierto != null) {
       return _VistaRacconto(
+        // Con clave para que cada cuento arranque de cero: sin ella Flutter
+        // reusaba el estado del anterior y los renglones destapados de uno
+        // seguían destapados en el otro.
+        key: ValueKey(abierto.id),
         racconto: abierto,
         voz: _voz,
         puedeHablar: _puedeHablar,
+        empezarRevelado: _conTraduccion,
+        alCambiarTraduccion: _cambiarTraduccion,
         alVolver: _cerrarLectura,
       );
     }
@@ -467,10 +506,13 @@ class _Tarjeta extends StatelessWidget {
 /// El cuento abierto.
 class _VistaRacconto extends StatefulWidget {
   const _VistaRacconto({
+    super.key,
     required this.racconto,
     required this.voz,
     required this.puedeHablar,
     required this.alVolver,
+    this.empezarRevelado = true,
+    this.alCambiarTraduccion,
   });
 
   final Racconto racconto;
@@ -478,13 +520,23 @@ class _VistaRacconto extends StatefulWidget {
   final bool puedeHablar;
   final VoidCallback alVolver;
 
+  /// Si el cuento se abre con la traducción de todos los renglones a la
+  /// vista. Tocar un renglón la tapa igual, uno por uno.
+  final bool empezarRevelado;
+
+  /// Avisa cómo quedó la traducción al usar «Mostrar todo» / «Ocultar
+  /// todo», para que se guarde. Null no guarda nada.
+  final void Function(bool mostrar)? alCambiarTraduccion;
+
   @override
   State<_VistaRacconto> createState() => _VistaRaccontoState();
 }
 
 class _VistaRaccontoState extends State<_VistaRacconto> {
   /// Los renglones que están mostrando la traducción.
-  final _reveladas = <int>{};
+  late final Set<int> _reveladas = widget.empezarRevelado
+      ? {for (var i = 0; i < widget.racconto.lineas.length; i++) i}
+      : <int>{};
   bool _vocabularioAbierto = false;
   bool _lenta = false;
 
@@ -528,15 +580,17 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
       _reveladas.length == widget.racconto.lineas.length;
 
   void _mostrarTodo() {
+    final mostrando = !_todasReveladas;
     setState(() {
-      if (_todasReveladas) {
-        _reveladas.clear();
-      } else {
+      if (mostrando) {
         _reveladas.addAll(
           List.generate(widget.racconto.lineas.length, (i) => i),
         );
+      } else {
+        _reveladas.clear();
       }
     });
+    widget.alCambiarTraduccion?.call(mostrando);
   }
 
   @override
@@ -613,8 +667,8 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
   Widget _ayuda() {
     if (!widget.puedeHablar) {
       return const Text(
-        'Tocá el renglón que no entiendas. Para escucharlo, instalá la voz '
-        'italiana en Ajustes → Idiomas → Texto a voz.',
+        'Tocá un renglón para taparle la traducción. Para escucharlos, '
+        'instalá la voz italiana en Ajustes → Idiomas → Texto a voz.',
         style: TextStyle(fontSize: 12.5, height: 1.3, color: Tema.textoTenue),
       );
     }
@@ -627,7 +681,8 @@ class _VistaRaccontoState extends State<_VistaRacconto> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         const Text(
-          'Tocá el renglón para verlo y escucharlo',
+          'Tocá el altavoz para escuchar un renglón, o el renglón para '
+          'taparle la traducción',
           style: TextStyle(fontSize: 12.5, color: Tema.textoTenue),
         ),
         const SizedBox(height: 6),

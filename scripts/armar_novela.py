@@ -328,9 +328,15 @@ def capitulo(cuento, numero, carpeta, dibujos):
             print(f"  mirar {cuento['id']} {cuando} {peor:.2f}: {frases}")
         arranques += cuando
 
+    # El español viaja con cada renglón. Antes el catálogo llevaba sólo el
+    # italiano, así que escuchando no había forma de entender lo que decía:
+    # la única ayuda era tocar una palabra, y eso se sacó. Sale de la misma
+    # línea de racconti.json, así que no hay una traducción nueva que
+    # mantener; es la de siempre, copiada.
     renglones = [
-        {'t': texto, 'desde': a, 'hasta': b}
-        for texto, a, b in zip(textos, arranques, arranques[1:] + [round(dura, 2)])
+        {'t': linea['it'], 'es': linea.get('es', ''), 'desde': a, 'hasta': b}
+        for linea, a, b in zip(cuento['lineas'], arranques,
+                               arranques[1:] + [round(dura, 2)])
     ]
     for dibujo, empieza_con in DIBUJOS.get(cuento['id'], []):
         donde = [r for r in renglones if r['t'].startswith(empieza_con)]

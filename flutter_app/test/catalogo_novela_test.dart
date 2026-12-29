@@ -85,6 +85,34 @@ void main() {
         }
       });
 
+      test('cada renglón lleva su traducción, la misma que en la novela', () {
+        // El castellano viaja en el catálogo para poder mostrarlo debajo de
+        // cada renglón mientras suena. Es el mismo de racconti.json, copiado
+        // por el script: no hay una traducción nueva que mantener, y si
+        // alguien corrige una frase allá y no vuelve a armar el catálogo,
+        // acá se entera.
+        for (var i = 0; i < capitulos.length; i++) {
+          final leidos = [
+            for (final l in capitulos[i]['lineas'] as List)
+              (l as Map)['es'] as String,
+          ];
+          final escuchados = [
+            for (final r in (escuchables[i] as Map)['renglones'] as List)
+              (r as Map)['es'] as String? ?? '',
+          ];
+          expect(escuchados.where((e) => e.isEmpty), isEmpty,
+              reason: '${capitulos[i]['id']}: hay renglones sin traducción');
+          expect(
+            escuchados,
+            orderedEquals(leidos),
+            reason:
+                '${capitulos[i]['id']}: la traducción del catálogo no '
+                'coincide con la de racconti.json. Volvé a correr '
+                'scripts/armar_novela.py $nombre',
+          );
+        }
+      });
+
       group('los tiempos', () {
         test('cada renglón empieza antes de terminar', () {
           for (final c in escuchables) {

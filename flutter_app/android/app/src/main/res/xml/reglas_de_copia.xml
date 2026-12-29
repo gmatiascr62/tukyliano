@@ -21,6 +21,11 @@
          que pedírselo de vuelta a Matías. -->
     <include domain="root" path="app_flutter/invitacion.txt"/>
 
+    <!-- Cómo prefiere leer: si la traducción va debajo de cada renglón.
+         Pesa cincuenta bytes y es una elección del alumno, no contenido
+         bajado: restaurarla no puede tapar nada más nuevo. -->
+    <include domain="root" path="app_flutter/preferencias.json"/>
+
     <!--
       Lo que NO viaja, y por qué:
 
