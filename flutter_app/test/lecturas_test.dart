@@ -84,6 +84,24 @@ Future<void> _abrir(
   await tester.pumpAndSettle();
 }
 
+/// Un capítulo sin traducción, como los de Pinocchio.
+const _sinTraduccion = '''
+  {
+    "version": 1,
+    "base": "https://ejemplo/audios",
+    "capitulos": [
+      {
+        "id": "uno", "titulo": "1. Il messaggio",
+        "archivo": "uno.mp3", "segundos": 120, "bytes": 960000,
+        "renglones": [
+          {"t": "Tuky è un cane.", "desde": 1.0, "hasta": 3.0},
+          {"t": "Vive a Olbia.", "desde": 3.0, "hasta": 5.0}
+        ]
+      }
+    ]
+  }
+''';
+
 /// Un capítulo con traducción, como los de las dos novelas.
 const _conTraduccion = '''
   {
@@ -136,6 +154,25 @@ void main() {
       // El script lo arregla; esto verifica que lo siga arreglando.
       for (final f in lecturas) {
         expect(f['titulo'], isNot(contains('Ã')), reason: '${f['titulo']}');
+      }
+    });
+
+    test('cada renglón tiene su traducción, y no es el italiano', () {
+      // El castellano va debajo del italiano mientras suena el audio, así
+      // que un renglón sin traducir no deja un hueco: corre todos los que
+      // siguen y el texto queda diciendo una cosa mientras la voz dice
+      // otra. Eso no da ningún error y sólo se nota escuchando la fábula
+      // entera, así que se mide acá.
+      //
+      // Las puso ChatGPT renglón por renglón y las metió
+      // scripts/poner_traduccion.py, que compara número por número antes
+      // de escribir. Esto es la verificación del resultado.
+      for (final f in lecturas) {
+        for (final r in (f['renglones'] as List).cast<Map>()) {
+          expect(r['es'], isNotNull, reason: '${f['titulo']}: ${r['t']}');
+          expect(r['es'], isNotEmpty, reason: '${f['titulo']}: ${r['t']}');
+          expect(r['es'], isNot(r['t']), reason: '${f['titulo']}: ${r['t']}');
+        }
       }
     });
 
@@ -479,17 +516,19 @@ void main() {
 
     testWidgets('donde el catálogo no la trae, no hay interruptor',
         (tester) async {
-      // Las fábulas y Pinocchio todavía no están traducidas: un interruptor
-      // que no cambia nada es peor que no tenerlo.
+      // Pinocchio todavía no está traducido: un interruptor que no cambia
+      // nada es peor que no tenerlo.
       await _abrir(
         tester,
         descargas: DescargasFalsas(),
         reproductor: ReproductorFalso(),
+        catalogo: _sinTraduccion,
+        clave: 'capitulos',
       );
-      await tester.tap(find.text('La Cicala e la Formica'));
+      await tester.tap(find.text('1. Il messaggio'));
       await tester.pumpAndSettle();
 
-      expect(find.text('La Cicala che imprudente'), findsOne);
+      expect(find.text('Tuky è un cane.'), findsOne);
       expect(find.text('Traducción'), findsNothing);
     });
   });
