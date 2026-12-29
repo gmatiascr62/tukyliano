@@ -455,6 +455,17 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
         ciudad.racconto: 'Se abre al pasar la prueba de ${ciudad.nombre}',
   };
 
+  /// Qué cuento le toca a cada ciudad, en el orden del viaje.
+  ///
+  /// La Biblioteca los pone en su propio estante y necesita las dos cosas:
+  /// cuáles son del viaje y de qué ciudad es cada uno. Sale del camino y
+  /// no de una lista escrita a mano, así que el día que entre una ciudad
+  /// nueva con su cuento, el cuento se muda de estante solo.
+  Map<String, String> _cuentosDelViaje() => {
+    for (final ciudad in _camino.camino.ciudades)
+      if (ciudad.racconto.isNotEmpty) ciudad.racconto: ciudad.nombre,
+  };
+
   /// El título del cuento que abre esta prueba, si abre alguno.
   String _cuentoQueAbre(Leccion leccion) {
     if (!leccion.esPrueba) return '';
@@ -677,6 +688,7 @@ class _PantallaPrincipalState extends State<PantallaPrincipal>
           repositorioRacconti: _racconti,
           voz: _voz,
           bloqueados: _cuentosCerrados(),
+          delViaje: _cuentosDelViaje(),
         );
       case Seccion.radio:
         return PantallaRadio(reproductor: _reproductor);

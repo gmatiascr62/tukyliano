@@ -536,6 +536,11 @@ void main() {
       // a los dos botones del mapa, así que lo que hay que mirar es que las
       // seis entren y que abra en Racconti.
       case 'biblioteca':
+        final elCamino = RepositorioPercorso(
+          leerAsset: (_) async =>
+              File('assets/percorso.json').readAsStringSync(),
+        );
+        await elCamino.cargar();
         await dibujar(
           tester,
           cual,
@@ -556,6 +561,18 @@ void main() {
                 archivo: 'assets/favole.json',
                 clave: 'favole',
               ),
+              // Los del viaje salen del camino, igual que en la app.
+              delViaje: {
+                for (final ciudad in elCamino.camino.ciudades)
+                  if (ciudad.racconto.isNotEmpty)
+                    ciudad.racconto: ciudad.nombre,
+              },
+              bloqueados: {
+                for (final ciudad in elCamino.camino.ciudades)
+                  if (ciudad.racconto.isNotEmpty)
+                    ciudad.racconto:
+                        'Se abre al pasar la prueba de ${ciudad.nombre}',
+              },
             ),
           ),
         );

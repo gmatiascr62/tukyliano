@@ -34,9 +34,15 @@ const String tapaDelPodcast = 'podcast-tapa';
 ///
 /// Ahora hay un estante por tipo de cosa, que es como lo dibujó él:
 ///
-/// **Racconti**: los catorce cuentos cortos. Trece frases, una escena,
-/// se terminan de un saque. No tienen voz grabada —los lee el motor del
+/// **Racconti**: los cuentos cortos sueltos. Trece frases, una escena, se
+/// terminan de un saque. No tienen voz grabada —los lee el motor del
 /// celular— y son los únicos que no hay que bajar.
+///
+/// **Il viaggio**: los otros cuentos cortos, los que cuelgan de una ciudad
+/// del mapa y se abren al pasar su prueba. Van aparte porque no se eligen
+/// igual: uno lee «La colazione» cuando quiere, y el de Palermo cuando
+/// llega a Palermo. En un estante solo, los cerrados parecían cuentos
+/// rotos; en el suyo son el viaje que falta.
 ///
 /// **Novelas**: Tuky, Ferrante y Pinocchio. Historias largas partidas en
 /// capítulos, con audio y con el castellano debajo de cada renglón.
@@ -52,6 +58,7 @@ const String tapaDelPodcast = 'podcast-tapa';
 enum EnLaBiblioteca {
   todo('Todo'),
   racconti('Racconti'),
+  viaggio('Il viaggio'),
   novelas('Novelas'),
   favole('Favole'),
   podcast('Podcast');
@@ -72,6 +79,7 @@ class PantallaBiblioteca extends StatefulWidget {
     this.repositorioPodcast,
     this.repositorioFavole,
     this.bloqueados = const {},
+    this.delViaje = const {},
     this.empezarEn = EnLaBiblioteca.todo,
   });
 
@@ -90,6 +98,11 @@ class PantallaBiblioteca extends StatefulWidget {
   /// Los cuentos todavía cerrados, del id al motivo. Viene de afuera porque
   /// quien sabe qué prueba se aprobó es el camino.
   final Map<String, String> bloqueados;
+
+  /// Qué cuento le toca a cada ciudad, en el orden del viaje. Del id del
+  /// cuento al nombre de la ciudad. Lo que no está acá es un cuento
+  /// suelto.
+  final Map<String, String> delViaje;
 
   final EnLaBiblioteca empezarEn;
 
@@ -148,6 +161,20 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
     }));
   }
 
+  /// Los sueltos: los que no cuelgan de ninguna ciudad.
+  List<Obra> get _comunes =>
+      [for (final o in _cuentos) if (!widget.delViaje.containsKey(o.id)) o];
+
+  /// Los del viaje, en el orden de las ciudades y no por nivel: el viaje
+  /// tiene un orden, y es el del mapa.
+  List<Obra> get _losDelViaje {
+    final porId = {for (final o in _cuentos) o.id: o};
+    return [
+      for (final id in widget.delViaje.keys)
+        if (porId.containsKey(id)) porId[id]!,
+    ];
+  }
+
   void _irA(EnLaBiblioteca cual) => setState(() {
         _cual = cual;
         _novela = null;
@@ -187,12 +214,14 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
 
     return switch (_cual) {
       EnLaBiblioteca.todo => _Portada(
-          cuentos: _cuentos,
+          comunes: _comunes,
+          delViaje: _losDelViaje,
+          ciudades: widget.delViaje,
           bloqueados: widget.bloqueados,
           fabulas: _fabulas,
           episodios: _episodios,
           alVerTodo: _irA,
-          alAbrirCuento: (_) => _irA(EnLaBiblioteca.racconti),
+          alAbrirCuento: _irA,
           alAbrirNovela: (cual) => setState(() => _novela = cual),
         ),
       EnLaBiblioteca.racconti => PantallaRacconti(
@@ -200,7 +229,15 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
           repositorio: _racconti,
           voz: widget.voz,
           bloqueados: widget.bloqueados,
-          soloCuentosSueltos: true,
+          soloEstos: {for (final o in _comunes) o.id},
+        ),
+      EnLaBiblioteca.viaggio => PantallaRacconti(
+          key: const ValueKey('viaggio'),
+          repositorio: _racconti,
+          voz: widget.voz,
+          bloqueados: widget.bloqueados,
+          soloEstos: {for (final o in _losDelViaje) o.id},
+          esteOrden: [for (final o in _losDelViaje) o.id],
         ),
       EnLaBiblioteca.novelas => _ElEstanteDeNovelas(
           alAbrir: (cual) => setState(() => _novela = cual),
@@ -343,7 +380,9 @@ class _ElEstanteDeNovelas extends StatelessWidget {
 /// «Todo»: un estante por fila, cada uno corriéndose de costado.
 class _Portada extends StatelessWidget {
   const _Portada({
-    required this.cuentos,
+    required this.comunes,
+    required this.delViaje,
+    required this.ciudades,
     required this.bloqueados,
     required this.fabulas,
     required this.episodios,
@@ -352,7 +391,12 @@ class _Portada extends StatelessWidget {
     required this.alAbrirNovela,
   });
 
-  final List<Obra> cuentos;
+  /// Los cuentos sueltos y los del viaje, ya separados.
+  final List<Obra> comunes;
+  final List<Obra> delViaje;
+
+  /// Del id del cuento al nombre de su ciudad.
+  final Map<String, String> ciudades;
 
   /// Del id de la obra al motivo por el que todavía no se abre.
   final Map<String, String> bloqueados;
@@ -360,7 +404,7 @@ class _Portada extends StatelessWidget {
   final List<Lectura> fabulas;
   final int episodios;
   final void Function(EnLaBiblioteca) alVerTodo;
-  final void Function(Obra) alAbrirCuento;
+  final void Function(EnLaBiblioteca) alAbrirCuento;
   final void Function(Novela) alAbrirNovela;
 
   /// Cuántas tarjetas se ven antes de «Ver todos». Las demás están a un
@@ -384,15 +428,36 @@ class _Portada extends StatelessWidget {
           verTodos: 'Ver todos',
           alVerTodos: () => alVerTodo(EnLaBiblioteca.racconti),
           tarjetas: [
-            for (final obra in cuentos.take(_enLaVidriera))
+            for (final obra in comunes.take(_enLaVidriera))
               TarjetaBiblioteca(
                 titulo: obra.titulo,
+                detalle: 'Nivel ${obra.nivel} · ${obra.cuantasLineas} frasi',
+                foto: obra.fotoTapa,
+                dibujo: obra.imagen,
+                alTocar: () => alAbrirCuento(EnLaBiblioteca.racconti),
+              ),
+          ],
+        ),
+        // Los del viaje van después de los sueltos a propósito: al empezar
+        // hay seis de siete cerrados, y abrir la Biblioteca para encontrar
+        // una fila de candados desanima. Los sueltos se leen desde el
+        // primer día.
+        _Estante(
+          titulo: 'Il viaggio',
+          verTodos: 'Ver todos',
+          alVerTodos: () => alVerTodo(EnLaBiblioteca.viaggio),
+          tarjetas: [
+            for (final obra in delViaje)
+              TarjetaBiblioteca(
+                titulo: obra.titulo,
+                // La ciudad y no el nivel: en este estante lo que ubica es
+                // dónde pasa, y el orden ya dice la dificultad.
                 detalle: bloqueados[obra.id] ??
-                    'Nivel ${obra.nivel} · ${obra.cuantasLineas} frasi',
+                    '${ciudades[obra.id]} · ${obra.cuantasLineas} frasi',
                 foto: obra.fotoTapa,
                 dibujo: obra.imagen,
                 cerrado: bloqueados.containsKey(obra.id),
-                alTocar: () => alAbrirCuento(obra),
+                alTocar: () => alAbrirCuento(EnLaBiblioteca.viaggio),
               ),
           ],
         ),
