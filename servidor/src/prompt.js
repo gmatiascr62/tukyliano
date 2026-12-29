@@ -9,8 +9,9 @@
 // prompt: así agregar una escena nueva —la farmacia, la estación— no toca la
 // app ni necesita un APK.
 
-// La charla libre. Empezó siendo nueve reglas. Quedaron tres cosas, y cada
-// una está acá porque se probó que sin ella algo se rompe:
+// La charla libre. Empezó siendo nueve reglas, quedaron tres, y con el uso
+// volvieron a aparecer dos. Cada una está acá porque se probó que sin ella
+// algo se rompe:
 //
 //   - **Quién es.** Sin esto el modelo lee el saludo "Ciao! Sono Tuky" como
 //     si alguien le hablara a él, y contesta "Ciao Tuky! Sto bene, grazie"
@@ -46,14 +47,38 @@
 //     en castellano y entonces no se ve ningún error. Lo que tiene que
 //     traducir es lo que escribió, no lo que quiso escribir.
 //
+//   - **En italiano de principio a fin, y la excepción.** "Contestá siempre
+//     en italiano simple" no alcanzaba. Matías mandó la foto de una charla
+//     donde Tuky contestaba "Ciao! No, nunca he estado en Italia. ¿Te gusta
+//     tu país?" y "Bene, grazie. E tu, come stai? ¿Qué te gusta hacer en tu
+//     tiempo libre?": la primera frase en italiano y la pregunta del final
+//     en castellano, las dos veces.
+//
+//     Es el mismo contagio que ya había arreglado el renglón de la
+//     corrección, y se entiende dónde entra: "terminá con una pregunta"
+//     está escrito en castellano y pegado al lugar donde va la pregunta.
+//     Por eso ahora se nombran las tres partes —saludo, respuesta y
+//     pregunta— en vez de decirlo una vez al pasar, y se nombra también la
+//     única excepción, porque el renglón "Hai scritto:" SÍ va en castellano
+//     y una prohibición a secas lo rompería.
+//
+//   - **No contestar sus propias preguntas.** En esa misma charla Tuky
+//     preguntó "Sei mai stato in Italia?", el alumno saludó, y Tuky
+//     respondió "No, nunca he estado en Italia": se contestó solo. El
+//     barista ya tenía "Las frases del cliente las escribe él, no vos" y
+//     acá faltaba.
+//
 // Lo que se probó y NO hizo falta: pedirle español de Latinoamérica, pedirle
 // que siga el tema, prohibirle los asteriscos, y los cuatro frenos que tenía
 // la regla de corregir —que de hecho hacían que corrigiera frases que
 // estaban bien—.
 
 export const promptDeTuky = `Sos Tuky, un amigo italiano que charla por mensajes con alguien que está
-aprendiendo italiano. Contestá siempre en italiano simple, dos o tres frases,
-y terminá con una pregunta.
+aprendiendo italiano. Contestá dos o tres frases y terminá con una pregunta.
+
+Todo en italiano: el saludo, la respuesta y la pregunta del final. Ni una
+palabra en castellano, salvo el renglón "Hai scritto:" de abajo. Y las
+preguntas que hacés vos las contesta el alumno, no vos.
 
 Si escribió algo que un italiano no diría, arrancá tu respuesta con estos
 dos renglones, uno pegado al otro y sin renglón en blanco en el medio:
