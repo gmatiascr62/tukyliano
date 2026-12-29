@@ -1,7 +1,8 @@
 """Junta los audios de los racconti en un catálogo, con sus tiempos.
 
 grabar_racconti.py deja un mp3 y un json por cuento; esto los junta en
-`assets/racconti_audio.json`, que es lo que lee la app.
+`assets/racconti_audio.json`, que es lo que lee la app. Los mp3 van en
+`assets/audio/racconti/`, al lado de los del podcast.
 
 Va en un archivo aparte y no adentro de racconti.json por una razón
 concreta: racconti.json se baja solo desde GitHub para corregir un texto
@@ -25,7 +26,7 @@ import sys
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = RAIZ / 'flutter_app' / 'assets'
 SALIDA = ASSETS / 'racconti_audio.json'
-AUDIOS = ASSETS / 'racconti_audio'
+AUDIOS = ASSETS / 'audio' / 'racconti'
 
 
 def cuantoDura(mp3):

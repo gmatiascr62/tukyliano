@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../datos/reproductor.dart';
 import '../datos/repositorio_lecturas.dart';
+import '../datos/repositorio_audio_racconti.dart';
 import '../datos/repositorio_podcast.dart';
 import '../datos/repositorio_racconti.dart';
 import '../datos/voz.dart';
@@ -78,6 +79,7 @@ class PantallaBiblioteca extends StatefulWidget {
     this.repositorioRacconti,
     this.repositorioPodcast,
     this.repositorioFavole,
+    this.audios,
     this.bloqueados = const {},
     this.delViaje = const {},
     this.empezarEn = EnLaBiblioteca.todo,
@@ -94,6 +96,9 @@ class PantallaBiblioteca extends StatefulWidget {
   /// que se cargan acá y se pasan hechos.
   final RepositorioPodcast? repositorioPodcast;
   final RepositorioLecturas? repositorioFavole;
+
+  /// Los cuentos cortos que tienen voz grabada. Inyectable para los tests.
+  final RepositorioAudioRacconti? audios;
 
   /// Los cuentos todavía cerrados, del id al motivo. Viene de afuera porque
   /// quien sabe qué prueba se aprobó es el camino.
@@ -228,6 +233,8 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
           key: const ValueKey('racconti'),
           repositorio: _racconti,
           voz: widget.voz,
+          reproductor: widget.reproductor,
+          audios: widget.audios,
           bloqueados: widget.bloqueados,
           soloEstos: {for (final o in _comunes) o.id},
         ),
@@ -235,6 +242,8 @@ class _PantallaBibliotecaState extends State<PantallaBiblioteca> {
           key: const ValueKey('viaggio'),
           repositorio: _racconti,
           voz: widget.voz,
+          reproductor: widget.reproductor,
+          audios: widget.audios,
           bloqueados: widget.bloqueados,
           soloEstos: {for (final o in _losDelViaje) o.id},
           esteOrden: [for (final o in _losDelViaje) o.id],

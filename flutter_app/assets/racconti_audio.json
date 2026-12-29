@@ -829,6 +829,205 @@
         }
       ]
     },
+    "una-telefonata": {
+      "voz": "mxbgw5PwaQHOrln90mhH (Marco) · GcAgjAjkhWsmUd4GlPiv (Paolo)",
+      "segundos": 86.02,
+      "bytes": 688422,
+      "renglones": [
+        {
+          "desde": 0.0,
+          "hasta": 0.65
+        },
+        {
+          "desde": 1.0,
+          "hasta": 2.58
+        },
+        {
+          "desde": 2.93,
+          "hasta": 5.02
+        },
+        {
+          "desde": 5.37,
+          "hasta": 7.41
+        },
+        {
+          "desde": 7.76,
+          "hasta": 9.76
+        },
+        {
+          "desde": 10.11,
+          "hasta": 11.04
+        },
+        {
+          "desde": 11.39,
+          "hasta": 12.78
+        },
+        {
+          "desde": 13.13,
+          "hasta": 14.57
+        },
+        {
+          "desde": 14.92,
+          "hasta": 17.01
+        },
+        {
+          "desde": 17.36,
+          "hasta": 18.89
+        },
+        {
+          "desde": 19.24,
+          "hasta": 20.17
+        },
+        {
+          "desde": 20.52,
+          "hasta": 21.45
+        },
+        {
+          "desde": 21.8,
+          "hasta": 23.24
+        },
+        {
+          "desde": 23.59,
+          "hasta": 25.08
+        },
+        {
+          "desde": 25.43,
+          "hasta": 27.01
+        },
+        {
+          "desde": 27.36,
+          "hasta": 29.03
+        },
+        {
+          "desde": 29.38,
+          "hasta": 30.49
+        },
+        {
+          "desde": 30.84,
+          "hasta": 32.19
+        },
+        {
+          "desde": 32.54,
+          "hasta": 34.21
+        },
+        {
+          "desde": 34.56,
+          "hasta": 36.33
+        },
+        {
+          "desde": 36.68,
+          "hasta": 38.72
+        },
+        {
+          "desde": 39.07,
+          "hasta": 40.51
+        },
+        {
+          "desde": 40.86,
+          "hasta": 42.53
+        },
+        {
+          "desde": 42.88,
+          "hasta": 44.51
+        },
+        {
+          "desde": 44.86,
+          "hasta": 46.02
+        },
+        {
+          "desde": 46.37,
+          "hasta": 47.9
+        },
+        {
+          "desde": 48.25,
+          "hasta": 49.83
+        },
+        {
+          "desde": 50.18,
+          "hasta": 51.34
+        },
+        {
+          "desde": 51.69,
+          "hasta": 53.45
+        },
+        {
+          "desde": 53.8,
+          "hasta": 54.87
+        },
+        {
+          "desde": 55.22,
+          "hasta": 56.34
+        },
+        {
+          "desde": 56.69,
+          "hasta": 58.17
+        },
+        {
+          "desde": 58.52,
+          "hasta": 59.68
+        },
+        {
+          "desde": 60.03,
+          "hasta": 60.73
+        },
+        {
+          "desde": 61.08,
+          "hasta": 62.38
+        },
+        {
+          "desde": 62.73,
+          "hasta": 64.08
+        },
+        {
+          "desde": 64.43,
+          "hasta": 66.19
+        },
+        {
+          "desde": 66.54,
+          "hasta": 68.35
+        },
+        {
+          "desde": 68.7,
+          "hasta": 70.0
+        },
+        {
+          "desde": 70.35,
+          "hasta": 71.84
+        },
+        {
+          "desde": 72.19,
+          "hasta": 72.84
+        },
+        {
+          "desde": 73.19,
+          "hasta": 74.63
+        },
+        {
+          "desde": 74.98,
+          "hasta": 77.25
+        },
+        {
+          "desde": 77.6,
+          "hasta": 79.42
+        },
+        {
+          "desde": 79.77,
+          "hasta": 81.11
+        },
+        {
+          "desde": 81.46,
+          "hasta": 82.62
+        },
+        {
+          "desde": 82.97,
+          "hasta": 83.76
+        },
+        {
+          "desde": 84.11,
+          "hasta": 85.97
+        }
+      ]
+    },
     "vado-al-supermercato": {
       "voz": "wOXFTxgu7FQDBb1dsL7I",
       "segundos": 213.66,
