@@ -1,0 +1,48 @@
+Paolo: Pronto?
+Marco: Ciao Paolo! Come stai?
+Paolo: Bene, grazie. E tu?
+Marco: Sono stanco. Ho molto lavoro.
+Paolo: Anche io. Ma sabato non lavoro.
+Marco: Beato te.
+Paolo: Senti, cosa fai sabato sera?
+Marco: Niente. Perché?
+Paolo: Faccio una cena a casa mia.
+Marco: Che bello! A che ora?
+Paolo: Alle otto.
+Marco: Chi viene?
+Paolo: Luca, Anna e sua sorella.
+Marco: Anche Anna? Bene!
+Paolo: Perché «bene»?
+Marco: Per niente. Cosa porto?
+Paolo: Il vino lo compro io.
+Marco: Allora porto il dolce.
+Paolo: Perfetto. Una torta?
+Marco: Sì, una torta al cioccolato.
+Paolo: Ottimo. A Luca piace il cioccolato.
+Marco: E dove abiti adesso?
+Paolo: In via Roma, numero dodici.
+Marco: È lontano dalla stazione?
+Paolo: No, è molto vicino.
+Marco: Bene, prendo il treno.
+Paolo: L'appartamento è al terzo piano.
+Marco: C'è l'ascensore?
+Paolo: No. Sono novanta gradini.
+Marco: Con la torta?
+Paolo: Sì, con la torta.
+Marco: Va bene, va bene.
+Paolo: Ah, un'altra cosa.
+Marco: Dimmi.
+Paolo: Puoi venire un po' prima?
+Marco: Certo. Perché?
+Paolo: Per la cucina. Sono solo.
+Marco: Va bene. Vengo alle sette.
+Paolo: Grazie, sei un amico.
+Marco: Senti, una domanda.
+Paolo: Sì?
+Marco: Perché fai questa cena?
+Paolo: Come perché? È il mio compleanno.
+Marco: Il tuo compleanno! Certo!
+Paolo: Tu non ricordi niente.
+Marco: Ricordo tutto!
+Paolo: Marco...
+Marco: ...Ci vediamo sabato, Paolo.
